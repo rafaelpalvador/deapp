@@ -420,3 +420,41 @@
   grammar: [praesens_regular]
   forms: [{ f: weiß, g: [praesens_vokalwechsel] }, { f: weißt, g: [praesens_vokalwechsel] }, wisst, { f: gewusst, g: [perfekt_haben] }]
   hints: { visual: "🧠✅", mono: "„Wann ist die Prüfung?“ – „Ich weiß es: Montag!“", native: "saber" }
+
+# --- Capítulo 11: Der Job (A2) ---
+- { lemma: Arbeit, pos: noun, gender: f, plural: Arbeiten, hints: { visual: "💼", mono: "💼 Ich arbeite im Café: Das ist meine Arbeit.", native: "trabalho" } }
+- { lemma: Job, pos: noun, gender: m, plural: Jobs, cognate_en: true, hints: { visual: "💼", mono: "💼", native: "emprego, trabalho" } }
+- { lemma: Chefin, pos: noun, gender: f, plural: Chefinnen, cognate_en: true, hints: { visual: "👩‍💼", mono: "👩‍💼 Frau @Krüger hat ein Café. Frau @Krüger ist die Chefin.", native: "chefe (mulher)" } }
+- { lemma: Kellnerin, pos: noun, gender: f, plural: Kellnerinnen, hints: { visual: "🙋‍♀️☕", mono: "☕ @Jonas bringt den Kaffee: @Jonas ist Kellner. @Ana ist Kellnerin.", native: "garçonete" } }
+- { lemma: Kellner, pos: noun, gender: m, plural: Kellner, hints: { visual: "🙋‍♂️☕", mono: "☕ @Jonas bringt den Kaffee im Café.", native: "garçom" } }
+- { lemma: Lebenslauf, pos: noun, gender: m, plural: Lebensläufe, hints: { visual: "📄👤", mono: "📄 Name, Jahre, Arbeit, Sprachen: der Lebenslauf.", native: "currículo" } }
+- { lemma: Gespräch, pos: noun, gender: n, plural: Gespräche, hints: { visual: "🗣️💬🗣️", mono: "🗣️💬🗣️ Wir sprechen zusammen: ein Gespräch.", native: "conversa; entrevista" } }
+- { lemma: Erfahrung, pos: noun, gender: f, plural: Erfahrungen, hints: { visual: "🧓📚", mono: "📚 Ich habe 3 Jahre im Café gearbeitet: Ich habe Erfahrung.", native: "experiência" } }
+- { lemma: Geld, pos: noun, gender: n, plural: Gelder, hints: { visual: "💶", mono: "💶 Euro", native: "dinheiro" } }
+- { lemma: Sprache, pos: noun, gender: f, plural: Sprachen, hints: { visual: "🗣️🌍", mono: "🗣️ Deutsch, Englisch, Portugiesisch: Sprachen.", native: "língua, idioma" } }
+- { lemma: Englisch, pos: noun, gender: n, cognate_en: true, hints: { visual: "🇬🇧💬", mono: "🇬🇧💬", native: "inglês (língua)" } }
+- { lemma: Portugiesisch, pos: noun, gender: n, cognate_en: true, hints: { visual: "🇧🇷💬", mono: "🇧🇷💬", native: "português (língua)" } }
+- { lemma: pro, pos: prep, cognate_en: true, hints: { visual: "➗", mono: "💶 12 Euro pro Stunde", native: "por (cada)" } }
+- lemma: arbeiten
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [arbeite, arbeitest, arbeitet, { f: gearbeitet, g: [perfekt_haben] }]
+  hints: { visual: "👷💼", mono: "💼 Ich habe einen Job. Ich arbeite.", native: "trabalhar" }
+- lemma: sprechen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [spreche, { f: sprichst, g: [praesens_vokalwechsel] }, { f: spricht, g: [praesens_vokalwechsel] }, { f: gesprochen, g: [perfekt_haben] }]
+  hints: { visual: "🗣️", mono: "🗣️ Ich spreche Deutsch.", native: "falar" }
+- lemma: verdienen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [verdiene, verdienst, verdient]
+  hints: { visual: "💼➡️💶", mono: "💼➡️💶 Ich arbeite, und ich habe Geld: Ich verdiene 12 Euro pro Stunde.", native: "ganhar (dinheiro)" }
+- { lemma: Land, pos: noun, gender: n, plural: Länder, cognate_en: true, hints: { visual: "🗺️", mono: "🗺️ @Brasilien ist ein Land.", native: "país" } }
+- { lemma: Freitag, pos: noun, gender: m, plural: Freitage, hints: { visual: "📅5️⃣", mono: "📅 Freitag, Samstag, Sonntag: das Wochenende kommt!", native: "sexta-feira" } }
+- { lemma: ein bisschen, pos: chunk, pattern: [ein, bisschen], hints: { visual: "🤏", mono: "🤏 nicht viel", native: "um pouco" } }
+- lemma: schreiben
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [schreibe, schreibst, schreibt, { f: geschrieben, g: [perfekt_haben] }]
+  hints: { visual: "✍️", mono: "✍️📄 Ich schreibe den Lebenslauf.", native: "escrever" }

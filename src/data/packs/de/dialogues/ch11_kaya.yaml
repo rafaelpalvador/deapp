@@ -1,0 +1,27 @@
+id: ch11_kaya
+start: hallo
+fallback: "Wie bitte? Sprechen Sie, bitte."
+nodes:
+  hallo:
+    npc: "Guten Tag! Ich bin die Chefin. Warum möchten Sie hier arbeiten?"
+    options:
+      - { say: "Weil ich das Café toll finde.", next: erfahrung }
+      - { say: "Ich möchte hier arbeiten, weil ich Geld brauche.", next: erfahrung }
+  erfahrung:
+    npc: "Haben Sie Erfahrung?"
+    options:
+      - { say: "Ja, ich habe 2 Jahre in einem Restaurant gearbeitet.", next: sprachen }
+      - { say: "Ja, ich war Kellnerin.", next: sprachen }
+  sprachen:
+    npc: "Gut! Und sprechen Sie Englisch?"
+    options:
+      - { say: "Ja, ich spreche Englisch und Portugiesisch.", next: wann }
+      - { say: "Ja. Ich spreche auch ein bisschen Deutsch.", next: wann }
+  wann:
+    npc: "Wann können Sie arbeiten?"
+    options:
+      - { say: "Samstag und Sonntag, weil ich Montag Kurs habe.", next: ende }
+      - { say: "Ich kann Samstag und Sonntag arbeiten.", next: ende }
+  ende:
+    npc: "Sehr gut! Sie haben den Job."
+    end: true

@@ -1,0 +1,84 @@
+id: de_a2_ch11
+cefr: A2
+title: Der Job
+new_lemmas: [Freitag, ein bisschen, schreiben, Arbeit, Kellner, Kellnerin, Lebenslauf, Gespräch, Erfahrung, Geld, Sprache, arbeiten, sprechen, verdienen]
+new_grammar: []
+scenes:
+  - id: geld
+    image: ch11/geld.webp
+    paragraphs:
+      - "Ich habe eine Wohnung. Das ist toll! Aber die Wohnung hat eine Miete, und ich zahle die Miete im Monat."
+      - "Ich habe nicht viel Geld. Ich brauche Geld. Ich brauche einen Job! Ich muss arbeiten."
+      - "Ich gehe in das Café. @Jonas bringt einen Kaffee. „Hallo, @Ana! Warum bist du heute müde?“ – „@Jonas, ich brauche Arbeit.“"
+      - "„Arbeit? Das ist gut! Frau @Krüger, die Chefin, braucht eine Kellnerin. Ich bin Kellner, und du bist dann Kellnerin!“"
+      - "„Eine Kellnerin? Wie viel verdient eine Kellnerin?“ – „12 Euro pro Stunde. Das ist nicht viel, aber das ist gut.“"
+      - "„Die Chefin möchte einen Lebenslauf. Und dann hast du ein Gespräch mit Frau @Krüger: Samstag um 10 Uhr.“"
+    next: lebenslauf
+
+  - id: lebenslauf
+    image: ch11/lebenslauf.webp
+    paragraphs:
+      - "Zu Hause schreibe ich den Lebenslauf. Was ist im Lebenslauf? Name, Jahre, Arbeit und Sprachen."
+      - "Name: @Ana. 28 Jahre. Land: @Brasilien. Ich wohne in @Leipzig."
+      - "Sprachen: Portugiesisch, Englisch und Deutsch. Ich spreche Portugiesisch und Englisch sehr gut. Ich spreche ein bisschen Deutsch."
+      - "Ein bisschen Deutsch? Ja, aber ich lerne viel. Deutsch ist eine schöne Sprache. Ich schreibe auch: „Sprachen: 3“."
+      - "Ich schreibe den Lebenslauf 2 Stunden. Freitag bringe ich den Lebenslauf in das Café. @Jonas, der Kellner, nimmt den Lebenslauf."
+      - "Erfahrung: In @São_Paulo habe ich 2 Jahre in einem Restaurant gearbeitet. Ich habe Erfahrung! Das ist gut."
+    next: kaya
+
+  - id: kaya
+    image: ch11/kaya.webp
+    paragraphs:
+      - "Herr @Kaya ist mein Nachbar, und Herr @Kaya hilft mir. „@Ana, wir machen das Gespräch zusammen. Ich bin die Chefin!“"
+      - "„Okay, Frau Chefin!“ – „Guten Tag. Warum möchten Sie hier arbeiten?“ – „Weil ich das Café toll finde.“"
+      - "„Haben Sie Erfahrung?“ – „Ja. Ich habe 2 Jahre in einem Restaurant gearbeitet.“ – „Sehr gut!“"
+      - "„Sprechen Sie Englisch?“ – „Ich spreche Portugiesisch, Englisch und Deutsch.“"
+      - "„Und wann können Sie arbeiten?“ – „Samstag und Sonntag, weil ich Montag Kurs habe.“ – „Toll, @Ana! Sie sprechen sehr gut.“"
+      - "Heute ist Freitag. Morgen ist das Gespräch. Was mache ich heute?"
+    choices:
+      - text: "Ich lese den Lebenslauf und lerne."
+        goto: lernen
+      - text: "Ich trinke einen Tee und schlafe früh."
+        goto: schlafen
+
+  - id: lernen
+    paragraphs:
+      - "Ich lese den Lebenslauf, und ich spreche: „Ich habe Erfahrung. Ich spreche Englisch.“ Ich lerne lange: Um 23 Uhr schlafe ich."
+    next: gespraech
+
+  - id: schlafen
+    paragraphs:
+      - "Ich trinke einen Tee, und ich schlafe um 21 Uhr. Ich schlafe gut, und morgen bin ich nicht müde."
+    next: gespraech
+
+  - id: gespraech
+    image: ch11/gespraech.webp
+    paragraphs:
+      - "Samstag, 10 Uhr. Frau @Krüger ist hier. „Guten Tag! Kommen Sie, bitte. Sie sind @Ana? Und hier ist der Lebenslauf.“"
+      - "„Warum möchten Sie hier arbeiten?“ – „Weil ich das Café toll finde. Und weil ich Geld brauche.“ Frau @Krüger findet das gut."
+      - "„Haben Sie Erfahrung?“ – „Ja, ich habe 2 Jahre in einem Restaurant gearbeitet. Ich war Kellnerin.“"
+      - "„Sie sprechen Englisch, oder? Wir haben viele Gäste, und die Gäste sprechen Englisch.“ – „Ja, ich spreche sehr gut Englisch.“"
+      - "„Und wann können Sie arbeiten?“ – „Samstag und Sonntag, weil ich Montag Kurs habe.“"
+      - "„Gut! Sie verdienen 12 Euro pro Stunde. Sie haben den Job, @Ana!“ – „Danke, Frau @Krüger!“"
+    next: arbeit
+
+  - id: arbeit
+    image: ch11/arbeit.webp
+    paragraphs:
+      - "Sonntag ist mein Tag 1 im Café. Ich arbeite mit @Jonas. @Jonas hilft mir viel."
+      - "@Jonas ist Kellner, und ich bin Kellnerin. Ein Kellner und eine Kellnerin: Wir arbeiten zusammen. Ich schreibe: Kaffee, Kuchen, Tee."
+      - "Ein Gast spricht Englisch, ein Gast spricht Portugiesisch! Ich spreche 3 Sprachen. Das ist toll. Frau @Krüger: „Sehr gut, @Ana!“"
+      - "Viele Gäste kommen. Ich spreche Deutsch, und ich spreche auch Englisch. Ich bringe Kaffee, Kuchen und Tee."
+      - "Um 18 Uhr bin ich müde, aber es geht mir gut. Ich habe 8 Stunden gearbeitet, und ich verdiene Geld!"
+      - "Frau @Krüger: „Können Sie auch Freitag arbeiten?“ – „Freitag? Ja, ein bisschen: 4 Stunden.“"
+      - "@Jonas: „Und? Wie war die Arbeit?“ – „Die Arbeit war toll! Ich hatte viele Gäste, und ich war gut.“"
+
+voice_mission:
+  npc: herr_kaya
+  goal_pt: "Treine a entrevista de emprego com o Herr Kaya: fale da sua experiência, das línguas que fala e de quando pode trabalhar."
+  success_criteria:
+    - any_lemma: [arbeiten, Arbeit, Erfahrung, Job, Kellnerin]
+    - any_lemma: [sprechen, Sprache, Englisch, Portugiesisch, Deutsch]
+  max_turns: 6
+  starter_hints: ["Ich habe Erfahrung.", "Ich spreche Englisch und Portugiesisch.", "Ich kann Samstag arbeiten."]
+  offline_dialogue: ch11_kaya
