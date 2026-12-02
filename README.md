@@ -12,7 +12,8 @@ Projeto pessoal. A especificação completa está em [docs/SPEC.md](docs/SPEC.md
 | 2. Leitor + capítulos 1–2 + APK | ✅ |
 | 3. Missão de conversa | ✅ |
 | 4. Capítulos 3–5 + reciclagem | ✅ |
-| 5. Polimento e métricas | — |
+| 5. Polimento e métricas | ✅ |
+| 6. Arco A2 (planejado, SPEC §16) | — |
 
 ## Comandos
 
@@ -41,6 +42,14 @@ O APK é assinado com a chave de sideload em `android/keystore/` (sempre a mesma
 - ▶ ao lado de cada parágrafo lê o texto em voz alta, frase por frase; 🔊/🐢 no topo alterna a velocidade.
 - Palavras novas têm sublinhado pontilhado na primeira vez que aparecem.
 - As palavras que você traduz ou consulta várias vezes vão para "Para reciclar" (toque no contador da tela inicial).
+
+### Progresso e métricas
+
+Toque no contador da tela inicial: estados das palavras (e a evolução por dia), toques e traduções por capítulo, % de parágrafos lidos sem tocar em nada, missões (turnos, "Não entendi", regenerações da IA) e retenção das palavras dominadas.
+
+### Versão web
+
+`npm run build` gera um PWA em `dist/`: depois da primeira visita funciona offline (a IA, claro, precisa de internet).
 
 ### Reciclagem
 

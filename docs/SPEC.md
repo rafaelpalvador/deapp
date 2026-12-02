@@ -506,6 +506,21 @@ Cada capítulo: 3 a 5 cenas, 400 a 600 palavras, ≤ 15 lemas novos, 1 a 2 ponto
 
 ---
 
+Onde ver: tela **Seu progresso** (toque no contador da tela inicial). As métricas vêm da telemetria local (`log` no IndexedDB); os estados do grafo ganham uma foto por dia, gravada ao abrir o app.
+
+### 14.1 Calibração de `cefr.ts`
+
+Os parâmetros do A1 ficam como estão até haver dados de uso real (pelo menos o arco inteiro lido e 5 missões). Sinais para ajustar:
+
+| Sinal (métricas) | Ajuste |
+|---|---|
+| "Segurar" > 3 por capítulo de forma consistente | baixar `maxNewLemmas` ou subir a cobertura mínima do capítulo seguinte |
+| Parágrafos sem toque > 90% em dois capítulos seguidos | subir `maxNewLemmas` (até 20) |
+| Regenerações da IA > 1 por fala em média | revisar o prompt; se persistir, baixar `npcMaxWords` |
+| "Não entendi" > 2 por missão | baixar `ttsRate` em 0,05 e `npcMaxWords` |
+
+---
+
 ## 15. Riscos e mitigação
 
 | Risco | Mitigação |
@@ -516,3 +531,23 @@ Cada capítulo: 3 a 5 cenas, 400 a 600 palavras, ≤ 15 lemas novos, 1 a 2 ponto
 | Produção de imagens cara ou inconsistente | MVP com uma imagem por cena + emojis nas dicas; hotspots depois |
 | Conteúdo vira gargalo | `draft-chapter.ts` desde a Fase 4; capítulos curtos |
 | Projeto cresce demais | só o arco A1 de 5 capítulos até validar a métrica da §14 |
+
+---
+
+## 16. Arco A2: "Drei Monate in Leipzig" (planejamento)
+
+Continua a história do A1: Ana conclui o curso em Leipzig. A partir do A2 a transcrição do NPC fica oculta por padrão (botão), as missões têm 4 a 6 turnos e entra o passado (Perfekt). Cada capítulo: 4 a 6 cenas, 600 a 900 palavras, ≤ 20 lemas novos, cobertura ≥ 95%.
+
+| Cap. | Título | Gramática nova | Campo lexical | Missão (NPC) |
+|---|---|---|---|---|
+| 6 | Das Wochenende | `perfekt_haben` | lazer, fim de semana, tempo (clima) | **Lena**: contar o que fez no fim de semana |
+| 7 | Die Reise nach Berlin | `perfekt_sein`, `praesens_vokalwechsel` (fahren, nehmen) | estação, trem, passagem, direções | **bilheteiro**: comprar uma passagem de ida e volta |
+| 8 | Beim Arzt | `dativ` (mir, dir), `imperativ` | corpo, sintomas, farmácia | **Ärztin**: explicar o que dói e entender as instruções |
+| 9 | Die Wohnungssuche | `dativ_praepositionen` (in, mit, bei, nach), `komparativ` | apartamento, cômodos, aluguel | **corretor**: comparar dois apartamentos e marcar visita |
+| 10 | Das Fest | `praeteritum_sein_haben`, `nebensatz_weil` | festa, convite, comida, presentes | **Frau Weber**: aceitar/recusar um convite e justificar |
+| 11 | Der Job | revisão + `genitiv` (só reconhecimento) | trabalho, horários, currículo | **Herr Kaya**: entrevista de emprego simulada |
+| 12 | Abschied | revisão do arco | despedida, planos, futuro com `werden` (só reconhecimento) | **todos**: despedida com cada NPC (missão em 3 partes) |
+
+Novos NPCs (`npcs.yaml`): bilheteiro, Ärztin, corretor. Cada capítulo passa por `draft-chapter.ts` → revisão humana → `lint-pack`; microcenas do A2 (`micro/`) com os campos lexicais acima.
+
+**Pronto quando:** os capítulos 6 a 8 estão jogáveis e as métricas do A1 (§14) foram revisadas com a tabela 14.1.
