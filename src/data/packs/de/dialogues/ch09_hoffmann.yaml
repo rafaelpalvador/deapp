@@ -1,0 +1,27 @@
+id: ch09_hoffmann
+start: hallo
+fallback: "Wie bitte? Die Wohnung beim Bahnhof oder beim Park?"
+nodes:
+  hallo:
+    npc: "Guten Tag! Ich habe 2 Wohnungen: beim Bahnhof und beim Park."
+    options:
+      - { say: "Ist die Wohnung beim Park größer?", next: groesser }
+      - { say: "Ist die Wohnung beim Bahnhof größer?", next: groesser }
+  groesser:
+    npc: "Die Wohnung beim Bahnhof ist größer als die Wohnung beim Park. Aber die Wohnung ist dunkel."
+    options:
+      - { say: "Und die Wohnung beim Park? Ist die Wohnung heller?", next: heller }
+      - { say: "Die Wohnung beim Park ist heller als die Wohnung beim Bahnhof, oder?", next: heller }
+  heller:
+    npc: "Ja, die Wohnung beim Park ist heller. Und die Miete ist billiger: 450 Euro im Monat."
+    options:
+      - { say: "450 Euro ist billiger als 700 Euro. Gut!", next: termin }
+      - { say: "Die Wohnung beim Park ist besser. Ich möchte die Wohnung sehen.", next: termin }
+  termin:
+    npc: "Gut! Wann möchten Sie die Wohnung sehen?"
+    options:
+      - { say: "Morgen um 16 Uhr?", next: ende }
+      - { say: "Haben Sie morgen einen Termin frei?", next: ende }
+  ende:
+    npc: "Ja, morgen um 16 Uhr ist gut. Ich zeige Ihnen die Wohnung. Danke!"
+    end: true

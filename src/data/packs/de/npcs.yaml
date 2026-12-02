@@ -16,3 +16,6 @@
 - id: frau_neumann
   name: Frau Neumann
   persona: "Médica de família do bairro, 50 anos, calma e atenciosa. Faz perguntas curtas e dá conselhos claros, no imperativo."
+- id: herr_hoffmann
+  name: Herr Hoffmann
+  persona: "Corretor de imóveis, 45 anos, simpático e um pouco vendedor demais. Gosta de comparar: maior, mais claro, mais barato."

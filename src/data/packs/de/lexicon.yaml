@@ -44,7 +44,7 @@
 - { lemma: Winter, pos: noun, gender: m, plural: Winter, cognate_en: true, hints: { visual: "❄️", mono: "❄️", native: "inverno" } }
 - { lemma: Mann, pos: noun, gender: m, plural: Männer, cognate_en: true, hints: { visual: "👨", mono: "👨", native: "homem" } }
 - { lemma: Familie, pos: noun, gender: f, plural: Familien, cognate_en: true, hints: { visual: "👨‍👩‍👧", mono: "👨‍👩‍👧", native: "família" } }
-- { lemma: gut, pos: adj, cognate_en: true, hints: { visual: "👍", mono: "👍", native: "bom, bem" } }
+- { lemma: gut, pos: adj, forms: [{ f: besser, g: [komparativ] }], cognate_en: true, hints: { visual: "👍", mono: "👍", native: "bom, bem" } }
 - { lemma: alt, pos: adj, cognate_en: true, hints: { visual: "👴", mono: "👴", native: "velho" } }
 - { lemma: neu, pos: adj, cognate_en: true, hints: { visual: "✨", mono: "✨", native: "novo" } }
 - { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
@@ -83,8 +83,8 @@
 - { lemma: Frau, pos: noun, gender: f, plural: Frauen, hints: { visual: "👩", mono: "👩 Frau @Weber ist eine Frau.", native: "mulher; senhora (Sra.)" } }
 - { lemma: Zimmer, pos: noun, gender: n, plural: Zimmer, hints: { visual: "🚪🛏️", mono: "🛏️ + 🛋️ + 💡 = ein Zimmer", native: "quarto, cômodo" } }
 - { lemma: Schlüssel, pos: noun, gender: m, plural: Schlüssel, hints: { visual: "🔑", mono: "🔑 der Schlüssel", native: "chave" } }
-- { lemma: groß, pos: adj, hints: { visual: "🐘", mono: "🐘 groß ↔ klein 🐭", native: "grande" } }
-- { lemma: klein, pos: adj, hints: { visual: "🐭", mono: "🐭 klein ↔ groß 🐘", native: "pequeno" } }
+- { lemma: groß, pos: adj, forms: [{ f: größer, g: [komparativ] }], hints: { visual: "🐘", mono: "🐘 groß ↔ klein 🐭", native: "grande" } }
+- { lemma: klein, pos: adj, forms: [{ f: kleiner, g: [komparativ] }], hints: { visual: "🐭", mono: "🐭 klein ↔ groß 🐘", native: "pequeno" } }
 
 # --- Capítulo 2: Das Café ---
 - { lemma: du, pos: pron, forms: [{ f: dir, g: [dativ] }], hints: { visual: "🫵😀", mono: "🙋 ich, 🫵😀 du: Wie heißt du?", native: "você (informal)" } }
@@ -264,7 +264,7 @@
   grammar: [praesens_regular]
   forms: [schlafe, { f: schläfst, g: [praesens_vokalwechsel] }, { f: schläft, g: [praesens_vokalwechsel] }, { f: geschlafen, g: [perfekt_haben] }, { f: schlaf, g: [imperativ] }]
   hints: { visual: "😴🛏️", mono: "😴🛏️ Das Bett ist warm. Ich schlafe.", native: "dormir" }
-- { lemma: schön, pos: adj, hints: { visual: "🌸✨", mono: "☀️ Das Wetter ist schön. 🌧️ Das Wetter ist nicht schön.", native: "bonito, agradável" } }
+- { lemma: schön, pos: adj, forms: [{ f: schöner, g: [komparativ] }], hints: { visual: "🌸✨", mono: "☀️ Das Wetter ist schön. 🌧️ Das Wetter ist nicht schön.", native: "bonito, agradável" } }
 - { lemma: toll, pos: adj, hints: { visual: "🤩", mono: "🤩 sehr gut!", native: "ótimo, incrível" } }
 - { lemma: lange, pos: adv, hints: { visual: "⏳⏳", mono: "😴 22 Uhr → 10 Uhr: Ich schlafe lange.", native: "por muito tempo" } }
 - { lemma: oder, pos: conj, hints: { visual: "🔀", mono: "☕ oder 🍵? Kaffee oder Tee?", native: "ou" } }
@@ -339,3 +339,44 @@
   forms: [helfe, { f: hilfst, g: [praesens_vokalwechsel] }, { f: hilft, g: [praesens_vokalwechsel] }, { f: geholfen, g: [perfekt_haben] }]
   cognate_en: true
   hints: { visual: "🤝", mono: "🤝", native: "ajudar" }
+
+# --- Capítulo 9: Die Wohnungssuche (A2) ---
+- { lemma: in, pos: prep, grammar: [dativ_praepositionen], forms: [im], hints: { visual: "📦⬇️", mono: "📦⬇️ Der Tee ist im Glas.", native: "em, dentro de" } }
+- { lemma: mit, pos: prep, grammar: [dativ_praepositionen], hints: { visual: "👫", mono: "👫 Ich fahre mit @Lena nach @Berlin: Wir fahren zusammen.", native: "com" } }
+- { lemma: bei, pos: prep, grammar: [dativ_praepositionen], forms: [beim], hints: { visual: "📍🏠", mono: "🏠 Frau @Weber hat ein Haus. Ich wohne bei Frau @Weber.", native: "na casa de, junto a" } }
+- { lemma: als, pos: conj, grammar: [komparativ], hints: { visual: "⚖️", mono: "🐘 ist größer als 🐭.", native: "do que (comparação)" } }
+- { lemma: Wohnung, pos: noun, gender: f, plural: Wohnungen, hints: { visual: "🏢🔑", mono: "🏢 Küche, Bad, Zimmer: eine Wohnung.", native: "apartamento" } }
+- { lemma: Küche, pos: noun, gender: f, plural: Küchen, cognate_en: true, hints: { visual: "🍳", mono: "🍳 Hier koche ich: die Küche.", native: "cozinha" } }
+- { lemma: Bad, pos: noun, gender: n, plural: Bäder, cognate_en: true, hints: { visual: "🛁", mono: "🛁", native: "banheiro" } }
+- { lemma: Balkon, pos: noun, gender: m, plural: Balkone, cognate_en: true, hints: { visual: "🌇🪴", mono: "🌇", native: "varanda, sacada" } }
+- { lemma: Monat, pos: noun, gender: m, plural: Monate, cognate_en: true, hints: { visual: "🗓️", mono: "🗓️ 4 Wochen: ein Monat.", native: "mês" } }
+- { lemma: Miete, pos: noun, gender: f, plural: Mieten, hints: { visual: "🏢💶", mono: "🏢💶 Die Wohnung kostet 500 Euro im Monat: Das ist die Miete.", native: "aluguel" } }
+- { lemma: Makler, pos: noun, gender: m, plural: Makler, hints: { visual: "🤵🔑", mono: "🤵🔑 Herr @Hoffmann zeigt Wohnungen.", native: "corretor de imóveis" } }
+- lemma: teuer
+  pos: adj
+  auto: false
+  forms: [teure, teuren, teures, teurem, { f: teurer, g: [komparativ] }]
+  hints: { visual: "💰💰", mono: "💶 900 Euro: teuer! 💶 300 Euro: billig.", native: "caro" }
+- { lemma: billig, pos: adj, forms: [{ f: billiger, g: [komparativ] }], hints: { visual: "🏷️👍", mono: "💶 300 Euro: billig. 💶 900 Euro: teuer!", native: "barato" } }
+- { lemma: hell, pos: adj, forms: [{ f: heller, g: [komparativ] }], hints: { visual: "☀️🪟", mono: "☀️ Viel Sonne im Zimmer: Das Zimmer ist hell.", native: "claro, iluminado" } }
+- lemma: dunkel
+  pos: adj
+  auto: false
+  forms: [dunkle, dunklen, dunkles, dunklem, { f: dunkler, g: [komparativ] }]
+  hints: { visual: "🌑", mono: "☀️ hell ↔ 🌑 dunkel", native: "escuro" }
+- lemma: wohnen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [wohne, wohnst, wohnt, { f: gewohnt, g: [perfekt_haben] }]
+  hints: { visual: "🏠🙋", mono: "🏠 Ich wohne in @Leipzig.", native: "morar" }
+- lemma: zeigen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [zeige, zeigst, zeigt, { f: gezeigt, g: [perfekt_haben] }]
+  hints: { visual: "👉👀", mono: "👉 Herr @Hoffmann zeigt die Küche: „Hier ist die Küche.“", native: "mostrar" }
+- lemma: sagen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [sage, sagst, sagt, { f: gesagt, g: [perfekt_haben] }]
+  cognate_en: true
+  hints: { visual: "🗣️💬", mono: "🗣️💬", native: "dizer" }

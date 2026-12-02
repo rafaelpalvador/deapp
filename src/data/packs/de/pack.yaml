@@ -6,6 +6,6 @@ title: Fünf Tage in Leipzig
 # Cognatos do inglês ficam marcados com cognate_en no léxico (conhecidos no perfil "en").
 seed: [hallo, okay, Hotel, Taxi, Kaffee, Tee, Pizza, Bus, Telefon, Internet, Computer, Musik, Restaurant, Supermarkt, Café, Problem, Sofa, Lampe, Banane, Tomate, Salat, Park, Bank, Ticket]
 # Capítulos em ordem (arquivos em chapters/).
-chapters: [01_ankunft, 02_cafe, 03_supermarkt, 04_kurs, 05_problem, 06_wochenende, 07_reise, 08_arzt]
+chapters: [01_ankunft, 02_cafe, 03_supermarkt, 04_kurs, 05_problem, 06_wochenende, 07_reise, 08_arzt, 09_wohnung]
 # Nomes próprios que a IA pode usar sem marcação.
-names: [Ana, Leipzig, Weber, Jonas, Kaya, Lena, Berlin, Braun, Schulz, Tom, Maria, Neumann, Reichstag, Brandenburger_Tor]
+names: [Ana, Leipzig, Weber, Jonas, Kaya, Lena, Berlin, Braun, Schulz, Tom, Maria, Neumann, Hoffmann, Reichstag, Brandenburger_Tor]

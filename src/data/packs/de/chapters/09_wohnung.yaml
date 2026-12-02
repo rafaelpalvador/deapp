@@ -1,0 +1,85 @@
+id: de_a2_ch09
+cefr: A2
+title: Die Wohnungssuche
+new_lemmas: [in, mit, bei, als, Wohnung, Miete, Makler, teuer, billig, hell, dunkel, wohnen, zeigen]
+new_grammar: [dativ_praepositionen, komparativ]
+scenes:
+  - id: weber
+    image: ch09/weber.webp
+    paragraphs:
+      - "Heute ist Sonntag. Ich wohne bei Frau @Weber. Mein Zimmer im Haus ist klein, aber schön."
+      - "Der Kurs ist toll, und @Leipzig ist toll. Ich bleibe in @Leipzig! Aber ich brauche eine Wohnung."
+      - "„Frau @Weber, ich bleibe in @Leipzig. Ich brauche eine Wohnung.“ – „Eine Wohnung? Das ist gut! Sie brauchen einen Makler.“"
+      - "„Herr @Hoffmann ist Makler. Herr @Hoffmann zeigt Wohnungen in @Leipzig. Herr @Hoffmann ist sehr gut.“"
+      - "Ich nehme das Telefon. „Hallo, Herr @Hoffmann! Ich brauche eine Wohnung in @Leipzig, mit Küche und Bad.“"
+      - "„Gut! Ich habe 2 Wohnungen: eine Wohnung beim Bahnhof und eine Wohnung beim Park. Morgen um 16 Uhr? Ich zeige Ihnen die Wohnungen.“"
+      - "Ich habe einen Termin mit dem Makler! Und @Lena kommt mit!"
+    next: bahnhof
+
+  - id: bahnhof
+    image: ch09/bahnhof.webp
+    paragraphs:
+      - "Montag, 16 Uhr. @Lena und ich sind beim Bahnhof. Herr @Hoffmann ist auch hier. „Hallo! Kommen Sie, bitte.“"
+      - "Herr @Hoffmann zeigt uns die Wohnung. Die Wohnung ist groß: 3 Zimmer, eine Küche und ein Bad."
+      - "„Die Küche ist groß, und das Bad ist neu“, sagt Herr @Hoffmann. Das ist gut. Aber die Wohnung ist dunkel."
+      - "Im Zimmer ist es dunkel, und in der Küche ist es auch dunkel. Es gibt nicht viel Sonne."
+      - "„Und die Miete? Wie viel kostet die Wohnung im Monat?“ – „Die Miete ist 700 Euro im Monat.“"
+      - "Der Bahnhof ist hier. Mit dem Zug fahre ich schnell nach @Berlin. Das ist gut. Aber im Zimmer höre ich die Züge."
+      - "700 Euro! Die Wohnung ist teuer. @Lena: „Die Wohnung ist groß, aber dunkel und teuer.“"
+    next: park
+
+  - id: park
+    image: ch09/park.webp
+    paragraphs:
+      - "Dann fahren wir mit dem Bus. Die Wohnung beim Park ist klein: 1 Zimmer, eine Küche, ein Bad und ein Balkon."
+      - "Aber die Wohnung ist hell! Im Zimmer gibt es viel Sonne. Auch in der Küche ist es hell."
+      - "„Und die Miete?“ – „450 Euro im Monat.“ 450 Euro! Die Wohnung ist nicht teuer. Die Wohnung ist billig."
+      - "@Lena und ich sehen den Balkon. Es gibt Sonne, und wir sehen den Park. „Schön!“, sagt @Lena. „Mit Balkon wohnst du sehr gut.“"
+      - "Herr @Hoffmann: „Die Wohnung ist kleiner als die Wohnung beim Bahnhof. Aber die Wohnung ist heller, und die Miete ist billiger.“"
+    next: cafe
+
+  - id: cafe
+    image: ch09/cafe.webp
+    paragraphs:
+      - "Dann gehen @Lena und ich in das Café. @Jonas bringt uns 2 Kaffee. „Und? Wie sind die Wohnungen?“"
+      - "„Die Wohnung beim Bahnhof ist größer als die Wohnung beim Park. Aber die Wohnung beim Park ist heller.“"
+      - "„Und die Miete?“ – „Die Wohnung beim Bahnhof ist teurer: 700 Euro im Monat. Die Wohnung beim Park ist billiger: 450 Euro.“"
+      - "@Jonas: „Eine Wohnung mit Balkon? Toll! Ein Balkon ist besser als ein großes Zimmer.“"
+      - "@Lena: „Nein, ein großes Zimmer ist besser! Du hast viele Bücher. Und mit 3 Zimmern kann ich bei dir wohnen!“ – „@Lena!“"
+      - "Was mache ich? Die Wohnung beim Bahnhof ist groß, aber dunkel und teuer. Die Wohnung beim Park ist klein, aber hell und billig."
+    choices:
+      - text: "Ich nehme die Wohnung beim Park."
+        goto: hell
+      - text: "Ich nehme die Wohnung beim Bahnhof."
+        goto: gross
+
+  - id: hell
+    paragraphs:
+      - "Ich nehme die Wohnung beim Park. Die Wohnung ist kleiner, aber heller und billiger. Und mit Balkon!"
+      - "Ich trinke Kaffee, und ich sehe den Park. Der Balkon ist toll. Das ist schön."
+    next: weber2
+
+  - id: gross
+    paragraphs:
+      - "Ich nehme die Wohnung beim Bahnhof. Die Wohnung ist teurer, aber größer. Ich habe 3 Zimmer!"
+      - "Und der Bahnhof ist hier: Mit dem Zug fahre ich schnell nach @Berlin."
+    next: weber2
+
+  - id: weber2
+    image: ch09/weber2.webp
+    paragraphs:
+      - "Ich nehme das Telefon. „Herr @Hoffmann, ich nehme die Wohnung!“ – „Sehr gut! In 1 Monat ist die Wohnung frei.“"
+      - "Ich gehe nach Hause. „Frau @Weber, ich habe eine Wohnung! In 1 Monat wohne ich in der Wohnung.“"
+      - "Frau @Weber: „Toll! Aber Sie wohnen hier gut, oder?“ – „Ja, sehr gut! Ich habe bei Ihnen gut gewohnt.“"
+      - "„Wir sehen uns, Frau @Weber. Ich besuche Sie, und wir trinken Kaffee zusammen.“ – „Ja, bitte! Kommen Sie mit @Lena!“"
+
+voice_mission:
+  npc: herr_hoffmann
+  goal_pt: "Compare as duas Wohnungen com o corretor (maior, mais clara, mais barata) e marque uma visita."
+  success_criteria:
+    - any_lemma: [groß, klein, hell, dunkel, teuer, billig, gut, schön]
+      and_any: [als]
+    - any_lemma: [Termin, wann, Uhr]
+  max_turns: 5
+  starter_hints: ["Die Wohnung ist größer als …", "Ist die Wohnung hell?", "Wann ist ein Termin frei?"]
+  offline_dialogue: ch09_hoffmann
