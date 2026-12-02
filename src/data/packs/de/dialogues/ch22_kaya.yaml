@@ -1,0 +1,27 @@
+id: ch22_kaya
+start: hallo
+fallback: "Wie bitte, @Ana?"
+nodes:
+  hallo:
+    npc: "Guten Morgen, @Ana! Ich war gestern nicht hier. Was ist in der Nacht passiert?"
+    options:
+      - { say: "In der Nacht war ein Unwetter. Der Wind war sehr stark.", next: feuerwehr }
+      - { say: "Ein Baum ist auf die Straße gefallen.", next: feuerwehr }
+  feuerwehr:
+    npc: "Was? Wurde die Feuerwehr gerufen?"
+    options:
+      - { say: "Ja, die Feuerwehr wurde sehr oft gerufen.", next: kinder }
+      - { say: "Ja. Im Park wurden 2 Kinder von der Feuerwehr gerettet.", next: kinder }
+  kinder:
+    npc: "Und was steht in der Zeitung?"
+    options:
+      - { say: "In der Stadt sind 50 Bäume gefallen. Dächer und Fenster sind kaputt.", next: jetzt }
+      - { say: "Die Kinder wurden um 23 Uhr gerettet.", next: jetzt }
+  jetzt:
+    npc: "Und heute? Ist alles wieder gut?"
+    options:
+      - { say: "Das Fenster im Café wurde repariert.", next: ende }
+      - { say: "Die Straße wurde am Montag wieder geöffnet.", next: ende }
+  ende:
+    npc: "Gut. Wir hatten Glück, @Ana."
+    end: true
