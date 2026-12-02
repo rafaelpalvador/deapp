@@ -1,0 +1,22 @@
+id: ch10_weber
+start: hallo
+fallback: "Wie bitte? Kommen Sie, oder kommen Sie nicht?"
+nodes:
+  hallo:
+    npc: "@Ana, Sonntag feiere ich mit Herr @Kaya. Hier ist die Einladung! Kommen Sie?"
+    options:
+      - { say: "Danke für die Einladung! Ja, ich komme.", next: ja }
+      - { say: "Danke! Leider kann ich nicht kommen.", next: nein }
+  ja:
+    npc: "Toll! Und warum kommen Sie?"
+    options:
+      - { say: "Ich komme, weil das Fest toll war.", next: ende }
+      - { say: "Ich komme gern, weil ich gern tanze.", next: ende }
+  nein:
+    npc: "Schade! Warum nicht?"
+    options:
+      - { say: "Ich kann nicht kommen, weil ich lernen muss.", next: ende }
+      - { say: "Leider nicht, weil ich krank bin.", next: ende }
+  ende:
+    npc: "Okay, @Ana. Danke!"
+    end: true

@@ -64,7 +64,7 @@
 - lemma: sein
   pos: verb
   grammar: [sein_haben]
-  forms: [bin, bist, ist, sind, seid]
+  forms: [bin, bist, ist, sind, seid, { f: gewesen, g: [perfekt_sein] }, { f: war, g: [praeteritum_sein_haben] }, { f: warst, g: [praeteritum_sein_haben] }, { f: waren, g: [praeteritum_sein_haben] }, { f: wart, g: [praeteritum_sein_haben] }]
   hints: { visual: "🟰", mono: "Ich bin @Ana. Das ist ein Haus.", native: "ser, estar" }
 - lemma: der
   pos: art
@@ -123,7 +123,7 @@
 - lemma: haben
   pos: verb
   grammar: [sein_haben]
-  forms: [habe, hast, hat, habt, { f: gehabt, g: [perfekt_haben] }]
+  forms: [habe, hast, hat, habt, { f: gehabt, g: [perfekt_haben] }, { f: hatte, g: [praeteritum_sein_haben] }, { f: hattest, g: [praeteritum_sein_haben] }, { f: hatten, g: [praeteritum_sein_haben] }, { f: hattet, g: [praeteritum_sein_haben] }]
   hints: { visual: "🤲🔑", mono: "🤲🔑 Ich habe einen Schlüssel.", native: "ter" }
 - { lemma: es gibt, pos: chunk, pattern: [es, gibt], variants: [[gibt, es]], hints: { visual: "👉📦", mono: "🏪 Es gibt hier Brot und Käse.", native: "há, tem (existe)" } }
 - { lemma: Herr, pos: noun, gender: m, plural: Herren, forms: [Herrn], auto: false, hints: { visual: "👨‍🦱", mono: "👩 Frau @Weber, 👨‍🦱 Herr @Kaya", native: "senhor (Sr.)" } }
@@ -149,7 +149,7 @@
 - { lemma: dort, pos: adv, hints: { visual: "👉📍", mono: "📍 hier ↔ dort 👉", native: "lá, ali" } }
 
 # --- Capítulo 4: Der Kurs ---
-- { lemma: lernen, pos: verb, grammar: [praesens_regular], forms: [lerne, lernst, lernt, { f: gelernt, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "📚🧠", mono: "📚🧠", native: "aprender, estudar" } }
+- { lemma: lernen, pos: verb, grammar: [praesens_regular], forms: [lerne, lernst, lernt, { f: gelernt, g: [perfekt_haben] }, { f: lern, g: [imperativ] }], cognate_en: true, hints: { visual: "📚🧠", mono: "📚🧠", native: "aprender, estudar" } }
 - { lemma: Kurs, pos: noun, gender: m, plural: Kurse, hints: { visual: "🏫📚", mono: "🏫📚 Wir lernen Deutsch. Der Kurs ist um 9 Uhr.", native: "curso" } }
 - { lemma: Deutsch, pos: noun, gender: n, hints: { visual: "🇩🇪💬", mono: "🇩🇪💬 Ich lerne Deutsch.", native: "alemão (língua)" } }
 - { lemma: Uhr, pos: noun, gender: f, plural: Uhren, hints: { visual: "🕗", mono: "🕗 8 Uhr", native: "relógio; hora (8 Uhr = 8 horas)" } }
@@ -163,7 +163,7 @@
 - lemma: kommen
   pos: verb
   grammar: [praesens_regular]
-  forms: [komme, kommst, kommt, { f: gekommen, g: [perfekt_sein] }]
+  forms: [komme, kommst, kommt, { f: gekommen, g: [perfekt_sein] }, { f: komm, g: [imperativ] }]
   hints: { visual: "🚶➡️📍", mono: "🚶➡️📍 Ich komme um 9 Uhr.", native: "vir, chegar" }
 - lemma: stehen
   pos: verb
@@ -174,7 +174,7 @@
   pos: verb
   separable: { prefix: auf, base: stehen }
   grammar: [trennbare_verben]
-  forms: [{ f: aufgestanden, g: [perfekt_sein] }]
+  forms: [{ f: aufgestanden, g: [perfekt_sein] }, { f: aufsteht, g: [nebensatz_weil] }]
   hints: { visual: "🛏️➡️🧍", mono: "🛏️➡️🧍 Ich stehe um 7 Uhr auf.", native: "levantar(-se)" }
 - lemma: einkaufen
   pos: verb
@@ -380,3 +380,43 @@
   forms: [sage, sagst, sagt, { f: gesagt, g: [perfekt_haben] }]
   cognate_en: true
   hints: { visual: "🗣️💬", mono: "🗣️💬", native: "dizer" }
+
+# --- Capítulo 10: Das Fest (A2) ---
+- { lemma: Fest, pos: noun, gender: n, plural: Feste, hints: { visual: "🎉", mono: "🎉 Musik, Kuchen, viele Freunde: ein Fest!", native: "festa" } }
+- { lemma: Geburtstag, pos: noun, gender: m, plural: Geburtstage, hints: { visual: "🎂", mono: "🎂 Frau @Weber ist 60: Heute hat Frau @Weber Geburtstag.", native: "aniversário" } }
+- { lemma: Einladung, pos: noun, gender: f, plural: Einladungen, hints: { visual: "💌🎉", mono: "💌 „Kommen Sie, bitte! Samstag, 18 Uhr: Fest!“", native: "convite" } }
+- { lemma: Geschenk, pos: noun, gender: n, plural: Geschenke, hints: { visual: "🎁", mono: "🎁", native: "presente" } }
+- { lemma: Blume, pos: noun, gender: f, plural: Blumen, cognate_en: true, hints: { visual: "🌷", mono: "🌷", native: "flor" } }
+- { lemma: Gast, pos: noun, gender: m, plural: Gäste, hints: { visual: "🧑‍🤝‍🧑🎉", mono: "🎉 Frau @Weber hat ein Fest. Viele Gäste kommen.", native: "convidado, hóspede" } }
+- { lemma: Jahr, pos: noun, gender: n, plural: Jahre, cognate_en: true, hints: { visual: "📆", mono: "📆 12 Monate: ein Jahr.", native: "ano" } }
+- { lemma: Wein, pos: noun, gender: m, plural: Weine, cognate_en: true, hints: { visual: "🍷", mono: "🍷", native: "vinho" } }
+- { lemma: Prüfung, pos: noun, gender: f, plural: Prüfungen, hints: { visual: "📝✅", mono: "📝 Montag haben wir im Kurs eine Prüfung. Ich muss viel lernen.", native: "prova, exame" } }
+- { lemma: für, pos: prep, hints: { visual: "🎁➡️🙋", mono: "🎁 Das Geschenk ist für Frau @Weber.", native: "para, por" } }
+- { lemma: weil, pos: conj, grammar: [nebensatz_weil], hints: { visual: "❓➡️💡", mono: "Ich bleibe zu Hause, weil ich krank bin.", native: "porque" } }
+- { lemma: leider, pos: adv, hints: { visual: "😔", mono: "😔 Ich kann leider nicht kommen.", native: "infelizmente" } }
+- lemma: feiern
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [feiere, feierst, feiert, { f: gefeiert, g: [perfekt_haben] }]
+  hints: { visual: "🥳", mono: "🥳 Wir haben ein Fest: Wir feiern!", native: "comemorar, festejar" }
+- lemma: tanzen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [tanze, tanzt, { f: getanzt, g: [perfekt_haben] }]
+  cognate_en: true
+  hints: { visual: "💃", mono: "💃", native: "dançar" }
+- lemma: singen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [singe, singst, singt, { f: gesungen, g: [perfekt_haben] }]
+  cognate_en: true
+  hints: { visual: "🎤", mono: "🎤", native: "cantar" }
+- { lemma: warum, pos: adv, hints: { visual: "❓💡", mono: "„Warum bleiben Sie zu Hause?“ – „Weil ich krank bin.“", native: "por quê" } }
+- { lemma: gern, pos: adv, hints: { visual: "😊👍", mono: "😊 Ich lese gern: Lesen ist toll!", native: "com prazer, de bom grado" } }
+- { lemma: schade, pos: adj, auto: false, hints: { visual: "😕", mono: "😕 Sie kommen nicht? Schade!", native: "que pena" } }
+- { lemma: alles Gute, pos: chunk, pattern: [alles, Gute], hints: { visual: "🎂🥂", mono: "🎂 Alles Gute! Heute haben Sie Geburtstag!", native: "felicidades, tudo de bom" } }
+- lemma: wissen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [{ f: weiß, g: [praesens_vokalwechsel] }, { f: weißt, g: [praesens_vokalwechsel] }, wisst, { f: gewusst, g: [perfekt_haben] }]
+  hints: { visual: "🧠✅", mono: "„Wann ist die Prüfung?“ – „Ich weiß es: Montag!“", native: "saber" }

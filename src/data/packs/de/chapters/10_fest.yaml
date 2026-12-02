@@ -1,0 +1,84 @@
+id: de_a2_ch10
+cefr: A2
+title: Das Fest
+new_lemmas: [Fest, Geburtstag, Einladung, Geschenk, Gast, Prüfung, für, weil, warum, leider, gern, schade, alles Gute, wissen, feiern]
+new_grammar: [praeteritum_sein_haben, nebensatz_weil]
+scenes:
+  - id: einladung
+    image: ch10/einladung.webp
+    paragraphs:
+      - "Heute ist Montag. Frau @Weber kommt: „Hallo, @Ana! Hier ist eine Einladung für Sie!“"
+      - "„@Ana, Samstag habe ich Geburtstag. Ich bin 60 Jahre alt! Ich feiere ein Fest, und Sie sind mein Gast.“"
+      - "Ich lese die Einladung: „Fest! Samstag, 18 Uhr, bei Frau @Weber. Musik, Kuchen und Wein.“"
+      - "Ein Fest! Das ist toll. Aber Montag habe ich eine Prüfung im Kurs. Ich muss viel lernen."
+      - "„Danke für die Einladung, Frau @Weber! Ich feiere gern, aber leider habe ich Montag die Prüfung. Ich weiß es nicht…“ – „Kein Problem. Sagen Sie es mir morgen.“"
+    next: kurs
+
+  - id: kurs
+    image: ch10/kurs.webp
+    paragraphs:
+      - "Im Kurs sage ich @Lena: „Frau @Weber hat Samstag Geburtstag. Ich habe eine Einladung für das Fest.“"
+      - "„Toll! Und? Feierst du mit Frau @Weber?“ – „Ich weiß es nicht, weil ich Montag die Prüfung habe.“"
+      - "„Warum? Die Prüfung ist Montag, und das Fest ist Samstag.“ – „Ja, aber ich muss viel lernen. Leider!“"
+      - "„Schade! Ein Fest ist toll. Weißt du: Ich lerne auch, aber Samstag feiere ich. Und du feierst mit!“"
+      - "„Kein Problem! Du lernst viel, @Ana! Lern Sonntag. Samstag feierst du!“"
+      - "Frau @Schulz sagt: „Die Prüfung ist Montag um 9 Uhr. Lernen Sie, aber schlafen Sie auch gut!“"
+      - "Was mache ich? Ich möchte feiern, aber ich muss lernen."
+    choices:
+      - text: "Ja! Samstag feiere ich mit Frau @Weber."
+        goto: ja
+      - text: "Nein. Ich habe leider keine Zeit, weil ich lernen muss."
+        goto: nein
+
+  - id: ja
+    paragraphs:
+      - "„Frau @Weber, ich komme! Danke für die Einladung.“ – „Toll, @Ana! Sie kommen gern?“ – „Ja, sehr gern!“"
+      - "Dann lerne ich viel, Tag für Tag. Und Sonntag lerne ich auch."
+    next: geschenk
+
+  - id: nein
+    paragraphs:
+      - "„Frau @Weber, ich kann leider nicht kommen, weil ich Montag eine Prüfung habe.“"
+      - "„Schade! Warum nicht?“ – „Weil ich lernen muss.“ – „Okay. Aber kommen Sie um 18 Uhr, eine Stunde. Eine Stunde ist kein Problem, oder?“ – „Okay, eine Stunde!“"
+    next: geschenk
+
+  - id: geschenk
+    image: ch10/geschenk.webp
+    paragraphs:
+      - "Ich brauche ein Geschenk für Frau @Weber. Was kaufe ich? Frau @Weber liest gern. Ein Buch? Ja!"
+      - "Ich kaufe ein Buch und Blumen. Die Blumen sind rot. Das Geschenk ist schön."
+      - "@Lena kauft auch ein Geschenk für Frau @Weber: einen Kuchen. „Weißt du, was Frau @Weber gern isst?“ – „Ja, Kuchen!“"
+    next: fest
+
+  - id: fest
+    image: ch10/fest.webp
+    paragraphs:
+      - "Samstag, 18 Uhr. Es gibt viele Gäste: Herr @Kaya, @Jonas, @Lena und viele Freunde. Frau @Weber hat viele Freunde."
+      - "„Alles Gute, Frau @Weber! Heute haben Sie Geburtstag! Das Geschenk ist für Sie.“ – „Ein Buch und Blumen! Danke, @Ana!“"
+      - "@Jonas bringt Kuchen. Herr @Kaya bringt Wein. Wir essen Kuchen, wir trinken Wein, und wir hören Musik."
+      - "@Jonas: „Alles Gute, Frau @Weber!“ Herr @Kaya: „Alles Gute! 60 Jahre! Toll!“ Frau @Weber: „Danke, danke!“"
+      - "Dann tanzen wir. Frau @Weber tanzt mit Herr @Kaya, und @Lena tanzt mit @Jonas. Wir singen auch."
+      - "@Lena: „@Ana, warum tanzt du nicht?“ – „Weil ich nicht gut tanze!“ – „Schade! Komm, wir tanzen zusammen!“"
+      - "Herr @Kaya geht leider um 21 Uhr nach Hause, weil Herr @Kaya Sonntag früh aufsteht. „Schade, Herr @Kaya!“"
+      - "Die Gäste feiern gern, und Frau @Weber feiert auch gern. Das Fest ist toll! Ich feiere lange."
+    next: montag
+
+  - id: montag
+    image: ch10/montag.webp
+    paragraphs:
+      - "Montag, Kurs. Die Prüfung war um 9 Uhr. Ich war müde, weil das Fest lange war. Aber die Prüfung war gut!"
+      - "@Lena: „Und? Wie war das Fest?“ – „Das Fest war toll! Wir hatten viel Kuchen und Musik.“"
+      - "„Frau @Weber hatte viele Gäste. Wir waren 20 Gäste! Und wir hatten viel Zeit, weil das Fest lange war.“"
+      - "„Und die Prüfung?“ – „Die Prüfung war gut, weil ich viel gelernt habe. Ich hatte keine Probleme.“"
+      - "@Lena: „Warum warst du heute müde?“ – „Weil wir lange getanzt haben! Aber ich weiß: Das Fest war schön.“"
+      - "Frau @Schulz: „Sehr gut, @Ana! Sie hatten Samstag ein Fest, und Montag waren Sie hier. Toll!“"
+
+voice_mission:
+  npc: frau_weber
+  goal_pt: "A Frau Weber convida você para outra festa. Aceite ou recuse e explique o motivo com weil."
+  success_criteria:
+    - any_lemma: [ja, nein, leider, kommen, können, feiern]
+    - any_lemma: [weil]
+  max_turns: 5
+  starter_hints: ["Ja, ich komme gern!", "Leider kann ich nicht kommen.", "…, weil ich lernen muss."]
+  offline_dialogue: ch10_weber
