@@ -149,7 +149,7 @@ describe('missões do A2, B1 e B2', () => {
   });
 
   it('todo diálogo offline do A2 tem caminho até o fim', () => {
-    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12', 'de_b1_ch13', 'de_b1_ch14', 'de_b1_ch15', 'de_b1_ch16', 'de_b1_ch17', 'de_b1_ch18', 'de_b1_ch19', 'de_b1_ch20', 'de_b2_ch21', 'de_b2_ch22', 'de_b2_ch23', 'de_b2_ch24']) {
+    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12', 'de_b1_ch13', 'de_b1_ch14', 'de_b1_ch15', 'de_b1_ch16', 'de_b1_ch17', 'de_b1_ch18', 'de_b1_ch19', 'de_b1_ch20', 'de_b2_ch21', 'de_b2_ch22', 'de_b2_ch23', 'de_b2_ch24', 'de_b2_ch25', 'de_b2_ch26']) {
       const d = byId(id).voice_mission!.offline!;
       expect(dialoguePaths(d).length).toBeGreaterThan(0);
     }
@@ -172,6 +172,8 @@ describe('missões do A2, B1 e B2', () => {
     ['de_b2_ch22', 'Im Park wurden 2 Kinder von der Feuerwehr gerettet.'],
     ['de_b2_ch23', 'Ich hatte schon viel gearbeitet, nachdem ich den Auftrag bekommen hatte.'],
     ['de_b2_ch24', 'Es tut mir leid. Ich hätte dich anrufen können.'],
+    ['de_b2_ch25', 'Nein danke, ich möchte nichts mehr. Das Essen war wirklich lecker.'],
+    ['de_b2_ch26', 'Ich glaube, dass die neuen Leute die Regeln für den Müll nicht kennen.'],
   ])('a missão de %s aceita uma resposta típica', (id, utterance) => {
     const a = analyzeUtterance(utterance, lexicon, missionNames(pack));
     expect(a.unknownForms).toEqual([]);

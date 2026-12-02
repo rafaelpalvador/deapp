@@ -50,7 +50,7 @@
 - { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
 - { lemma: kalt, pos: adj, cognate_en: true, hints: { visual: "🥶", mono: "🥶", native: "frio" } }
 - { lemma: trinken, pos: verb, grammar: [praesens_regular], forms: [trinke, trinkst, trinkt, { f: getrunken, g: [perfekt_haben] }, { f: trink, g: [imperativ] }, { f: trank, g: [praeteritum] }, { f: tranken, g: [praeteritum] }], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
-- { lemma: bringen, pos: verb, grammar: [praesens_regular], forms: [bringe, bringst, bringt, { f: gebracht, g: [perfekt_haben] }, { f: brachte, g: [praeteritum] }], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
+- { lemma: bringen, pos: verb, grammar: [praesens_regular], forms: [bringe, bringst, bringt, { f: gebracht, g: [perfekt_haben] }, { f: brachte, g: [praeteritum] }, { f: bring, g: [imperativ] }], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
 - { lemma: finden, pos: verb, grammar: [praesens_regular], forms: [finde, findest, findet, { f: gefunden, g: [perfekt_haben] }, { f: fand, g: [praeteritum] }, { f: fanden, g: [praeteritum] }], cognate_en: true, hints: { visual: "🔍✅", mono: "🔍✅", native: "encontrar, achar" } }
 - lemma: mein
   pos: pron
@@ -377,7 +377,7 @@
 - lemma: sagen
   pos: verb
   grammar: [praesens_regular]
-  forms: [sage, sagst, sagt, { f: gesagt, g: [perfekt_haben] }, { f: sagte, g: [praeteritum] }, { f: sagten, g: [praeteritum] }]
+  forms: [sage, sagst, sagt, { f: gesagt, g: [perfekt_haben] }, { f: sagte, g: [praeteritum] }, { f: sagten, g: [praeteritum] }, { f: sag, g: [imperativ] }]
   cognate_en: true
   hints: { visual: "🗣️💬", mono: "🗣️💬", native: "dizer" }
 
@@ -418,7 +418,7 @@
 - lemma: wissen
   pos: verb
   grammar: [praesens_regular]
-  forms: [{ f: weiß, g: [praesens_vokalwechsel] }, { f: weißt, g: [praesens_vokalwechsel] }, wisst, { f: gewusst, g: [perfekt_haben] }, { f: wusste, g: [praeteritum] }]
+  forms: [{ f: weiß, g: [praesens_vokalwechsel] }, { f: weißt, g: [praesens_vokalwechsel] }, wisst, { f: gewusst, g: [perfekt_haben] }, { f: wusste, g: [praeteritum] }, { f: wussten, g: [praeteritum] }]
   hints: { visual: "🧠✅", mono: "„Wann ist die Prüfung?“ – „Ich weiß es: Montag!“", native: "saber" }
 
 # --- Capítulo 11: Der Job (A2) ---
@@ -523,7 +523,7 @@
 - lemma: erzählen
   pos: verb
   grammar: [praesens_regular]
-  forms: [erzähle, erzählst, erzählt, { f: erzählte, g: [praeteritum] }, { f: erzählten, g: [praeteritum] }]
+  forms: [erzähle, erzählst, erzählt, { f: erzählte, g: [praeteritum] }, { f: erzählten, g: [praeteritum] }, { f: erzähl, g: [imperativ] }]
   hints: { visual: "🗣️📖", mono: "🗣️ „Gestern war ich in @Berlin …“ – @Ana erzählt.", native: "contar (uma história)" }
 - lemma: denken
   pos: verb
@@ -1037,3 +1037,71 @@
   grammar: [praesens_regular]
   forms: [rede, redest, redet, { f: geredet, g: [perfekt_haben] }, { f: redete, g: [praeteritum] }]
   hints: { visual: "🗣️💬", mono: "🗣️ sprechen", native: "conversar, falar" }
+# --- Capítulo 25: Ein ganz normaler Tag (B2, vocabulário do dia a dia) ---
+- { lemma: Frühstück, pos: noun, gender: n, hints: { visual: "🥐☕🌅", mono: "🌅 Am Morgen esse ich Brot und trinke Kaffee: Das ist das Frühstück.", native: "café da manhã" } }
+- { lemma: Brötchen, pos: noun, gender: n, plural: Brötchen, hints: { visual: "🥖", mono: "🥖 ein kleines Brot", native: "pãozinho" } }
+- { lemma: Hunger, pos: noun, gender: m, cognate_en: true, hints: { visual: "😋🍽️", mono: "😋", native: "fome" } }
+- { lemma: Essen, pos: noun, gender: n, hints: { visual: "🍲", mono: "🍲 Wir essen zusammen. Das Essen ist gut.", native: "comida, refeição" } }
+- { lemma: Frage, pos: noun, gender: f, plural: Fragen, hints: { visual: "❓", mono: "❓ „Wo ist der Bahnhof?“ ist eine Frage.", native: "pergunta" } }
+- { lemma: lecker, pos: adj, hints: { visual: "😋👍", mono: "😋 Der Kuchen ist sehr gut!", native: "gostoso" } }
+- { lemma: richtig, pos: adj, hints: { visual: "✅", mono: "✅ 2 + 2 = 4: Das ist richtig.", native: "certo, correto" } }
+- { lemma: ganz, pos: adj, hints: { visual: "🟢💯", mono: "💯 Ich esse den Kuchen, alles: den ganzen Kuchen.", native: "inteiro, todo; bem (ganz gut = bem bom)" } }
+- { lemma: ander, pos: adj, hints: { visual: "🔄", mono: "🔄 Nicht der Kaffee hier, ein anderer Kaffee.", native: "outro" } }
+- { lemma: mehr, pos: adv, hints: { visual: "➕", mono: "➕ 2 Brötchen? Nein, 3: Ich möchte mehr.", native: "mais; (nicht mehr) não … mais" } }
+- { lemma: nichts, pos: pron, hints: { visual: "🚫0️⃣", mono: "🚫 Ich habe kein Geld, kein Brot, kein Wasser: Ich habe nichts.", native: "nada" } }
+- { lemma: etwas, pos: pron, hints: { visual: "❓📦", mono: "📦 Möchtest du etwas trinken? Einen Kaffee? Einen Tee?", native: "algo, alguma coisa" } }
+- { lemma: alle, pos: pron, auto: false, forms: [alle, allen], hints: { visual: "👥👥👥", mono: "👥 @Jonas, @Lena, Frau @Weber: Alle sind hier.", native: "todos" } }
+- { lemma: wer, pos: pron, auto: false, forms: [wer, wen, wem], hints: { visual: "❓🧑", mono: "❓🧑 Wer ist das? Das ist @Jonas.", native: "quem" } }
+- { lemma: natürlich, pos: adv, hints: { visual: "👍💯", mono: "👍 Kommst du? Ja, natürlich!", native: "claro, naturalmente" } }
+- { lemma: wirklich, pos: adv, hints: { visual: "😮❓", mono: "😮 Ist das so? Wirklich?", native: "de verdade, realmente" } }
+- { lemma: doch, pos: adv, hints: { visual: "↩️👍", mono: "↩️ Kommst du nicht? Doch, ich komme!", native: "sim (contra um 'não'); mas, afinal" } }
+- { lemma: mal, pos: adv, hints: { visual: "👉🙂", mono: "🙂 Komm mal! Sag mal, wie geht es dir?", native: "(suaviza o pedido); uma vez" } }
+- { lemma: gleich, pos: adv, hints: { visual: "⏱️", mono: "⏱️ nicht jetzt, aber in 1 Minute: Ich komme gleich.", native: "já, logo; igual" } }
+- lemma: unser
+  pos: art
+  forms: [unsere, { f: unseren, g: [akkusativ_artikel] }, { f: unserem, g: [dativ] }, unserer, unseres]
+  hints: { visual: "🙋🙋‍♂️📦", mono: "🙋🙋‍♂️ wir: unser Café, unsere Wohnung", native: "nosso, nossa" }
+- lemma: bezahlen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [bezahle, bezahlst, bezahlt, { f: bezahlt, g: [perfekt_haben] }, { f: bezahlte, g: [praeteritum] }]
+  hints: { visual: "💶", mono: "💶 Der Kaffee kostet 3 Euro. Ich bezahle.", native: "pagar" }
+- { lemma: Teller, pos: noun, gender: m, plural: Teller, hints: { visual: "🍽️", mono: "🍽️ Das Essen ist auf dem Teller.", native: "prato" } }
+- { lemma: frisch, pos: adj, cognate_en: true, hints: { visual: "🌿✨", mono: "🌿", native: "fresco" } }
+- { lemma: falsch, pos: adj, hints: { visual: "❌", mono: "❌ 2 + 2 = 5: Das ist nicht richtig, das ist falsch.", native: "errado" } }
+- { lemma: niemand, pos: pron, hints: { visual: "🚫🧑", mono: "🚫🧑 Wer ist hier? Niemand: kein Freund, keine Familie.", native: "ninguém" } }
+- { lemma: denn, pos: adv, hints: { visual: "🤔", mono: "🤔 Was machst du denn hier?", native: "(partícula de pergunta: então, afinal); pois" } }
+- lemma: holen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [hole, holst, holt, { f: geholt, g: [perfekt_haben] }, { f: holte, g: [praeteritum] }]
+  hints: { visual: "🏃➡️📦➡️🏃", mono: "🏃 Ich gehe in die Küche und hole den Kaffee.", native: "buscar, pegar" }
+# --- Capítulo 26: Unter Nachbarn (B2, vocabulário do dia a dia) ---
+- { lemma: dass, pos: conj, grammar: [nebensatz_dass], hints: { visual: "💬➡️", mono: "💬 Ich glaube, dass es heute regnet.", native: "que (ich glaube, dass … = acho que …)" } }
+- { lemma: sie, pos: pron, auto: false, forms: [sie], hints: { visual: "👩👉 / 👥👉", mono: "👩 Frau @Weber? Sie wohnt unten. 👥 @Jonas und @Lena? Sie sind meine Freunde.", native: "ela; eles, elas" } }
+- { lemma: lang, pos: adj, auto: false, forms: [lang, langen, langer, langes, { f: länger, g: [komparativ] }], hints: { visual: "📏↔️", mono: "📏 🐍 ist lang, 🐭 ist klein.", native: "longo, comprido" } }
+- { lemma: Leute, pos: noun, gender: n, auto: false, forms: [Leute, Leuten], hints: { visual: "👥👥", mono: "👥 Im Haus wohnen 15 Leute.", native: "pessoas, gente" } }
+- { lemma: da, pos: adv, hints: { visual: "👉📍", mono: "📍 Wo ist @Jonas? Er ist da, im Café.", native: "aí, lá, ali; (estar) presente" } }
+- { lemma: also, pos: adv, hints: { visual: "👉💡", mono: "💡 Es regnet. Also nehme ich den Schirm.", native: "então, portanto" } }
+- { lemma: eigentlich, pos: adv, hints: { visual: "🤔💭", mono: "🤔 Ich wollte eigentlich zu Hause bleiben, aber dann bin ich gekommen.", native: "na verdade" } }
+- { lemma: klar, pos: adj, cognate_en: true, hints: { visual: "👍✅", mono: "👍", native: "claro" } }
+- { lemma: egal, pos: adj, hints: { visual: "🤷", mono: "🤷 Kaffee oder Tee? Das ist mir egal.", native: "tanto faz" } }
+- { lemma: wenig, pos: adj, hints: { visual: "🤏", mono: "🤏 nicht viel", native: "pouco" } }
+- { lemma: fast, pos: adv, hints: { visual: "🔜", mono: "🔜 Es ist 11:58 Uhr: Es ist fast 12 Uhr.", native: "quase" } }
+- { lemma: sofort, pos: adv, hints: { visual: "⚡⏱️", mono: "⚡ Jetzt, nicht später!", native: "imediatamente, já" } }
+- { lemma: bestimmt, pos: adv, hints: { visual: "💯", mono: "💯 Sie kommt bestimmt: Ich bin sicher.", native: "com certeza" } }
+- { lemma: gerade, pos: adv, hints: { visual: "⏺️", mono: "⏺️ Ich koche gerade: jetzt, nicht später.", native: "agora mesmo, neste momento" } }
+- { lemma: einmal, pos: adv, hints: { visual: "1️⃣", mono: "1️⃣ Ich war einmal in @Berlin, nicht 2 Mal.", native: "uma vez; (noch einmal) de novo" } }
+- { lemma: keine Ahnung, pos: chunk, pattern: [keine, ahnung], hints: { visual: "🤷‍♀️❓", mono: "🤷‍♀️ Wo ist der Schlüssel? Keine Ahnung! Ich weiß es nicht.", native: "não faço ideia" } }
+- { lemma: Müll, pos: noun, gender: m, hints: { visual: "🗑️", mono: "🗑️ Papier, Plastik, alte Bananen: Das ist Müll.", native: "lixo" } }
+- { lemma: Paket, pos: noun, gender: n, plural: Pakete, cognate_en: true, hints: { visual: "📦", mono: "📦", native: "pacote, encomenda" } }
+- { lemma: Treppenhaus, pos: noun, gender: n, plural: Treppenhäuser, hints: { visual: "🏢🪜", mono: "🪜 Die Treppe im Haus: das Treppenhaus.", native: "escadaria (do prédio)" } }
+- { lemma: Hof, pos: noun, gender: m, plural: Höfe, hints: { visual: "🏢🌳", mono: "🌳 Hinter dem Haus ist ein Hof.", native: "pátio, quintal" } }
+- lemma: glauben
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [glaube, glaubst, glaubt, { f: geglaubt, g: [perfekt_haben] }, { f: glaubte, g: [praeteritum] }]
+  hints: { visual: "🤔💭", mono: "🤔 Ich weiß es nicht genau, aber ich glaube, @Jonas kommt.", native: "acreditar, achar" }
+- { lemma: Stock, pos: noun, gender: m, auto: false, forms: [Stock], hints: { visual: "🏢3️⃣", mono: "🏢 Unten wohnt Frau @Weber. Ich wohne im 1. Stock, @Jonas im 2. Stock.", native: "andar (de prédio)" } }
+- { lemma: Papier, pos: noun, gender: n, cognate_en: true, hints: { visual: "📄", mono: "📄", native: "papel" } }
+- { lemma: Plastik, pos: noun, gender: n, cognate_en: true, hints: { visual: "🧴", mono: "🧴", native: "plástico" } }

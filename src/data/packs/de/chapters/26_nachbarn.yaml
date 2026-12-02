@@ -1,0 +1,101 @@
+id: de_b2_ch26
+cefr: B2
+title: Unter Nachbarn
+new_lemmas: [Stock, dass, sie, lang, Leute, da, also, eigentlich, egal, wenig, fast, sofort, keine Ahnung, bestimmt, gerade, einmal, glauben, Müll, Treppenhaus, Hof]
+new_grammar: [nebensatz_dass]
+scenes:
+  - id: paket
+    image: ch26/paket.webp
+    paragraphs:
+      - "Samstag, 10 Uhr. Ich trinke gerade einen Kaffee, da klingelt es. Ein Mann mit einem Paket ist an der Tür."
+      - "„Guten Morgen! Das Paket ist für Familie @Yilmaz, im 3. Stock. Die Leute sind nicht da. Können Sie das Paket nehmen?“ – „Ja, klar. Kein Problem.“"
+      - "@Yilmaz? Wer ist das? Ich habe keine Ahnung. Ich glaube, dass das die neuen Nachbarn sind. Frau @Weber hat gesagt, dass eine neue Familie kommt."
+      - "Das Paket ist groß und schwer. Ich trinke den Kaffee fertig. Um 15 Uhr bringe ich das Paket in den 3. Stock."
+    next: jonas
+
+  - id: jonas
+    image: ch26/jonas.webp
+    paragraphs:
+      - "Ich rufe @Jonas an. „Sag mal, kennst du Familie @Yilmaz?“ – „Keine Ahnung! Wer ist das?“ – „Die neuen Nachbarn. Ich habe gerade ein Paket für die Familie bekommen.“"
+      - "„Ein Paket? Was ist denn in dem Paket?“ – „Keine Ahnung! Das ist mir auch egal. Das Paket ist nicht für mich.“ @Jonas lacht: „Du möchtest es bestimmt wissen!“ – „Ein bisschen, ja.“"
+      - "„Also, bring das Paket sofort nach oben. Dann siehst du die Nachbarn!“ – „Gute Idee. Aber zuerst trinke ich den Kaffee. Ich habe am Morgen nur wenig Zeit für mich, und der Kaffee ist wichtig!“"
+      - "Wir reden lang, fast eine Stunde. Dann sagt @Jonas: „Also, ich muss jetzt arbeiten. Erzähl mir später von den Nachbarn!“"
+    next: familie
+
+  - id: familie
+    image: ch26/familie.webp
+    paragraphs:
+      - "Im 3. Stock öffnet eine Frau die Tür. Ein kleines Kind ist bei der Frau. „Hallo! Ich bin @Ana, ich wohne im 1. Stock. Ich habe ein Paket für Sie.“"
+      - "„Danke! Ich bin Frau @Yilmaz, und das ist @Emre. Wir sind am Montag gekommen.“"
+      - "Ich sehe in die Wohnung. Da ist fast nichts: ein Tisch und ein Bett."
+      - "Frau @Yilmaz sagt: „Die Wohnung ist schön, aber wir haben noch sehr wenig hier. Und wir kennen eigentlich niemand hier.“"
+      - "„Das kenne ich! Vor 2 Jahren war ich auch neu in @Leipzig, und ich hatte auch fast nichts. Wenn Sie Hilfe brauchen, klingeln Sie einfach bei mir.“"
+      - "@Emre fragt: „Hast du einen Hund?“ Ich lache: „Nein, leider nicht. Aber Herr @Vogel hat eine Gitarre, und er spielt oft.“"
+    next: muell
+
+  - id: muell
+    image: ch26/muell.webp
+    paragraphs:
+      - "Am Montag gehe ich mit dem Müll in den Hof. Da steht Frau @Weber, und sie ist sauer."
+      - "„@Ana, sehen Sie das? Der Müll ist ganz falsch! Papier ist im Plastik, und Plastik ist im Papier. Ich glaube, dass das die neuen Leute waren.“"
+      - "„Vielleicht wissen sie die Regeln nicht, Frau @Weber. Die Familie ist doch neu hier.“ – „Das ist mir egal. Die Regeln sind für alle Leute im Haus!“"
+      - "Dann sagt Frau @Weber: „Heute Abend machen wir ein Treffen im Hof. Alle Nachbarn sollen kommen. Ich habe es gerade an die Tür im Treppenhaus geschrieben.“"
+      - "An der Tür im Treppenhaus steht: „Heute, 19 Uhr: Treffen im Hof. Es geht um den Müll.“ Also gehe ich am Abend in den Hof."
+    next: treffen
+
+  - id: treffen
+    image: ch26/treffen.webp
+    paragraphs:
+      - "Um 19 Uhr sind fast alle Nachbarn im Hof. Frau @Yilmaz ist auch da, mit @Emre. Sie weiß nicht, warum wir hier sind."
+      - "Frau @Weber sagt: „Ich finde, dass der Müll ein Problem ist. Jede Woche ist alles falsch.“ Herr @Vogel sagt: „Eigentlich ist mir der Müll egal.“ Frau @Weber ist sofort sauer."
+      - "Herr @Kaya sagt: „Ich glaube, dass wir keinen Streit brauchen.“ Das finde ich auch."
+      - "Dann sagt Frau @Yilmaz: „Entschuldigung. Ich glaube, dass das unser Müll war. Wir wussten nicht, dass der Müll hier Regeln hat.“"
+    choices:
+      - text: "Ich erkläre Frau @Yilmaz die Regeln."
+        goto: erklaeren
+      - text: "Ich mache ein Bild mit den Regeln für alle."
+        goto: bild
+
+  - id: erklaeren
+    paragraphs:
+      - "Ich gehe mit Frau @Yilmaz und @Emre zu dem Müll im Hof. @Emre findet das sehr interessant."
+      - "Ich erkläre Frau @Yilmaz die Regeln: „Das ist ganz leicht. Papier kommt hier, Plastik hier. Und der andere Müll kommt da.“"
+      - "„Jetzt ist es klar! Danke, @Ana.“ Frau @Weber sagt: „Also. Das war doch nicht so schwer.“"
+    next: spaeter
+
+  - id: bild
+    paragraphs:
+      - "Ich sage: „Ich mache ein Bild mit den Regeln. Dann ist es für alle Leute klar, auch für @Emre.“ Alle finden die Idee gut."
+      - "Am Dienstag ist das Bild im Treppenhaus: Papier, Plastik, anderer Müll. Mit Bildern ist es ganz leicht."
+    next: spaeter
+
+  - id: spaeter
+    image: ch26/spaeter.webp
+    paragraphs:
+      - "Nach dem Treffen bleiben wir noch lang im Hof. Herr @Vogel holt die Gitarre, und Herr @Kaya bringt Tee für alle."
+      - "Frau @Weber sagt zu Frau @Yilmaz: „Entschuldigung. Ich war heute Morgen sehr sauer. Das war nicht gut.“ Frau @Yilmaz sagt: „Kein Problem. Es ist klar, dass Sie einen schönen Hof wollen.“"
+      - "@Emre fragt: „Wohnt hier wirklich kein Hund?“ Alle lachen. Herr @Vogel sagt: „Nein, aber einmal in der Woche spiele ich Gitarre. Das ist auch laut!“"
+      - "Ich sage zu Frau @Yilmaz: „Sie finden hier bestimmt schnell Freunde. Die Leute in unserem Haus sind gut.“"
+      - "Um 22 Uhr gehen alle nach Hause. @Emre ist sehr müde. Im Treppenhaus sagt Frau @Yilmaz: „Gute Nacht, @Ana. Ich bin froh, dass wir hier wohnen.“"
+    next: ende
+
+  - id: ende
+    image: ch26/ende.webp
+    paragraphs:
+      - "Eine Woche später ist der Müll im Hof richtig. Frau @Weber ist froh, und Herr @Vogel sagt: „Ich finde, dass der Hof jetzt fast schön ist.“"
+      - "Am Samstag klingelt es wieder bei mir. Da steht Frau @Yilmaz mit einem Kuchen. „Für Sie, @Ana. Danke für die Hilfe!“"
+      - "„Ich habe einen Kaffee da. Möchten Sie einen Kaffee?“ – „Ja, gern! Aber nur ein bisschen. @Emre wartet, und ich muss gleich wieder gehen.“"
+      - "Wir reden eine lange Zeit. Sie erzählt, dass sie in @Leipzig eine Stelle gefunden hat."
+      - "Am Abend rufe ich @Jonas noch einmal an. „Also? Wie sind die neuen Nachbarn?“ – „Sehr gut! @Emre ist 5 Jahre alt und lacht viel. Die Familie bleibt bestimmt lang hier.“"
+      - "„Und der Müll?“ – „Kein Problem mehr. Wir haben wenig geredet und viel gemacht. Und alles war sofort besser.“"
+      - "„Siehst du? Mit ein bisschen Hilfe geht alles. Kommst du morgen in das Café? Dann erzählst du mir alles noch einmal, und ganz lang!“ Ich lache: „Bestimmt! Aber ich habe nur wenig Zeit. Ich komme sofort nach der Arbeit.“"
+      - "Am Abend denke ich: Eigentlich ist es nicht schwer. Wenn neue Leute kommen, braucht man nur ein bisschen Zeit und ein bisschen Hilfe. Und einmal einen Kuchen!"
+
+voice_mission:
+  npc: herr_kaya
+  goal_pt: "No encontro dos vizinhos, dê sua opinião ao Herr Kaya sobre o problema do lixo e proponha uma solução; use frases com dass (ich finde, dass …; ich glaube, dass …)."
+  success_criteria:
+    - any_lemma: [dass]
+    - any_lemma: [Müll, Regel, Nachbar, Leute, Treppenhaus, Hof, Familie]
+  max_turns: 10
+  offline_dialogue: ch26_kaya

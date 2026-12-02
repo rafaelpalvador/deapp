@@ -45,7 +45,7 @@ scenes:
       - "Herr @Becker ist ein Mann, der ruhig und freundlich spricht."
       - "„Guten Tag, @Ana. Warum möchten Sie bei uns arbeiten?“ – „Ich suche eine Arbeit, in der ich Sprachen spreche. Sprachen sind meine Stärke.“"
       - "„Was sind Ihre Stärken?“ – „Ich bin zuverlässig und pünktlich. Und ich lerne schnell: Vor 1 Jahr habe ich kein Deutsch gesprochen. Heute spreche ich gut.“"
-      - "„Ihr Deutsch ist sehr gut, nicht perfekt, aber sehr gut. Und Ihre Schwächen?“ Das ist eine Frage, die sehr schwierig ist. Was sage ich?"
+      - "„Ihr Deutsch ist sehr gut, nicht perfekt, aber sehr gut. Und Ihre Schwächen?“ Das ist sehr schwierig. Was sage ich?"
     choices:
       - text: "Meine Schwäche: Ich spreche noch nicht perfekt Deutsch."
         goto: ehrlich
