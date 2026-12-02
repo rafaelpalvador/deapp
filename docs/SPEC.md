@@ -25,7 +25,7 @@ Uma história contínua em alemão, lida 100% no idioma-alvo (Nature Method), em
 - Outros idiomas (a arquitetura permite, mas só existe o pacote `de`)
 - Monetização
 - Destaque de objetos na ilustração (*hotspots*): opcional, depois do MVP
-- Whisper local, Piper no aparelho e modo mãos livres: depois do MVP
+- Whisper local, síntese Piper **no aparelho** (falas da IA com voz contínua) e modo mãos livres: depois do MVP
 
 ---
 
@@ -38,8 +38,8 @@ Uma história contínua em alemão, lida 100% no idioma-alvo (Nature Method), em
 | Persistência | IndexedDB via Dexie | exportar e importar em JSON |
 | Android | Capacitor 7 | config e CI **copiados do Datum** |
 | Desktop | opcional (Electron, como no Datum) | não é prioridade |
-| TTS do NPC | TTS nativo (`@capacitor-community/text-to-speech`) / `speechSynthesis` no navegador | voz alemã do Google TTS funciona offline no Android |
-| Narração | **áudio pré-gerado no build**, um arquivo por frase | ver §8.1 |
+| Narração e NPCs | **áudio embutido**, gerado no build com o Piper (vozes CC0) | ver §8.1; sem voz do Google nem de terceiros |
+| TTS do sistema | `@capacitor-community/text-to-speech` / `speechSynthesis` | só se o jogador ligar nos Ajustes, para o que faltar |
 | STT | `@capacitor-community/speech-recognition` (Android) / `webkitSpeechRecognition` (Chrome desktop) | `webkitSpeechRecognition` **não existe** na WebView do Android |
 | LLM | provedores do usuário: Gemini, Groq, Claude, OpenRouter, Ollama, compatível com OpenAI | camada **portada do `js/tutor.js` do Datum** |
 | Conteúdo | YAML (fonte) → JSON (compilado) | dependência `yaml` |
@@ -327,8 +327,12 @@ Os nomes próprios que a IA pode usar sem marcação ficam em `pack.yaml` (`name
 
 ### 8.1 Áudio
 
-- O `gen-audio.ts` gera um arquivo por oração (opus/mp3) com um TTS de qualidade no **build** e grava `audio/manifest.json` (oração → arquivo, duração).
-- O MVP pode usar o TTS do sistema na hora, mas o alvo é o áudio pré-gerado (qualidade constante, offline, sincronia trivial).
+- `npm run gen-audio` (`scripts/gen-audio.ts` + `scripts/synth_audio.py`) sintetiza no **build** com o Piper, offline e código aberto, e grava Opus (16 kbps, mono) em `public/audio/<pack>/` com um `manifest.json` (texto → arquivo). O áudio vai dentro do APK; não entra no git (o CI gera e guarda em cache).
+- Vozes (CC0): `de-kerstin-low` (f: narração e NPCs mulheres) e `de-thorsten-low` (m: NPCs com `voice: m` em `npcs.yaml`).
+- O que é pré-gerado, com o mesmo texto que a UI fala (`renderText`): cada oração dos capítulos, cada parágrafo das microcenas, cada fala dos diálogos offline (na voz do NPC), os lemas dos chunks e a frase de teste.
+- Palavras soltas: **todas as formas do léxico**, nomes do pacote e números de 0 a 100, nas duas vozes. Como o linter só deixa passar formas do léxico, qualquer fala aprovada, inclusive as geradas pela IA, pode ser lida palavra por palavra (`src/voice/plan.ts`: fala inteira → frase por frase → palavra por palavra).
+- A voz do sistema (Google/Android, navegador) fica desligada; o jogador pode ligá-la nos Ajustes para o que não tiver áudio embutido.
+- Teste: toda oração e fala offline tem áudio inteiro; toda forma do léxico tem áudio nas duas vozes.
 - Velocidade padrão por nível (`cefr.ttsRate`), botão de 0,75× e destaque da oração em reprodução.
 
 ### 8.2 Escada de dedução (por **ocorrência** de palavra)
@@ -521,6 +525,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Dois capítulos só de situações cotidianas, em forma de diálogo, para as palavras básicas que faltavam: mehr, nichts, etwas, natürlich, wirklich, alle, unser, ander, wer, richtig, falsch, doch, mal, gleich, denn, niemand, holen, bezahlen, Frage, Essen, Frühstück (cap. 25); dass, sie, lang, Leute, da, also, eigentlich, egal, wenig, fast, sofort, bestimmt, gerade, einmal, keine Ahnung, glauben, Müll, Stock (cap. 26).
 - `Frage`, `Essen` e `sie` viraram lemas próprios; os poucos usos anteriores foram reescritos.
 - Imperativos comuns: sag, bring, erzähl.
+
+### Fase 13: Vozes embutidas
+
+- Áudio pré-gerado com o Piper no build (§8.1), tocado de arquivos locais: funciona sem internet e sem voz do Google.
+- NPCs homens com voz masculina; falas da IA lidas palavra por palavra com as mesmas vozes.
+- Opção nos Ajustes para usar a voz do sistema no que faltar (desligada por padrão).
 
 ---
 

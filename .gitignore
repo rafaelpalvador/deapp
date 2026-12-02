@@ -3,3 +3,5 @@ dist
 src/data/compiled
 *.log
 .DS_Store
+.cache
+public/audio

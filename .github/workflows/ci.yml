@@ -33,6 +33,30 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '21', cache: gradle }
       - run: npm ci
+      # Vozes embutidas (SPEC §8.1): Piper no build, nada de TTS de terceiros no app.
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Piper e ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install piper-tts==1.8.0
+      - uses: actions/cache@v4
+        with:
+          path: .cache/piper
+          key: piper-voices-v0.0.2
+      - name: Baixar vozes (CC0)
+        run: |
+          mkdir -p .cache/piper && cd .cache/piper
+          for v in de-kerstin-low de-thorsten-low; do
+            [ -f "$v/$v.onnx" ] || curl -fsSL --retry 4 "https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-$v.tar.gz" | tar -xz --one-top-level="$v"
+          done
+          ls -R .
+      - uses: actions/cache@v4
+        with:
+          path: public/audio
+          key: audio-${{ hashFiles('src/data/packs/**', 'scripts/synth_audio.py', 'scripts/lib/audioJobs.ts', 'src/voice/speechKey.ts') }}
+          restore-keys: audio-
+      - run: npm run gen-audio
       - run: npx vite build && npx cap sync android
       - name: Chave privada (opcional, via secrets)
         env:

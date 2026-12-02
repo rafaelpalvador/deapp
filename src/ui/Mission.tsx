@@ -37,6 +37,7 @@ export function Mission({ chapter, onExit }: Props) {
   const game = useGame();
   const mission = chapter.voice_mission!;
   const npc = game.pack.npcs[mission.npc]!;
+  const voice = npc.voice ?? 'f';
   const offline = mission.offline;
   const ctx = useMemo(() => missionContext(game.pack, chapter, game.profile), [game.pack, chapter, game.profile]);
   const names = useMemo(() => missionNames(game.pack), [game.pack]);
@@ -91,7 +92,7 @@ export function Mission({ chapter, onExit }: Props) {
   function pushNpc(sentences: Sentence[], extra: Partial<Extract<Line, { who: 'npc' }>> = {}) {
     setLines((ls) => [...ls, { id: nextId.current++, who: 'npc', sentences, ...extra }]);
     log.current.heardLemmas.push(...lemmasOf(sentences));
-    void tts().speak(renderText(sentences), { rate });
+    void tts().speak(renderText(sentences), { rate, voice });
   }
 
   // ---- IA ----------------------------------------------------------------
@@ -182,13 +183,13 @@ export function Mission({ chapter, onExit }: Props) {
     if (!l || thinking) return;
     log.current.notUnderstoodCount++;
     log.current.notUnderstood.push(...lemmasOf(l.sentences));
-    if (mode === 'offline' || !game.ai) void tts().speak(renderText(l.sentences), { rate: rate * 0.7 });
+    if (mode === 'offline' || !game.ai) void tts().speak(renderText(l.sentences), { rate: rate * 0.7, voice });
     else void npcTurn({ kind: 'not_understood' }, playerTurns, criteria);
   }
 
   function slower() {
     const l = lastNpc();
-    if (l) void tts().speak(renderText(l.sentences), { rate: rate * 0.7 });
+    if (l) void tts().speak(renderText(l.sentences), { rate: rate * 0.7, voice });
   }
 
   // ---- voz ---------------------------------------------------------------
@@ -454,7 +455,7 @@ export function Mission({ chapter, onExit }: Props) {
                   ))}
                 </p>
               ) : (
-                <button className="text-stone-400" onClick={() => void tts().speak(renderText(l.sentences), { rate })}>🔊 ···</button>
+                <button className="text-stone-400" onClick={() => void tts().speak(renderText(l.sentences), { rate, voice })}>🔊 ···</button>
               )}
               {debug && l.attempts && (
                 <details className="mt-2 text-xs text-stone-400">
