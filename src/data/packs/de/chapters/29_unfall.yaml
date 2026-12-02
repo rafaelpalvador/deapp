@@ -27,7 +27,7 @@ scenes:
       - "Nach ungefähr zehn Minuten ist der Krankenwagen da. Ein Mann und eine Frau kommen zu mir. „Guten Morgen. Wie heißen Sie? Wissen Sie, welcher Tag heute ist?“ – „@Ana. Heute ist Dienstag.“ – „Sehr gut.“"
       - "„Wo tut es weh?“ – „Der linke Arm tut sehr weh. Das Knie auch, und ein bisschen der Rücken.“ – „Können Sie die Finger bewegen?“ Ich bewege die Finger, langsam. Es tut weh, aber es geht."
       - "„Und die Beine? Die Füße?“ Ich bewege die Beine und die Füße. Das linke Knie tut weh, aber das rechte Bein ist ganz normal. „Gut. Atmen Sie bitte einmal tief. Tut das weh?“ – „Nein, Atmen tut nicht weh.“"
-      - "„Der Arm ist vielleicht gebrochen“, sagt die Frau. „Wir fahren Sie in die Notaufnahme. Dort macht man ein Röntgenbild.“ Sie legen mich in den Krankenwagen. Die Fahrerin vom Auto gibt mir ihre Nummer. „Falls Sie etwas brauchen, rufen Sie mich an. Und die Versicherung bezahlt alles.“"
+      - "„Der Arm ist vielleicht gebrochen“, sagt die Frau. „Wir fahren Sie in die Notaufnahme. Dort macht man ein Röntgenbild.“ Sie legen mich in den Krankenwagen. Die Fahrerin vom Auto gibt mir eine Nummer. „Falls Sie etwas brauchen, rufen Sie mich an. Und die Versicherung bezahlt alles.“"
       - "Im Krankenwagen denke ich an die Arbeit. Ich muss meiner Chefin Bescheid sagen! Mit einer Hand schreibe ich ihr eine Nachricht auf dem Handy: „Ich hatte einen Unfall. Ich komme heute nicht. Ich sage Ihnen später Bescheid.“"
     next: notaufnahme
 
@@ -152,7 +152,7 @@ scenes:
       - "„Oh! Tut es weh?“ – „Nein, gar nicht. Nur ein bisschen Blut am Anfang. Aber @Papa sagt, das ist normal. Er ist Arzt, er weiß alles über Zähne und Knochen.“ @Emre ist sehr stolz auf den Vater."
       - "„Und wo ist der Zahn jetzt?“ – „Im Schrank, in einem kleinen Glas. @Elif sagt, ich soll den Zahn wegwerfen. Aber ich werfe ihn nicht weg! Den Zahn will ich haben.“ Ich lache. „Richtig. So einen Zahn wirft man nicht weg.“"
       - "Dann sieht @Emre meinen Gips. „Und dein Arm? Ist der Knochen noch kaputt?“ – „Ein bisschen. Aber er wird jeden Tag besser. Das braucht Geduld.“ – „Was ist Geduld?“ – „Geduld ist: Man wartet, und man ist trotzdem ruhig.“"
-      - "@Emre denkt nach. „Ich habe keine Geduld“, sagt er. „Ich will sofort groß sein.“ – „Das kenne ich“, sage ich. „Ich will auch sofort wieder Fahrrad fahren. Aber der Arm braucht Zeit. Und du auch. Du wirst groß, Zahn für Zahn.“"
+      - "@Emre sagt einen Moment nichts. „Ich habe keine Geduld“, sagt er. „Ich will sofort groß sein.“ – „Das kenne ich“, sage ich. „Ich will auch sofort wieder Fahrrad fahren. Aber der Arm braucht Zeit. Und du auch. Du wirst groß, Zahn für Zahn.“"
       - "Am Ende zeigt er mir noch sein Ohr. „Hier hatte ich auch mal Blut. Da bin ich vom Bett gefallen.“ – „Hast du dich verletzt?“ – „Nur ein bisschen. @Mama hat ein Pflaster auf das Ohr gemacht.“ Ich sehe: Bei Kindern ist ein Unfall oft schnell vergessen."
     next: wochen
 

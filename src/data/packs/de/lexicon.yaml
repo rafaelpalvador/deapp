@@ -198,7 +198,7 @@
 - lemma: müssen
   pos: verb
   grammar: [modalverben]
-  forms: [muss, musst, müsst, { f: musste, g: [praeteritum] }, { f: mussten, g: [praeteritum] }]
+  forms: [muss, musst, müsst, { f: musste, g: [praeteritum] }, { f: mussten, g: [praeteritum] }, { f: müsste, g: [konjunktiv2] }, { f: müssten, g: [konjunktiv2] }]
   hints: { visual: "❗👉", mono: "❗ Der Kurs ist um 9 Uhr. Ich muss um 7 Uhr aufstehen.", native: "ter de, precisar" }
 - { lemma: nicht, pos: part, grammar: [negation], hints: { visual: "🚫", mono: "🚫 Der Tisch ist frei. ↔ Der Tisch ist nicht frei.", native: "não (nega verbo, adjetivo)" } }
 - lemma: kein
@@ -1172,7 +1172,7 @@
 - { lemma: letzte, pos: adj, auto: false, forms: [letzte, letzten, letzter, letztes, letztem], hints: { visual: "🔚", mono: "🔚 Sonntag ist der letzte Tag der Woche.", native: "último" } }
 - { lemma: kurz, pos: adj, hints: { visual: "📏⬇️", mono: "📏 Nicht lang: kurz. Fünf Minuten sind eine kurze Zeit.", native: "curto, rápido" } }
 - { lemma: schlecht, pos: adj, hints: { visual: "👎", mono: "👎 Nicht gut: schlecht.", native: "ruim, mal" } }
-- { lemma: hoch, pos: adj, auto: false, forms: [hoch, hohe, hohen, hoher, hohes, hohem], hints: { visual: "⬆️🏢", mono: "⬆️ Das Haus hat zehn Stock: Es ist sehr hoch.", native: "alto" } }
+- { lemma: hoch, pos: adj, auto: false, forms: [hoch, hohe, hohen, hoher, hohes, hohem, { f: höher, g: [komparativ] }], hints: { visual: "⬆️🏢", mono: "⬆️ Das Haus hat zehn Stock: Es ist sehr hoch.", native: "alto" } }
 - { lemma: ernst, pos: adj, hints: { visual: "😐", mono: "😐 Das ist kein Spaß. Das ist ernst.", native: "sério" } }
 - { lemma: ziemlich, pos: adv, hints: { visual: "📈", mono: "📈 Nicht sehr, aber auch nicht wenig: Es ist ziemlich kalt.", native: "bastante, bem" } }
 - { lemma: sogar, pos: adv, hints: { visual: "‼️", mono: "‼️ Alle sind gekommen, sogar @Jonas! Das war nicht normal für ihn.", native: "até, inclusive" } }
@@ -1373,3 +1373,151 @@
   forms: [behältst, behält, { f: behalten, g: [perfekt_haben] }, { f: behielt, g: [praeteritum] }]
   hints: { visual: "🤲🔒", mono: "🤲 Ich gebe es nicht weg: Ich behalte es.", native: "guardar, ficar com" }
 - { lemma: Ball, pos: noun, gender: m, plural: Bälle, cognate_en: true, hints: { visual: "⚽", mono: "⚽", native: "bola" } }
+# --- Kapitel 30: Jonas zieht um (Wohnen, Möbel, Adverbien)
+- { lemma: Umzug, pos: noun, gender: m, plural: Umzüge, hints: { visual: "🏠➡️🏠📦", mono: "🏠➡️🏠📦", native: "mudança" } }
+- { lemma: Möbel, pos: noun, gender: n, plural: Möbel, hints: { visual: "🛋️🪑", mono: "🛋️🪑 Sofa, Tisch, Bett, Schrank", native: "móvel, móveis" } }
+- { lemma: Kiste, pos: noun, gender: f, plural: Kisten, hints: { visual: "📦", mono: "📦", native: "caixa" } }
+- { lemma: Regal, pos: noun, gender: n, plural: Regale, hints: { visual: "📚🗄️", mono: "📚 Die Bücher stehen im Regal.", native: "estante, prateleira" } }
+- { lemma: Stuhl, pos: noun, gender: m, plural: Stühle, hints: { visual: "🪑", mono: "🪑", native: "cadeira" } }
+- { lemma: Teppich, pos: noun, gender: m, plural: Teppiche, hints: { visual: "🟥⬛", mono: "🟥", native: "tapete" } }
+- { lemma: Spiegel, pos: noun, gender: m, plural: Spiegel, hints: { visual: "🪞", mono: "🪞", native: "espelho" } }
+- { lemma: Kissen, pos: noun, gender: n, plural: Kissen, hints: { visual: "🛏️⬜", mono: "⬜", native: "almofada, travesseiro" } }
+- { lemma: Vorhang, pos: noun, gender: m, plural: Vorhänge, hints: { visual: "🪟🟦", mono: "🪟", native: "cortina" } }
+- { lemma: Badezimmer, pos: noun, gender: n, plural: Badezimmer, hints: { visual: "🛁", mono: "🛁", native: "banheiro" } }
+- { lemma: Schlafzimmer, pos: noun, gender: n, plural: Schlafzimmer, hints: { visual: "🛏️", mono: "🛏️ Hier schläft man.", native: "quarto (de dormir)" } }
+- { lemma: Wohnzimmer, pos: noun, gender: n, plural: Wohnzimmer, hints: { visual: "🛋️📺", mono: "🛋️📺", native: "sala de estar" } }
+- { lemma: Flur, pos: noun, gender: m, plural: Flure, hints: { visual: "🚪➖🚪", mono: "🚪➖🚪", native: "corredor, hall" } }
+- { lemma: Dusche, pos: noun, gender: f, plural: Duschen, hints: { visual: "🚿", mono: "🚿", native: "chuveiro" } }
+- { lemma: Toilette, pos: noun, gender: f, plural: Toiletten, cognate_en: true, hints: { visual: "🚽", mono: "🚽", native: "vaso sanitário, banheiro" } }
+- { lemma: Herd, pos: noun, gender: m, plural: Herde, hints: { visual: "🍳🔥", mono: "🍳", native: "fogão" } }
+- { lemma: Waschmaschine, pos: noun, gender: f, plural: Waschmaschinen, hints: { visual: "🧺🌀", mono: "🧺", native: "máquina de lavar" } }
+- { lemma: Erdgeschoss, pos: noun, gender: n, hints: { visual: "🏢⬇️", mono: "🏢⬇️", native: "térreo" } }
+- { lemma: Aufzug, pos: noun, gender: m, plural: Aufzüge, hints: { visual: "🛗", mono: "🛗", native: "elevador" } }
+- { lemma: Vermieter, pos: noun, gender: m, plural: Vermieter, hints: { visual: "🔑🏠👨", mono: "🔑🏠", native: "senhorio, proprietário" } }
+- { lemma: Nebenkosten, pos: noun, gender: f, auto: false, forms: [Nebenkosten], hints: { visual: "💡💧💶", mono: "💡💧💶", native: "despesas (luz, água, aquecimento)" } }
+- { lemma: Kosten, pos: noun, gender: f, auto: false, forms: [Kosten], hints: { visual: "💶", mono: "💶", native: "custos" } }
+- { lemma: Vertrag, pos: noun, gender: m, plural: Verträge, hints: { visual: "📄✍️", mono: "📄✍️", native: "contrato" } }
+- { lemma: Quadratmeter, pos: noun, gender: m, plural: Quadratmeter, hints: { visual: "⬛📏", mono: "⬛", native: "metro quadrado" } }
+- { lemma: Raum, pos: noun, gender: m, plural: Räume, hints: { visual: "🟫🚪", mono: "🟫 = Zimmer", native: "cômodo; espaço" } }
+- { lemma: Mitte, pos: noun, gender: f, hints: { visual: "⬜🟥⬜", mono: "⬜🟥⬜", native: "meio, centro" } }
+- { lemma: Ordnung, pos: noun, gender: f, hints: { visual: "🗂️✅", mono: "🗂️", native: "ordem (in Ordnung = tudo bem)" } }
+- { lemma: Strom, pos: noun, gender: m, hints: { visual: "⚡🔌", mono: "⚡", native: "eletricidade, luz" } }
+- { lemma: Lärm, pos: noun, gender: m, hints: { visual: "🔊😖", mono: "🔊", native: "barulho" } }
+- { lemma: Werkzeug, pos: noun, gender: n, plural: Werkzeuge, hints: { visual: "🧰", mono: "🧰", native: "ferramenta(s)" } }
+- { lemma: Hammer, pos: noun, gender: m, plural: Hämmer, cognate_en: true, hints: { visual: "🔨", mono: "🔨", native: "martelo" } }
+- { lemma: Nagel, pos: noun, gender: m, plural: Nägel, hints: { visual: "📌", mono: "📌", native: "prego" } }
+- { lemma: Schraube, pos: noun, gender: f, plural: Schrauben, hints: { visual: "🔩", mono: "🔩", native: "parafuso" } }
+- { lemma: Bier, pos: noun, gender: n, plural: Biere, cognate_en: true, hints: { visual: "🍺", mono: "🍺", native: "cerveja" } }
+- { lemma: umziehen, pos: verb, separable: { prefix: um, base: ziehen }, forms: [umgezogen, umzuziehen, umziehe, umzieht], hints: { visual: "🏠➡️🏠", mono: "🏠➡️🏠", native: "mudar-se" } }
+- { lemma: aufbauen, pos: verb, conj: weak, separable: { prefix: auf, base: bauen }, hints: { visual: "🔧🛏️", mono: "🔧", native: "montar" } }
+- { lemma: bauen, pos: verb, conj: weak, hints: { visual: "🏗️", mono: "🏗️", native: "construir" } }
+- { lemma: abbauen, pos: verb, conj: weak, separable: { prefix: ab, base: bauen }, hints: { visual: "🔧📦", mono: "🔧", native: "desmontar" } }
+- { lemma: bohren, pos: verb, conj: weak, hints: { visual: "🪛🧱", mono: "🪛", native: "furar" } }
+- { lemma: schieben, pos: verb, conj: strong, forms: [schiebst, schiebt, { f: geschoben, g: [perfekt_haben] }, { f: schob, g: [praeteritum] }], hints: { visual: "🫸📦", mono: "🫸", native: "empurrar" } }
+- { lemma: heben, pos: verb, conj: strong, forms: [hebst, hebt, { f: gehoben, g: [perfekt_haben] }, { f: hob, g: [praeteritum] }], hints: { visual: "🏋️📦", mono: "🏋️", native: "levantar (algo)" } }
+- { lemma: hängen, pos: verb, conj: weak, forms: [hing, hingen, gehangen], hints: { visual: "🖼️📌", mono: "🖼️", native: "pendurar; estar pendurado" } }
+- { lemma: einpacken, pos: verb, conj: weak, separable: { prefix: ein, base: packen }, hints: { visual: "📦⬇️", mono: "📦⬇️", native: "embalar" } }
+- { lemma: auspacken, pos: verb, conj: weak, separable: { prefix: aus, base: packen }, hints: { visual: "📦⬆️", mono: "📦⬆️", native: "desembalar" } }
+- { lemma: putzen, pos: verb, conj: weak, hints: { visual: "🧽✨", mono: "🧽✨", native: "limpar" } }
+- { lemma: leihen, pos: verb, conj: strong, forms: [leihst, leiht, { f: geliehen, g: [perfekt_haben] }, { f: lieh, g: [praeteritum] }], hints: { visual: "🤝↩️", mono: "🤝↩️", native: "emprestar" } }
+- { lemma: aufpassen, pos: verb, conj: weak, separable: { prefix: auf, base: passen }, hints: { visual: "👀⚠️", mono: "👀⚠️", native: "prestar atenção, tomar cuidado" } }
+- { lemma: breit, pos: adj, hints: { visual: "↔️", mono: "↔️", native: "largo" } }
+- { lemma: schmal, pos: adj, hints: { visual: "→←", mono: "→←", native: "estreito" } }
+- { lemma: eng, pos: adj, hints: { visual: "🤏", mono: "🤏", native: "apertado, estreito" } }
+- { lemma: niedrig, pos: adj, hints: { visual: "⬇️", mono: "⬇️ Nicht hoch: niedrig.", native: "baixo" } }
+- { lemma: sauber, pos: adj, hints: { visual: "✨", mono: "✨", native: "limpo" } }
+- { lemma: schmutzig, pos: adj, hints: { visual: "🟤💩", mono: "🟤 Nicht sauber: schmutzig.", native: "sujo" } }
+- { lemma: günstig, pos: adj, hints: { visual: "💶⬇️👍", mono: "💶⬇️ Nicht teuer.", native: "barato, em conta" } }
+- { lemma: gemütlich, pos: adj, hints: { visual: "🛋️☕🕯️", mono: "🛋️☕", native: "aconchegante" } }
+- { lemma: praktisch, pos: adj, cognate_en: true, hints: { visual: "🧰👍", mono: "🧰👍", native: "prático" } }
+- { lemma: modern, pos: adj, cognate_en: true, hints: { visual: "🏙️", mono: "🏙️", native: "moderno" } }
+- { lemma: schließlich, pos: adv, hints: { visual: "🏁", mono: "🏁", native: "finalmente; afinal" } }
+- { lemma: darum, pos: adv, hints: { visual: "➡️❗", mono: "➡️ = deshalb", native: "por isso" } }
+- { lemma: davon, pos: adv, hints: { visual: "⬅️📦", mono: "⬅️", native: "disso, dele (davon)" } }
+- { lemma: dafür, pos: adv, hints: { visual: "➡️🎯", mono: "➡️", native: "para isso; a favor" } }
+- { lemma: darüber, pos: adv, hints: { visual: "💬⬆️", mono: "💬", native: "sobre isso" } }
+- { lemma: daran, pos: adv, hints: { visual: "📌", mono: "📌", native: "nisso (denken daran = pensar nisso)" } }
+- { lemma: darauf, pos: adv, hints: { visual: "⬇️📦", mono: "⬇️", native: "em cima disso; nisso" } }
+- { lemma: eben, pos: part, hints: { visual: "🤷", mono: "🤷", native: "simplesmente; agora há pouco" } }
+- { lemma: halt, pos: part, hints: { visual: "🤷", mono: "🤷", native: "simplesmente, é assim (fala)" } }
+- { lemma: wohl, pos: adv, hints: { visual: "🤔", mono: "🤔 = wahrscheinlich", native: "provavelmente; bem" } }
+- { lemma: irgendwie, pos: adv, hints: { visual: "🤷‍♀️❓", mono: "🤷‍♀️", native: "de algum jeito" } }
+- { lemma: irgendwo, pos: adv, hints: { visual: "📍❓", mono: "📍❓", native: "em algum lugar" } }
+- { lemma: irgendwann, pos: adv, hints: { visual: "🕒❓", mono: "🕒❓", native: "algum dia, uma hora" } }
+- { lemma: überall, pos: adv, hints: { visual: "🌐📍", mono: "🌐📍", native: "em todo lugar" } }
+- { lemma: sowieso, pos: adv, hints: { visual: "🤷✅", mono: "🤷✅", native: "de qualquer jeito" } }
+- { lemma: eher, pos: adv, hints: { visual: "⚖️", mono: "⚖️", native: "mais (para), antes" } }
+- { lemma: besonders, pos: adv, hints: { visual: "⭐", mono: "⭐", native: "especialmente" } }
+- { lemma: total, pos: adv, cognate_en: true, hints: { visual: "💯", mono: "💯", native: "totalmente" } }
+- { lemma: völlig, pos: adv, hints: { visual: "💯", mono: "💯 = ganz", native: "completamente" } }
+- { lemma: genauso, pos: adv, hints: { visual: "🟰", mono: "🟰", native: "do mesmo jeito" } }
+- { lemma: Transporter, pos: noun, gender: m, plural: Transporter, hints: { visual: "🚐", mono: "🚐", native: "van, furgão" } }
+- { lemma: Durst, pos: noun, gender: m, hints: { visual: "🥵💧", mono: "💧 Ich möchte Wasser trinken: Ich habe Durst.", native: "sede" } }
+- { lemma: Pflanze, pos: noun, gender: f, plural: Pflanzen, hints: { visual: "🪴", mono: "🪴", native: "planta" } }
+- { lemma: Foto, pos: noun, gender: n, plural: Fotos, cognate_en: true, hints: { visual: "📷", mono: "📷", native: "foto" } }
+- { lemma: schwitzen, pos: verb, conj: weak, hints: { visual: "🥵💦", mono: "🥵💦", native: "suar" } }
+- { lemma: Messer, pos: noun, gender: n, plural: Messer, hints: { visual: "🔪", mono: "🔪", native: "faca" } }
+- { lemma: Gabel, pos: noun, gender: f, plural: Gabeln, hints: { visual: "🍴", mono: "🍴", native: "garfo" } }
+- { lemma: Löffel, pos: noun, gender: m, plural: Löffel, hints: { visual: "🥄", mono: "🥄", native: "colher" } }
+- { lemma: seine, pos: art, auto: false, forms: [seine, seinen, seinem, seiner, seines], hints: { visual: "👨➡️📦", mono: "👨 @Jonas hat ein Fahrrad. Das ist seine Sache.", native: "seu, sua (dele)" } }
+- { lemma: ihre, pos: art, auto: false, forms: [ihre, ihren, ihrem, ihrer, ihres], hints: { visual: "👩➡️📦", mono: "👩 Frau @Weber hat ein Haus. Das ist ihre Sache.", native: "seu, sua (dela, deles)" } }
+- { lemma: Flasche, pos: noun, gender: f, plural: Flaschen, hints: { visual: "🍾", mono: "🍾", native: "garrafa" } }
+- { lemma: Herbst, pos: noun, gender: m, hints: { visual: "🍂", mono: "🍂", native: "outono" } }
+- { lemma: Kraft, pos: noun, gender: f, plural: Kräfte, hints: { visual: "💪", mono: "💪", native: "força" } }
+- { lemma: Loch, pos: noun, gender: n, plural: Löcher, hints: { visual: "🕳️", mono: "🕳️", native: "buraco" } }
+- { lemma: Mitternacht, pos: noun, gender: f, hints: { visual: "🕛🌙", mono: "🕛🌙 24 Uhr", native: "meia-noite" } }
+- { lemma: Nachbarin, pos: noun, gender: f, plural: Nachbarinnen, hints: { visual: "👩🏠", mono: "👩🏠", native: "vizinha" } }
+- { lemma: Neuigkeit, pos: noun, gender: f, plural: Neuigkeiten, hints: { visual: "📰❗", mono: "📰❗", native: "novidade" } }
+- { lemma: Stein, pos: noun, gender: m, plural: Steine, cognate_en: true, hints: { visual: "🪨", mono: "🪨", native: "pedra" } }
+- { lemma: Stockwerk, pos: noun, gender: n, plural: Stockwerke, hints: { visual: "🏢", mono: "🏢 = Stock", native: "andar (de prédio)" } }
+- { lemma: Student, pos: noun, gender: m, auto: false, forms: [Student, Studenten], cognate_en: true, hints: { visual: "🎓", mono: "🎓", native: "estudante" } }
+- { lemma: Vermieterin, pos: noun, gender: f, plural: Vermieterinnen, hints: { visual: "🔑🏠👩", mono: "🔑🏠👩", native: "senhoria, proprietária" } }
+- { lemma: Handtuch, pos: noun, gender: n, plural: Handtücher, hints: { visual: "🧺", mono: "🧺", native: "toalha" } }
+- { lemma: Bar, pos: noun, gender: f, plural: Bars, cognate_en: true, hints: { visual: "🍸", mono: "🍸", native: "bar" } }
+- { lemma: Dezember, pos: noun, gender: m, cognate_en: true, hints: { visual: "🎄", mono: "🎄", native: "dezembro" } }
+- { lemma: woher, pos: adv, hints: { visual: "❓⬅️", mono: "❓⬅️ Woher kommst du? Aus @Brasilien.", native: "de onde" } }
+- { lemma: wunderbar, pos: adj, hints: { visual: "🤩", mono: "🤩 Sehr, sehr schön!", native: "maravilhoso" } }
+- { lemma: blau, pos: adj, cognate_en: true, hints: { visual: "🔵", mono: "🔵", native: "azul" } }
+- { lemma: schwarz, pos: adj, hints: { visual: "⚫", mono: "⚫", native: "preto" } }
+- { lemma: extra, pos: adv, cognate_en: true, hints: { visual: "➕💶", mono: "➕", native: "à parte, extra" } }
+- { lemma: darin, pos: adv, hints: { visual: "📦⬇️", mono: "📦⬇️", native: "nisso, dentro disso" } }
+- { lemma: herum, pos: adv, hints: { visual: "🔄", mono: "🔄", native: "ao redor; (falsch herum = ao contrário)" } }
+- { lemma: herzlich, pos: adj, hints: { visual: "❤️🤝", mono: "❤️", native: "cordial (herzlich willkommen = seja muito bem-vindo)" } }
+- { lemma: kaum, pos: adv, hints: { visual: "🤏", mono: "🤏 Fast nicht.", native: "quase não, mal" } }
+- { lemma: nämlich, pos: adv, hints: { visual: "💡", mono: "💡", native: "é que, pois" } }
+- { lemma: ein paar, pos: chunk, pattern: [ein, paar], variants: [[paar]], hints: { visual: "👌🔢", mono: "🔢 Nicht viele: zwei, drei, vier.", native: "alguns, umas poucas" } }
+- { lemma: recht haben, pos: chunk, pattern: [recht], hints: { visual: "✅🗣️", mono: "✅ Was du sagst, ist richtig: Du hast recht.", native: "ter razão" } }
+- { lemma: elf, pos: num, auto: false, forms: [elf], hints: { visual: "1️⃣1️⃣", mono: "1️⃣1️⃣", native: "onze" } }
+- { lemma: neun, pos: num, auto: false, forms: [neun], hints: { visual: "9️⃣", mono: "9️⃣", native: "nove" } }
+- { lemma: sechzehn, pos: num, auto: false, forms: [sechzehn], hints: { visual: "1️⃣6️⃣", mono: "1️⃣6️⃣", native: "dezesseis" } }
+- { lemma: sechzig, pos: num, auto: false, forms: [sechzig], hints: { visual: "6️⃣0️⃣", mono: "6️⃣0️⃣", native: "sessenta" } }
+- { lemma: hundert, pos: num, auto: false, forms: [hundert], hints: { visual: "💯", mono: "💯", native: "cem" } }
+- { lemma: zweite, pos: adj, auto: false, forms: [zweite, zweiten, zweiter, zweites, zweitem], hints: { visual: "2️⃣", mono: "2️⃣", native: "segundo" } }
+- { lemma: vierte, pos: adj, auto: false, forms: [vierte, vierten, vierter, viertes, viertem], hints: { visual: "4️⃣", mono: "4️⃣", native: "quarto (ordinal)" } }
+- { lemma: zu viert, pos: chunk, pattern: [zu, viert], hints: { visual: "👥👥", mono: "👥👥 Vier Leute zusammen.", native: "em quatro (pessoas)" } }
+- { lemma: benutzen, pos: verb, conj: weak, hints: { visual: "🛠️👆", mono: "🛠️", native: "usar" } }
+- { lemma: berühren, pos: verb, conj: weak, hints: { visual: "👆", mono: "👆", native: "tocar" } }
+- { lemma: klopfen, pos: verb, conj: weak, hints: { visual: "🚪✊", mono: "🚪✊", native: "bater (na porta)" } }
+- { lemma: fehlen, pos: verb, conj: weak, hints: { visual: "❓🕳️", mono: "🕳️ Es ist nicht da.", native: "faltar" } }
+- { lemma: stimmen, pos: verb, conj: weak, hints: { visual: "✅", mono: "✅ Das stimmt = Das ist richtig.", native: "estar certo (das stimmt = é verdade)" } }
+- { lemma: überraschen, pos: verb, conj: weak, hints: { visual: "😲🎁", mono: "😲", native: "surpreender" } }
+- { lemma: streichen, pos: verb, conj: strong, forms: [streichst, streicht, { f: gestrichen, g: [perfekt_haben] }, { f: strich, g: [praeteritum] }], hints: { visual: "🖌️🧱", mono: "🖌️", native: "pintar (parede)" } }
+- { lemma: backen, pos: verb, conj: weak, forms: [gebacken], hints: { visual: "🎂🔥", mono: "🎂", native: "assar (bolo, pão)" } }
+- { lemma: erkennen, pos: verb, auto: false, forms: [erkennen, erkenne, erkennst, erkennt, { f: erkannt, g: [perfekt_haben] }, { f: erkannte, g: [praeteritum] }], hints: { visual: "👀💡", mono: "👀💡", native: "reconhecer" } }
+- { lemma: verlieren, pos: verb, conj: strong, forms: [verlierst, verliert, { f: verloren, g: [perfekt_haben] }, { f: verlor, g: [praeteritum] }], hints: { visual: "🔑❓", mono: "🔑❓ Wo ist der Schlüssel? Ich finde ihn nicht mehr.", native: "perder" } }
+- { lemma: nachdenken, pos: verb, separable: { prefix: nach, base: denken }, forms: [nachgedacht, nachzudenken], hints: { visual: "🤔", mono: "🤔", native: "refletir, pensar (sobre)" } }
+- { lemma: draußen, pos: adv, hints: { visual: "🌳🚪➡️", mono: "🌳 Nicht im Haus: draußen.", native: "lá fora" } }
+- { lemma: Großmutter, pos: noun, gender: f, plural: Großmütter, hints: { visual: "👵", mono: "👵 Die Mutter von meiner Mutter.", native: "avó" } }
+- { lemma: Salz, pos: noun, gender: n, cognate_en: true, hints: { visual: "🧂", mono: "🧂", native: "sal" } }
+- { lemma: Zufall, pos: noun, gender: m, plural: Zufälle, hints: { visual: "🎲😮", mono: "🎲😮", native: "coincidência, acaso" } }
+- { lemma: Person, pos: noun, gender: f, plural: Personen, cognate_en: true, hints: { visual: "🧍", mono: "🧍", native: "pessoa" } }
+- { lemma: Zentrum, pos: noun, gender: n, plural: Zentren, cognate_en: true, hints: { visual: "🏙️🎯", mono: "🏙️", native: "centro" } }
+- { lemma: Hausaufgabe, pos: noun, gender: f, plural: Hausaufgaben, hints: { visual: "📝🏠", mono: "📝🏠", native: "lição de casa" } }
+- { lemma: Volkshochschule, pos: noun, gender: f, plural: Volkshochschulen, hints: { visual: "🏫👥", mono: "🏫 Hier lernen alte und junge Leute: Sprachen, Kochen, Computer.", native: "escola popular de educação de adultos" } }
+- { lemma: vielen Dank, pos: chunk, pattern: [vielen, Dank], hints: { visual: "🙏🙏", mono: "🙏 = Danke!", native: "muito obrigado" } }
+- { lemma: dritte, pos: adj, auto: false, forms: [dritte, dritten, dritter, drittes, drittem], hints: { visual: "3️⃣", mono: "3️⃣", native: "terceiro" } }
+- { lemma: drinnen, pos: adv, hints: { visual: "🏠⬇️", mono: "🏠 Nicht draußen: drinnen.", native: "lá dentro" } }
+- { lemma: direkt, pos: adv, cognate_en: true, hints: { visual: "➡️", mono: "➡️", native: "diretamente, bem (direkt an = bem ao lado de)" } }
+- { lemma: riechen, pos: verb, conj: strong, forms: [riechst, riecht, { f: gerochen, g: [perfekt_haben] }, { f: roch, g: [praeteritum] }], hints: { visual: "👃", mono: "👃", native: "cheirar" } }
+- { lemma: schneiden, pos: verb, conj: strong, forms: [schneidest, { f: geschnitten, g: [perfekt_haben] }, { f: schnitt, g: [praeteritum] }], hints: { visual: "🔪🍎", mono: "🔪", native: "cortar" } }
+- { lemma: hingehen, pos: verb, separable: { prefix: hin, base: gehen }, forms: [hingegangen, hinzugehen], hints: { visual: "🚶➡️📍", mono: "🚶➡️📍", native: "ir lá" } }

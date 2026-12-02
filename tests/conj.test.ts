@@ -26,3 +26,9 @@ describe('conjugação automática de verbos fracos', () => {
     expect(weakVerbForms('öffnen').slice(0, 3)).toEqual(['öffne', 'öffnest', 'öffnet']);
   });
 });
+
+describe('consoantes duplas', () => {
+  it('stimmen não leva -e-', () => {
+    expect(weakVerbForms('stimmen').slice(0, 3)).toEqual(['stimme', 'stimmst', 'stimmt']);
+  });
+});

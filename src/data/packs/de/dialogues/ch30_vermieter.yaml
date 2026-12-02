@@ -1,0 +1,32 @@
+id: ch30_vermieter
+start: hallo
+fallback: "Wie bitte? Ich höre nicht mehr so gut. Noch einmal, bitte."
+nodes:
+  hallo:
+    npc: "Guten Tag! Sie möchten die Wohnung sehen? Kommen Sie, kommen Sie."
+    options:
+      - { say: "Guten Tag. Wie viele Quadratmeter hat die Wohnung?", next: gross }
+      - { say: "Ja, gern. Wie groß ist die Wohnung?", next: gross }
+  gross:
+    npc: "Sechzig Quadratmeter. Es gibt ein Wohnzimmer, ein Schlafzimmer, eine Küche und ein Badezimmer."
+    options:
+      - { say: "Und wie hoch ist die Miete?", next: miete }
+      - { say: "Schön. Was kostet die Wohnung im Monat?", next: miete }
+  miete:
+    npc: "Die Miete ist 450 Euro. Und es gibt noch 100 Euro Nebenkosten für Wasser, Heizung und Müll."
+    options:
+      - { say: "Und der Strom? Ist der Strom in den Nebenkosten?", next: strom }
+      - { say: "Das ist günstig. Muss ich den Strom extra bezahlen?", next: strom }
+  strom:
+    npc: "Nein, den Strom bezahlen Sie extra. Haben Sie noch Fragen?"
+    options:
+      - { say: "Ja. Gibt es einen Aufzug?", next: aufzug }
+      - { say: "Gibt es einen Aufzug und eine Waschmaschine?", next: aufzug }
+  aufzug:
+    npc: "Leider gibt es keinen Aufzug. Die Wohnung ist im vierten Stock. Aber im Keller gibt es eine Waschmaschine für alle."
+    options:
+      - { say: "Gut. Die Wohnung ist schön. Wann kann ich den Vertrag unterschreiben?", next: ende }
+      - { say: "Kein Problem. Ich nehme die Wohnung.", next: ende }
+  ende:
+    npc: "Wunderbar! Kommen Sie morgen um zehn Uhr. Dann unterschreiben wir den Vertrag."
+    end: true

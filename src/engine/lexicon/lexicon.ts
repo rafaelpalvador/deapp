@@ -32,7 +32,7 @@ export function weakVerbForms(lemma: string, sep?: { prefix: string; base: strin
   const stem = verbStem(inf);
   const elEr = /(el|er)n$/.test(inf);
   const ie = /ieren$/.test(inf);
-  const needsE = /([td]|[^aeioulrhn][mn])$/.test(stem) && !elEr; // arbeit-e-t, rechn-e-t
+  const needsE = /([td]|[^aeioulrhmn][mn])$/.test(stem) && !elEr; // arbeit-e-t, rechn-e-t
   const t = needsE ? 'et' : 't';
   const sibilant = /(s|ß|z|x)$/.test(stem);
   const part = (ie || INSEPARABLE.test(inf) ? '' : 'ge') + stem + t;

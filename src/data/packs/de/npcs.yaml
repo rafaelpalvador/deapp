@@ -54,3 +54,7 @@
 - id: aerztin
   name: Doktor Lang
   persona: "Médica do pronto-socorro, 35 anos, calma e objetiva. Pergunta o que aconteceu, onde dói e se a paciente consegue mexer o corpo; explica com frases curtas."
+- id: vermieter
+  name: Herr Schulze
+  voice: m
+  persona: "Proprietário idoso, 75 anos, mora no térreo. Simpático e um pouco surdo; responde sobre tamanho, aluguel, despesas, andar, elevador e lavanderia."
