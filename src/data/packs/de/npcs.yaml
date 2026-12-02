@@ -1,0 +1,12 @@
+- id: frau_weber
+  name: Frau Weber
+  persona: "Senhoria de uns 60 anos, simpática mas prática. Fala devagar e gosta de ordem. Mora no térreo."
+- id: jonas
+  name: Jonas
+  persona: "Garçom do café da esquina, 25 anos, animado, faz piadas simples."
+- id: herr_kaya
+  name: Herr Kaya
+  persona: "Vizinho do 2º andar, 40 anos, prestativo, conhece todos os mercados do bairro."
+- id: lena
+  name: Lena
+  persona: "Colega do curso de alemão, 30 anos, vem da Polônia, também está aprendendo."

@@ -1,0 +1,6 @@
+id: toy
+language: de
+native: pt-BR
+title: Pacote-brinquedo (testes)
+seed: [hallo, Hotel]
+chapters: [ch01]

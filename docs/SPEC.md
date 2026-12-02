@@ -171,7 +171,7 @@ interface ItemMemory {
   id: string;               // lema ou item gramatical
   exposures: number;        // vezes lido no texto
   contexts: Set<string>;    // ids de parágrafos/cenas distintos
-  stability: number;        // dias até cair para ~50% de lembrança
+  stability: number;        // dias até a lembrança cair para ~37% (e⁻¹)
   lastSeen: number;         // timestamp
   frictionLog: Friction[];  // dicas usadas, travadas na fala
   spokenOk: number;         // usos corretos na missão (fala ou digitação)

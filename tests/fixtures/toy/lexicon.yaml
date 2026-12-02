@@ -1,0 +1,18 @@
+- { lemma: hallo, pos: interj, hints: { visual: "👋", native: "olá" } }
+- { lemma: Hotel, pos: noun, gender: n, plural: Hotels, hints: { visual: "🏨", native: "hotel" } }
+- { lemma: Bett, pos: noun, gender: n, plural: Betten, cognate_en: true, hints: { visual: "🛏️", mono: "🛏️", native: "cama" } }
+- { lemma: ich, pos: pron, hints: { visual: "🙋", mono: "🙋 Ich bin @Ana.", native: "eu" } }
+- lemma: sein
+  pos: verb
+  grammar: [sein_haben]
+  forms: [bin, bist, ist, sind, seid]
+  hints: { visual: "🟰", mono: "Ich bin @Ana. Das ist das Hotel.", native: "ser, estar" }
+- { lemma: hier, pos: adv, hints: { visual: "📍", mono: "📍 Ich bin hier.", native: "aqui" } }
+- lemma: der
+  pos: art
+  forms: [die, das, { f: den, g: [akkusativ_artikel] }]
+  hints: { visual: "🔤", mono: "das Hotel, das Zimmer", native: "o, a (artigo)" }
+- { lemma: Zimmer, pos: noun, gender: n, plural: Zimmer, hints: { visual: "🚪🛏️", mono: "Das Hotel ist groß. Das Zimmer ist klein.", native: "quarto" } }
+- { lemma: groß, pos: adj, hints: { visual: "🐘", mono: "groß ↔ klein", native: "grande" } }
+- { lemma: klein, pos: adj, hints: { visual: "🐭", mono: "klein ↔ groß", native: "pequeno" } }
+- { lemma: und, pos: conj, hints: { visual: "➕", mono: "🏨 und 🛏️", native: "e" } }

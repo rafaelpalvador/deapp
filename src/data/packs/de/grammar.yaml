@@ -1,0 +1,78 @@
+# Itens gramaticais. "requires" define a ordem mínima de introdução.
+- id: sein_haben
+  level: A1
+  label: "sein e haben no presente"
+  example: "Ich bin hier. Ich habe einen Schlüssel."
+- id: v2_wortstellung
+  level: A1
+  label: "verbo na 2ª posição"
+  example: "Heute gehe ich ins Café."
+- id: praesens_regular
+  level: A1
+  label: "presente dos verbos regulares"
+  example: "Ich wohne in Leipzig."
+- id: praesens_vokalwechsel
+  level: A1
+  requires: [praesens_regular]
+  label: "presente com troca de vogal (du nimmst, er isst)"
+- id: plural
+  level: A1
+  label: "plural dos substantivos"
+- id: akkusativ_artikel
+  level: A1
+  requires: [sein_haben]
+  label: "acusativo: den, einen, keinen"
+  example: "Ich möchte einen Kaffee."
+- id: negation
+  level: A1
+  label: "nicht e kein"
+  example: "Das ist kein Problem. Ich bin nicht hier."
+- id: modalverben
+  level: A1
+  requires: [praesens_regular]
+  label: "können, müssen, möchten, wollen"
+  example: "Ich kann das nicht."
+- id: trennbare_verben
+  level: A1
+  requires: [praesens_regular, v2_wortstellung]
+  label: "verbos separáveis"
+  example: "Ich stehe um 7 Uhr auf."
+- id: imperativ
+  level: A1
+  requires: [praesens_regular]
+  label: "imperativo (Sie / du)"
+  example: "Kommen Sie bitte!"
+- id: perfekt_haben
+  level: A2
+  requires: [sein_haben, praesens_regular]
+  label: "Perfekt com haben"
+  example: "Ich habe Kaffee getrunken."
+- id: perfekt_sein
+  level: A2
+  requires: [perfekt_haben]
+  label: "Perfekt com sein"
+  example: "Ich bin nach Leipzig gefahren."
+- id: dativ
+  level: A2
+  requires: [akkusativ_artikel]
+  label: "dativo: dem, der, einem"
+  example: "Ich gebe dem Mann den Schlüssel."
+- id: dativ_praepositionen
+  level: A2
+  requires: [dativ]
+  label: "preposições com dativo (mit, bei, von, zu)"
+- id: praeteritum_sein_haben
+  level: A2
+  requires: [sein_haben]
+  label: "war, hatte"
+- id: nebensatz_weil
+  level: A2
+  requires: [v2_wortstellung]
+  label: "subordinadas com weil/dass (verbo no fim)"
+- id: komparativ
+  level: A2
+  label: "comparativo e superlativo"
+- id: genitiv
+  level: B1
+  requires: [dativ]
+  label: "genitivo"

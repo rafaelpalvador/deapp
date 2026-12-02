@@ -1,0 +1,5 @@
+- { id: sein_haben, level: A1 }
+- { id: v2_wortstellung, level: A1 }
+- { id: praesens_regular, level: A1 }
+- { id: akkusativ_artikel, level: A1, requires: [sein_haben] }
+- { id: trennbare_verben, level: A1, requires: [praesens_regular, v2_wortstellung] }

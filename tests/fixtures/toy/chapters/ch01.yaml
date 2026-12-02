@@ -1,0 +1,37 @@
+id: ch01
+cefr: A1
+title: Das Hotel
+new_lemmas: [ich, sein, hier, der, Zimmer, groß, klein, und]
+new_grammar: [sein_haben, v2_wortstellung]
+scenes:
+  - id: sc01
+    paragraphs:
+      - "Hallo! Ich bin @Ana. Ich bin hier."
+      - "Hier ist das Hotel. Das Hotel ist groß."
+      - "Das ist das Zimmer. Das Zimmer ist klein, und das Hotel ist groß."
+    choices:
+      - text: "Das Zimmer ist klein."
+        goto: sc02a
+        set: { zimmer_klein: true }
+      - text: "Das Zimmer ist groß."
+        goto: sc02b
+        affinity: { frau_weber: 1 }
+  - id: sc02a
+    paragraphs:
+      - "Ich bin hier. Das Zimmer ist klein, und ich bin groß."
+    next: sc03
+  - id: sc02b
+    paragraphs:
+      - "Das Zimmer ist groß? Hier? Ich bin hier, und das Zimmer ist klein."
+    next: sc03
+  - id: sc03
+    paragraphs:
+      - "Das Hotel ist groß. Das Zimmer ist klein. Und ich? Ich bin hier. Das Bett ist hier."
+voice_mission:
+  npc: frau_weber
+  goal_pt: "Diga se o quarto é grande ou pequeno."
+  success_criteria:
+    - any_lemma: [groß, klein]
+      and_any: [Zimmer]
+  max_turns: 3
+  starter_hints: ["Das Zimmer ist …"]

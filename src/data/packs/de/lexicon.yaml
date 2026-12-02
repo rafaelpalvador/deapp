@@ -1,0 +1,55 @@
+# Léxico do pacote "de". Toda forma que aparece no texto precisa estar aqui.
+# Formas automáticas: substantivo → plural e dativo plural; adjetivo → -e/-en/-er/-es/-em.
+# Use "auto: false" para desligar e listar à mão (ex.: hoch → hohe).
+# Na Fase 2 entram os lemas do arco A1.
+
+# --- Internacionalismos (seed) ---
+- { lemma: hallo, pos: interj, hints: { visual: "👋", native: "olá, oi" } }
+- { lemma: okay, pos: interj, hints: { visual: "👌", native: "ok" } }
+- { lemma: Hotel, pos: noun, gender: n, plural: Hotels, hints: { visual: "🏨", native: "hotel" } }
+- { lemma: Taxi, pos: noun, gender: n, plural: Taxis, hints: { visual: "🚕", native: "táxi" } }
+- { lemma: Kaffee, pos: noun, gender: m, plural: Kaffees, hints: { visual: "☕", native: "café (bebida)" } }
+- { lemma: Tee, pos: noun, gender: m, plural: Tees, hints: { visual: "🍵", native: "chá" } }
+- { lemma: Pizza, pos: noun, gender: f, plural: Pizzen, hints: { visual: "🍕", native: "pizza" } }
+- { lemma: Bus, pos: noun, gender: m, plural: Busse, forms: [Busses], hints: { visual: "🚌", native: "ônibus" } }
+- { lemma: Telefon, pos: noun, gender: n, plural: Telefone, hints: { visual: "☎️", native: "telefone" } }
+- { lemma: Internet, pos: noun, gender: n, hints: { visual: "🌐", native: "internet" } }
+- { lemma: Computer, pos: noun, gender: m, plural: Computer, hints: { visual: "💻", native: "computador" } }
+- { lemma: Musik, pos: noun, gender: f, hints: { visual: "🎵", native: "música" } }
+- { lemma: Restaurant, pos: noun, gender: n, plural: Restaurants, hints: { visual: "🍽️", native: "restaurante" } }
+- { lemma: Supermarkt, pos: noun, gender: m, plural: Supermärkte, forms: [Supermarkts], hints: { visual: "🛒", native: "supermercado" } }
+- { lemma: Café, pos: noun, gender: n, plural: Cafés, hints: { visual: "☕🪑", native: "café (lugar)" } }
+- { lemma: Problem, pos: noun, gender: n, plural: Probleme, hints: { visual: "⚠️", native: "problema" } }
+- { lemma: Sofa, pos: noun, gender: n, plural: Sofas, hints: { visual: "🛋️", native: "sofá" } }
+- { lemma: Lampe, pos: noun, gender: f, plural: Lampen, hints: { visual: "💡", native: "luminária" } }
+- { lemma: Banane, pos: noun, gender: f, plural: Bananen, hints: { visual: "🍌", native: "banana" } }
+- { lemma: Tomate, pos: noun, gender: f, plural: Tomaten, hints: { visual: "🍅", native: "tomate" } }
+- { lemma: Salat, pos: noun, gender: m, plural: Salate, hints: { visual: "🥗", native: "salada" } }
+- { lemma: Park, pos: noun, gender: m, plural: Parks, hints: { visual: "🌳", native: "parque" } }
+- { lemma: Bank, pos: noun, gender: f, plural: Banken, hints: { visual: "🏦", native: "banco (instituição)" } }
+- { lemma: Ticket, pos: noun, gender: n, plural: Tickets, hints: { visual: "🎫", native: "bilhete" } }
+
+# --- Cognatos do inglês (conhecidos no perfil "en") ---
+- { lemma: Haus, pos: noun, gender: n, plural: Häuser, forms: [Hause, Hauses], cognate_en: true, hints: { visual: "🏠", mono: "🏠", native: "casa" } }
+- { lemma: Hand, pos: noun, gender: f, plural: Hände, cognate_en: true, hints: { visual: "✋", mono: "✋", native: "mão" } }
+- { lemma: Finger, pos: noun, gender: m, plural: Finger, cognate_en: true, hints: { visual: "☝️", mono: "☝️", native: "dedo" } }
+- { lemma: Wasser, pos: noun, gender: n, cognate_en: true, hints: { visual: "💧", mono: "💧", native: "água" } }
+- { lemma: Name, pos: noun, gender: m, plural: Namen, forms: [Namens], cognate_en: true, hints: { visual: "🏷️", mono: "🏷️", native: "nome" } }
+- { lemma: Bett, pos: noun, gender: n, plural: Betten, cognate_en: true, hints: { visual: "🛏️", mono: "🛏️", native: "cama" } }
+- { lemma: Glas, pos: noun, gender: n, plural: Gläser, cognate_en: true, hints: { visual: "🥛", mono: "🥛", native: "copo" } }
+- { lemma: Milch, pos: noun, gender: f, cognate_en: true, hints: { visual: "🥛🐄", mono: "🐄", native: "leite" } }
+- { lemma: Apfel, pos: noun, gender: m, plural: Äpfel, cognate_en: true, hints: { visual: "🍎", mono: "🍎", native: "maçã" } }
+- { lemma: Butter, pos: noun, gender: f, cognate_en: true, hints: { visual: "🧈", mono: "🧈", native: "manteiga" } }
+- { lemma: Garten, pos: noun, gender: m, plural: Gärten, cognate_en: true, hints: { visual: "🌷", mono: "🌷", native: "jardim" } }
+- { lemma: Sommer, pos: noun, gender: m, plural: Sommer, cognate_en: true, hints: { visual: "☀️", mono: "☀️", native: "verão" } }
+- { lemma: Winter, pos: noun, gender: m, plural: Winter, cognate_en: true, hints: { visual: "❄️", mono: "❄️", native: "inverno" } }
+- { lemma: Mann, pos: noun, gender: m, plural: Männer, cognate_en: true, hints: { visual: "👨", mono: "👨", native: "homem" } }
+- { lemma: Familie, pos: noun, gender: f, plural: Familien, cognate_en: true, hints: { visual: "👨‍👩‍👧", mono: "👨‍👩‍👧", native: "família" } }
+- { lemma: gut, pos: adj, cognate_en: true, hints: { visual: "👍", mono: "👍", native: "bom, bem" } }
+- { lemma: alt, pos: adj, cognate_en: true, hints: { visual: "👴", mono: "👴", native: "velho" } }
+- { lemma: neu, pos: adj, cognate_en: true, hints: { visual: "✨", mono: "✨", native: "novo" } }
+- { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
+- { lemma: kalt, pos: adj, cognate_en: true, hints: { visual: "🥶", mono: "🥶", native: "frio" } }
+- { lemma: trinken, pos: verb, forms: [trinke, trinkst, trinkt, getrunken], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
+- { lemma: bringen, pos: verb, forms: [bringe, bringst, bringt, gebracht], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
+- { lemma: finden, pos: verb, forms: [finde, findest, findet, gefunden], cognate_en: true, hints: { visual: "🔍✅", mono: "🔍✅", native: "encontrar, achar" } }
