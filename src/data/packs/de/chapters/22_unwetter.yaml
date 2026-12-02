@@ -1,0 +1,95 @@
+id: de_b2_ch22
+cefr: B2
+title: Das Unwetter
+new_lemmas: [Unwetter, Baum, Fenster, Dach, Feuerwehr, Zeitung, Nachricht, Schaden, Angst, plötzlich, nass, stark, retten, rufen, passieren, öffnen]
+new_grammar: [passiv_praeteritum]
+scenes:
+  - id: nacht
+    image: ch22/nacht.webp
+    paragraphs:
+      - "Es ist Sommer, und es ist sehr warm in @Leipzig. Am Abend wird es plötzlich dunkel, und der Wind ist kalt."
+      - "Um 22 Uhr beginnt das Unwetter. Der Wind ist sehr stark, und es regnet viel. Ich gehe an das Fenster und sehe auf die Straße."
+      - "Plötzlich ist es sehr laut: Ein Baum ist auf die Straße gefallen! Dann ist es in der Wohnung dunkel. Das Licht geht nicht."
+      - "Ich habe Angst. Ich schreibe @Jonas eine Nachricht: „Hier ist ein Unwetter! Ein Baum ist auf die Straße gefallen. Bei dir auch?“"
+      - "@Jonas antwortet mit einer Nachricht: „Ja, hier ist der Sturm auch sehr stark. Bleib in der Wohnung, und öffne das Fenster nicht!“"
+      - "Ich schlafe nicht viel in der Nacht. Der Wind ist laut, der Regen ist laut, und ich habe Angst."
+    next: morgen
+
+  - id: morgen
+    image: ch22/morgen.webp
+    paragraphs:
+      - "Am Morgen ist alles ruhig. Ich öffne das Fenster und sehe auf die Straße. Auf der Straße liegt der Baum, und unter dem Baum steht ein Auto. Das Auto ist kaputt."
+      - "Herr @Kaya steht auf der Straße und sieht das Auto. Ich gehe auf die Straße. „Herr @Kaya! Was ist passiert?“"
+      - "„Der Sturm war sehr stark. In der Nacht ist der Baum auf mein Auto gefallen. Das Auto ist kaputt. Aber ich hatte Glück: Ich war nicht im Auto.“"
+      - "Dann kommt Frau @Weber. Frau @Weber ist nass, und sie ruft: „In meinem Keller ist Wasser, sehr viel Wasser! Und das Dach ist kaputt!“"
+      - "Herr @Kaya sagt: „Das ist ein großer Schaden. Wir müssen die Feuerwehr rufen.“ Aber die Feuerwehr hat heute sehr viel Arbeit."
+    next: zeitung
+
+  - id: zeitung
+    image: ch22/zeitung.webp
+    paragraphs:
+      - "Um 10 Uhr lese ich die Zeitung im Internet. Der Titel ist: „Unwetter in @Leipzig: Großer Schaden in der Stadt“."
+      - "In der Zeitung steht: „In der Nacht wurde die Feuerwehr sehr oft gerufen. In der Stadt sind 50 Bäume gefallen. Dächer und Fenster sind kaputt, und Keller sind nass.“"
+      - "„Im Park wurden 2 Kinder von der Feuerwehr gerettet. Die Kinder waren in der Nacht im Park. Ein Mann hat die Feuerwehr gerufen, und die Kinder wurden um 23 Uhr gerettet.“"
+      - "„Heute fährt keine Straßenbahn. Die Straßen werden heute von der Feuerwehr geprüft.“"
+      - "Ich lese die Zeitung und denke: Wir hatten Glück. Bei uns ist ein Baum gefallen, aber Herr @Kaya, Frau @Weber und ich sind gesund."
+    next: mutter
+
+  - id: mutter
+    image: ch22/mutter.webp
+    paragraphs:
+      - "Dann bekomme ich eine Nachricht von meiner Mutter: „@Ana, in den Nachrichten in @Brasilien gibt es ein Video von @Leipzig! Was ist passiert? Geht es dir gut?“"
+      - "Ich mache ein Video mit meiner Mutter. „@Mama, es geht mir gut. In der Nacht war ein Unwetter. Plötzlich war der Wind sehr stark, und ein Baum ist auf die Straße gefallen.“"
+      - "„Und das Haus? Ist das Haus nass?“ – „Der Keller von Frau @Weber ist nass, und das Dach ist kaputt. Aber die Feuerwehr wurde gerufen, und bald ist alles wieder gut.“"
+      - "Meine Mutter sagt: „Gut! Ich hatte so viel Angst, @Ana.“ Ich sage: „Ich auch, @Mama. Aber jetzt ist alles ruhig.“"
+    next: hilfe
+
+  - id: hilfe
+    paragraphs:
+      - "Was mache ich jetzt? Frau @Weber braucht Hilfe, und im Café von Frau @Krüger ist vielleicht auch ein Schaden."
+    choices:
+      - text: "Ich helfe Frau @Weber im Keller."
+        goto: keller
+      - text: "Ich gehe in das Café zu @Jonas."
+        goto: cafe
+
+  - id: keller
+    paragraphs:
+      - "Ich helfe Frau @Weber im Keller. Im Keller ist viel Wasser, und alles ist nass. Wir bringen die Bilder und die Bücher in die Wohnung."
+      - "Um 12 Uhr kommt die Feuerwehr und hilft. Am Abend ist kein Wasser im Keller. Frau @Weber sagt: „Danke, @Ana. Ohne Sie wäre das sehr schwer.“"
+    next: abend
+
+  - id: cafe
+    paragraphs:
+      - "Ich gehe in das Café. Ein Fenster ist kaputt, und im Café ist Wasser. @Jonas und Frau @Krüger arbeiten schon. Ich helfe."
+      - "Am Abend ist das Café wieder schön, aber das Fenster ist noch kaputt. Frau @Krüger sagt: „Danke, @Ana. Morgen öffnen wir wieder.“"
+    next: abend
+
+  - id: abend
+    image: ch22/abend.webp
+    paragraphs:
+      - "Am Abend sind @Jonas und ich zusammen. Wir sind müde. „Was ist bei dir in der Nacht passiert?“, frage ich."
+      - "„Bei mir war es sehr laut. Plötzlich war das Fenster kaputt, und der Regen war in der Wohnung. Mein Bett war nass!“, sagt @Jonas und lacht."
+      - "„Und ich hatte Angst“, sage ich. „Bei uns ist ein Baum auf das Auto von Herr @Kaya gefallen. Aber der Baum ist nicht auf das Haus gefallen. Wir hatten Glück.“"
+      - "@Jonas sagt: „Ein Unwetter ist nicht schön, aber dann hilft jeder jedem. Das ist schön.“"
+    next: woche
+
+  - id: woche
+    image: ch22/woche.webp
+    paragraphs:
+      - "Eine Woche später ist alles wieder normal. Die Straße wurde am Montag von der Feuerwehr geöffnet, und der Baum ist weg."
+      - "Das Fenster im Café wurde am Dienstag repariert. Das Dach von Frau @Weber wurde am Mittwoch repariert, und der Keller ist wieder gut."
+      - "Das Auto von Herr @Kaya wurde in die Werkstatt gebracht. Aber der Schaden war zu groß. Herr @Kaya braucht ein neues Auto."
+      - "Am Freitag gibt es ein Fest auf der Straße. Die Nachbarn feiern zusammen, weil die Nachbarn zusammen viel geholfen haben."
+      - "Herr @Kaya sagt: „Das Unwetter war nicht schön. Aber in der Nacht wurde viel gemacht: Kinder wurden gerettet, und die Feuerwehr wurde oft gerufen. Wir hatten Glück.“"
+      - "Am Abend schreibe ich @Lena eine Nachricht: „Hier war ein Unwetter, aber alles ist gut. Ich hatte Angst, aber jetzt bin ich froh. Die Nachbarn sind wie eine Familie.“"
+
+voice_mission:
+  npc: herr_kaya
+  goal_pt: "Conte ao Herr Kaya o que aconteceu na cidade durante o temporal; use a passiva no passado (wurde gerufen, wurden gerettet, wurde repariert)."
+  success_criteria:
+    - any_lemma: [werden]
+      and_any: [rufen, retten, reparieren, öffnen, bringen]
+    - any_lemma: [Unwetter, Sturm, Baum, Fenster, Dach, Keller, Feuerwehr, Wind]
+  max_turns: 10
+  offline_dialogue: ch22_kaya

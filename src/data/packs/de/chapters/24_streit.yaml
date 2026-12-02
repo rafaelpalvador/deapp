@@ -1,0 +1,83 @@
+id: de_b2_ch24
+cefr: B2
+title: Der Streit
+new_lemmas: [Streit, Eröffnung, Freundschaft, sauer, enttäuscht, ehrlich, tut mir leid, entschuldigen, versprechen, anrufen, reden]
+new_grammar: [konjunktiv2_vergangenheit]
+scenes:
+  - id: einladung
+    image: ch24/einladung.webp
+    paragraphs:
+      - "Nach dem Sommer sagt @Jonas: „@Ana, ich habe eine Überraschung! Ich habe jetzt ein Café. Mein Café heißt @Sonnenschein!“"
+      - "Vor einem Jahr hatte @Jonas gesagt: „Nächstes Jahr werde ich ein Café haben.“ Und jetzt hat er ein Café. Ich bin so froh für @Jonas."
+      - "„Die Eröffnung ist am Samstag um 10 Uhr. Kannst du mir helfen? Ich brauche jede Hilfe.“ – „Ja, sicher! Ich komme um 8 Uhr. Das verspreche ich dir.“"
+      - "@Jonas lacht: „Versprochen?“ – „Versprochen!“ Wir trinken zusammen einen Kaffee und reden über die Eröffnung: Kuchen, Musik, Blumen."
+    next: freitag
+
+  - id: freitag
+    image: ch24/freitag.webp
+    paragraphs:
+      - "Am Freitag ruft Herr @Becker mich an: „@Ana, wir haben ein Problem. Ein Kunde braucht eine Übersetzung bis Samstag. Es ist sehr wichtig.“"
+      - "Ich arbeite bis 3 Uhr in der Nacht. Ich bin sehr, sehr müde. Dann gehe ich in das Bett und schlafe."
+      - "Am Samstag sehe ich auf die Uhr: Es ist 12 Uhr! Auf dem Telefon sind 5 Nachrichten von @Jonas. Eine Nachricht ist: „Wo bist du?“"
+      - "Ich habe die Eröffnung vergessen. Ich hatte es versprochen, und ich habe es vergessen."
+    next: streit
+
+  - id: streit
+    image: ch24/streit.webp
+    paragraphs:
+      - "Ich fahre schnell in das Café @Sonnenschein. Das Café ist voll, und @Jonas arbeitet allein. @Jonas sieht mich, aber er sagt kein Wort."
+      - "Um 15 Uhr ist es ruhig, und wir reden. @Jonas ist sauer. „Du hattest es versprochen, @Ana! Ich habe um 8 Uhr auf dich gewartet. Ich habe dich oft angerufen!“"
+      - "„Es tut mir leid, @Jonas. Ich habe bis 3 Uhr gearbeitet, und dann habe ich geschlafen.“ – „Du hättest mich anrufen können! Oder du hättest mir am Freitag eine Nachricht geschrieben!“"
+      - "„Ja. Ich hätte dir eine Nachricht schreiben sollen.“ Aber @Jonas ist enttäuscht. „Mit dir wäre alles leichter gewesen. Heute war der wichtigste Tag für mich.“"
+      - "Dann sagt @Jonas: „Ich brauche jetzt Zeit, @Ana. Wir reden morgen.“ Ich gehe nach Hause, und ich bin sehr traurig. Ein Streit mit @Jonas!"
+    next: nacht
+
+  - id: nacht
+    image: ch24/nacht.webp
+    paragraphs:
+      - "Zu Hause denke ich an @Jonas. @Jonas ist sauer, und er ist enttäuscht. Ich verstehe @Jonas: Ich wäre auch sauer gewesen."
+      - "Ich bin ehrlich: Ich hatte nur an die Arbeit gedacht. An @Jonas und an die Eröffnung hatte ich nicht gedacht."
+      - "Ich schreibe eine Nachricht: „Es tut mir leid.“ Aber ich schicke die Nachricht nicht. Das möchte ich nicht mit einer Nachricht sagen."
+      - "Ich möchte mich entschuldigen, aber nicht am Telefon. Die Freundschaft mit @Jonas ist mir zu wichtig. Ist @Jonas morgen noch enttäuscht? Ist die Freundschaft jetzt kaputt?"
+    next: abend
+
+  - id: abend
+    paragraphs:
+      - "Am Abend bin ich allein. Ich denke an den Streit. Ich möchte mit einer Freundin reden."
+    choices:
+      - text: "Ich rufe @Lena an."
+        goto: lena
+      - text: "Ich gehe zu Frau @Weber."
+        goto: weber
+
+  - id: lena
+    paragraphs:
+      - "Ich rufe @Lena an und erzähle alles. @Lena sagt: „Ehrlich, @Ana? Ich wäre auch sauer gewesen. Aber @Jonas ist dein Freund. Eine Freundschaft ist stärker als ein Streit.“"
+      - "„Was soll ich machen?“ – „Du musst morgen in das Café gehen und dich entschuldigen. Und du musst ehrlich sein.“"
+    next: morgen
+
+  - id: weber
+    paragraphs:
+      - "Ich gehe zu Frau @Weber und erzähle alles. Frau @Weber sagt: „Ehrlich gesagt: Ich wäre auch enttäuscht gewesen. Aber Fehler macht jeder.“"
+      - "„Gehen Sie morgen zu @Jonas und entschuldigen Sie sich. Eine Freundschaft ist wichtiger als ein Streit.“"
+    next: morgen
+
+  - id: morgen
+    image: ch24/morgen.webp
+    paragraphs:
+      - "Am Sonntag stehe ich früh auf. Ich kaufe einen Kuchen und gehe um 8 Uhr in das Café @Sonnenschein. @Jonas ist schon im Café."
+      - "„@Jonas, es tut mir leid. Ich möchte mich entschuldigen. Ich hätte nicht so lange arbeiten sollen. Und ich hätte dich am Freitag anrufen müssen. Das war ein großer Fehler.“"
+      - "@Jonas sieht den Kuchen und lacht ein bisschen. „Ich war auch zu sauer, @Ana. Ich hätte nicht so laut sein sollen. Du hattest viel Arbeit, das weiß ich.“"
+      - "„Ehrlich: Ohne dich wäre ich vor einem Jahr in @Leipzig sehr allein gewesen“, sage ich. „Die Freundschaft mit dir ist mir sehr wichtig.“"
+      - "@Jonas sagt: „Mir auch. Hilfst du mir heute? Heute kommen sicher Gäste.“ – „Ja! Und das verspreche ich nicht, das mache ich einfach.“"
+      - "Wir arbeiten bis 18 Uhr zusammen. Am Abend ist das Café ruhig, und wir trinken einen Kaffee. Der Streit ist zu Ende, und die Freundschaft ist stärker als vorher."
+
+voice_mission:
+  npc: jonas
+  goal_pt: "Faça as pazes com o Jonas: peça desculpas e diga o que você deveria ter feito; use o Konjunktiv II do passado (ich hätte … angerufen, ich wäre … gekommen)."
+  success_criteria:
+    - any_lemma: [tut mir leid, Entschuldigung, entschuldigen]
+    - any_lemma: [anrufen, kommen, schreiben, helfen, versprechen]
+      and_any: [haben, sein]
+  max_turns: 10
+  offline_dialogue: ch24_jonas

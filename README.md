@@ -18,6 +18,8 @@ Projeto pessoal. A especificação completa está em [docs/SPEC.md](docs/SPEC.md
 | 8. Arco B1, capítulos 13–16 (SPEC §17) | ✅ |
 | 9. Arco B1, capítulos 17–20 (SPEC §17) | ✅ |
 | 10. Prompt do B1 e construções com werden | ✅ |
+| 11. Arco B2, capítulos 21–24 (SPEC §18) | ✅ |
+| 12. Arco B2, capítulos 25–28 | — |
 
 ## Comandos
 

@@ -1,0 +1,27 @@
+id: ch24_jonas
+start: hallo
+fallback: "Wie bitte, @Ana?"
+nodes:
+  hallo:
+    npc: "@Ana. Was willst du?"
+    options:
+      - { say: "Es tut mir leid, @Jonas. Ich möchte mich entschuldigen.", next: warum }
+      - { say: "Entschuldigung, @Jonas. Ich habe einen großen Fehler gemacht.", next: warum }
+  warum:
+    npc: "Du hattest es versprochen. Warum bist du nicht gekommen?"
+    options:
+      - { say: "Ich habe bis 3 Uhr gearbeitet, und dann habe ich geschlafen.", next: besser }
+      - { say: "Ich hatte einen Auftrag. Ich war sehr müde.", next: besser }
+  besser:
+    npc: "Und was hättest du machen können?"
+    options:
+      - { say: "Ich hätte dich am Freitag anrufen können.", next: freundschaft }
+      - { say: "Ich hätte dir eine Nachricht geschrieben. Und ich wäre früher gekommen.", next: freundschaft }
+  freundschaft:
+    npc: "Okay. Ich war auch zu sauer."
+    options:
+      - { say: "Die Freundschaft mit dir ist mir sehr wichtig.", next: ende }
+      - { say: "Kann ich dir heute helfen? Das verspreche ich nicht, das mache ich.", next: ende }
+  ende:
+    npc: "Danke, @Ana. Komm, wir trinken einen Kaffee."
+    end: true

@@ -1,0 +1,27 @@
+id: ch23_mutter
+start: hallo
+fallback: "Wie bitte, @Ana? Mein Deutsch ist nicht so gut."
+nodes:
+  hallo:
+    npc: "@Ana, ich möchte Deutsch sprechen. Was hattest du vor der Reise gemacht?"
+    options:
+      - { say: "Ich hatte viel gearbeitet. Ich hatte einen großen Auftrag.", next: koffer }
+      - { say: "Vorher hatte ich eine Broschüre für ein Museum übersetzt.", next: koffer }
+  koffer:
+    npc: "Und der Koffer? Wann hattest du den Koffer gemacht?"
+    options:
+      - { say: "Ich hatte den Koffer schon am Montag gepackt.", next: geschenke }
+      - { say: "Nachdem ich die Geschenke gekauft hatte, habe ich den Koffer gepackt.", next: geschenke }
+  geschenke:
+    npc: "Und was ist in @Leipzig passiert?"
+    options:
+      - { say: "Vorher war ein Unwetter. Ein Baum war auf ein Auto gefallen.", next: freunde }
+      - { say: "Ich hatte meinen Freunden schon Tschüss gesagt.", next: freunde }
+  freunde:
+    npc: "Hast du deine Freunde vor der Reise gesehen?"
+    options:
+      - { say: "Ja, ich hatte @Jonas am Flughafen gesehen.", next: ende }
+      - { say: "Ja. Nachdem ich mit @Sofia gegessen hatte, bin ich zu dem Flughafen gefahren.", next: ende }
+  ende:
+    npc: "Schön, @Ana. Ich bin so froh."
+    end: true

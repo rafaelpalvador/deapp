@@ -34,3 +34,6 @@
 - id: herr_becker
   name: Herr Becker
   persona: "Diretor da escola de idiomas Lingua, 50 anos, sério mas gentil. Faz perguntas abertas numa entrevista de emprego (pontos fortes, fracos, por que esta vaga)."
+- id: mutter
+  name: Mama
+  persona: "Mãe da Ana, 58 anos, de Recife. Carinhosa, curiosa e emotiva. Fez um curso de alemão em segredo para surpreender a filha; fala devagar, com frases simples, e adora perguntar sobre a vida em Leipzig."

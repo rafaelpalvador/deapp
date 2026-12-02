@@ -1,0 +1,27 @@
+id: ch21_becker
+start: hallo
+fallback: "Wie bitte, @Ana?"
+nodes:
+  hallo:
+    npc: "Guten Morgen, @Ana. Morgen kommt ein neuer Kollege. Können Sie ihm erklären, wie bei uns ein Auftrag gemacht wird?"
+    options:
+      - { say: "Ja, gern. Zuerst wird der Text übersetzt.", next: dann }
+      - { say: "Gern. Jeder Auftrag wird in 4 Schritten gemacht.", next: dann }
+  dann:
+    npc: "Gut. Und was kommt dann?"
+    options:
+      - { say: "Dann wird die Übersetzung von einer Kollegin geprüft.", next: fehler }
+      - { say: "Danach wird der Text genau geprüft.", next: fehler }
+  fehler:
+    npc: "Und die Fehler?"
+    options:
+      - { say: "Die Fehler werden korrigiert.", next: zuletzt }
+      - { say: "Danach werden die Fehler korrigiert. Fehler werden immer gemacht.", next: zuletzt }
+  zuletzt:
+    npc: "Sehr gut. Und zuletzt?"
+    options:
+      - { say: "Zuletzt wird die Datei an den Kunden geschickt.", next: ende }
+      - { say: "Zuletzt wird die Broschüre gedruckt.", next: ende }
+  ende:
+    npc: "Perfekt, @Ana. Sie erklären das besser als ich!"
+    end: true

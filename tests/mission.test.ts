@@ -130,7 +130,7 @@ describe('memória da missão', () => {
   });
 });
 
-describe('missões do A2 e B1', () => {
+describe('missões do A2, B1 e B2', () => {
   const byId = (id: string) => pack.chapters.find((c) => c.id === id)!;
 
   it('reconhece Perfekt, verbos separáveis e chunks nas falas do A2', () => {
@@ -149,7 +149,7 @@ describe('missões do A2 e B1', () => {
   });
 
   it('todo diálogo offline do A2 tem caminho até o fim', () => {
-    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12', 'de_b1_ch13', 'de_b1_ch14', 'de_b1_ch15', 'de_b1_ch16', 'de_b1_ch17', 'de_b1_ch18', 'de_b1_ch19', 'de_b1_ch20']) {
+    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12', 'de_b1_ch13', 'de_b1_ch14', 'de_b1_ch15', 'de_b1_ch16', 'de_b1_ch17', 'de_b1_ch18', 'de_b1_ch19', 'de_b1_ch20', 'de_b2_ch21', 'de_b2_ch22', 'de_b2_ch23', 'de_b2_ch24']) {
       const d = byId(id).voice_mission!.offline!;
       expect(dialoguePaths(d).length).toBeGreaterThan(0);
     }
@@ -168,6 +168,10 @@ describe('missões do A2 e B1', () => {
     ['de_b1_ch18', 'Ich bin zuverlässig und pünktlich. Deshalb möchte ich die Stelle.'],
     ['de_b1_ch19', 'Ich fühle mich einsam, weil ich Heimweh habe.'],
     ['de_b1_ch20', 'Nächstes Jahr werde ich die Prüfung machen.'],
+    ['de_b2_ch21', 'Zuerst wird der Text übersetzt, dann wird er geprüft.'],
+    ['de_b2_ch22', 'Im Park wurden 2 Kinder von der Feuerwehr gerettet.'],
+    ['de_b2_ch23', 'Ich hatte schon viel gearbeitet, nachdem ich den Auftrag bekommen hatte.'],
+    ['de_b2_ch24', 'Es tut mir leid. Ich hätte dich anrufen können.'],
   ])('a missão de %s aceita uma resposta típica', (id, utterance) => {
     const a = analyzeUtterance(utterance, lexicon, missionNames(pack));
     expect(a.unknownForms).toEqual([]);
@@ -220,7 +224,7 @@ describe('vocabulário do prompt (SPEC §9.3)', () => {
   });
 });
 
-describe('construções com werden', () => {
+describe('tempos compostos (werden, hatte, hätte)', () => {
   const g = (text: string) => annotate(text, lexicon).sentences.flatMap((x) => x.g);
 
   it.each([
@@ -228,6 +232,12 @@ describe('construções com werden', () => {
     ['Wir werden die Prüfung bestehen.', 'futur1'],
     ['Ich lerne, weil ich die Prüfung machen werde.', 'futur1'],
     ['Das Formular wird hier gemacht.', 'passiv_praesens'],
+    ['Das Formular muss heute gemacht werden.', 'passiv_praesens'],
+    ['Der Brief wurde gestern geschrieben.', 'passiv_praeteritum'],
+    ['Ich hatte schon gegessen.', 'plusquamperfekt'],
+    ['Der Zug war schon gefahren.', 'plusquamperfekt'],
+    ['Ich wäre gern gekommen.', 'konjunktiv2_vergangenheit'],
+    ['Ich hätte das gern gemacht.', 'konjunktiv2_vergangenheit'],
   ])('"%s" → %s', (text, id) => {
     expect(g(text)).toContain(id);
   });
@@ -236,9 +246,15 @@ describe('construções com werden', () => {
     'Es wird dunkel, und wir gehen nach Hause.',
     'Ich werde müde.',
     'Ich würde gern fahren.',
+    'Ich habe gestern gearbeitet.',
+    'Es wurde kalt.',
+    'Ich hatte keine Zeit.',
   ])('"%s" não é futuro nem passiva', (text) => {
     const out = g(text);
     expect(out).not.toContain('futur1');
     expect(out).not.toContain('passiv_praesens');
+    expect(out).not.toContain('passiv_praeteritum');
+    expect(out).not.toContain('plusquamperfekt');
+    expect(out).not.toContain('konjunktiv2_vergangenheit');
   });
 });

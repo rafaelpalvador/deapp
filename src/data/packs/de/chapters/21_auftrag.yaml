@@ -1,0 +1,112 @@
+id: de_b2_ch21
+cefr: B2
+title: Der Auftrag
+new_lemmas: [Auftrag, Ausstellung, Seite, Bild, Fehler, Schritt, Datei, Kollegin, Übersetzung, Wort, drucken, prüfen, schicken, erklären, sollen, wollen, genau, schwer, leicht, bald, zuletzt]
+new_grammar: [passiv_praesens]
+scenes:
+  - id: montag
+    image: ch21/montag.webp
+    paragraphs:
+      - "Jetzt bin ich schon über ein Jahr in @Leipzig. Ich arbeite jetzt als Übersetzerin bei @Lingua, und mein Deutsch ist viel besser. Aber heute ist ein wichtiger Tag."
+      - "Am Montag sagt Herr @Becker: „@Ana, kommen Sie bitte in mein Büro. Wir haben einen großen Auftrag.“"
+      - "„Das @Bildermuseum hat eine neue Ausstellung. Für die Ausstellung gibt es eine Broschüre, und die Broschüre soll auf Portugiesisch übersetzt werden.“"
+      - "„Die Broschüre hat 40 Seiten, mit Bildern und Texten. Der Auftrag ist wichtig für uns. Wollen Sie den Auftrag machen?“"
+      - "„Ja, sehr gern! Wann soll die Übersetzung fertig sein?“ – „In genau 2 Wochen. Die Ausstellung beginnt an einem Freitag, und die Broschüre soll dann gedruckt sein.“"
+      - "Ich freue mich: ein Auftrag für ein Museum! Und bald ist die Ausstellung. Aber 40 Seiten in 2 Wochen? Das ist nicht leicht."
+    next: schritte
+
+  - id: schritte
+    image: ch21/schritte.webp
+    paragraphs:
+      - "Herr @Becker erklärt mir die Schritte: „Bei uns wird jeder Auftrag in 4 Schritten gemacht. Das ist bei @Lingua immer so.“"
+      - "„Zuerst wird der Text übersetzt. Das machen Sie, @Ana. Die Datei mit dem Text bekommen Sie heute.“"
+      - "„Dann wird die Übersetzung von einer Kollegin geprüft. Frau @Sofia prüft jeden Text sehr genau. Sie ist meine beste Kollegin.“"
+      - "„Danach werden die Fehler korrigiert. Zuletzt wird die Datei an den Kunden geschickt, und die Broschüre wird gedruckt.“"
+      - "„Haben Sie noch Fragen?“ – „Nein, danke. Sie erklären das sehr gut.“ Ich denke: 4 Schritte. Das ist nicht schwer, oder?"
+    next: kollegin
+
+  - id: kollegin
+    image: ch21/kollegin.webp
+    paragraphs:
+      - "Dann zeigt mir Herr @Becker das Büro von Frau @Sofia. @Sofia ist meine neue Kollegin. @Sofia ist 35 Jahre alt und spricht 4 Sprachen."
+      - "„Hallo, @Ana! Sie übersetzen die Broschüre für das Museum? Das ist ein schöner Auftrag. Wir können du sagen, oder? Hier bei @Lingua sagen wir du.“ – „Ja, gern!“"
+      - "@Sofia erklärt mir die Arbeit: „Ich prüfe jeden Text genau. Zuerst lese ich den Text auf Deutsch, dann lese ich die Übersetzung. Zuletzt prüfe ich die Wörter, die schwer sind.“"
+      - "„Ist das leicht?“, frage ich. „Nein, das ist nicht leicht. Aber ich mache das gern. Und wenn du Hilfe brauchst, komm in mein Büro! Mein Büro ist neben deinem Büro.“"
+      - "Ich bin froh: Eine Kollegin, die hilft, ist sehr wichtig. Und @Sofia ist sehr freundlich."
+    next: cafe
+
+  - id: cafe
+    image: ch21/cafe.webp
+    paragraphs:
+      - "Am Abend treffe ich @Jonas im Café. Ich erzähle von dem Auftrag, und @Jonas will alles wissen."
+      - "„Und wie wird so eine Broschüre gemacht?“, fragt @Jonas. Ich erkläre ihm die Schritte: „Zuerst wird der Text übersetzt, dann wird er geprüft.“"
+      - "„Danach werden die Fehler korrigiert, und zuletzt wird die Broschüre gedruckt.“ – „Und du machst die Fehler, oder?“, fragt @Jonas und lacht."
+      - "@Jonas trinkt den Kaffee und sagt: „Bei uns im Café ist das leicht: Der Kaffee wird gemacht, und dann wird der Kaffee getrunken!“ Wir lachen."
+      - "„Ja!“, sage ich. „Aber Fehler sind normal. Deshalb wird jeder Text von einer Kollegin geprüft.“"
+    next: plan
+
+  - id: plan
+    image: ch21/plan.webp
+    paragraphs:
+      - "Zu Hause mache ich einen Plan. Die Broschüre hat 40 Seiten, und ich habe 10 Tage. Das sind 4 Seiten jeden Tag. Das ist nicht leicht, aber es geht."
+      - "Am Montag und am Dienstag übersetze ich die Seiten 1 bis 8. Am Mittwoch und am Donnerstag übersetze ich die Seiten 9 bis 16. So mache ich es, Schritt für Schritt."
+      - "Zuletzt, am Freitag in der 2. Woche, prüfe ich alles. Dann bekommt @Sofia die Datei."
+      - "Der Plan ist gut. Bald beginnt die Arbeit. Ich gehe früh schlafen, weil ich morgen um 8 Uhr im Büro sein will."
+    next: arbeit
+
+  - id: arbeit
+    image: ch21/arbeit.webp
+    paragraphs:
+      - "Am Dienstag lese ich die Broschüre. Es gibt viel Text, und es gibt Wörter, die ich nicht kenne. Ein Wort für eine Farbe, ein Wort für ein Bild …"
+      - "Ein Titel ist: „Die Stadt im Bild“. Das ist leicht. Aber ein Text über Licht und Farbe ist sehr schwer. Für ein Wort brauche ich manchmal 10 Minuten."
+      - "Ich arbeite gern mit dem Text. Ich bin am Computer, ich lese ein Wort auf Deutsch, und dann schreibe ich das Wort auf Portugiesisch. Manchmal frage ich @Sofia, und @Sofia hilft mir immer."
+      - "Jeden Tag übersetze ich 4 Seiten. Am Abend bin ich müde, aber ich bin auch stolz."
+      - "Am Donnerstag sagt Herr @Becker: „Der Kunde will die Broschüre 3 Tage früher. Die Datei soll schon am Montag geschickt werden. Geht das?“"
+      - "Ich sage: „Ich weiß es nicht, Herr @Becker. Ich mache, was ich kann.“ Herr @Becker sagt: „Danke, @Ana. Der Kunde ist wichtig für uns.“"
+      - "3 Tage früher! Ich habe noch 16 Seiten. Das ist schwer. Was soll ich machen?"
+    choices:
+      - text: "Ich arbeite am Wochenende im Büro."
+        goto: buero
+      - text: "Ich frage Frau @Sofia um Hilfe."
+        goto: sofia
+
+  - id: buero
+    paragraphs:
+      - "Ich arbeite am Samstag und am Sonntag im Büro. Das Büro ist ruhig, und ich übersetze jeden Tag 8 Seiten."
+      - "Am Sonntag um 22 Uhr ist die Übersetzung fertig. Ich bin sehr müde, aber ich schicke @Sofia die Datei."
+    next: pruefen
+
+  - id: sofia
+    paragraphs:
+      - "Ich frage Frau @Sofia um Hilfe. @Sofia sagt: „Kein Problem, @Ana! Ich übersetze die Seiten 30 bis 40, und du übersetzt die Seiten 25 bis 29.“"
+      - "Zusammen sind wir schnell. Am Samstag ist die Übersetzung fertig, und wir trinken einen Kaffee."
+    next: pruefen
+
+  - id: pruefen
+    image: ch21/pruefen.webp
+    paragraphs:
+      - "Am Montag wird die Übersetzung geprüft. @Sofia liest jede Seite genau. @Sofia findet 12 Fehler."
+      - "Die Fehler sind klein: ein Artikel hier, ein Wort dort. Aber ein Fehler ist groß: Auf Seite 12 ist der Titel nicht gut übersetzt."
+      - "„Kein Problem“, sagt @Sofia. „Deshalb wird bei uns jeder Text geprüft. Fehler werden immer gemacht, auch von mir.“"
+      - "Am Dienstag werden die Fehler korrigiert. Dann wird die Datei an das Museum geschickt. Jetzt soll die Broschüre gedruckt werden. Bald ist alles fertig."
+    next: ende
+
+  - id: ende
+    image: ch21/ende.webp
+    paragraphs:
+      - "2 Wochen später beginnt die Ausstellung im @Bildermuseum. Herr @Becker, @Sofia und ich gehen zusammen in das Museum."
+      - "An der Tür liegt die Broschüre: auf Deutsch, auf Englisch und auf Portugiesisch. Ich nehme eine Broschüre und lese meinen Text. Der Text ist gedruckt!"
+      - "Eine Frau liest die Broschüre auf Portugiesisch und sagt: „Das ist sehr gut übersetzt!“ Ich sage kein Wort, aber ich bin sehr froh."
+      - "Herr @Becker sagt: „Gute Arbeit, @Ana. Der Kunde ist sehr froh. Bald bekommen wir den nächsten Auftrag, und Sie sollen den Auftrag machen.“"
+      - "Nach der Ausstellung gehen wir zusammen essen. @Sofia erzählt von einem Auftrag: „Ich hatte 3 Tage für 20 Seiten. Ich habe jeden Tag bis 23 Uhr gearbeitet.“ Ich lache: „Dann war mein Auftrag ja leicht!“"
+      - "Am Abend schreibe ich in das Tagebuch: „Ein großer Auftrag ist schwer. Aber ein großer Auftrag wird Schritt für Schritt gemacht.“"
+
+voice_mission:
+  npc: herr_becker
+  goal_pt: "Explique ao Herr Becker, passo a passo, como o trabalho de tradução é feito; use a voz passiva (wird übersetzt, wird geprüft, wird geschickt)."
+  success_criteria:
+    - any_lemma: [werden]
+      and_any: [übersetzen, prüfen, korrigieren, drucken, schicken]
+    - any_lemma: [zuerst, dann, danach, zuletzt, Schritt]
+  max_turns: 10
+  offline_dialogue: ch21_becker

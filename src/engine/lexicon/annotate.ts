@@ -99,18 +99,42 @@ function applySeparable(lex: Lexicon, work: Work[]) {
   }
 }
 
-/** Grammar ids das construções com werden (detectadas pela posição, não pela forma). */
+/** Grammar ids das construções verbais detectadas pela posição (não pela forma). */
 export const FUTUR_GRAMMAR = 'futur1';
 export const PASSIV_GRAMMAR = 'passiv_praesens';
+export const PASSIV_PRAETERITUM_GRAMMAR = 'passiv_praeteritum';
+export const PLUSQUAMPERFEKT_GRAMMAR = 'plusquamperfekt';
+export const KONJUNKTIV2_VERGANGENHEIT_GRAMMAR = 'konjunktiv2_vergangenheit';
 const COORDINATORS = new Set(['und', 'oder', 'aber', 'denn', 'sondern']);
 const PARTICIPLE_GRAMMAR = ['perfekt_haben', 'perfekt_sein'];
+const WERDEN_PRAETERITUM = new Set(['wurde', 'wurdest', 'wurden', 'wurdet']);
+
+/** Qual construção um auxiliar forma com o verbo que fecha a oração. */
+function construction(aux: Token, verb: Token): string | null {
+  const participle = verb.g?.some((g) => PARTICIPLE_GRAMMAR.includes(g)) ?? false;
+  const infinitive = verb.s.toLowerCase() === verb.l!.toLowerCase();
+  const ag = aux.g ?? [];
+  if (aux.l === 'werden') {
+    if (ag.includes('konjunktiv2')) return null; // würde + infinitivo já é Konjunktiv II
+    if (WERDEN_PRAETERITUM.has(aux.s.toLowerCase())) return participle ? PASSIV_PRAETERITUM_GRAMMAR : null;
+    if (participle) return PASSIV_GRAMMAR;
+    return infinitive ? FUTUR_GRAMMAR : null;
+  }
+  if ((aux.l === 'haben' || aux.l === 'sein') && participle) {
+    if (ag.includes('konjunktiv2')) return KONJUNKTIV2_VERGANGENHEIT_GRAMMAR;
+    if (ag.includes('praeteritum_sein_haben')) return PLUSQUAMPERFEKT_GRAMMAR;
+  }
+  return null;
+}
 
 /**
- * werden + infinitivo = futur1; werden + particípio = passiv_praesens.
- * O verbo precisa fechar a oração ("Ich werde morgen fahren." / "…, weil ich fahren werde."),
+ * Tempos compostos detectados pela posição: werden + infinitivo = futur1;
+ * werden/wurde + particípio = passiva; hatte/war + particípio = Plusquamperfekt;
+ * hätte/wäre + particípio = Konjunktiv II do passado. O verbo principal precisa
+ * fechar a oração ("Ich werde morgen fahren." / "…, weil ich fahren werde."),
  * senão "Es wird dunkel, und wir gehen nach Hause" viraria futuro.
  */
-function detectWerden(lex: Lexicon, work: Work[]) {
+function detectCompoundTenses(lex: Lexicon, work: Work[]) {
   const clauses: Work[][] = [[]];
   for (const w of work) {
     const t = w.tok;
@@ -118,19 +142,20 @@ function detectWerden(lex: Lexicon, work: Work[]) {
     else if (t.k === 'w' && !t.tail && COORDINATORS.has(t.s.toLowerCase()) && !t.g?.length) clauses.push([]);
     else if (t.k === 'w' && !t.tail) clauses[clauses.length - 1]!.push(w);
   }
+  const isVerb = (w: Work | undefined) => !!w?.tok.l && lex.entries[w.tok.l]?.pos === 'verb';
   for (const words of clauses) {
-    const aux = words.find((w) => w.tok.l === 'werden' && !w.tok.g?.includes('konjunktiv2'));
-    if (!aux) continue;
-    // último verbo da oração, pulando o próprio werden quando ele fecha a oração (subordinada)
-    let i = words.length - 1;
-    if (words[i] === aux) i--;
-    const v = words[i];
-    if (!v || v === aux || !v.tok.l || lex.entries[v.tok.l]?.pos !== 'verb') continue;
-    let id: string | null = null;
-    if (v.tok.g?.some((g) => PARTICIPLE_GRAMMAR.includes(g))) id = PASSIV_GRAMMAR;
-    else if (v.tok.s.toLowerCase() === v.tok.l.toLowerCase()) id = FUTUR_GRAMMAR;
-    if (!id) continue;
-    aux.tok.g = [...new Set([...(aux.tok.g ?? []), id])];
+    for (let i = words.length - 1; i >= 0; i--) {
+      const aux = words[i]!;
+      if (aux.tok.l !== 'werden' && aux.tok.l !== 'haben' && aux.tok.l !== 'sein') continue;
+      // verbo que fecha a oração; se o próprio auxiliar fecha (subordinada), o anterior
+      const last = words.length - 1;
+      const v = aux === words[last] ? words[last - 1] : words[last];
+      if (!v || v === aux || !isVerb(v)) continue;
+      const id = construction(aux.tok, v.tok);
+      if (!id) continue;
+      aux.tok.g = [...new Set([...(aux.tok.g ?? []), id])];
+      break;
+    }
   }
 }
 
@@ -183,7 +208,7 @@ export function annotate(text: string, lex: Lexicon): Annotated {
     }
 
     // 5) construções com werden (futuro, passiva)
-    detectWerden(lex, work);
+    detectCompoundTenses(lex, work);
 
     const tokens = work.map((w) => {
       if (w.tok.g && w.tok.g.length === 0) delete w.tok.g;
