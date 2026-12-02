@@ -1,0 +1,67 @@
+id: de_b1_ch20
+cefr: B1
+title: Ein Jahr in Leipzig
+new_lemmas: [halten, Zukunft, Rede, Anfang, stolz, nächste, bestehen]
+new_grammar: [futur1, genitiv]
+scenes:
+  - id: jahrestag
+    image: ch20/jahrestag.webp
+    paragraphs:
+      - "Heute bin ich ein Jahr in @Leipzig. 12 Monate! Ich erinnere mich gut an den Anfang."
+      - "Am Anfang war alles neu: die Stadt, die Sprache, das Essen. Ich kam mit dem Zug und ich sprach nur ein bisschen Deutsch."
+      - "Am Anfang hatte ich ein Zimmer im Hotel. Dann hatte ich eine Wohnung bei Frau @Weber. Dann kamen der Kurs, die Arbeit im Café und die Stelle in der Sprachschule."
+      - "Jetzt, am Ende des Jahres, habe ich eine Arbeit, eine Wohnung und gute Freunde. Ich bin stolz. Das ist gut, oder?"
+    next: party
+
+  - id: party
+    image: ch20/party.webp
+    paragraphs:
+      - "@Jonas sagt: „Ein Jahr! Das müssen wir feiern! Wir machen eine Party im Café.“ Frau @Krüger sagt: „Gute Idee. Die Party ist am Samstag.“"
+      - "Am Samstag ist die Party. Die Freunde kommen: Frau @Weber, Herr @Kaya, Herr @Vogel und Frau @Krüger. Und @Lena kommt mit dem Zug von @Warschau nach @Leipzig!"
+      - "Es gibt Kuchen, Musik und Wein. Herr @Vogel spielt Gitarre. Es ist die beste Party des Jahres."
+      - "Dann sagt @Jonas: „@Ana, du musst eine Rede halten!“ Eine Rede halten? Ich? Auf Deutsch? Ich bin nervös."
+    choices:
+      - text: "Ich halte eine Rede."
+        goto: rede
+      - text: "Ich sage nur: „Danke!“"
+        goto: danke
+
+  - id: rede
+    paragraphs:
+      - "Ich stehe auf und sage: „Vor einem Jahr war ich allein in @Leipzig. Ich hatte hier keine Freunde. Heute habe ich hier eine Familie: Das seid ihr. Danke!“"
+      - "Frau @Weber weint ein bisschen, und @Jonas sagt: „Das war eine sehr gute Rede!“"
+    next: zukunft
+
+  - id: danke
+    paragraphs:
+      - "Ich bin zu nervös für eine Rede. Ich sage nur: „Danke, Freunde! Ich bin so glücklich.“"
+      - "Die Freunde lachen, und @Jonas sagt: „Das war die beste Rede des Abends.“"
+    next: zukunft
+
+  - id: zukunft
+    image: ch20/zukunft.webp
+    paragraphs:
+      - "Später fragt @Lena: „Und die Zukunft, @Ana? Was wirst du nächstes Jahr machen?“"
+      - "„Die Zukunft? Ich werde die Prüfung für @B1 machen. Ich hoffe, ich bestehe die Prüfung. Ich lerne jeden Tag.“"
+      - "„Im Sommer werde ich meine Familie in @Brasilien besuchen. Und dann werde ich wieder nach @Leipzig kommen. Hier ist jetzt auch meine Heimat.“"
+      - "Frau @Weber sagt: „Sie werden die Prüfung bestehen, @Ana. Das weiß ich. Ich bin stolz auf Sie.“ Und Herr @Kaya sagt: „Wir hoffen, Sie bleiben noch lange hier!“"
+      - "@Jonas sagt: „Und ich werde nächstes Jahr ein Café haben, wie Frau @Krüger!“ Frau @Krüger lacht: „Dann bist du mein Chef?“"
+      - "@Lena sagt: „Und ich werde nächsten Sommer wieder nach @Leipzig kommen. Ich hoffe, wir machen dann eine Party am See!“"
+    next: ende
+
+  - id: ende
+    image: ch20/ende.webp
+    paragraphs:
+      - "Am Ende des Abends bin ich müde, aber glücklich. Ich gehe nach Hause. Es gibt wieder Schnee."
+      - "Ich schreibe in das Tagebuch: „Ein Jahr in @Leipzig. Am Anfang war ich allein. Heute bin ich stolz auf mich. Vor einem Jahr konnte ich keine Rede halten. Heute habe ich eine Rede gehalten!“"
+      - "„Was wird die Zukunft bringen? Ich weiß es nicht. Aber ich weiß: Ich werde nicht allein sein.“"
+      - "„Nächstes Jahr werde ich die Prüfung bestehen, und dann werde ich @B2 lernen. Ende des Jahres? Wir werden sehen!“"
+
+voice_mission:
+  npc: jonas
+  goal_pt: "Na festa de um ano, conte ao Jonas como foi o seu ano e quais são seus planos para o futuro; use o futuro com werden (ich werde …)."
+  success_criteria:
+    - any_lemma: [werden]
+    - any_lemma: [Zukunft, nächste, Prüfung, Sommer, Jahr, Plan]
+  max_turns: 8
+  offline_dialogue: ch20_jonas

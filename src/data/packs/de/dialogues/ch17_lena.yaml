@@ -1,0 +1,27 @@
+id: ch17_lena
+start: hallo
+fallback: "Wie bitte? Was könnten wir machen?"
+nodes:
+  hallo:
+    npc: "@Ana, ich bin am Wochenende in @Leipzig! Was könnten wir machen?"
+    options:
+      - { say: "Wir könnten Samstag die Altstadt besichtigen.", next: kirche }
+      - { say: "Ich würde gern mit dir in die Altstadt gehen.", next: kirche }
+  kirche:
+    npc: "Toll! Ich würde auch gern die @Thomaskirche sehen."
+    options:
+      - { say: "Das ist eine gute Idee. Und Sonntag könnten wir einen Ausflug machen.", next: see }
+      - { say: "Ja, die Kirche ist schön. Hättest du Sonntag Lust, einen Ausflug zu machen?", next: see }
+  see:
+    npc: "Ein Ausflug? Wohin?"
+    options:
+      - { say: "Wir könnten ein Boot auf dem See mieten.", next: wetter }
+      - { say: "An den See! Wir könnten mit dem Fahrrad fahren.", next: wetter }
+  wetter:
+    npc: "Das wäre schön! Aber was machen wir, wenn es regnet?"
+    options:
+      - { say: "Wenn es regnet, könnten wir in das Museum gehen.", next: ende }
+      - { say: "Wenn es regnet, würde ich lieber Kaffee trinken.", next: ende }
+  ende:
+    npc: "Gute Idee! Dann bis Samstag!"
+    end: true

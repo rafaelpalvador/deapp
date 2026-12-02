@@ -31,3 +31,6 @@
 - id: passant
   name: Herr Schmidt
   persona: "Passante simpático de uns 65 anos, mora no bairro há 40 anos e conhece todas as ruas. Explica o caminho passo a passo, com pontos de referência."
+- id: herr_becker
+  name: Herr Becker
+  persona: "Diretor da escola de idiomas Lingua, 50 anos, sério mas gentil. Faz perguntas abertas numa entrevista de emprego (pontos fortes, fracos, por que esta vaga)."

@@ -1,0 +1,96 @@
+id: de_b1_ch19
+cefr: B1
+title: Heimweh
+new_lemmas: [sich, Heimweh, Heimat, Eltern, Weihnachten, Gefühl, allein, einsam, glücklich, freuen, treffen, erinnern, weinen]
+new_grammar: [reflexive_verben]
+scenes:
+  - id: dezember
+    image: ch19/dezember.webp
+    paragraphs:
+      - "Es ist @Dezember. In @Leipzig ist es kalt und dunkel. Um 16 Uhr ist es schon Nacht, und es gibt Schnee."
+      - "In @Recife, meiner Heimat, ist es jetzt Sommer. Die Sonne ist warm, und meine Familie ist zusammen."
+      - "Ich bin allein in der Wohnung. Ich fühle mich einsam. Ich vermisse meine Mutter, meinen Vater und meinen Bruder."
+      - "Das ist ein Gefühl, das ich nicht kenne. Frau @Schulz hat im Kurs gesagt: Das ist Heimweh. Ich habe Heimweh."
+      - "Ich erinnere mich an Weihnachten in @Recife: Wir essen zusammen, und es ist warm. Mein Vater kocht immer viel."
+    next: video
+
+  - id: video
+    image: ch19/video.webp
+    paragraphs:
+      - "Um 20 Uhr mache ich ein Video mit meinen Eltern."
+      - "Meine Mutter fragt: „Wie geht es dir, mein Herz? Bist du müde?“"
+      - "„Es geht mir gut. Ich habe Arbeit, ich habe Freunde. Aber ich habe Heimweh.“"
+      - "Mein Vater sagt: „Dann komm Weihnachten nach Hause! Wir freuen uns, wenn du kommst.“"
+      - "Ich möchte gern nach Hause. Aber die Reise nach @Brasilien ist sehr teuer: 1500 Euro. Und ich habe nur 1 Woche frei."
+      - "„Ich kann leider nicht kommen. Die Reise ist sehr teuer. Aber im Sommer komme ich, sicher!“"
+      - "Meine Mutter weint ein bisschen. Ich weine auch. Dann sagt mein Bruder: „Wir sehen uns im Sommer! Ich freue mich schon.“"
+      - "Dann, ohne Video, fühle ich mich allein. Die Wohnung ist sehr ruhig."
+    next: weber
+
+  - id: weber
+    image: ch19/weber.webp
+    paragraphs:
+      - "Samstag besuche ich Frau @Weber. Wir sind in der Küche, und Frau @Weber macht einen Tee."
+      - "„@Ana, Sie sind nicht glücklich, oder?“"
+      - "„Ich habe Heimweh, Frau @Weber. Weihnachten kommt, und ich bin allein. Meine Familie ist in @Brasilien.“"
+      - "Frau @Weber erinnert sich: „Ich hatte auch Heimweh. Mit 20 Jahren habe ich in @Berlin gearbeitet, und ich war sehr einsam.“"
+      - "„Was haben Sie gemacht?“ – „Ich habe neue Freunde getroffen. Wir haben uns jede Woche getroffen. Dann war ich nicht allein.“"
+      - "„Heimweh ist ein Gefühl, das kommt und geht. Es ist okay, traurig zu sein. Aber Sie sind nicht allein, @Ana. Sie haben uns.“"
+    next: abend
+
+  - id: abend
+    image: ch19/abend.webp
+    paragraphs:
+      - "Zu Hause denke ich an Frau @Weber. Was mache ich heute um 19 Uhr?"
+    choices:
+      - text: "Ich gehe mit @Jonas auf den @Weihnachtsmarkt."
+        goto: markt
+      - text: "Ich mache ein Video mit @Lena."
+        goto: lena
+
+  - id: markt
+    paragraphs:
+      - "Ich treffe @Jonas auf dem @Weihnachtsmarkt. Es ist kalt, aber es gibt Musik, Kuchen und warmen Wein."
+      - "@Jonas sagt: „Weihnachten bin ich auch allein. Meine Eltern wohnen nicht hier.“ Ich wusste das nicht! Wir trinken Wein, und wir lachen viel."
+    next: idee
+
+  - id: lena
+    paragraphs:
+      - "Ich mache ein Video mit @Lena. „@Ana! Bist du traurig?“ – „Ich habe Heimweh.“"
+      - "@Lena sagt: „Das kenne ich. In @Leipzig hatte ich auch Heimweh. Du musst deine Freunde treffen! Das hilft.“"
+    next: idee
+
+  - id: idee
+    image: ch19/idee.webp
+    paragraphs:
+      - "Dann habe ich eine Idee: Viele Freunde sind Weihnachten allein. Herr @Vogel, @Jonas, Herr @Kaya … Wir könnten Weihnachten zusammen feiern!"
+      - "Ich schreibe den Freunden: „Weihnachten feiern wir zusammen! Ich koche wie in @Brasilien!“"
+      - "Die Freunde antworten: „Ja! Ich freue mich!“ Herr @Kaya bringt Kuchen, Herr @Vogel bringt die Gitarre, und Frau @Weber kommt auch."
+    next: weihnachten
+
+  - id: weihnachten
+    image: ch19/weihnachten.webp
+    paragraphs:
+      - "Weihnachten. In meiner Wohnung sind 6 Freunde. Ich koche wie meine Mutter: viel, und alles ist warm."
+      - "Herr @Vogel spielt Gitarre, und wir singen. Frau @Weber erzählt von @Berlin. @Jonas lacht viel. Ich fühle mich nicht allein."
+      - "Um 22 Uhr mache ich ein Video mit meinen Eltern. „Das sind meine Freunde in @Leipzig!“ Meine Mutter weint wieder, aber heute lacht meine Mutter auch."
+      - "Um 23 Uhr schreibe ich in das Tagebuch: „Heimweh ist ein Gefühl, das bleibt. Aber ich habe jetzt eine Heimat in @Recife und eine Heimat in @Leipzig.“"
+      - "„Ich freue mich auf den Sommer. Dann sehe ich meine Familie wieder.“"
+    next: januar
+
+  - id: januar
+    paragraphs:
+      - "Dann kommt das neue Jahr. Es ist immer noch kalt in @Leipzig, aber ich bin glücklich."
+      - "Frau @Weber erinnert sich gern an Weihnachten. Frau @Weber sagt: „Das war schön, @Ana. Ich war nicht einsam.“"
+      - "Herr @Vogel freut sich auch. Er fühlt sich in @Leipzig nicht einsam, und er spielt jetzt jeden Freitag Gitarre für uns."
+      - "@Jonas trifft sich jetzt oft mit uns. Er vermisst die Eltern, aber er ist glücklich hier, und er erinnert sich gern an Weihnachten."
+      - "Meine Eltern schreiben mir: „Wir sind glücklich, weil du nicht allein bist. Wir freuen uns auf den Sommer!“"
+
+voice_mission:
+  npc: frau_weber
+  goal_pt: "Conte à Frau Weber como você se sente (saudade, solidão) e peça um conselho; use verbos reflexivos (sich fühlen, sich freuen, sich treffen, sich erinnern)."
+  success_criteria:
+    - any_lemma: [Heimweh, traurig, einsam, allein, vermissen, Gefühl]
+    - any_lemma: [sich, fühlen, freuen, treffen, erinnern]
+  max_turns: 8
+  offline_dialogue: ch19_weber

@@ -498,6 +498,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Präteritum marcado nas formas dos verbos; `wenn`/`ob`, `zu` e as preposições de duas vias marcados no lema.
 - A voz passiva ficou para depois: o capítulo 15 trata só do infinitivo com `zu`.
 
+### Fase 9: Arco B1, capítulos 17–20
+
+- Capítulos 17 (Besuch aus Warschau), 18 (Die Bewerbung), 19 (Heimweh) e 20 (Ein Jahr in Leipzig) com missões (Lena, Herr Becker, Frau Weber, Jonas), diálogos offline e microcenas.
+- Konjunktiv II nas formas (`würde`, `hätte`, `wäre`, `könnte`); `denen` marca a oração relativa; `sich` marca os verbos reflexivos; `des`, `Jahres`, `Abends` marcam o genitivo.
+- Limitação: `werde`/`wird` já apareciam no capítulo 12 (A2) sem marca, então `futur1` é liberado no capítulo 20 sem detecção automática pelas formas.
+
 ---
 
 ## 13. Arco do MVP: "Fünf Tage in Leipzig" (A1)
@@ -591,4 +597,4 @@ Detecção pelo linter: cada item é marcado nas formas do léxico (`ging` → `
 
 Novos NPCs (`npcs.yaml`): Frau Krüger, Herr Vogel, Frau Lindner, Herr Schmidt (passante), Herr Becker.
 
-**Pronto quando:** os capítulos 13 a 16 estão jogáveis (primeira metade); a segunda metade (17 a 20) vem numa fase seguinte.
+**Pronto quando:** os capítulos 13 a 20 estão jogáveis (Fases 8 e 9).

@@ -1,0 +1,27 @@
+id: ch18_becker
+start: hallo
+fallback: "Wie bitte? Was meinen Sie?"
+nodes:
+  hallo:
+    npc: "Guten Tag! Warum möchten Sie bei uns arbeiten?"
+    options:
+      - { say: "Ich suche eine Arbeit, in der ich Sprachen spreche.", next: staerke }
+      - { say: "Ich möchte hier arbeiten, weil Sprachen meine Stärke sind.", next: staerke }
+  staerke:
+    npc: "Was sind Ihre Stärken?"
+    options:
+      - { say: "Ich bin zuverlässig und pünktlich.", next: schwaeche }
+      - { say: "Ich spreche 3 Sprachen, und ich übersetze gern.", next: schwaeche }
+  schwaeche:
+    npc: "Und Ihre Schwächen?"
+    options:
+      - { say: "Mein Deutsch ist noch nicht perfekt. Deshalb lerne ich jeden Tag.", next: zeit }
+      - { say: "Ich bin manchmal nervös, weil ich alles gut machen möchte.", next: zeit }
+  zeit:
+    npc: "Die Stelle ist Teilzeit. Ist das gut für Sie?"
+    options:
+      - { say: "Ja, weil ich Samstag und Sonntag im Café arbeite.", next: ende }
+      - { say: "Ja, Teilzeit ist sehr gut. Deshalb habe ich die Bewerbung geschrieben.", next: ende }
+  ende:
+    npc: "Danke, @Ana. Sie bekommen in einer Woche eine Antwort."
+    end: true

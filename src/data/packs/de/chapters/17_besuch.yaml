@@ -1,0 +1,98 @@
+id: de_b1_ch17
+cefr: B1
+title: Besuch aus Warschau
+new_lemmas: [nur, dein, Besuch, Wunsch, Vorschlag, Ausflug, Stadt, Altstadt, Kirche, Schirm, Straßenbahn, am liebsten, langweilig, besichtigen, mieten]
+new_grammar: [konjunktiv2]
+scenes:
+  - id: nachricht
+    image: ch17/nachricht.webp
+    paragraphs:
+      - "Mittwoch. @Lena schreibt mir: „@Ana, ich hätte am Wochenende Zeit! Ich könnte Freitag nach @Leipzig kommen. Wäre das okay?“"
+      - "Ich antworte: „Ja! Das wäre toll! Du kannst bei mir wohnen. Ich habe ein Sofa.“"
+      - "Ein Besuch von @Lena! Ich bin sehr froh. Ich habe @Lena 3 Monate nicht gesehen."
+      - "Um 20 Uhr schreibe ich Ideen in das Tagebuch. Was könnten wir machen? Was würde @Lena gern sehen?"
+      - "Ich habe viele Ideen: die Altstadt, die @Thomaskirche, das Museum, der Zoo, ein Ausflug an den See. Aber ich weiß nicht, was @Lena am liebsten macht."
+      - "Ich frage @Jonas: „Hättest du einen Vorschlag? @Lena kommt am Wochenende.“ – „Du könntest mit @Lena ein Boot mieten, auf dem See. Das würde ich machen!“"
+    next: freitag
+
+  - id: freitag
+    image: ch17/freitag.webp
+    paragraphs:
+      - "Freitag, 18 Uhr. Ich warte am Bahnhof, Gleis 3. Der Zug von @Warschau kommt an."
+      - "@Lena kommt. „@Ana!“ – „@Lena! Endlich!“ Ich bin sehr froh, und @Lena ist auch froh."
+      - "Wir nehmen die Straßenbahn. Die Straßenbahn fährt schnell in die Stadt."
+      - "In der Straßenbahn erzählt @Lena: „In @Warschau arbeite ich viel. Ich wäre gern in @Leipzig.“"
+      - "Zu Hause kochen wir Pizza, und wir machen einen Plan für das Wochenende."
+      - "„Was würdest du gern machen?“ – „Ich würde gern die Altstadt besichtigen. Und ich würde gern die @Thomaskirche sehen.“"
+      - "„Und Sonntag? Wir könnten einen Ausflug machen. @Jonas hat einen Vorschlag: Wir könnten ein Boot auf dem See mieten.“"
+      - "„Ein Boot? Das wäre toll! Aber nur, wenn es nicht regnet. Ich habe nur 2 Tage in @Leipzig.“"
+    next: samstag
+
+  - id: samstag
+    image: ch17/samstag.webp
+    paragraphs:
+      - "Samstag. Wir besichtigen die Altstadt. Die Altstadt ist alt und schön. Wir sehen viele Häuser, Cafés und Kirchen."
+      - "Wir besichtigen die @Thomaskirche. Hier hat @Bach gearbeitet. In der Kirche hören wir Musik. @Lena sagt: „Hier könnte ich lange bleiben.“"
+      - "Um 14 Uhr beginnt der Regen. Es regnet und regnet. Ich habe einen Schirm, aber @Lena hat keinen Schirm."
+      - "„Was machen wir jetzt? Wenn es regnet, ist die Stadt langweilig.“ – „Nein! Wir könnten in das Museum gehen. Oder wir könnten Kaffee trinken.“"
+    choices:
+      - text: "Wir gehen in das Museum."
+        goto: museum
+      - text: "Wir trinken Kaffee im Café."
+        goto: cafe
+
+  - id: museum
+    paragraphs:
+      - "Das Museum ist groß. Wir sehen das alte @Leipzig. @Lena findet das Museum interessant. Ich finde es ein bisschen langweilig."
+      - "Dann gehen wir in das Café. Es regnet noch, aber im Café ist es warm. Wir trinken Kaffee, und wir essen Kuchen. Das ist gut."
+    next: abend
+
+  - id: cafe
+    paragraphs:
+      - "Wir gehen in das Café, und @Jonas arbeitet. „@Lena! Toll, ein Besuch von @Lena!“ @Jonas bringt 2 Tassen Kaffee und Kuchen."
+      - "Wir erzählen 2 Stunden. Das ist nie langweilig."
+    next: abend
+
+  - id: abend
+    image: ch17/abend.webp
+    paragraphs:
+      - "Um 19 Uhr regnet es nicht. Wir nehmen die Straßenbahn nach Hause, und zu Hause trinken wir einen Tee zusammen."
+      - "@Lena sagt: „Wenn ich in @Leipzig wohnen würde, würde ich jeden Samstag in die Altstadt gehen.“"
+      - "„Das ist mein Wunsch: Ich würde gern wieder in @Leipzig wohnen.“ – „Das wäre schön! Dann hätten wir viel Zeit zusammen.“"
+      - "„Und was ist dein Wunsch, @Ana?“ – „Mein Wunsch? Ich hätte gern eine Arbeit mit Sprachen: Portugiesisch, Englisch und Deutsch.“"
+      - "Ich sehe auf das Telefon: Morgen ist das Wetter sonnig. „@Lena, morgen mieten wir ein Boot!“"
+    next: sonntag
+
+  - id: sonntag
+    image: ch17/sonntag.webp
+    paragraphs:
+      - "Sonntag. Die Sonne ist warm, und es regnet nicht. Wir fahren mit dem Fahrrad an den @Cospudener_See: @Lena nimmt das Fahrrad von Herr @Vogel."
+      - "An dem See mieten wir ein Boot. Eine Stunde kostet 15 Euro. Wir fahren über den See, und es ist sehr ruhig."
+      - "Ich frage: „Was machst du am liebsten in @Leipzig?“"
+      - "„Am liebsten? Ein Ausflug an den See mit dir! Und am liebsten esse ich ein Eis.“"
+      - "Wir kaufen ein Eis. Dann fahren wir mit dem Fahrrad in die Stadt."
+      - "Um 18 Uhr nimmt @Lena den Zug nach @Warschau. „Danke für den Besuch, @Lena!“ – „Danke für das Wochenende! Wenn du Zeit hättest, könntest du mich besuchen.“"
+      - "„Ja! Das würde ich gern machen. Im Sommer hätte ich Zeit.“ – „Dann komm im Sommer! Ich zeige dir @Warschau.“"
+    next: montag
+
+  - id: montag
+    image: ch17/montag.webp
+    paragraphs:
+      - "Montag, im Café. @Jonas fragt: „Und? Wie war dein Wochenende? Wie war der Besuch von @Lena?“"
+      - "„Der Besuch war toll! Samstag haben wir die Altstadt besichtigt, und wir haben die @Thomaskirche gesehen. Die Kirche ist sehr schön.“"
+      - "„Und der Regen? Samstag hat es lange geregnet.“ – „Ja! Ich hatte einen Schirm, aber @Lena hatte keinen Schirm. Wir hatten nur einen Schirm für 2.“"
+      - "„Und mein Vorschlag? War das Boot gut?“ – „Dein Vorschlag war sehr gut! Sonntag war sonnig, und wir waren mit dem Boot auf dem See.“"
+      - "„Siehst du? Ich habe immer gute Vorschläge.“ – „Nicht immer! Manchmal sind deine Vorschläge langweilig.“"
+      - "„Langweilig? Ich? Nie!“ Dann bringt @Jonas einen Kaffee. „Hier, für dich. Ein Kaffee ist nie langweilig.“"
+      - "Um 20 Uhr schreibe ich @Lena: „Ich vermisse dich schon! Wenn du wieder kommst, besichtigen wir noch eine Kirche.“"
+
+
+voice_mission:
+  npc: lena
+  goal_pt: "Planeje com a Lena o fim de semana dela em Leipzig: faça sugestões com könnte / würde / hätte Lust e reaja às ideias dela."
+  success_criteria:
+    - any_lemma: [können, werden]
+      and_any: [Ausflug, Altstadt, Kirche, Museum, Zoo, See, Boot, besichtigen, mieten, Stadt]
+    - any_lemma: [Samstag, Sonntag, Wetter, Regen, sonnig, regnen]
+  max_turns: 8
+  offline_dialogue: ch17_lena

@@ -16,7 +16,7 @@ Projeto pessoal. A especificação completa está em [docs/SPEC.md](docs/SPEC.md
 | 6. Arco A2, capítulos 6–8 (SPEC §16) | ✅ |
 | 7. Arco A2, capítulos 9–12 | ✅ |
 | 8. Arco B1, capítulos 13–16 (SPEC §17) | ✅ |
-| 9. Arco B1, capítulos 17–20 | — |
+| 9. Arco B1, capítulos 17–20 (SPEC §17) | ✅ |
 
 ## Comandos
 

@@ -1,0 +1,27 @@
+id: ch20_jonas
+start: hallo
+fallback: "Wie bitte, @Ana?"
+nodes:
+  hallo:
+    npc: "@Ana! Ein Jahr in @Leipzig! Wie war das Jahr für dich?"
+    options:
+      - { say: "Am Anfang war alles neu, aber jetzt bin ich glücklich.", next: stolz }
+      - { say: "Das Jahr war sehr gut. Ich habe hier Freunde und eine Arbeit.", next: stolz }
+  stolz:
+    npc: "Bist du stolz?"
+    options:
+      - { say: "Ja, ich bin ein bisschen stolz.", next: zukunft }
+      - { say: "Ja! Am Anfang sprach ich nur ein bisschen Deutsch.", next: zukunft }
+  zukunft:
+    npc: "Und die Zukunft? Was wirst du nächstes Jahr machen?"
+    options:
+      - { say: "Ich werde die Prüfung machen. Ich hoffe, ich bestehe die Prüfung.", next: sommer }
+      - { say: "Ich werde viel lernen und dann die nächste Prüfung machen.", next: sommer }
+  sommer:
+    npc: "Und im Sommer?"
+    options:
+      - { say: "Im Sommer werde ich meine Familie in @Brasilien besuchen.", next: ende }
+      - { say: "Ich werde nach @Brasilien fahren, aber dann komme ich wieder nach @Leipzig.", next: ende }
+  ende:
+    npc: "Sehr gut! Wir werden dich vermissen. Auf das nächste Jahr, @Ana!"
+    end: true
