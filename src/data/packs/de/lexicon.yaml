@@ -443,7 +443,7 @@
 - lemma: sprechen
   pos: verb
   grammar: [praesens_regular]
-  forms: [spreche, { f: sprichst, g: [praesens_vokalwechsel] }, { f: spricht, g: [praesens_vokalwechsel] }, { f: gesprochen, g: [perfekt_haben] }, { f: sprach, g: [praeteritum] }, { f: sprachen, g: [praeteritum] }]
+  forms: [spreche, { f: sprichst, g: [praesens_vokalwechsel] }, { f: spricht, g: [praesens_vokalwechsel] }, { f: gesprochen, g: [perfekt_haben] }, { f: sprach, g: [praeteritum] }, { f: sprachen, g: [praeteritum] }, { f: sprich, g: [imperativ] }]
   hints: { visual: "🗣️", mono: "🗣️ Ich spreche Deutsch.", native: "falar" }
 - lemma: verdienen
   pos: verb
@@ -513,7 +513,7 @@
 - { lemma: Spaß, pos: noun, gender: m, hints: { visual: "😄", mono: "😄 Die Arbeit ist toll: Die Arbeit macht Spaß!", native: "diversão (Spaß machen = ser divertido)" } }
 - { lemma: voll, pos: adj, hints: { visual: "🈵", mono: "🈵 Viele Kunden, kein Tisch frei: Das Café ist voll.", native: "cheio" } }
 - { lemma: fertig, pos: adj, hints: { visual: "✅", mono: "✅ Ich habe den Lebenslauf geschrieben. Der Lebenslauf ist fertig.", native: "pronto, terminado" } }
-- { lemma: laut, pos: adj, hints: { visual: "🔊", mono: "🔊 laut ↔ ruhig 🤫", native: "alto, barulhento" } }
+- { lemma: laut, pos: adj, forms: [{ f: lauter, g: [komparativ] }], hints: { visual: "🔊", mono: "🔊 laut ↔ ruhig 🤫", native: "alto, barulhento" } }
 - { lemma: ruhig, pos: adj, hints: { visual: "🤫", mono: "🤫 ruhig ↔ laut 🔊", native: "calmo, silencioso" } }
 - lemma: beginnen
   pos: verb
@@ -532,3 +532,61 @@
   cognate_en: true
   hints: { visual: "🤔", mono: "🤔", native: "pensar" }
 - { lemma: so, pos: adv, hints: { visual: "👉✨", mono: "👉 Ich schreibe jeden Abend: So lerne ich viel.", native: "assim; tão" } }
+
+# --- Capítulo 14: Der Nachbar (B1) ---
+- { lemma: wenn, pos: conj, grammar: [nebensatz_wenn], hints: { visual: "❓➡️", mono: "Wenn es regnet, bleibe ich zu Hause.", native: "se; quando (toda vez que)" } }
+- { lemma: ob, pos: conj, grammar: [nebensatz_wenn], hints: { visual: "❓✔️❌", mono: "„Kommst du?“ – Ich weiß nicht, ob ich komme.", native: "se (pergunta indireta)" } }
+- { lemma: Nacht, pos: noun, gender: f, plural: Nächte, cognate_en: true, hints: { visual: "🌙", mono: "🌙", native: "noite" } }
+- { lemma: Ruhe, pos: noun, gender: f, hints: { visual: "🤫🛏️", mono: "🤫 Keine Musik, nicht laut: Ruhe.", native: "silêncio, sossego" } }
+- { lemma: Wand, pos: noun, gender: f, plural: Wände, hints: { visual: "🧱", mono: "🧱 Das Zimmer hat 4 Wände.", native: "parede" } }
+- { lemma: Tür, pos: noun, gender: f, plural: Türen, cognate_en: true, hints: { visual: "🚪", mono: "🚪", native: "porta" } }
+- { lemma: Treppe, pos: noun, gender: f, plural: Treppen, hints: { visual: "🪜", mono: "🪜 Ich wohne oben. Ich nehme die Treppe.", native: "escada" } }
+- { lemma: Zettel, pos: noun, gender: m, plural: Zettel, hints: { visual: "📝", mono: "📝 Ich schreibe: „Bitte leise!“", native: "bilhete, papelzinho" } }
+- { lemma: Hausordnung, pos: noun, gender: f, plural: Hausordnungen, hints: { visual: "🏢📜", mono: "📜 Die Regeln im Haus: die Hausordnung.", native: "regulamento do prédio" } }
+- { lemma: Regel, pos: noun, gender: f, plural: Regeln, cognate_en: true, hints: { visual: "📏", mono: "📏", native: "regra" } }
+- { lemma: Gitarre, pos: noun, gender: f, plural: Gitarren, cognate_en: true, hints: { visual: "🎸", mono: "🎸", native: "violão, guitarra" } }
+- { lemma: Konzert, pos: noun, gender: n, plural: Konzerte, cognate_en: true, hints: { visual: "🎤🎶", mono: "🎶", native: "show, concerto" } }
+- { lemma: Lösung, pos: noun, gender: f, plural: Lösungen, hints: { visual: "🔑💡", mono: "💡 Problem ➡️ Lösung", native: "solução" } }
+- { lemma: leise, pos: adj, forms: [{ f: leiser, g: [komparativ] }], hints: { visual: "🔉", mono: "🔊 laut ↔ 🔉 leise", native: "baixo (som), silencioso" } }
+- { lemma: freundlich, pos: adj, cognate_en: true, hints: { visual: "😊", mono: "😊", native: "simpático, gentil" } }
+- { lemma: böse, pos: adj, hints: { visual: "😠", mono: "😊 freundlich ↔ 😠 böse", native: "bravo, zangado" } }
+- { lemma: vielleicht, pos: adv, hints: { visual: "🤷", mono: "🤷 ja? nein? vielleicht!", native: "talvez" } }
+- { lemma: bis, pos: prep, hints: { visual: "➡️🛑", mono: "🕗➡️🕙 Ich arbeite bis 22 Uhr.", native: "até" } }
+- { lemma: oben, pos: adv, hints: { visual: "⬆️", mono: "⬆️ oben ↔ unten ⬇️", native: "em cima" } }
+- { lemma: unten, pos: adv, hints: { visual: "⬇️", mono: "⬆️ oben ↔ unten ⬇️", native: "embaixo" } }
+- lemma: stören
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [störe, störst, stört, { f: störte, g: [praeteritum] }, { f: gestört, g: [perfekt_haben] }]
+  hints: { visual: "😣🔊", mono: "🔊 Die Musik ist laut. Ich kann nicht schlafen: Die Musik stört mich.", native: "incomodar, atrapalhar" }
+- lemma: üben
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [übe, übst, übt, { f: übte, g: [praeteritum] }, { f: geübt, g: [perfekt_haben] }]
+  hints: { visual: "🔁🎸", mono: "🎸 Ich spiele jeden Tag Gitarre: Ich übe.", native: "praticar, ensaiar" }
+- lemma: fragen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [frage, fragst, fragt, { f: fragte, g: [praeteritum] }, { f: gefragt, g: [perfekt_haben] }]
+  hints: { visual: "❓🗣️", mono: "❓ „Wie heißt du?“, fragt @Jonas.", native: "perguntar" }
+- lemma: antworten
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [antworte, antwortest, antwortet, { f: antwortete, g: [praeteritum] }, { f: geantwortet, g: [perfekt_haben] }]
+  hints: { visual: "💬↩️", mono: "„Wie heißt du?“ – Ich antworte: „@Ana.“", native: "responder" }
+- lemma: klingeln
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [klingle, klingelst, klingelt, { f: klingelte, g: [praeteritum] }, { f: geklingelt, g: [perfekt_haben] }]
+  hints: { visual: "🔔🚪", mono: "🔔🚪", native: "tocar a campainha" }
+- lemma: verstehen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [verstehe, verstehst, versteht, { f: verstand, g: [praeteritum] }, { f: verstanden, g: [perfekt_haben] }]
+  hints: { visual: "💡👂", mono: "💡👂", native: "entender" }
+- { lemma: jetzt, pos: adv, hints: { visual: "⏱️👇", mono: "⏱️ gestern ↔ heute ↔ jetzt: Es ist jetzt 10 Uhr.", native: "agora" } }
+- lemma: kennen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [kenne, kennst, kennt, { f: kannte, g: [praeteritum] }, { f: gekannt, g: [perfekt_haben] }]
+  hints: { visual: "🤝👤", mono: "🤝 Ich kenne @Jonas: @Jonas ist mein Kollege.", native: "conhecer" }

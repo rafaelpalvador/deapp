@@ -1,0 +1,27 @@
+id: ch14_vogel
+start: hallo
+fallback: "Wie bitte? Gibt es ein Problem?"
+nodes:
+  hallo:
+    npc: "Hallo! Sie wohnen unten, oder? Gibt es ein Problem?"
+    options:
+      - { say: "Ja, ein bisschen. Die Gitarre ist in der Nacht sehr laut.", next: laut }
+      - { say: "Die Musik stört mich in der Nacht. Ich kann nicht schlafen.", next: laut }
+  laut:
+    npc: "Das wusste ich nicht. Ich übe für ein Konzert."
+    options:
+      - { say: "Ich verstehe. Aber ich muss um 6 Uhr aufstehen.", next: loesung }
+      - { say: "Das verstehe ich. Aber die Hausordnung sagt: 22 Uhr bis 6 Uhr ist Ruhe.", next: loesung }
+  loesung:
+    npc: "Okay. Haben Sie eine Lösung?"
+    options:
+      - { say: "Wenn Sie bis 22 Uhr üben, ist das kein Problem.", next: wochenende }
+      - { say: "Vielleicht: Wenn Sie in der Nacht leise spielen, kann ich schlafen.", next: wochenende }
+  wochenende:
+    npc: "Gut! Und Samstag und Sonntag?"
+    options:
+      - { say: "Wenn Sie Samstag bis 23 Uhr spielen, ist das okay.", next: ende }
+      - { say: "Samstag und Sonntag stehe ich spät auf. Dann können Sie bis 23 Uhr üben.", next: ende }
+  ende:
+    npc: "Das ist eine gute Lösung. Danke!"
+    end: true

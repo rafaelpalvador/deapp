@@ -1,0 +1,96 @@
+id: de_b1_ch14
+cefr: B1
+title: Der Nachbar
+new_lemmas: [jetzt, kennen, wenn, ob, Ruhe, Treppe, Zettel, Hausordnung, Lösung, leise, böse, vielleicht, bis, oben, unten, stören, üben, fragen, antworten, klingeln, verstehen]
+new_grammar: [nebensatz_wenn]
+scenes:
+  - id: nacht
+    image: ch14/nacht.webp
+    paragraphs:
+      - "Ich wohne jetzt 2 Wochen in der Wohnung. Die Wohnung ist schön, und ich bin froh. Aber es gibt ein Problem."
+      - "Oben wohnt ein Mann. Ich kenne den Mann nicht. Jeden Abend spielt der Mann Gitarre, und die Gitarre ist laut."
+      - "Gestern spielte der Mann bis 1 Uhr in der Nacht. Ich hörte die Gitarre sehr laut."
+      - "Ich konnte nicht schlafen. Und um 6 Uhr musste ich aufstehen, weil meine Schicht um 7 Uhr beginnt."
+      - "In der Schicht war ich sehr müde. @Jonas fragte: „Warum bist du so müde?“ – „Der Nachbar oben spielt jede Nacht Gitarre. Die Musik stört mich.“"
+      - "@Jonas antwortete: „Wenn die Musik dich stört, musst du mit dem Nachbarn sprechen. Sprich freundlich, aber sprich! Vielleicht spielt der Nachbar dann leise.“"
+    next: weber
+
+  - id: weber
+    image: ch14/weber.webp
+    paragraphs:
+      - "Um 19 Uhr nehme ich das Telefon und spreche mit Frau @Weber."
+      - "„Frau @Weber, der Nachbar oben spielt jede Nacht Gitarre. Ich weiß nicht, ob ich mit dem Nachbarn sprechen muss.“"
+      - "„Lesen Sie die Hausordnung, @Ana! Jedes Haus hat eine Hausordnung. In der Hausordnung ist eine Regel: 22 Uhr bis 6 Uhr ist Ruhe.“"
+      - "„Wenn Sie freundlich sind, ist der Nachbar auch freundlich. Vielleicht weiß der Mann nicht, ob man die Musik unten hört.“"
+      - "„Und wenn der Nachbar böse ist?“ – „Dann haben Sie die Hausordnung. Aber ich denke, der Nachbar ist nicht böse.“"
+      - "Ich lese die Hausordnung. Die Regel ist: 22 Uhr bis 6 Uhr ist Ruhe."
+      - "Was mache ich? Ich kann einen Zettel schreiben. Oder ich nehme die Treppe und klingle oben."
+    choices:
+      - text: "Ich schreibe einen Zettel."
+        goto: zettel
+      - text: "Ich nehme die Treppe und klingle."
+        goto: klingeln
+
+  - id: zettel
+    paragraphs:
+      - "Ich schreibe einen Zettel: „Hallo! Ich wohne unten. Die Gitarre ist schön, aber in der Nacht kann ich nicht schlafen. Können Sie bitte leiser spielen? @Ana“"
+      - "Dann denke ich: Ein Zettel ist nicht sehr freundlich. Ich nehme den Zettel und die Treppe, und oben klingle ich."
+    next: tuer
+
+  - id: klingeln
+    paragraphs:
+      - "Ich nehme die Treppe. Oben ist eine Tür, und ich höre die Gitarre. Ich klingle. Ich klingle laut. Die Gitarre ist laut, und der Mann hört mich nicht."
+      - "Ich klingle wieder. Endlich ist die Gitarre leise."
+    next: tuer
+
+  - id: tuer
+    image: ch14/tuer.webp
+    paragraphs:
+      - "Ein Mann kommt: groß, jung, mit Gitarre."
+      - "„Hallo! Ich bin @Ana. Ich wohne unten.“ – „Hallo, ich heiße @Tim @Vogel. Gibt es ein Problem?“"
+      - "„Ja, ein bisschen. Die Gitarre ist schön, aber in der Nacht ist die Gitarre sehr laut. Ich höre die Musik unten.“"
+      - "Herr @Vogel ist nicht böse. Herr @Vogel versteht."
+      - "„Das wusste ich nicht. Ich übe für ein Konzert. Samstag ist das Konzert.“"
+      - "„Ich verstehe. Aber ich muss um 6 Uhr aufstehen. Wenn Sie bis 1 Uhr üben, kann ich nicht schlafen.“"
+      - "„Das verstehe ich. Haben Sie eine Lösung?“ – „Vielleicht: Wenn Sie bis 22 Uhr üben, ist das kein Problem. Das ist auch die Regel in der Hausordnung.“"
+      - "„Bis 22 Uhr? Okay. Und Samstag und Sonntag?“"
+      - "„Samstag und Sonntag stehe ich nicht so früh auf. Dann können Sie bis 23 Uhr spielen.“ – „Das ist eine gute Lösung!“"
+    next: treppe
+
+  - id: treppe
+    image: ch14/treppe.webp
+    paragraphs:
+      - "Dienstag, 6 Uhr 30. Ich nehme die Treppe, und dort kommt Herr @Vogel."
+      - "„Hallo, @Ana! Und? Haben Sie gut geschlafen?“ – „Ja, sehr gut! Die Nacht war ruhig.“"
+      - "„Ich habe gestern leise gespielt. Und jetzt habe ich einen Zettel in der Wohnung. Der Zettel sagt: 22 Uhr, leise!“"
+      - "„Toll! Jetzt stört mich die Musik nicht. Leise ist gut.“"
+      - "„Ein Zettel? Das ist gut. Ich habe auch einen Zettel geschrieben, aber ich habe den Zettel nicht gebracht.“ Herr @Vogel findet das toll."
+      - "Dann gehe ich in das Café, und Herr @Vogel geht nach Hause. Heute übt Herr @Vogel bis 22 Uhr, und dann ist Ruhe."
+      - "Herr @Vogel fragt: „Kennen Sie die Nachbarn im Haus?“"
+      - "Ich antworte: „Nein, ich kenne die Nachbarn nicht. Ich wohne 2 Wochen hier.“"
+      - "„Vielleicht machen wir ein Fest für das Haus? Dann kennen wir die Nachbarn.“"
+      - "„Vielleicht! Aber nicht bis 1 Uhr in der Nacht!“ Herr @Vogel antwortet: „Nein! Bis 22 Uhr, und dann leise!“"
+      - "Jetzt klingle ich manchmal oben, und wir trinken einen Kaffee. Und wenn Herr @Vogel klingelt, bringt Herr @Vogel Kuchen."
+    next: konzert
+
+  - id: konzert
+    image: ch14/konzert.webp
+    paragraphs:
+      - "Herr @Vogel fragt: „Ich weiß nicht, ob Sie gern Musik hören. Aber kommen Sie Samstag? Das Konzert ist im Café @Luna.“"
+      - "„Ja, gern! Wenn ich Zeit habe, komme ich. Samstag habe ich bis 18 Uhr Schicht.“ – „Das Konzert beginnt um 20 Uhr.“"
+      - "„Gut! Dann sehen wir uns Samstag.“ – „Ja, bis Samstag! Und danke, @Ana. Wenn die Musik wieder stört, klingeln Sie bitte!“"
+      - "In der Nacht ist es ruhig. Ich höre keine Gitarre. Ich schlafe gut, und um 6 Uhr bin ich nicht müde."
+      - "Samstag gehe ich mit @Jonas in das Café. Herr @Vogel spielt, und die Musik ist toll."
+      - "Um 22 Uhr fragt Herr @Vogel: „Und? War die Musik laut?“"
+      - "„Nein! Hier ist es gut, wenn die Musik laut ist. Aber zu Hause, in der Nacht …“ – „… ist Ruhe. Ich weiß!“"
+      - "Ich sage @Jonas: „Danke! Wenn man freundlich ist, findet man eine Lösung.“"
+
+voice_mission:
+  npc: herr_vogel
+  goal_pt: "Fale com o Herr Vogel sobre o barulho com educação e proponha uma solução com wenn (ex.: Wenn Sie bis 22 Uhr üben, …)."
+  success_criteria:
+    - any_lemma: [laut, leise, Gitarre, Musik, Ruhe, Nacht, schlafen, stören]
+    - any_lemma: [wenn]
+      and_any: [üben, spielen, Uhr, können, bis]
+  max_turns: 7
+  offline_dialogue: ch14_vogel

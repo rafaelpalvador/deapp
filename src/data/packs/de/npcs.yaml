@@ -22,3 +22,6 @@
 - id: frau_krueger
   name: Frau Krüger
   persona: "Dona do café onde Ana trabalha, 50 anos, direta e justa. Organiza os turnos da semana e gosta de saber como foi o dia."
+- id: herr_vogel
+  name: Herr Vogel
+  persona: "Vizinho de cima, 35 anos, músico (violão), simpático mas distraído. Ensaia à noite para um show e não sabe que incomoda."
