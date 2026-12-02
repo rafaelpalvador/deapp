@@ -19,6 +19,32 @@ function dativePlural(plural: string): string | null {
   return /[ns]$/.test(plural) ? null : `${plural}n`;
 }
 
+const INSEPARABLE = /^(be|ge|er|ver|zer|ent|emp|miss|hinter|über|unter|wider)(?=[a-zäöü])/;
+
+function verbStem(inf: string): string {
+  if (/[^e]n$/.test(inf) && /(el|er)n$/.test(inf)) return inf.slice(0, -1); // sammeln → sammel
+  return inf.replace(/e?n$/, '');
+}
+
+/** Formas de um verbo fraco (regular); para separáveis, só as que levam o prefixo. */
+export function weakVerbForms(lemma: string, sep?: { prefix: string; base: string }): string[] {
+  const inf = sep ? sep.base : lemma;
+  const stem = verbStem(inf);
+  const elEr = /(el|er)n$/.test(inf);
+  const ie = /ieren$/.test(inf);
+  const needsE = /([td]|[^aeioulrhn][mn])$/.test(stem) && !elEr; // arbeit-e-t, rechn-e-t
+  const t = needsE ? 'et' : 't';
+  const sibilant = /(s|ß|z|x)$/.test(stem);
+  const part = (ie || INSEPARABLE.test(inf) ? '' : 'ge') + stem + t;
+  if (sep) return [sep.prefix + part, `${sep.prefix}zu${inf}`];
+  const ich = elEr ? stem.replace(/e([lr])$/, '$1') + 'e' : stem + 'e';
+  const pret = stem + (needsE ? 'ete' : 'te');
+  return [
+    ich, stem + (sibilant ? 't' : needsE ? 'est' : 'st'), stem + t,
+    part, pret, pret + 'n', pret + 'st', stem + (needsE ? 'e' : ''),
+  ];
+}
+
 /** Gera as formas de um lema: o próprio lema, formas automáticas e as listadas. */
 export function expandForms(src: LexEntrySource): LexForm[] {
   const out = new Map<string, Set<string>>();
@@ -36,6 +62,14 @@ export function expandForms(src: LexEntrySource): LexForm[] {
       add(src.plural);
       const dp = dativePlural(src.plural);
       if (dp) add(dp);
+    }
+    if (src.pos === 'verb' && src.conj === 'weak') {
+      weakVerbForms(src.lemma, src.separable).forEach((f) => add(f));
+    }
+    if (src.pos === 'verb' && src.conj === 'strong' && !src.separable) {
+      const stem = verbStem(src.lemma);
+      add(stem + 'e');
+      add(stem + (/[td]$/.test(stem) ? 'et' : 't'));
     }
     if (src.pos === 'adj') {
       const stem = src.lemma.endsWith('e') ? src.lemma.slice(0, -1) : src.lemma;

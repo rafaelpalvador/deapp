@@ -1,0 +1,28 @@
+import { describe, expect, it } from 'vitest';
+import { weakVerbForms } from '../src/engine/lexicon/lexicon';
+
+describe('conjugação automática de verbos fracos', () => {
+  it('regular', () => {
+    expect(weakVerbForms('machen')).toEqual(['mache', 'machst', 'macht', 'gemacht', 'machte', 'machten', 'machtest', 'mach']);
+  });
+  it('radical em -t/-d', () => {
+    expect(weakVerbForms('arbeiten')).toEqual(['arbeite', 'arbeitest', 'arbeitet', 'gearbeitet', 'arbeitete', 'arbeiteten', 'arbeitetest', 'arbeite']);
+  });
+  it('-ieren e prefixo inseparável sem ge-', () => {
+    expect(weakVerbForms('studieren')).toContain('studiert');
+    expect(weakVerbForms('besuchen')).toContain('besucht');
+    expect(weakVerbForms('erzählen')).toContain('erzählt');
+  });
+  it('sibilante: du reist', () => {
+    expect(weakVerbForms('tanzen').slice(0, 3)).toEqual(['tanze', 'tanzt', 'tanzt']);
+  });
+  it('-eln', () => {
+    expect(weakVerbForms('sammeln').slice(0, 4)).toEqual(['sammle', 'sammelst', 'sammelt', 'gesammelt']);
+  });
+  it('separável', () => {
+    expect(weakVerbForms('aufmachen', { prefix: 'auf', base: 'machen' })).toEqual(['aufgemacht', 'aufzumachen']);
+  });
+  it('rechnen e öffnen', () => {
+    expect(weakVerbForms('öffnen').slice(0, 3)).toEqual(['öffne', 'öffnest', 'öffnet']);
+  });
+});

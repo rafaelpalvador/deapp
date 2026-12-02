@@ -33,22 +33,22 @@ export const CEFR: Record<Cefr, CefrParams> = {
     missionTurns: [4, 6], transcriptVisible: false, starterHints: true, fullWhitelistInPrompt: true,
   },
   B1: {
-    ttsRate: 0.95, maxNewLemmas: 30, coverage: [0.96],
+    ttsRate: 0.95, maxNewLemmas: 60, coverage: [0.96],
     maxSentenceWords: 22, npcMaxWords: 40, npcNewPerReply: 2, npcNewPerMission: 5,
     missionTurns: [6, 10], transcriptVisible: false, starterHints: false, fullWhitelistInPrompt: false,
   },
   B2: {
-    ttsRate: 1.0, maxNewLemmas: 40, coverage: [0.97],
+    ttsRate: 1.0, maxNewLemmas: 120, coverage: [0.97],
     maxSentenceWords: 30, npcMaxWords: 60, npcNewPerReply: 3, npcNewPerMission: 8,
     missionTurns: [8, 14], transcriptVisible: false, starterHints: false, fullWhitelistInPrompt: false,
   },
   C1: {
-    ttsRate: 1.05, maxNewLemmas: 80, coverage: [0.98],
+    ttsRate: 1.05, maxNewLemmas: 160, coverage: [0.98],
     maxSentenceWords: null, npcMaxWords: 90, npcNewPerReply: 5, npcNewPerMission: null,
     missionTurns: null, transcriptVisible: false, starterHints: false, fullWhitelistInPrompt: false,
   },
   C2: {
-    ttsRate: 1.1, maxNewLemmas: 120, coverage: [0.98],
+    ttsRate: 1.1, maxNewLemmas: 200, coverage: [0.98],
     maxSentenceWords: null, npcMaxWords: null, npcNewPerReply: 8, npcNewPerMission: null,
     missionTurns: null, transcriptVisible: false, starterHints: false, fullWhitelistInPrompt: false,
   },

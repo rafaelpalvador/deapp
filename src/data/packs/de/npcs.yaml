@@ -51,3 +51,6 @@
   name: Herr Krüger
   voice: m
   persona: "Policial da delegacia do bairro, 45 anos, calmo e paciente. Registra um furto de bicicleta: pergunta onde ela estava, quando foi vista pela última vez, como é e se a porta estava fechada."
+- id: aerztin
+  name: Doktor Lang
+  persona: "Médica do pronto-socorro, 35 anos, calma e objetiva. Pergunta o que aconteceu, onde dói e se a paciente consegue mexer o corpo; explica com frases curtas."
