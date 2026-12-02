@@ -1,0 +1,7 @@
+id: m16_weg
+after: de_b1_ch16
+lemmas: [auf, an, über, neben, links, rechts, geradeaus, Ampel, Ecke, liegen]
+paragraphs:
+  - "Wo liegt die Karte? Die Karte liegt auf dem Tisch, neben dem Helm."
+  - "Ich fahre geradeaus, und an der Ampel fahre ich links. Dann fahre ich über die Brücke."
+  - "An der Ecke fahre ich rechts. Dort ist das Café, neben dem Park."

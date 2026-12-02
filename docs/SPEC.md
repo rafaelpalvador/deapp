@@ -491,6 +491,13 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - O genitivo continua no B1 (`grammar.yaml`): o capítulo 11 ficou como revisão, sem genitivo.
 - A missão do capítulo 12 é uma só (Lena); a despedida dos outros NPCs acontece no texto.
 
+### Fase 8: Arco B1, capítulos 13–16
+
+- Planejamento do B1 (§17) e itens gramaticais do nível em `grammar.yaml`.
+- Capítulos 13 (Alltag), 14 (Nachbar), 15 (Amt) e 16 (Fahrrad) com missões (Frau Krüger, Herr Vogel, Frau Lindner, Herr Schmidt), diálogos offline e microcenas.
+- Präteritum marcado nas formas dos verbos; `wenn`/`ob`, `zu` e as preposições de duas vias marcados no lema.
+- A voz passiva ficou para depois: o capítulo 15 trata só do infinitivo com `zu`.
+
 ---
 
 ## 13. Arco do MVP: "Fünf Tage in Leipzig" (A1)
@@ -573,7 +580,7 @@ Ana fica em Leipzig depois do A2: mora sozinha, trabalha no café da Frau Krüge
 |---|---|---|---|---|
 | 13 | Der neue Alltag | `praeteritum` (ging, kam, machte) | rotina, trabalho no café, diário | **Frau Krüger**: combinar os horários da semana e contar como foi ontem |
 | 14 | Der Nachbar | `nebensatz_wenn` (wenn, ob) | barulho, regras da casa, vizinhança | **Herr Vogel**: resolver o barulho com educação ("Wenn Sie …, dann …") |
-| 15 | Das Amt | `zu_infinitiv`, `passiv_praesens` (reconhecimento) | prefeitura, formulário, documentos | **Frau Lindner** (Bürgeramt): fazer a Anmeldung e perguntar o que falta |
+| 15 | Das Amt | `zu_infinitiv` (`passiv_praesens` adiado) | prefeitura, formulário, documentos | **Frau Lindner** (Bürgeramt): fazer a Anmeldung e perguntar o que falta |
 | 16 | Das Fahrrad | `wechselpraepositionen` | bicicleta, cidade, direções, oficina | **Passant**: pedir e entender o caminho |
 | 17 | Besuch aus Warschau | `konjunktiv2` (würde, hätte, wäre, könnte) | planos, desejos, turismo | **Lena**: planejar o fim de semana com sugestões ("Wir könnten …") |
 | 18 | Die Bewerbung | `relativsatz` | profissão, carta de candidatura, qualidades | **Herr Becker** (RH): entrevista de emprego de verdade |
@@ -582,6 +589,6 @@ Ana fica em Leipzig depois do A2: mora sozinha, trabalha no café da Frau Krüge
 
 Detecção pelo linter: cada item é marcado nas formas do léxico (`ging` → `praeteritum`, `würde` → `konjunktiv2`), no lema (`wenn`, `ob` → `nebensatz_wenn`; `sich` → `reflexive_verben`) ou no chunk (`um … zu`). A ordem do verbo no fim e a regência das preposições de duas vias não são verificadas automaticamente: entram na revisão humana do `draft-chapter.ts`.
 
-Novos NPCs (`npcs.yaml`): Frau Krüger, Herr Vogel, Frau Lindner, um passante, Herr Becker.
+Novos NPCs (`npcs.yaml`): Frau Krüger, Herr Vogel, Frau Lindner, Herr Schmidt (passante), Herr Becker.
 
 **Pronto quando:** os capítulos 13 a 16 estão jogáveis (primeira metade); a segunda metade (17 a 20) vem numa fase seguinte.

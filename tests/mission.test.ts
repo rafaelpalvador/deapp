@@ -20,8 +20,8 @@ describe('análise da fala', () => {
 
   it('lista palavras fora do léxico, mas ignora nomes permitidos', () => {
     const names = missionNames(pack);
-    const a = analyzeUtterance('Hallo Jonas, ich möchte Fahrrad', lexicon, names);
-    expect(a.unknownForms).toContain('Fahrrad');
+    const a = analyzeUtterance('Hallo Jonas, ich möchte Motorrad', lexicon, names);
+    expect(a.unknownForms).toContain('Motorrad');
     expect(a.unknownForms).not.toContain('Jonas');
   });
 });
@@ -129,7 +129,7 @@ describe('memória da missão', () => {
   });
 });
 
-describe('missões do A2', () => {
+describe('missões do A2 e B1', () => {
   const byId = (id: string) => pack.chapters.find((c) => c.id === id)!;
 
   it('reconhece Perfekt, verbos separáveis e chunks nas falas do A2', () => {
@@ -148,7 +148,7 @@ describe('missões do A2', () => {
   });
 
   it('todo diálogo offline do A2 tem caminho até o fim', () => {
-    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12']) {
+    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12', 'de_b1_ch13', 'de_b1_ch14', 'de_b1_ch15', 'de_b1_ch16']) {
       const d = byId(id).voice_mission!.offline!;
       expect(dialoguePaths(d).length).toBeGreaterThan(0);
     }
@@ -159,6 +159,10 @@ describe('missões do A2', () => {
     ['de_a2_ch10', 'Leider kann ich nicht kommen, weil ich lernen muss.'],
     ['de_a2_ch11', 'Ich habe Erfahrung, und ich spreche Englisch und Portugiesisch.'],
     ['de_a2_ch12', 'Ich werde dich vermissen. Ich besuche dich in Warschau.'],
+    ['de_b1_ch13', 'Montag kann ich arbeiten. Gestern war das Café voll, und ein Kunde war laut.'],
+    ['de_b1_ch14', 'Die Gitarre ist in der Nacht laut. Wenn Sie bis 22 Uhr üben, kann ich schlafen.'],
+    ['de_b1_ch15', 'Ich möchte die Anmeldung machen. Brauchen Sie den Pass und den Mietvertrag?'],
+    ['de_b1_ch16', 'Entschuldigung, wo ist der Bahnhof? An der Ampel links oder rechts?'],
   ])('a missão de %s aceita uma resposta típica', (id, utterance) => {
     const a = analyzeUtterance(utterance, lexicon, missionNames(pack));
     expect(a.unknownForms).toEqual([]);

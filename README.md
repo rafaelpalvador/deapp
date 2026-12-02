@@ -15,7 +15,8 @@ Projeto pessoal. A especificação completa está em [docs/SPEC.md](docs/SPEC.md
 | 5. Polimento e métricas | ✅ |
 | 6. Arco A2, capítulos 6–8 (SPEC §16) | ✅ |
 | 7. Arco A2, capítulos 9–12 | ✅ |
-| 8. Arco B1 | — |
+| 8. Arco B1, capítulos 13–16 (SPEC §17) | ✅ |
+| 9. Arco B1, capítulos 17–20 | — |
 
 ## Comandos
 
@@ -44,7 +45,7 @@ O APK é assinado com a chave de sideload em `android/keystore/` (sempre a mesma
 - ▶ ao lado de cada parágrafo lê o texto em voz alta, frase por frase; 🔊/🐢 no topo alterna a velocidade.
 - Palavras novas têm sublinhado pontilhado na primeira vez que aparecem.
 - As palavras que você traduz ou consulta várias vezes vão para "Para reciclar" (toque no contador da tela inicial).
-- A partir do A2 (capítulo 6) a fala do NPC na missão fica oculta: toque em *Mostrar texto* se precisar.
+- A partir do A2 (capítulo 6) a fala do NPC na missão fica oculta: toque em *Mostrar texto* se precisar. No B1 (capítulo 13) não há mais sugestões de frases para começar.
 
 ### Progresso e métricas
 

@@ -1,0 +1,8 @@
+id: m13_tagebuch
+after: de_b1_ch13
+lemmas: [Tagebuch, Schicht, Kunde, Kollege, zuerst, danach, endlich, schon, noch, oft]
+paragraphs:
+  - "Im Tagebuch schreibe ich: Heute begann meine Schicht um 7 Uhr. @Jonas war schon hier."
+  - "Zuerst machten wir Kaffee, danach kamen die Kunden. Ein Kunde wartete lange, und der Kunde war nicht froh."
+  - "Mein Kollege @Jonas half mir oft. Um 14 Uhr war die Schicht endlich fertig."
+  - "Um 19 Uhr lernte ich noch Deutsch, und dann schrieb ich das Tagebuch."

@@ -1,0 +1,8 @@
+id: m15_formular
+after: de_b1_ch15
+lemmas: [zu, Amt, Anmeldung, ausfüllen, unterschreiben, vergessen, versuchen, wichtig, einfach, Hilfe]
+paragraphs:
+  - "@Jonas hat eine neue Wohnung. Ich sage: „Die Anmeldung ist wichtig. Du musst in das Amt gehen!“"
+  - "@Jonas versucht, das Formular auszufüllen. „Das ist nicht einfach!“ – „Ich helfe dir.“"
+  - "Mit Hilfe ist es einfach. @Jonas füllt das Formular aus. Dann unterschreibt @Jonas, und @Jonas geht in das Amt."
+  - "„Und den Pass? Hast du den Pass vergessen?“ – „Nein, der Pass ist hier! Es ist wichtig, den Pass nicht zu vergessen.“"

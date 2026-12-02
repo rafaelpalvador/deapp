@@ -1,0 +1,7 @@
+id: m14_ruhe
+after: de_b1_ch14
+lemmas: [wenn, ob, Ruhe, leise, stören, fragen, antworten, vielleicht, jetzt, kennen]
+paragraphs:
+  - "Herr @Vogel fragt: „Stört Sie die Gitarre jetzt?“ Ich antworte: „Nein, jetzt ist die Gitarre leise.“"
+  - "„Ich weiß nicht, ob Sie die Nachbarn kennen. Vielleicht machen wir ein Fest für das Haus?“"
+  - "„Gern! Wenn das Fest bis 22 Uhr geht, ist es kein Problem. Dann ist Ruhe.“"
