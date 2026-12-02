@@ -70,3 +70,4 @@ voice_mission:
       and_any: [Zimmer]
   max_turns: 4
   starter_hints: ["Wo ist …?", "Das Zimmer ist …"]
+  offline_dialogue: ch01_weber

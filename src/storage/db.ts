@@ -17,6 +17,8 @@ export interface ProgressRow {
   /** Flags e afinidade acumuladas dos capítulos concluídos. */
   flags: StoryState['flags'];
   affinity: StoryState['affinity'];
+  /** Capítulos cuja missão de conversa foi cumprida (todos os critérios). */
+  missions?: string[];
 }
 
 export interface SettingRow {
@@ -30,7 +32,7 @@ export interface LogRow {
   ts: number;
   pack: string;
   chapter: string;
-  type: 'hint' | 'scene_done' | 'chapter_done';
+  type: 'hint' | 'scene_done' | 'chapter_done' | 'mission_done';
   lemma?: string;
   level?: number;
   ctx?: string;
@@ -60,21 +62,27 @@ export interface Backup {
   log: LogRow[];
 }
 
+/** Configurações que ficam só no aparelho (não entram no backup nem são apagadas pela importação). */
+export const PRIVATE_SETTINGS = ['ai'];
+
 export async function exportBackup(): Promise<Backup> {
   const [memories, progress, settings, log] = await Promise.all([
     db.memories.toArray(), db.progress.toArray(), db.settings.toArray(), db.log.toArray(),
   ]);
-  return { app: 'wortweg', version: 1, exportedAt: new Date().toISOString(), memories, progress, settings, log };
+  // a configuração da IA (com a chave) nunca sai do aparelho
+  const safe = settings.filter((r) => !PRIVATE_SETTINGS.includes(r.key));
+  return { app: 'wortweg', version: 1, exportedAt: new Date().toISOString(), memories, progress, settings: safe, log };
 }
 
 export async function importBackup(data: unknown): Promise<void> {
   const b = data as Backup;
   if (!b || b.app !== 'wortweg' || b.version !== 1) throw new Error('Arquivo de backup inválido.');
   await db.transaction('rw', [db.memories, db.progress, db.settings, db.log], async () => {
-    await Promise.all([db.memories.clear(), db.progress.clear(), db.settings.clear(), db.log.clear()]);
+    await Promise.all([db.memories.clear(), db.progress.clear(), db.log.clear()]);
+    await db.settings.where('key').noneOf(PRIVATE_SETTINGS).delete();
     await db.memories.bulkPut(b.memories);
     await db.progress.bulkPut(b.progress);
-    await db.settings.bulkPut(b.settings);
+    await db.settings.bulkPut(b.settings.filter((r) => !PRIVATE_SETTINGS.includes(r.key)));
     await db.log.bulkPut(b.log.map(({ id: _id, ...rest }) => rest));
   });
 }

@@ -12,12 +12,13 @@ import { Word } from './Word';
 interface Props {
   chapter: Chapter;
   onExit(): void;
+  onMission(): void;
 }
 
 const occKey = (pid: string, si: number, ti: number) => `${pid}:${si}:${ti}`;
 const touchKey = (pid: string, lemma: string) => `${pid}|${lemma}`;
 
-export function Reader({ chapter, onExit }: Props) {
+export function Reader({ chapter, onExit, onMission }: Props) {
   const game = useGame();
   const [story, setStory] = useState<StoryState>(() => {
     const cur = game.progress.current;
@@ -138,7 +139,7 @@ export function Reader({ chapter, onExit }: Props) {
     setBusy(false);
   }
 
-  if (finished) return <ChapterEnd chapter={chapter} stats={stats} onExit={onExit} />;
+  if (finished) return <ChapterEnd chapter={chapter} stats={stats} onExit={onExit} onMission={onMission} />;
 
   // ---- render ------------------------------------------------------------
 

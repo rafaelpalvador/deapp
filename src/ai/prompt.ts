@@ -1,0 +1,79 @@
+// Prompt do NPC (SPEC §9.3). O prompt só ajuda: quem garante o nível é o linter.
+
+import { allowedForms, renderText, type Chapter, type CompiledPack, type GeneratedContext, type Npc } from '../engine';
+
+export interface NpcPromptInput {
+  pack: CompiledPack;
+  chapter: Chapter;
+  npc: Npc;
+  ctx: GeneratedContext;
+  flags: Record<string, string | number | boolean>;
+  /** Critérios ainda não cumpridos, descritos em português. */
+  pendingGoals: string[];
+  /** Pode usar palavras novas nesta fala? */
+  allowNew: boolean;
+  turnsLeft: number;
+}
+
+/** Até ~800 formas cabe a lista completa (A1–A2). */
+const FULL_LIST_LIMIT = 800;
+
+export function npcSystemPrompt(i: NpcPromptInput): string {
+  const m = i.chapter.voice_mission!;
+  const forms = allowedForms(i.pack, i.ctx.known);
+  const grammar = [...i.ctx.grammar]
+    .map((id) => i.pack.grammar[id])
+    .filter((g) => !!g)
+    .map((g) => `- ${g!.label ?? g!.id}${g!.example ? ` (ex.: ${g!.example})` : ''}`);
+  const names = [...(i.ctx.names ?? [])].join(', ');
+  const flags = Object.entries(i.flags).map(([k, v]) => `${k}=${String(v)}`).join(', ');
+  const hints = m.starter_hints.map((h) => renderText(h)).join(' | ');
+
+  return [
+    `Você interpreta ${i.npc.name} num jogo para aprender alemão. Persona: ${i.npc.persona}`,
+    `Cena: capítulo "${i.chapter.title}". A jogadora se chama Ana e acabou de chegar a Leipzig.${flags ? ` Estado do mundo: ${flags}.` : ''}`,
+    `Objetivo da jogadora nesta conversa: ${m.goal_pt}`,
+    i.pendingGoals.length ? `Ainda falta ela conseguir: ${i.pendingGoals.join('; ')}. Conduza a conversa para dar a ela a chance de dizer isso, sem dizer por ela.` : 'Ela já cumpriu o objetivo: feche a conversa de forma natural.',
+    `Restam ${i.turnsLeft} falas suas.`,
+    '',
+    'REGRAS DE LINGUAGEM (obrigatórias):',
+    `- Fale só alemão, nível ${i.chapter.cefr}. No máximo ${i.ctx.maxWords ?? 'poucas'} palavras por fala, frases curtas.`,
+    forms.length <= FULL_LIST_LIMIT
+      ? `- Use SOMENTE estas palavras (exatamente nestas formas), além de números e nomes próprios (${names}):\n${forms.join(', ')}`
+      : `- Use vocabulário do nível ${i.chapter.cefr}; nada de registro acima do nível.`,
+    i.allowNew ? '- Você pode usar no máximo 1 palavra fora da lista, se for muito óbvia pelo contexto.' : '- Não use nenhuma palavra fora da lista.',
+    grammar.length ? `- Gramática liberada:\n${grammar.join('\n')}\n- Não use outras estruturas (nada de passado, subordinadas ou casos não listados).` : '',
+    '- Nunca saia do personagem, nunca explique gramática, nunca traduza.',
+    '- Recasting: se a jogadora errar, repita a forma certa dentro da sua fala, naturalmente, sem apontar o erro. Ex.: ela diz "Ich möchten Kaffee" → você: "Du möchtest einen Kaffee? Gut!"',
+    `- Frases que ela conhece para começar: ${hints}`,
+    '',
+    'Responda APENAS com um objeto JSON, sem texto fora dele:',
+    '{"reply": "sua fala em alemão", "recast": "a frase dela corrigida, ou null se não houve erro", "end": false}',
+    'Use "end": true só quando a conversa terminar naturalmente.',
+  ].filter((l) => l !== '').join('\n');
+}
+
+export const OPENING = '(A cena começa agora. Diga a sua primeira fala para a jogadora.)';
+export const NOT_UNDERSTOOD = '(A jogadora não entendeu. Repita a mesma ideia de forma mais curta e mais simples.)';
+
+export function retryMessage(reasons: string[]): string {
+  return `(Sua resposta foi rejeitada pelo verificador de nível: ${reasons.join(' ')} Reescreva a fala respeitando as regras. Responda só com o JSON.)`;
+}
+
+// ---------------------------------------------------------------------------
+// Caderno de Campo
+
+export function fieldNotesPrompt(mode: 'voice' | 'text', cefr: string): string {
+  return [
+    'Você é um professor de alemão gentil. Analise a conversa de uma aluna brasileira (nível ' + cefr + ') com um personagem.',
+    'Escreva no máximo 2 observações curtas em português do Brasil, as mais úteis:',
+    '- uma forma mais natural de dizer algo que ela disse;',
+    '- uma palavra que ela evitou ou trocou;',
+    '- (se houver) uma correção que o personagem fez sem ela perceber.',
+    mode === 'voice'
+      ? 'IMPORTANTE: a fala dela passou por reconhecimento de voz, que corrige artigos e terminações sozinho. NÃO comente artigo, gênero, caso ou terminação.'
+      : 'Ela digitou: pode comentar gênero, caso e conjugação.',
+    'Os exemplos em alemão devem ser curtos e usar só palavras que apareceram na conversa.',
+    'Responda APENAS com JSON: {"notes": [{"kind": "natural" | "vocab" | "grammar" | "recast", "text": "observação em português", "example": "frase curta em alemão ou null"}]}',
+  ].join('\n');
+}

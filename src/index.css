@@ -16,3 +16,12 @@ html, body {
 .word {
   touch-action: manipulation;
 }
+
+/* NPC "pensando" (SPEC §9.2: animação, não carregamento) */
+@keyframes thinking {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+.thinking-dots {
+  animation: thinking 1.2s ease-in-out infinite;
+}

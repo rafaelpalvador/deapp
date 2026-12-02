@@ -7,8 +7,8 @@ export interface SessionStats {
   hold: number;
 }
 
-/** Fim de capítulo: métricas da leitura e prévia da missão de conversa (Fase 3). */
-export function ChapterEnd({ chapter, stats, onExit }: { chapter: Chapter; stats: SessionStats; onExit(): void }) {
+/** Fim de capítulo: métricas da leitura e convite para a missão de conversa. */
+export function ChapterEnd({ chapter, stats, onExit, onMission }: { chapter: Chapter; stats: SessionStats; onExit(): void; onMission(): void }) {
   const { pack } = useGame();
   const m = chapter.voice_mission;
   const npc = m ? pack.npcs[m.npc] : undefined;
@@ -34,7 +34,7 @@ export function ChapterEnd({ chapter, stats, onExit }: { chapter: Chapter; stats
 
       {m && (
         <section className="rounded-2xl border border-amber-200 bg-amber-50 p-5">
-          <div className="text-xs uppercase tracking-wide text-amber-700">Missão de conversa · em breve (Fase 3)</div>
+          <div className="text-xs uppercase tracking-wide text-amber-700">Missão de conversa</div>
           <h2 className="mt-1 font-serif text-xl">{npc?.name ?? m.npc}</h2>
           <p className="mt-2 text-stone-700">{m.goal_pt}</p>
           <div className="mt-3 flex flex-wrap gap-2">
@@ -42,7 +42,9 @@ export function ChapterEnd({ chapter, stats, onExit }: { chapter: Chapter; stats
               <span key={i} className="rounded-full bg-white px-3 py-1 font-serif text-sm text-stone-700">{renderText(h)}</span>
             ))}
           </div>
-          <p className="mt-3 text-xs text-stone-500">Por enquanto, treine em voz alta: diga as frases para você mesmo.</p>
+          <button className="mt-4 w-full rounded-full bg-amber-600 px-6 py-3 text-white" onClick={onMission}>
+            Conversar com {npc?.name ?? m.npc} →
+          </button>
         </section>
       )}
 

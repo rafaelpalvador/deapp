@@ -73,6 +73,23 @@ export interface PackMeta {
   seed: string[];
   /** Ids dos capítulos em ordem (nome do arquivo sem extensão). */
   chapters: string[];
+  /** Nomes próprios que a IA pode usar sem @ (personagens, cidade). */
+  names?: string[];
+}
+
+/** Diálogo ramificado pré-escrito: a missão sem internet ou sem IA. */
+export interface DialogueNodeSource {
+  npc: string;
+  options?: { say: string; next: string }[];
+  end?: boolean;
+}
+
+export interface OfflineDialogueSource {
+  id: string;
+  start: string;
+  /** Fala usada quando a IA falha (sem internet, ou nenhuma resposta passa no linter). */
+  fallback: string;
+  nodes: Record<string, DialogueNodeSource>;
 }
 
 export interface ChoiceSource {
@@ -126,6 +143,7 @@ export interface PackSource {
   grammar: GrammarItem[];
   npcs: Npc[];
   chapters: ChapterSource[];
+  dialogues?: Record<string, OfflineDialogueSource>;
 }
 
 // ---------------------------------------------------------------------------
@@ -174,8 +192,22 @@ export interface Scene {
   choices: Choice[];
 }
 
+export interface DialogueNode {
+  npc: Sentence[];
+  options: { say: Sentence[]; next: string }[];
+  end: boolean;
+}
+
+export interface OfflineDialogue {
+  id: string;
+  start: string;
+  fallback: Sentence[];
+  nodes: Record<string, DialogueNode>;
+}
+
 export interface Mission extends Omit<MissionSource, 'starter_hints'> {
   starter_hints: Sentence[][];
+  offline?: OfflineDialogue;
 }
 
 export interface Chapter {
@@ -200,6 +232,7 @@ export interface CompiledPack {
   native: string;
   title: string;
   seed: string[];
+  names: string[];
   lexicon: Record<string, LexEntry>;
   grammar: Record<string, GrammarItem>;
   npcs: Record<string, Npc>;

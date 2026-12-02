@@ -230,6 +230,7 @@ Uma única implementação, usada por **`lint-pack.ts`** (build), pela **valida�
 | L10 | **Ramos de escolha não introduzem lemas novos**: a primeira ocorrência de um lema novo tem de estar numa cena por onde passam todos os caminhos. O texto das escolhas só usa palavras já vistas | erro |
 | L11 | Todos os caminhos do grafo de cenas são válidos (L2–L7 calculados por caminho) | erro |
 | L12 | A missão (`starter_hints`, `success_criteria`) só usa lemas conhecidos ao fim do capítulo e o NPC existe (erro); avisa se nenhum critério usa um lema novo do capítulo | erro/aviso |
+| L13 | Diálogo offline: existe; falas do NPC e a de reserva passam no `lintGenerated` com o vocabulário do fim do capítulo e sem palavras novas; opções dentro do limite de palavras; toda opção aponta para um nó existente; todo nó sem opções é final; há caminho até um final (erro). Avisa se nenhum caminho de opções cumpre todos os `success_criteria` | erro/aviso |
 | S1–S4 | Estrutura: `goto`/`next` para cena inexistente, cena inalcançável, ciclo, cena sem saída que não é a final | erro |
 | X1–X6 | Léxico: lema duplicado, base de separável ausente, forma ambígua, item gramatical inexistente, `seed`/`new_lemmas` fora do léxico, forma desconhecida ou ambígua no texto | erro/aviso |
 
@@ -293,8 +294,27 @@ voice_mission:
     - any_lemma: [groß, klein]
   max_turns: 4
   starter_hints: ["Wo ist …?", "Das Zimmer ist …"]
-  offline_dialogue: dialogs/ch01_weber.yaml
+  offline_dialogue: ch01_weber   # id de um arquivo em dialogues/
 ```
+
+Diálogo offline (`dialogues/ch01_weber.yaml`): nós com a fala do NPC e as opções do jogador. A `fallback` é a fala de reserva, usada quando o jogador diz algo que não casa com nenhuma opção ou quando a IA falha.
+
+```yaml
+id: ch01_weber
+start: zimmer
+fallback: "Ja? Ich bin hier, @Ana."
+nodes:
+  zimmer:
+    npc: "Hallo, @Ana! Das ist das Zimmer. Und? Ist das Zimmer gut?"
+    options:
+      - { say: "Das Zimmer ist groß. Danke!", next: bett }
+  ...
+  ende:
+    npc: "Gut, @Ana. Das Haus ist hier, und ich bin hier. Danke!"
+    end: true
+```
+
+Os nomes próprios que a IA pode usar sem marcação ficam em `pack.yaml` (`names: [Ana, Leipzig, …]`).
 
 ### 7.2 Compilado (`compiled/de/de_a1_ch01.json`)
 
@@ -414,7 +434,7 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Repositório novo: Vite + TS + React + Tailwind + Vitest + Dexie (instalados, ainda sem uso), ESLint, CI rodando `test` + `lint-pack`.
 - `/src/engine`: tipos, léxico (formas, separáveis, chunks), grafo de gramática, modelo de memória (§5), linter (§6) e máquina de estados narrativa (cenas, escolhas, flags, enumeração de caminhos).
 - `scripts/compile-pack.ts` e `scripts/lint-pack.ts`.
-- Pacote de teste mínimo (um capítulo-brinquedo) e testes cobrindo: separáveis, chunks, L1–L12, ramos em diamante, transições de estado e decaimento.
+- Pacote de teste mínimo (um capítulo-brinquedo) e testes cobrindo: separáveis, chunks, L1–L13, ramos em diamante, transições de estado e decaimento.
 
 **Pronto quando:** `npm test` e `npm run lint-pack` passam; um capítulo com erro proposital falha com mensagem clara (arquivo, cena, oração, regra).
 
@@ -431,6 +451,8 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 
 - `LLMProvider` portado do Datum; STT/TTS nativos; modo digitado; modo offline.
 - Loop da §9 com `lintGenerated` validando cada fala; Caderno de Campo.
+- Provedores: Anthropic (SDK oficial), Gemini, e OpenAI-compatíveis (OpenAI, Groq, OpenRouter, Mistral, DeepSeek, Ollama, outro). A chave fica só no aparelho e não entra no backup.
+- Memória: ouvir o NPC = passagem; tocar = dica; "Não entendi" = dica nível 1 nos lemas da fala; cada lema dito pelo jogador = `spoken_ok` (contexto `<capítulo>/mission`).
 
 **Pronto quando:** você completa a missão do capítulo 1 por voz **e** digitando, nenhuma fala do NPC fora do nível chega à tela (com o log de regenerações visível em modo debug), e o Caderno de Campo aparece no fim.
 

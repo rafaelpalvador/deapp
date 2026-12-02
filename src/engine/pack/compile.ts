@@ -1,8 +1,8 @@
 import { annotate, type AnnotateIssue } from '../lexicon/annotate';
 import { buildLexicon, type Lexicon } from '../lexicon/lexicon';
 import type {
-  Chapter, ChapterSource, CompiledPack, Diagnostic, GrammarItem, Mission, PackSource,
-  Paragraph, Scene, Sentence, Where,
+  Chapter, ChapterSource, CompiledPack, Diagnostic, DialogueNode, GrammarItem, Mission,
+  OfflineDialogue, OfflineDialogueSource, PackSource, Paragraph, Scene, Sentence, Where,
 } from '../types';
 
 export interface CompileResult {
@@ -43,12 +43,39 @@ export function annotateWithDiagnostics(
   return sentences;
 }
 
+function compileDialogue(
+  src: OfflineDialogueSource,
+  chapter: string,
+  lexicon: Lexicon,
+  diagnostics: Diagnostic[],
+): OfflineDialogue {
+  const at = (node: string): Where => ({ chapter, scene: `dialogue:${src.id}`, paragraph: node });
+  const nodes: Record<string, DialogueNode> = {};
+  for (const [id, n] of Object.entries(src.nodes ?? {})) {
+    nodes[id] = {
+      npc: annotateWithDiagnostics(n.npc, lexicon, at(id), diagnostics),
+      options: (n.options ?? []).map((o) => ({
+        say: annotateWithDiagnostics(o.say, lexicon, at(id), diagnostics),
+        next: o.next,
+      })),
+      end: !!n.end,
+    };
+  }
+  return {
+    id: src.id,
+    start: src.start,
+    fallback: annotateWithDiagnostics(src.fallback ?? '', lexicon, at('fallback'), diagnostics),
+    nodes,
+  };
+}
+
 function compileChapter(
   src: ChapterSource,
   index: number,
   levelIndex: number,
   lexicon: Lexicon,
   diagnostics: Diagnostic[],
+  dialogues: Record<string, OfflineDialogueSource>,
 ): Chapter {
   const chapter = src.id;
   const scenes: Scene[] = src.scenes.map((sc) => {
@@ -87,6 +114,17 @@ function compileChapter(
       starter_hints: (m.starter_hints ?? []).map((h) =>
         annotateWithDiagnostics(h, lexicon, { chapter, scene: 'voice_mission' }, diagnostics)),
     };
+    if (m.offline_dialogue) {
+      const d = dialogues[m.offline_dialogue];
+      if (!d) {
+        diagnostics.push({
+          rule: 'L13', severity: 'error', where: { chapter, scene: 'voice_mission' },
+          message: `offline_dialogue "${m.offline_dialogue}" não existe em dialogues/.`,
+        });
+      } else {
+        voice_mission.offline = compileDialogue(d, chapter, lexicon, diagnostics);
+      }
+    }
   }
 
   for (const lemma of src.new_lemmas) {
@@ -145,7 +183,7 @@ export function compilePack(src: PackSource): CompileResult {
   const chapters = src.chapters.map((c, i) => {
     const li = levelCount[c.cefr] ?? 0;
     levelCount[c.cefr] = li + 1;
-    return compileChapter(c, i, li, lexicon, diagnostics);
+    return compileChapter(c, i, li, lexicon, diagnostics, src.dialogues ?? {});
   });
 
   const npcs = Object.fromEntries(src.npcs.map((n) => [n.id, n]));
@@ -157,6 +195,7 @@ export function compilePack(src: PackSource): CompileResult {
       native: src.meta.native,
       title: src.meta.title,
       seed: [...src.meta.seed],
+      names: [...(src.meta.names ?? [])],
       lexicon: lexicon.entries,
       grammar,
       npcs,

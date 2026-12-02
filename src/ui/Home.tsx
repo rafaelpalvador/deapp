@@ -3,11 +3,12 @@ import { useGame } from './game';
 
 interface Props {
   onOpen(ch: Chapter): void;
+  onMission(ch: Chapter): void;
   onStats(): void;
   onSettings(): void;
 }
 
-export function Home({ onOpen, onStats, onSettings }: Props) {
+export function Home({ onOpen, onMission, onStats, onSettings }: Props) {
   const game = useGame();
   const counts = stateCounts(game.memories.values(), Date.now());
   const met = game.memories.size;
@@ -36,11 +37,11 @@ export function Home({ onOpen, onStats, onSettings }: Props) {
           const done = game.isCompleted(ch);
           const inProgress = game.progress.current?.chapterId === ch.id;
           return (
-            <li key={ch.id}>
+            <li key={ch.id} className="flex gap-2">
               <button
                 disabled={!unlocked}
                 onClick={() => onOpen(ch)}
-                className={`flex w-full items-center gap-4 rounded-2xl border p-4 text-left ${unlocked ? 'border-stone-200 bg-white shadow-sm' : 'border-dashed border-stone-200 text-stone-400'}`}
+                className={`flex flex-1 items-center gap-4 rounded-2xl border p-4 text-left ${unlocked ? 'border-stone-200 bg-white shadow-sm' : 'border-dashed border-stone-200 text-stone-400'}`}
               >
                 <span className="flex h-10 w-10 items-center justify-center rounded-full bg-stone-100 font-semibold">
                   {done ? '✓' : unlocked ? ch.index + 1 : '🔒'}
@@ -52,6 +53,15 @@ export function Home({ onOpen, onStats, onSettings }: Props) {
                   </span>
                 </span>
               </button>
+              {done && ch.voice_mission && (
+                <button
+                  onClick={() => onMission(ch)}
+                  className={`flex w-16 flex-col items-center justify-center rounded-2xl border text-xl shadow-sm ${game.isMissionDone(ch) ? 'border-emerald-300 bg-emerald-50' : 'border-amber-300 bg-amber-50'}`}
+                  aria-label="Missão de conversa"
+                >
+                  🎙<span className="text-[10px] text-stone-500">{game.isMissionDone(ch) ? 'feita' : 'missão'}</span>
+                </button>
+              )}
             </li>
           );
         })}

@@ -68,3 +68,4 @@ voice_mission:
     - any_lemma: [wie viel, kosten, zahlen]
   max_turns: 4
   starter_hints: ["Ich möchte einen …, bitte.", "Wie viel kostet …?", "Ich zahle, bitte."]
+  offline_dialogue: ch02_jonas

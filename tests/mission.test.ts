@@ -1,0 +1,130 @@
+import { describe, expect, it } from 'vitest';
+import {
+  analyzeUtterance, compilePack, missionEvents, describeCriterion, criterionMet, dialoguePaths, matchOption, missionContext, missionNames,
+  offlineFieldNotes, updateCriteria, lintGenerated, renderText, type PackSource,
+} from '../src/engine';
+import { loadPackSource } from '../scripts/lib/loadPack';
+import { check, rules } from './helpers';
+
+const deSource = (): PackSource => structuredClone(loadPackSource('src/data/packs/de'));
+const { pack, lexicon } = compilePack(deSource());
+const ch1 = pack.chapters[0]!;
+const ch2 = pack.chapters[1]!;
+
+describe('análise da fala', () => {
+  it('reconhece lemas, inclusive chunks e formas flexionadas', () => {
+    const a = analyzeUtterance('Ich möchte einen Kaffee. Wie viel kostet das?', lexicon);
+    expect(a.lemmas).toEqual(expect.arrayContaining(['ich', 'möchten', 'ein', 'Kaffee', 'wie viel', 'kosten']));
+    expect(a.unknownForms).toEqual([]);
+  });
+
+  it('lista palavras fora do léxico, mas ignora nomes permitidos', () => {
+    const names = missionNames(pack);
+    const a = analyzeUtterance('Hallo Jonas, ich möchte Fahrrad', lexicon, names);
+    expect(a.unknownForms).toContain('Fahrrad');
+    expect(a.unknownForms).not.toContain('Jonas');
+  });
+});
+
+describe('critérios', () => {
+  const [c1, c2] = ch1.voice_mission!.success_criteria;
+  it('exige any_lemma e and_any na mesma fala', () => {
+    expect(criterionMet(c1!, ['wo', 'Schlüssel'])).toBe(true);
+    expect(criterionMet(c1!, ['Schlüssel'])).toBe(false);
+    expect(criterionMet(c2!, ['Zimmer', 'klein'])).toBe(true);
+  });
+
+  it('critério cumprido continua cumprido', () => {
+    const crit = ch1.voice_mission!.success_criteria;
+    let s = updateCriteria(crit, [false, false], ['wo', 'sein', 'der', 'Schlüssel']);
+    expect(s).toEqual([true, false]);
+    s = updateCriteria(crit, s, ['ja']);
+    expect(s).toEqual([true, false]);
+  });
+});
+
+describe('diálogo offline', () => {
+  it('os dois capítulos têm diálogo com caminho até o fim', () => {
+    for (const ch of [ch1, ch2]) {
+      const d = ch.voice_mission!.offline!;
+      expect(d).toBeDefined();
+      expect(dialoguePaths(d).length).toBeGreaterThan(0);
+    }
+  });
+
+  it('casa a fala do jogador com a opção certa', () => {
+    const d = ch2.voice_mission!.offline!;
+    const node = d.nodes[d.start]!;
+    const tee = analyzeUtterance('Einen Tee, bitte!', lexicon).lemmas;
+    expect(matchOption(node, tee)?.index).toBe(1);
+    expect(matchOption(node, ['danke'])).toBeNull();
+  });
+
+  it('falas do NPC passam no linter de texto gerado', () => {
+    const ctx = missionContext(pack, ch2, 'en');
+    for (const n of Object.values(ch2.voice_mission!.offline!.nodes)) {
+      const r = lintGenerated(renderText(n.npc), lexicon, { ...ctx, newWordBudget: 0 });
+      expect(r.ok, renderText(n.npc)).toBe(true);
+    }
+  });
+});
+
+describe('regra L13', () => {
+  const mutate = (fn: (s: PackSource) => void) => { const s = deSource(); fn(s); return check(s); };
+
+  it('diálogo inexistente', () => {
+    expect(rules(mutate((s) => { s.chapters[0]!.voice_mission!.offline_dialogue = 'nada'; }))).toContain('L13');
+  });
+
+  it('fala do NPC com palavra que o jogador ainda não viu', () => {
+    // Kuchen só aparece no capítulo 2
+    const d = mutate((s) => { s.dialogues!.ch01_weber!.nodes.ende!.npc = 'Hier ist der Kuchen, @Ana.'; });
+    expect(rules(d)).toContain('L13');
+  });
+
+  it('opção que aponta para nó inexistente', () => {
+    const d = mutate((s) => { s.dialogues!.ch01_weber!.nodes.zimmer!.options![0]!.next = 'fim'; });
+    expect(rules(d)).toContain('L13');
+  });
+
+  it('diálogo sem final alcançável', () => {
+    const d = mutate((s) => {
+      const n = s.dialogues!.ch01_weber!.nodes;
+      n.schluessel!.options = [{ say: 'Ja, danke!', next: 'bett' }];
+    });
+    expect(rules(d)).toContain('L13');
+  });
+});
+
+describe('Caderno de Campo offline', () => {
+  it('no máximo 3 anotações, a primeira sobre o objetivo', () => {
+    const notes = offlineFieldNotes({
+      criteriaStatus: [true, false], recasts: ['Ich möchte einen Kaffee.'], usedLemmas: ['ich'],
+      suggestedLemmas: ['kosten', 'zahlen'], notUnderstood: 2, translations: 1,
+    });
+    expect(notes.length).toBeLessThanOrEqual(3);
+    expect(notes[0]!.kind).toBe('goal');
+    expect(notes[0]!.text).toContain('1/2');
+    expect(notes[1]!.example).toBe('Ich möchte einen Kaffee.');
+  });
+});
+
+describe('memória da missão', () => {
+  it('ouvir = passagem, tocar = dica, não entendi = dica leve, dizer = spoken_ok', () => {
+    const ev = missionEvents('c1', {
+      playerLemmas: ['Schlüssel', 'wo', 'Schlüssel'],
+      heardLemmas: ['hier', 'sein', 'Bett'],
+      hints: new Map([['Bett', 3]]),
+      notUnderstood: ['Lampe'],
+    });
+    const by = (l: string) => ev.filter((e) => e.lemma === l).map((e) => e.event);
+    expect(by('hier')).toEqual([{ type: 'pass', ctx: 'c1/mission' }]);
+    expect(by('Bett')).toEqual([{ type: 'hint', level: 3, ctx: 'c1/mission' }]);
+    expect(by('Lampe')).toEqual([{ type: 'hint', level: 1, ctx: 'c1/mission' }]);
+    expect(by('Schlüssel')).toEqual([{ type: 'spoken_ok', ctx: 'c1/mission' }]);
+  });
+
+  it('descreve critérios em português', () => {
+    expect(describeCriterion({ any_lemma: ['Schlüssel'], and_any: ['wo'] })).toBe('dizer "Schlüssel" junto com "wo"');
+  });
+});

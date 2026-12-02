@@ -2,8 +2,10 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import packs from 'virtual:packs';
 import {
   applyEvent, lexiconFromPack, newMemory, sceneEvents,
-  type Chapter, type CompiledPack, type HintLevel, type ItemMemory, type Lexicon, type Scene, type StoryState,
+  type Chapter, type CompiledPack, type HintLevel, type ItemMemory, type Lexicon, type MemoryEvent, type Profile,
+  type Scene, type StoryState,
 } from '../engine';
+import { loadAIConfig, saveAIConfig, type AIConfig } from '../ai/config';
 import { db, type ProgressRow } from '../storage/db';
 
 export const PACK_ID = 'de';
@@ -24,6 +26,8 @@ interface Game {
   memories: Map<string, ItemMemory>;
   progress: ProgressRow;
   settings: Settings;
+  profile: Profile;
+  ai: AIConfig | null;
   isUnlocked(ch: Chapter): boolean;
   isCompleted(ch: Chapter): boolean;
   /** Registra a leitura de uma cena (passagens e dicas) na memória. */
@@ -34,6 +38,12 @@ interface Game {
   saveStory(story: StoryState): Promise<void>;
   completeChapter(chapter: Chapter, story: StoryState): Promise<void>;
   updateSettings(patch: Partial<Settings>): Promise<void>;
+  saveAI(c: AIConfig): Promise<void>;
+  /** Aplica eventos de memória (missão de conversa) de uma vez. Devolve as memórias novas. */
+  applyEvents(events: { lemma: string; event: MemoryEvent }[]): Promise<ItemMemory[]>;
+  /** Fim da missão: registra no log e, se cumprida, no progresso. */
+  completeMission(chapter: Chapter, success: boolean): Promise<void>;
+  isMissionDone(ch: Chapter): boolean;
   reload(): Promise<void>;
 }
 
@@ -56,15 +66,18 @@ export function GameProvider({ children }: { children: ReactNode }) {
   const [memories, setMemories] = useState(new Map<string, ItemMemory>());
   const [progress, setProgress] = useState<ProgressRow>(emptyProgress);
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);
+  const [ai, setAI] = useState<AIConfig | null>(null);
   const memRef = useRef(memories);
   memRef.current = memories;
 
   const reload = useCallback(async () => {
-    const [rows, prog, sets] = await Promise.all([
+    const [rows, prog, sets, aiConfig] = await Promise.all([
       db.memories.where('pack').equals(PACK_ID).toArray(),
       db.progress.get(PACK_ID),
       db.settings.get('settings'),
+      loadAIConfig(),
     ]);
+    setAI(aiConfig);
     setMemories(new Map(rows.map((r) => [r.mem.id, r.mem])));
     setProgress(prog ?? emptyProgress());
     setSettings({ ...DEFAULT_SETTINGS, ...((sets?.value as Partial<Settings>) ?? {}) });
@@ -87,7 +100,10 @@ export function GameProvider({ children }: { children: ReactNode }) {
     memories,
     progress,
     settings,
+    profile: settings.english ? 'en' : 'base',
+    ai,
 
+    isMissionDone: (ch) => !!progress.missions?.includes(ch.id),
     isCompleted: (ch) => progress.completed.includes(ch.id),
     isUnlocked: (ch) => ch.index === 0 || progress.completed.includes(pack.chapters[ch.index - 1]!.id),
 
@@ -134,6 +150,28 @@ export function GameProvider({ children }: { children: ReactNode }) {
       const s = { ...settings, ...patch };
       setSettings(s);
       await db.settings.put({ key: 'settings', value: s });
+    },
+
+    async saveAI(c) {
+      setAI(c);
+      await saveAIConfig(c);
+    },
+
+    async applyEvents(events) {
+      const now = Date.now();
+      const next = new Map(memRef.current);
+      for (const { lemma, event } of events) next.set(lemma, applyEvent(next.get(lemma) ?? newMemory(lemma), event, now));
+      const changed = [...new Set(events.map((e) => e.lemma))].map((l) => next.get(l)!);
+      setMemories(next);
+      await db.memories.bulkPut(changed.map((mem) => ({ key: `${PACK_ID}:${mem.id}`, pack: PACK_ID, mem })));
+      return changed;
+    },
+
+    async completeMission(chapter, success) {
+      await db.log.add({ ts: Date.now(), pack: PACK_ID, chapter: chapter.id, type: 'mission_done', level: success ? 1 : 0 });
+      if (success && !progress.missions?.includes(chapter.id)) {
+        await saveProgress({ ...progress, missions: [...(progress.missions ?? []), chapter.id] });
+      }
     },
 
     reload,

@@ -1,0 +1,27 @@
+id: ch02_jonas
+start: bestellen
+fallback: "Wie bitte? Was möchtest du, @Ana?"
+nodes:
+  bestellen:
+    npc: "Hallo, @Ana! Was möchtest du? Einen Kaffee? Einen Tee?"
+    options:
+      - { say: "Ich möchte einen Kaffee, bitte.", next: kuchen }
+      - { say: "Ich möchte einen Tee, bitte.", next: kuchen }
+  kuchen:
+    npc: "Gut! Und möchtest du auch einen Kuchen?"
+    options:
+      - { say: "Ja, ich möchte einen Kuchen, bitte!", next: gut }
+      - { say: "Nein, danke.", next: gut }
+  gut:
+    npc: "Okay! Hier, bitte. Ist das gut?"
+    options:
+      - { say: "Ja, danke! Ich möchte zahlen. Wie viel kostet das?", next: zahlen }
+      - { say: "Gut, danke. Was kostet das?", next: zahlen }
+  zahlen:
+    npc: "Das kostet 5 Euro, bitte."
+    options:
+      - { say: "Hier sind 5 Euro. Danke, @Jonas!", next: ende }
+      - { say: "Ich zahle 5 Euro. Danke!", next: ende }
+  ende:
+    npc: "Danke, @Ana! Das Café ist hier, und ich bin auch hier!"
+    end: true

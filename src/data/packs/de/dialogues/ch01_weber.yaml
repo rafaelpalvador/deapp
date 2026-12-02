@@ -1,0 +1,23 @@
+id: ch01_weber
+start: zimmer
+fallback: "Ja? Ich bin hier, @Ana."
+nodes:
+  zimmer:
+    npc: "Hallo, @Ana! Das ist das Zimmer. Und? Ist das Zimmer gut?"
+    options:
+      - { say: "Ja, das Zimmer ist gut. Das Zimmer ist klein.", next: bett }
+      - { say: "Das Zimmer ist groß. Danke!", next: bett }
+      - { say: "Nein. Das Zimmer ist klein.", next: bett }
+  bett:
+    npc: "Gut! Hier ist das Bett, und hier ist die Lampe."
+    options:
+      - { say: "Wo ist der Schlüssel?", next: schluessel }
+      - { say: "Danke! Und der Schlüssel? Wo ist der Schlüssel?", next: schluessel }
+  schluessel:
+    npc: "Der Schlüssel? Hier ist der Schlüssel, @Ana."
+    options:
+      - { say: "Danke, Frau @Weber!", next: ende }
+      - { say: "Ja, danke!", next: ende }
+  ende:
+    npc: "Gut, @Ana. Das Haus ist hier, und ich bin hier. Danke!"
+    end: true

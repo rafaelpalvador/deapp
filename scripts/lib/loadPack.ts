@@ -1,7 +1,7 @@
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
-import type { ChapterSource, GrammarItem, LexEntrySource, Npc, PackMeta, PackSource } from '../../src/engine/types';
+import type { ChapterSource, GrammarItem, LexEntrySource, Npc, OfflineDialogueSource, PackMeta, PackSource } from '../../src/engine/types';
 
 function readYaml<T>(file: string, fallback?: T): T {
   if (!existsSync(file)) {
@@ -17,12 +17,21 @@ export function loadPackSource(dir: string): PackSource {
   meta.seed ??= [];
   meta.chapters ??= [];
   const chapters = meta.chapters.map((id) => readYaml<ChapterSource>(join(dir, 'chapters', `${id}.yaml`)));
+  const dialogDir = join(dir, 'dialogues');
+  const dialogues: Record<string, OfflineDialogueSource> = {};
+  if (existsSync(dialogDir)) {
+    for (const f of readdirSync(dialogDir).filter((x) => x.endsWith('.yaml'))) {
+      const d = readYaml<OfflineDialogueSource>(join(dialogDir, f));
+      dialogues[d.id] = d;
+    }
+  }
   return {
     meta,
     lexicon: readYaml<LexEntrySource[]>(join(dir, 'lexicon.yaml'), []),
     grammar: readYaml<GrammarItem[]>(join(dir, 'grammar.yaml'), []),
     npcs: readYaml<Npc[]>(join(dir, 'npcs.yaml'), []),
     chapters,
+    dialogues,
   };
 }
 

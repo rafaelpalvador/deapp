@@ -7,3 +7,5 @@ title: Fünf Tage in Leipzig
 seed: [hallo, okay, Hotel, Taxi, Kaffee, Tee, Pizza, Bus, Telefon, Internet, Computer, Musik, Restaurant, Supermarkt, Café, Problem, Sofa, Lampe, Banane, Tomate, Salat, Park, Bank, Ticket]
 # Capítulos em ordem (arquivos em chapters/).
 chapters: [01_ankunft, 02_cafe]
+# Nomes próprios que a IA pode usar sem marcação.
+names: [Ana, Leipzig, Weber, Jonas, Kaya, Lena]

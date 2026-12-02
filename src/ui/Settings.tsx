@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { exportBackup, importBackup, resetAll } from '../storage/db';
 import { tts } from '../voice/tts';
+import { AISettings } from './AISettings';
 import { useGame } from './game';
 
 export function Settings({ onBack }: { onBack(): void }) {
@@ -58,6 +59,8 @@ export function Settings({ onBack }: { onBack(): void }) {
           Sem som? No Android, instale a voz alemã em Configurações → Sistema → Idiomas → Saída de conversão de texto em voz.
         </p>
       </section>
+
+      <AISettings />
 
       <section className="flex flex-col gap-3 rounded-2xl border border-stone-200 bg-white p-4">
         <h2 className="font-semibold">Backup</h2>

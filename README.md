@@ -10,7 +10,7 @@ Projeto pessoal. A especificação completa está em [docs/SPEC.md](docs/SPEC.md
 |---|---|
 | 1. Engine + linter (sem UI) | ✅ |
 | 2. Leitor + capítulos 1–2 + APK | ✅ |
-| 3. Missão de conversa | — |
+| 3. Missão de conversa | ✅ |
 | 4. Capítulos 3–5 + reciclagem | — |
 | 5. Polimento e métricas | — |
 
@@ -40,6 +40,18 @@ O APK é assinado com a chave de sideload em `android/keystore/` (sempre a mesma
 - Palavras novas têm sublinhado pontilhado na primeira vez que aparecem.
 - As palavras que você traduz ou consulta várias vezes vão para "Para reciclar" (toque no contador da tela inicial).
 
+### Missão de conversa
+
+No fim de cada capítulo (ou no botão 🎙 ao lado de um capítulo concluído) você conversa com um personagem para cumprir um objetivo.
+
+- **Voz**: segure 🎙 e fale. O reconhecedor de voz corrige artigos e terminações sozinho, então nesse modo o Caderno de Campo não comenta gênero e caso.
+- **Digitar**: o melhor modo para treinar gênero, caso e conjugação.
+- **Offline**: diálogo pré-escrito, sem internet; diga ou digite uma das falas sugeridas.
+
+Voz e Digitar precisam de uma IA: em **Ajustes → IA da conversa**, escolha o provedor, cole a chave e toque em *Testar*. O **Gemini** ([chave grátis](https://aistudio.google.com/apikey)) e o **Groq** ([chave grátis](https://console.groq.com/keys)) têm cota gratuita; Anthropic, OpenAI, OpenRouter, Mistral, DeepSeek e Ollama também funcionam. A chave fica só no aparelho e não entra no backup.
+
+Toda fala do NPC passa pelo linter antes de aparecer: se usar palavra ou gramática que você ainda não viu, o app pede outra (até 2×) e, se não der, usa uma fala pré-escrita. Ligue o *modo depuração* nos Ajustes para ver as tentativas rejeitadas.
+
 ## Estrutura
 
 ```
@@ -53,9 +65,11 @@ src/engine/            # TypeScript puro, sem UI/IA/armazenamento
   progress/            # modelo de memória (SPEC §5) e fila de reciclagem (§10)
   cefr.ts              # parâmetros por nível
 src/data/packs/de/     # pacote alemão (YAML)
-src/ui/                # telas (React): início, leitor, margem de dicas, fim de capítulo, estatísticas, ajustes
+src/ui/                # telas (React): início, leitor, margem de dicas, fim de capítulo, missão, estatísticas, ajustes
 src/storage/db.ts      # IndexedDB (Dexie): memória, progresso, ajustes, telemetria, backup
-src/voice/tts.ts       # TTS: Web Speech no navegador, plugin nativo no Android
+src/engine/mission/    # missão: análise da fala, critérios, diálogo offline, eventos de memória
+src/ai/                # provedores de IA, prompt do NPC, turno com linter + regeneração, Caderno de Campo
+src/voice/             # TTS e reconhecimento de voz (Web Speech no navegador, plugins nativos no Android)
 scripts/               # lint-pack, compile-pack, plugin do Vite que compila/linta os pacotes no build
 android/               # projeto Android (Capacitor)
 tests/                 # testes + pacote-brinquedo em tests/fixtures/toy
@@ -66,4 +80,5 @@ tests/                 # testes + pacote-brinquedo em tests/fixtures/toy
 - Todo texto fica em `src/data/packs/de/chapters/*.yaml` e toda forma usada precisa estar em `lexicon.yaml`.
 - Marcações no texto: `@Leipzig` (nome próprio), `{auf|aufstehen}` (força o lema), `[[g:perfekt_sein]]` (marca gramática na oração).
 - Substantivos geram plural e dativo plural; adjetivos geram as terminações. Verbos listam as formas à mão.
+- Diálogos offline das missões ficam em `src/data/packs/de/dialogues/*.yaml` (regra L13).
 - Rode `npm run lint-pack` e corrija tudo o que for `ERRO` antes de commitar.

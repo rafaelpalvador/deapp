@@ -2,8 +2,11 @@ import { CEFR, coverageTarget } from '../cefr';
 import { annotate, countableWords } from '../lexicon/annotate';
 import type { Lexicon } from '../lexicon/lexicon';
 import { analyzeGraph } from '../story/graph';
-import type { Chapter, CompiledPack, Diagnostic, Profile, Where } from '../types';
+import type { Chapter, CompiledPack, Diagnostic, Profile, Sentence, Where } from '../types';
 import { cognateSet, grammarBefore, knownBefore } from './known';
+import { lintGenerated } from './lintGenerated';
+import { criterionMet, dialoguePaths, missionNames } from '../mission/mission';
+import { renderText } from '../lexicon/annotate';
 
 export interface LintOptions {
   profiles?: Profile[];
@@ -215,6 +218,44 @@ function lintChapter(
     }
     if (!criteriaLemmas.some((l) => newSet.has(l))) {
       add({ rule: 'L12', severity: 'warning', where: at({ scene: 'voice_mission' }), message: 'Nenhum critério da missão usa um lema novo deste capítulo.' });
+    }
+    // ---- L13: diálogo offline
+    const d = m.offline;
+    if (d) {
+      const w = (paragraph: string) => at({ scene: `dialogue:${d.id}`, paragraph });
+      const names = missionNames(pack);
+      const check = (sentences: Sentence[], node: string, what: string, maxWords: number | null) => {
+        const r = lintGenerated(renderText(sentences), lexicon, { known: knownEnd, grammar: allowedGrammar, maxWords, newWordBudget: 0, names });
+        if (!r.ok) add({ rule: 'L13', severity: 'error', where: w(node), message: `${what}: ${r.reasons.join(' ')}` });
+      };
+      if (!d.nodes[d.start]) add({ rule: 'L13', severity: 'error', where: w(d.start), message: `start "${d.start}" não existe.` });
+      check(d.fallback, 'fallback', 'Fala de reserva', params.npcMaxWords);
+      if (!d.fallback.length) add({ rule: 'L13', severity: 'error', where: w('fallback'), message: 'Diálogo sem fala de reserva (fallback).' });
+      for (const [id, n] of Object.entries(d.nodes)) {
+        check(n.npc, id, 'Fala do NPC', params.npcMaxWords);
+        n.options.forEach((o, i) => {
+          check(o.say, id, `Opção ${i + 1}`, params.maxSentenceWords);
+          if (!d.nodes[o.next]) add({ rule: 'L13', severity: 'error', where: w(id), message: `Opção ${i + 1} vai para "${o.next}", que não existe.` });
+        });
+        if (!n.end && !n.options.length) add({ rule: 'L13', severity: 'error', where: w(id), message: 'Nó sem opções precisa de "end: true".' });
+      }
+      const paths = d.nodes[d.start] ? dialoguePaths(d) : [];
+      if (d.nodes[d.start] && !paths.length) add({ rule: 'L13', severity: 'error', where: w(d.start), message: 'Nenhum caminho do diálogo chega a um final.' });
+      // existe um caminho em que as falas do jogador cumprem todos os critérios?
+      const solvable = paths.some((path) => {
+        const status = m.success_criteria.map(() => false);
+        path.forEach((id, i) => {
+          const next = path[i + 1];
+          d.nodes[id]!.options.filter((o) => o.next === next).forEach((o) => {
+            const lemmas = o.say.flatMap((s) => s.tokens.filter((t) => t.l).map((t) => t.l!));
+            m.success_criteria.forEach((c, ci) => { if (criterionMet(c, lemmas)) status[ci] = true; });
+          });
+        });
+        return status.every(Boolean);
+      });
+      if (paths.length && !solvable) {
+        add({ rule: 'L13', severity: 'warning', where: w(d.start), message: 'Nenhum caminho do diálogo offline cumpre todos os critérios da missão.' });
+      }
     }
     if (params.missionTurns && (m.max_turns < params.missionTurns[0] || m.max_turns > params.missionTurns[1])) {
       add({ rule: 'L12', severity: 'warning', where: at({ scene: 'voice_mission' }), message: `max_turns = ${m.max_turns} fora da faixa do ${ch.cefr} (${params.missionTurns.join('–')}).` });

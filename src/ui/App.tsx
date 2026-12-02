@@ -3,11 +3,16 @@ import { App as CapApp } from '@capacitor/app';
 import { Capacitor } from '@capacitor/core';
 import { GameProvider, useGame } from './game';
 import { Home } from './Home';
+import { Mission } from './Mission';
 import { Reader } from './Reader';
 import { Settings } from './Settings';
 import { Stats } from './Stats';
 
-type Screen = { name: 'home' } | { name: 'reader'; chapterId: string } | { name: 'stats' } | { name: 'settings' };
+type Screen =
+  | { name: 'home' }
+  | { name: 'reader'; chapterId: string }
+  | { name: 'mission'; chapterId: string }
+  | { name: 'stats' } | { name: 'settings' };
 
 export function App() {
   return (
@@ -39,7 +44,11 @@ function Router() {
   switch (screen.name) {
     case 'reader': {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
-      return <Reader key={ch.id} chapter={ch} onExit={home} />;
+      return <Reader key={ch.id} chapter={ch} onExit={home} onMission={() => setScreen({ name: 'mission', chapterId: ch.id })} />;
+    }
+    case 'mission': {
+      const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
+      return <Mission key={ch.id} chapter={ch} onExit={home} />;
     }
     case 'stats':
       return <Stats onBack={home} />;
@@ -49,6 +58,7 @@ function Router() {
       return (
         <Home
           onOpen={(ch) => setScreen({ name: 'reader', chapterId: ch.id })}
+          onMission={(ch) => setScreen({ name: 'mission', chapterId: ch.id })}
           onStats={() => setScreen({ name: 'stats' })}
           onSettings={() => setScreen({ name: 'settings' })}
         />
