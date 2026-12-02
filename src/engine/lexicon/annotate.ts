@@ -99,6 +99,41 @@ function applySeparable(lex: Lexicon, work: Work[]) {
   }
 }
 
+/** Grammar ids das construções com werden (detectadas pela posição, não pela forma). */
+export const FUTUR_GRAMMAR = 'futur1';
+export const PASSIV_GRAMMAR = 'passiv_praesens';
+const COORDINATORS = new Set(['und', 'oder', 'aber', 'denn', 'sondern']);
+const PARTICIPLE_GRAMMAR = ['perfekt_haben', 'perfekt_sein'];
+
+/**
+ * werden + infinitivo = futur1; werden + particípio = passiv_praesens.
+ * O verbo precisa fechar a oração ("Ich werde morgen fahren." / "…, weil ich fahren werde."),
+ * senão "Es wird dunkel, und wir gehen nach Hause" viraria futuro.
+ */
+function detectWerden(lex: Lexicon, work: Work[]) {
+  const clauses: Work[][] = [[]];
+  for (const w of work) {
+    const t = w.tok;
+    if (t.k === 'p' && CLAUSE_BOUNDARY.has(t.s)) clauses.push([]);
+    else if (t.k === 'w' && !t.tail && COORDINATORS.has(t.s.toLowerCase()) && !t.g?.length) clauses.push([]);
+    else if (t.k === 'w' && !t.tail) clauses[clauses.length - 1]!.push(w);
+  }
+  for (const words of clauses) {
+    const aux = words.find((w) => w.tok.l === 'werden' && !w.tok.g?.includes('konjunktiv2'));
+    if (!aux) continue;
+    // último verbo da oração, pulando o próprio werden quando ele fecha a oração (subordinada)
+    let i = words.length - 1;
+    if (words[i] === aux) i--;
+    const v = words[i];
+    if (!v || v === aux || !v.tok.l || lex.entries[v.tok.l]?.pos !== 'verb') continue;
+    let id: string | null = null;
+    if (v.tok.g?.some((g) => PARTICIPLE_GRAMMAR.includes(g))) id = PASSIV_GRAMMAR;
+    else if (v.tok.s.toLowerCase() === v.tok.l.toLowerCase()) id = FUTUR_GRAMMAR;
+    if (!id) continue;
+    aux.tok.g = [...new Set([...(aux.tok.g ?? []), id])];
+  }
+}
+
 /** Anota um texto: orações, tokens com lema e gramática, e problemas encontrados. */
 export function annotate(text: string, lex: Lexicon): Annotated {
   const issues: AnnotateIssue[] = [];
@@ -146,6 +181,9 @@ export function annotate(text: string, lex: Lexicon): Annotated {
         issues.push({ kind: 'ambiguous', surface: w.tok.s, sentence: si, lemmas: c });
       }
     }
+
+    // 5) construções com werden (futuro, passiva)
+    detectWerden(lex, work);
 
     const tokens = work.map((w) => {
       if (w.tok.g && w.tok.g.length === 0) delete w.tok.g;

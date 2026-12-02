@@ -117,7 +117,7 @@
   label: "voz passiva no presente (wird gemacht)"
   example: "Das Formular wird hier abgegeben."
 - id: futur1
-  level: B1
+  level: A2
   requires: [praesens_regular]
   label: "futuro com werden"
   example: "Ich werde nächstes Jahr B2 machen."

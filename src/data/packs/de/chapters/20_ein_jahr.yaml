@@ -2,7 +2,7 @@ id: de_b1_ch20
 cefr: B1
 title: Ein Jahr in Leipzig
 new_lemmas: [halten, Zukunft, Rede, Anfang, stolz, nächste, bestehen]
-new_grammar: [futur1, genitiv]
+new_grammar: [genitiv]
 scenes:
   - id: jahrestag
     image: ch20/jahrestag.webp

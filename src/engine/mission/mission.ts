@@ -80,6 +80,35 @@ export function allowedForms(pack: CompiledPack, known: Set<string>): string[] {
   return [...out].sort((a, b) => a.localeCompare(b, 'de'));
 }
 
+/** Até quantos lemas a lista inteira (só lemas, sem formas) ainda cabe no prompt. */
+export const PROMPT_LEMMA_LIMIT = 1500;
+/** Quantos capítulos anteriores entram no foco quando a lista inteira não cabe mais. */
+const FOCUS_CHAPTERS = 4;
+
+export type PromptVocabulary =
+  /** A1–A2: todas as formas, exatamente como a IA pode escrever. */
+  | { mode: 'forms'; items: string[]; focus: string[] }
+  /** B1–B2 enquanto couber: todos os lemas conhecidos (a IA flexiona). */
+  | { mode: 'lemmas'; items: string[]; focus: string[] }
+  /** Acima do limite: só os lemas recentes; o resto fica por conta do linter. */
+  | { mode: 'focus'; items: string[]; focus: string[] };
+
+/**
+ * Vocabulário do prompt do NPC (SPEC §9.3, §11). `focus` são os lemas novos do
+ * capítulo, que a conversa deve preferir. O linter continua sendo a garantia.
+ */
+export function promptVocabulary(pack: CompiledPack, chapter: Chapter, known: Set<string>): PromptVocabulary {
+  const focus = chapter.new_lemmas.filter((l) => known.has(l));
+  if (CEFR[chapter.cefr].fullWhitelistInPrompt) return { mode: 'forms', items: allowedForms(pack, known), focus };
+  const lemmas = [...known].filter((l) => pack.lexicon[l]).sort((a, b) => a.localeCompare(b, 'de'));
+  if (lemmas.length <= PROMPT_LEMMA_LIMIT) return { mode: 'lemmas', items: lemmas, focus };
+  const recent = new Set<string>();
+  for (const ch of pack.chapters.slice(Math.max(0, chapter.index - FOCUS_CHAPTERS), chapter.index + 1)) {
+    ch.new_lemmas.forEach((l) => known.has(l) && recent.add(l));
+  }
+  return { mode: 'focus', items: [...recent].sort((a, b) => a.localeCompare(b, 'de')), focus };
+}
+
 // ---------------------------------------------------------------------------
 // Diálogo offline
 
