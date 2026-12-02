@@ -1,0 +1,107 @@
+id: de_b1_ch18
+cefr: B1
+title: Die Bewerbung
+new_lemmas: [Ihr, alles, Antwort, Absage, Bewerbung, Stelle, Anzeige, Sprachschule, Übersetzerin, Aufgabe, Stärke, Schwäche, Gehalt, Teilzeit, Brief, Zusage, Glück, zuverlässig, pünktlich, deshalb, übersetzen, einladen]
+new_grammar: [relativsatz]
+scenes:
+  - id: anzeige
+    image: ch18/anzeige.webp
+    paragraphs:
+      - "Ich arbeite gern im Café. Aber ich habe einen Wunsch: Ich hätte gern eine Arbeit, in der ich Sprachen spreche."
+      - "Heute lese ich eine Anzeige. Eine Sprachschule, die @Lingua heißt, sucht eine Frau oder einen Mann für eine Stelle."
+      - "„Wir suchen eine Frau oder einen Mann. Sprechen Sie Portugiesisch, Englisch und Deutsch? Teilzeit, 20 Stunden pro Woche.“"
+      - "„Die Aufgaben: Texte übersetzen und mit Kunden sprechen. Sie sind zuverlässig und pünktlich.“"
+      - "Das ist die Stelle, die ich suche! Ich spreche Portugiesisch, Englisch und Deutsch. Und ich bin zuverlässig und pünktlich."
+      - "Teilzeit ist gut: Dann kann ich Samstag und Sonntag im Café arbeiten. Deshalb schreibe ich eine Bewerbung."
+    next: brief
+
+  - id: brief
+    image: ch18/brief.webp
+    paragraphs:
+      - "Eine Bewerbung ist ein Brief mit Lebenslauf. Den Lebenslauf habe ich schon. Aber der Brief ist schwierig."
+      - "Ich frage Frau @Schulz. Frau @Schulz ist die Frau, die mir im Kurs immer hilft. „Können Sie meinen Brief lesen?“ – „Gern, @Ana!“"
+      - "Ich schreibe: „Guten Tag, ich habe die Anzeige gelesen, und ich möchte die Stelle sehr gern haben.“"
+      - "„Mein Land ist @Brasilien. Vor 9 Monaten bin ich nach @Leipzig gekommen. Ich spreche 3 Sprachen.“"
+      - "„Ich bin zuverlässig und pünktlich. Ich arbeite in einem Café, in dem viele Kunden Englisch sprechen.“"
+      - "Frau @Schulz liest den Brief. „Sehr gut, @Ana! Der Brief ist gut. Viel Glück!“"
+      - "Um 21 Uhr geht die Bewerbung online an die Sprachschule. Dann warte ich."
+    next: warten
+
+  - id: warten
+    image: ch18/warten.webp
+    paragraphs:
+      - "Ich warte eine Woche. Jeden Tag denke ich: Bekomme ich eine Zusage oder eine Absage? Eine Antwort, eine Antwort! Eine Absage wäre nicht gut."
+      - "Dann, Freitag, bekomme ich einen Brief von der Sprachschule. Herr @Becker, der Chef von @Lingua, lädt mich ein!"
+      - "„Hallo @Ana, wir laden Sie ein: Gespräch, Dienstag, 10 Uhr.“ Ein Gespräch! Ich bin froh, aber auch nervös."
+      - "@Jonas sagt: „Das ist toll! Du hast schon ein Gespräch gemacht: bei Frau @Krüger. Du kannst das!“"
+      - "Frau @Krüger fragt: „Wenn Sie die Stelle bekommen, arbeiten Sie dann nicht hier?“"
+      - "„Ja, ich arbeite hier! Die Stelle ist Teilzeit. Ich könnte Samstag und Sonntag im Café arbeiten.“ – „Gut. Dann viel Glück, @Ana!“"
+    next: gespraech
+
+  - id: gespraech
+    image: ch18/gespraech.webp
+    paragraphs:
+      - "Dienstag, 9 Uhr 50. Ich bin pünktlich. Die Sprachschule ist in einem alten Haus, das neben der Altstadt steht."
+      - "Herr @Becker ist ein Mann, der ruhig und freundlich spricht."
+      - "„Guten Tag, @Ana. Warum möchten Sie bei uns arbeiten?“ – „Ich suche eine Arbeit, in der ich Sprachen spreche. Sprachen sind meine Stärke.“"
+      - "„Was sind Ihre Stärken?“ – „Ich bin zuverlässig und pünktlich. Und ich lerne schnell: Vor 1 Jahr habe ich kein Deutsch gesprochen. Heute spreche ich gut.“"
+      - "„Ihr Deutsch ist sehr gut, nicht perfekt, aber sehr gut. Und Ihre Schwächen?“ Das ist eine Frage, die sehr schwierig ist. Was sage ich?"
+    choices:
+      - text: "Meine Schwäche: Ich spreche noch nicht perfekt Deutsch."
+        goto: ehrlich
+      - text: "Meine Schwäche: Ich arbeite zu viel."
+        goto: viel
+
+  - id: ehrlich
+    paragraphs:
+      - "„Meine Schwäche ist: Mein Deutsch ist noch nicht perfekt. Aber ich lerne jeden Tag.“ Herr @Becker sagt: „Das finde ich gut.“"
+    next: aufgaben
+
+  - id: viel
+    paragraphs:
+      - "„Meine Schwäche? Ich arbeite zu viel.“ Herr @Becker sagt: „Das sagen viele! Und noch eine Schwäche?“ – „Mein Deutsch ist noch nicht perfekt.“"
+    next: aufgaben
+
+  - id: aufgaben
+    image: ch18/aufgaben.webp
+    paragraphs:
+      - "Dann zeigt Herr @Becker einen Text: Der Text ist Portugiesisch. „Können Sie mir den Text übersetzen?“"
+      - "Ich lese und übersetze: „Der Kurs, der im Sommer beginnt, ist sehr gut.“ – „Sehr gut! Sie übersetzen gut.“"
+      - "„Die Stelle ist Teilzeit, 20 Stunden pro Woche. Das Gehalt ist 1100 Euro im Monat. Ist das okay?“"
+      - "„Ja, das Gehalt ist gut. Und Teilzeit ist sehr gut, weil ich Samstag und Sonntag im Café arbeite.“"
+      - "„Gut. Wir haben noch 3 Bewerbungen. Sie bekommen in einer Woche eine Zusage oder eine Absage.“"
+    next: zusage
+
+  - id: zusage
+    image: ch18/zusage.webp
+    paragraphs:
+      - "Eine Woche warte ich wieder. Ich bin nervös. Mittwoch bekomme ich einen Brief."
+      - "„Hallo @Ana, Sie haben die Stelle!“ Eine Zusage! Ich habe die Stelle!"
+      - "Ich schreibe @Lena, die in @Warschau ist: „Ich habe die Stelle, die ich gesucht habe!“"
+      - "@Lena antwortet: „Toll! Das ist die Stelle, die dein Wunsch war!“"
+      - "Um 19 Uhr feiern wir im Café: @Jonas, Frau @Krüger und Herr @Vogel. Das sind die Freunde, die mir in @Leipzig immer helfen."
+    next: erster_tag
+
+  - id: erster_tag
+    image: ch18/erster_tag.webp
+    paragraphs:
+      - "Montag ist mein Tag 1 bei @Lingua. Herr @Becker zeigt mir das Büro und das Team. „Hier ist Ihr Tisch, und hier ist Ihr Computer.“"
+      - "„Ihre Aufgabe heute: Bitte übersetzen Sie die Texte. Das ist eine Aufgabe für eine Übersetzerin, und Sie sind jetzt die Übersetzerin.“"
+      - "Ich bin Übersetzerin! Das war immer mein Wunsch. Ich übersetze alles: Briefe, eine Anzeige und viele Texte."
+      - "Eine Frau im Team fragt mich: „Haben Sie alles?“ – „Ja, danke, ich habe alles.“"
+      - "Um 12 Uhr bekomme ich einen Brief von einem Kunden. Ich schreibe eine Antwort, und die Antwort ist Englisch. Herr @Becker liest die Antwort: „Sehr gut!“"
+      - "Herr @Becker sagt: „Sie sind zuverlässig. Das ist Ihre Stärke. Und die Schwäche? Ich sehe keine Schwäche!“"
+      - "Um 18 Uhr, im Café, erzähle ich @Jonas alles. „Und das Gehalt?“ – „Das Gehalt ist gut, und deshalb kann ich die Miete gut zahlen.“"
+      - "@Jonas sagt: „Das war nicht nur Glück: Du hast auch viel gearbeitet. Deshalb hast du die Stelle.“"
+      - "„Danke, @Jonas. Samstag lade ich dich ein: Kaffee und Kuchen, für dich und für die Freunde, die mir geholfen haben.“"
+      - "„Du lädst uns ein? Toll! Dann viel Glück im Büro, @Ana!“"
+
+
+voice_mission:
+  npc: herr_becker
+  goal_pt: "Entrevista na escola de idiomas: diga por que quer a vaga, fale dos seus pontos fortes e de um ponto fraco, justificando com weil ou deshalb."
+  success_criteria:
+    - any_lemma: [Stärke, Schwäche, Erfahrung, Sprache, übersetzen, zuverlässig, pünktlich]
+    - any_lemma: [weil, deshalb]
+  max_turns: 8
+  offline_dialogue: ch18_becker

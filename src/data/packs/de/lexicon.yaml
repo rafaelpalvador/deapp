@@ -68,7 +68,7 @@
   hints: { visual: "🟰", mono: "Ich bin @Ana. Das ist ein Haus.", native: "ser, estar" }
 - lemma: der
   pos: art
-  forms: [die, das, { f: den, g: [akkusativ_artikel] }, { f: dem, g: [dativ] }, { f: des, g: [genitiv] }]
+  forms: [die, das, { f: den, g: [akkusativ_artikel] }, { f: dem, g: [dativ] }, { f: des, g: [genitiv] }, { f: denen, g: [relativsatz] }]
   hints: { visual: "🔤", mono: "der Schlüssel, die Frau, das Zimmer", native: "o, a (artigo); isso" }
 - lemma: ein
   pos: art
@@ -741,3 +741,52 @@
   forms: [deine, { f: deinen, g: [akkusativ_artikel] }, { f: deinem, g: [dativ] }, deiner, deines]
   hints: { visual: "🫵📦", mono: "🙋 mein Fahrrad, 🫵 dein Fahrrad", native: "teu, tua (seu, sua)" }
 - { lemma: nur, pos: adv, hints: { visual: "☝️", mono: "☝️ Ich habe 1 Euro, nicht 10 Euro: nur 1 Euro.", native: "só, apenas" } }
+
+# --- Capítulo 18: Die Bewerbung (B1) ---
+- { lemma: Bewerbung, pos: noun, gender: f, plural: Bewerbungen, hints: { visual: "📨💼", mono: "📨 Ich möchte die Stelle: Ich schreibe eine Bewerbung mit Lebenslauf.", native: "candidatura" } }
+- { lemma: Stelle, pos: noun, gender: f, plural: Stellen, hints: { visual: "💼🪑", mono: "💼 Die Firma sucht eine Frau oder einen Mann für die Arbeit: Die Stelle ist frei.", native: "vaga, posto" } }
+- { lemma: Anzeige, pos: noun, gender: f, plural: Anzeigen, hints: { visual: "📰📢", mono: "📢 „Wir suchen eine Kellnerin!“ – Das ist eine Anzeige.", native: "anúncio" } }
+- { lemma: Firma, pos: noun, gender: f, plural: Firmen, cognate_en: true, hints: { visual: "🏢", mono: "🏢", native: "empresa" } }
+- { lemma: Büro, pos: noun, gender: n, plural: Büros, cognate_en: true, hints: { visual: "🖥️🗂️", mono: "🖥️", native: "escritório" } }
+- { lemma: Team, pos: noun, gender: n, plural: Teams, cognate_en: true, hints: { visual: "👥", mono: "👥", native: "equipe" } }
+- { lemma: Text, pos: noun, gender: m, plural: Texte, cognate_en: true, hints: { visual: "📄", mono: "📄", native: "texto" } }
+- { lemma: Sprachschule, pos: noun, gender: f, plural: Sprachschulen, hints: { visual: "🏫🗣️", mono: "🏫 Hier lernt man Sprachen: Deutsch, Englisch, Portugiesisch.", native: "escola de idiomas" } }
+- { lemma: Übersetzerin, pos: noun, gender: f, plural: Übersetzerinnen, hints: { visual: "🇧🇷➡️🇩🇪", mono: "📄 Portugiesisch ➡️ Deutsch: Eine Übersetzerin macht das.", native: "tradutora" } }
+- { lemma: Aufgabe, pos: noun, gender: f, plural: Aufgaben, hints: { visual: "📋✔️", mono: "📋 Was muss ich in der Arbeit machen? Das sind meine Aufgaben.", native: "tarefa" } }
+- { lemma: Stärke, pos: noun, gender: f, plural: Stärken, hints: { visual: "💪", mono: "💪 Was kann ich sehr gut? Das ist meine Stärke.", native: "ponto forte" } }
+- { lemma: Schwäche, pos: noun, gender: f, plural: Schwächen, hints: { visual: "🙈", mono: "🙈 Was kann ich nicht so gut? Das ist meine Schwäche.", native: "ponto fraco" } }
+- { lemma: Gehalt, pos: noun, gender: n, plural: Gehälter, hints: { visual: "💶📅", mono: "💶 Das Geld, das man jeden Monat für die Arbeit bekommt.", native: "salário" } }
+- { lemma: Teilzeit, pos: noun, gender: f, hints: { visual: "🕐½", mono: "🕐 20 Stunden pro Woche, nicht 40: Teilzeit.", native: "meio período" } }
+- { lemma: Brief, pos: noun, gender: m, plural: Briefe, hints: { visual: "✉️", mono: "✉️", native: "carta" } }
+- { lemma: Zusage, pos: noun, gender: f, plural: Zusagen, hints: { visual: "✅✉️", mono: "✅ „Sie haben die Stelle!“: eine Zusage.", native: "resposta positiva, aprovação" } }
+- { lemma: Absage, pos: noun, gender: f, plural: Absagen, hints: { visual: "❌✉️", mono: "❌ „Leider haben Sie die Stelle nicht.“: eine Absage.", native: "resposta negativa, recusa" } }
+- { lemma: Glück, pos: noun, gender: n, hints: { visual: "🍀", mono: "🍀 Viel Glück für die Prüfung!", native: "sorte; felicidade" } }
+- { lemma: zuverlässig, pos: adj, hints: { visual: "🤝✅", mono: "✅ Ich mache immer, was ich sage. Ich bin zuverlässig.", native: "confiável" } }
+- { lemma: pünktlich, pos: adj, hints: { visual: "⏰✅", mono: "⏰ Der Kurs beginnt um 9 Uhr. Ich bin um 9 Uhr hier: Ich bin pünktlich.", native: "pontual" } }
+- { lemma: nervös, pos: adj, cognate_en: true, hints: { visual: "😬", mono: "😬", native: "nervoso" } }
+- { lemma: deshalb, pos: adv, hints: { visual: "➡️💡", mono: "Ich bin krank. Deshalb bleibe ich zu Hause.", native: "por isso" } }
+- lemma: übersetzen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [übersetze, übersetzt, { f: übersetzte, g: [praeteritum] }]
+  hints: { visual: "🇧🇷➡️🇩🇪", mono: "📄 Portugiesisch ➡️ Deutsch: Ich übersetze.", native: "traduzir" }
+- lemma: einladen
+  pos: verb
+  separable: { prefix: ein, base: laden }
+  grammar: [trennbare_verben]
+  forms: [{ f: eingeladen, g: [perfekt_haben] }]
+  hints: { visual: "💌", mono: "💌 Frau @Weber schreibt: „Kommen Sie Samstag!“ Frau @Weber lädt mich ein.", native: "convidar" }
+- lemma: laden
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [lade, { f: lädst, g: [praesens_vokalwechsel] }, { f: lädt, g: [praesens_vokalwechsel] }]
+  cognate_en: true
+  hints: { visual: "🔋", mono: "🔋", native: "carregar" }
+- lemma: Ihr
+  pos: art
+  forms: [Ihre, { f: Ihren, g: [akkusativ_artikel] }, { f: Ihrem, g: [dativ] }, Ihrer, Ihres]
+  hints: { visual: "🫵🙂📦", mono: "🙋 mein Pass, 🫵🙂 Ihr Pass (Sie)", native: "seu, sua (formal)" }
+- { lemma: alles, pos: pron, hints: { visual: "💯", mono: "💯 Pass, Formular, Mietvertrag: Ich habe alles!", native: "tudo" } }
+- { lemma: Antwort, pos: noun, gender: f, plural: Antworten, hints: { visual: "💬↩️", mono: "„Wie heißt du?“ – „@Ana.“ – „@Ana“ ist die Antwort.", native: "resposta" } }
+- { lemma: Chef, pos: noun, gender: m, plural: Chefs, cognate_en: true, hints: { visual: "👨‍💼", mono: "👨‍💼", native: "chefe" } }
+- { lemma: perfekt, pos: adj, cognate_en: true, hints: { visual: "💯", mono: "💯", native: "perfeito" } }
