@@ -768,7 +768,7 @@
 - lemma: übersetzen
   pos: verb
   grammar: [praesens_regular]
-  forms: [übersetze, übersetzt, { f: übersetzte, g: [praeteritum] }]
+  forms: [übersetze, übersetzt, { f: übersetzt, g: [perfekt_haben] }, { f: übersetzte, g: [praeteritum] }]
   hints: { visual: "🇧🇷➡️🇩🇪", mono: "📄 Portugiesisch ➡️ Deutsch: Ich übersetze.", native: "traduzir" }
 - lemma: einladen
   pos: verb
@@ -863,3 +863,60 @@
   grammar: [praesens_regular]
   forms: [halte, hältst, hält, { f: gehalten, g: [perfekt_haben] }, { f: hielt, g: [praeteritum] }]
   hints: { visual: "✋🎤", mono: "🎤 eine Rede halten", native: "segurar; (discurso) fazer" }
+# --- Capítulo 21: Der Auftrag (B2) ---
+- { lemma: Auftrag, pos: noun, gender: m, plural: Aufträge, hints: { visual: "📋✍️", mono: "📋 Ein Kunde möchte eine Arbeit von uns: Das ist ein Auftrag.", native: "encomenda, pedido de trabalho" } }
+- { lemma: Broschüre, pos: noun, gender: f, plural: Broschüren, cognate_en: true, hints: { visual: "📰", mono: "📰", native: "folheto, brochura" } }
+- { lemma: Ausstellung, pos: noun, gender: f, plural: Ausstellungen, hints: { visual: "🖼️🖼️🏛️", mono: "🏛️ Im Museum gibt es Bilder: eine Ausstellung.", native: "exposição" } }
+- { lemma: Seite, pos: noun, gender: f, plural: Seiten, hints: { visual: "📄1️⃣2️⃣", mono: "📖 Das Buch hat 200 Seiten.", native: "página; lado" } }
+- { lemma: Bild, pos: noun, gender: n, plural: Bilder, hints: { visual: "🖼️", mono: "🖼️ Im Museum gibt es Bilder.", native: "quadro, imagem" } }
+- { lemma: Titel, pos: noun, gender: m, plural: Titel, cognate_en: true, hints: { visual: "🔠", mono: "🔠", native: "título" } }
+- { lemma: Fehler, pos: noun, gender: m, plural: Fehler, hints: { visual: "❌✏️", mono: "❌ Das ist nicht gut: ein Fehler.", native: "erro" } }
+- { lemma: Schritt, pos: noun, gender: m, plural: Schritte, hints: { visual: "👣1️⃣2️⃣3️⃣", mono: "👣 Zuerst 1, dann 2, dann 3: 3 Schritte.", native: "passo, etapa" } }
+- { lemma: Datei, pos: noun, gender: f, plural: Dateien, hints: { visual: "💾📄", mono: "💻 Der Text ist im Computer: Das ist eine Datei.", native: "arquivo (de computador)" } }
+- { lemma: Kollegin, pos: noun, gender: f, plural: Kolleginnen, hints: { visual: "👩‍💼🤝", mono: "🤝 Wir arbeiten zusammen: Sie ist meine Kollegin.", native: "colega (de trabalho)" } }
+- lemma: drucken
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [drucke, druckst, druckt, { f: gedruckt, g: [perfekt_haben] }, { f: druckte, g: [praeteritum] }]
+  hints: { visual: "🖨️", mono: "🖨️ Der Text ist im Computer. Jetzt drucke ich den Text.", native: "imprimir" }
+- lemma: korrigieren
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [korrigiere, korrigierst, korrigiert, { f: korrigiert, g: [perfekt_haben] }, { f: korrigierte, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "✏️✅", mono: "✏️", native: "corrigir" }
+- lemma: prüfen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [prüfe, prüfst, prüft, { f: geprüft, g: [perfekt_haben] }, { f: prüfte, g: [praeteritum] }]
+  hints: { visual: "🔍✅", mono: "🔍 Ist alles gut? Ich prüfe den Text.", native: "verificar, conferir" }
+- lemma: schicken
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [schicke, schickst, schickt, { f: geschickt, g: [perfekt_haben] }, { f: schickte, g: [praeteritum] }]
+  hints: { visual: "📤✉️", mono: "📤 Ich schreibe einen Brief und schicke den Brief nach @Brasilien.", native: "enviar, mandar" }
+- lemma: erklären
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [erkläre, erklärst, erklärt, { f: erklärt, g: [perfekt_haben] }, { f: erklärte, g: [praeteritum] }]
+  hints: { visual: "👩‍🏫💬", mono: "👩‍🏫 Frau @Schulz erklärt die Wörter im Kurs.", native: "explicar" }
+- lemma: sollen
+  pos: verb
+  grammar: [modalverben]
+  forms: [soll, sollst, sollt, { f: sollte, g: [praeteritum] }, { f: sollten, g: [praeteritum] }]
+  hints: { visual: "👉📋", mono: "📋 Der Chef sagt: „Machen Sie das!“ Ich soll das machen.", native: "dever (por ordem de alguém)" }
+- lemma: wollen
+  pos: verb
+  grammar: [modalverben]
+  forms: [will, willst, wollt, { f: wollte, g: [praeteritum] }, { f: wollten, g: [praeteritum] }]
+  hints: { visual: "💪❤️", mono: "💪 Ich möchte das sehr: Ich will das!", native: "querer" }
+- { lemma: genau, pos: adj, hints: { visual: "🎯", mono: "🎯 Es ist 12:00 Uhr, nicht 11:59: genau 12 Uhr.", native: "exato, exatamente" } }
+- { lemma: schwer, pos: adj, hints: { visual: "🏋️", mono: "🏋️ Das ist nicht leicht.", native: "difícil; pesado" } }
+- { lemma: leicht, pos: adj, hints: { visual: "🪶", mono: "🪶 Das ist nicht schwer.", native: "fácil; leve" } }
+- { lemma: bald, pos: adv, hints: { visual: "⏩🕐", mono: "⏩ nicht jetzt, aber in 5 Minuten", native: "logo, em breve" } }
+- { lemma: zuletzt, pos: adv, hints: { visual: "🔚", mono: "🔚 Zuerst 1, dann 2, zuletzt 3.", native: "por último" } }
+- { lemma: Übersetzung, pos: noun, gender: f, plural: Übersetzungen, hints: { visual: "🇩🇪➡️🇧🇷📄", mono: "📄 Ich übersetze einen Text. Dann habe ich eine Übersetzung.", native: "tradução" } }
+- { lemma: Wort, pos: noun, gender: n, plural: Wörter, hints: { visual: "🔤", mono: "🔤 „Haus“ ist ein Wort. „Das Haus ist groß“: 4 Wörter.", native: "palavra" } }
+- { lemma: normal, pos: adj, cognate_en: true, hints: { visual: "👌", mono: "👌", native: "normal" } }
+- { lemma: Licht, pos: noun, gender: n, plural: Lichter, cognate_en: true, hints: { visual: "💡", mono: "💡", native: "luz" } }
+- { lemma: Artikel, pos: noun, gender: m, plural: Artikel, cognate_en: true, hints: { visual: "📰 der/die/das", mono: "der, die, das", native: "artigo" } }
