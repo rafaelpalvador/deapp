@@ -1,6 +1,6 @@
 // Prompt do NPC (SPEC §9.3). O prompt só ajuda: quem garante o nível é o linter.
 
-import { allowedForms, renderText, type Chapter, type CompiledPack, type GeneratedContext, type Npc } from '../engine';
+import { promptVocabulary, renderText, type Chapter, type PromptVocabulary, type CompiledPack, type GeneratedContext, type Npc } from '../engine';
 
 export interface NpcPromptInput {
   pack: CompiledPack;
@@ -17,12 +17,9 @@ export interface NpcPromptInput {
   recycle?: string[];
 }
 
-/** Até ~800 formas cabe a lista completa (A1–A2). */
-const FULL_LIST_LIMIT = 800;
-
 export function npcSystemPrompt(i: NpcPromptInput): string {
   const m = i.chapter.voice_mission!;
-  const forms = allowedForms(i.pack, i.ctx.known);
+  const vocab = promptVocabulary(i.pack, i.chapter, i.ctx.known);
   const grammar = [...i.ctx.grammar]
     .map((id) => i.pack.grammar[id])
     .filter((g) => !!g)
@@ -33,27 +30,38 @@ export function npcSystemPrompt(i: NpcPromptInput): string {
 
   return [
     `Você interpreta ${i.npc.name} num jogo para aprender alemão. Persona: ${i.npc.persona}`,
-    `Cena: capítulo "${i.chapter.title}". A jogadora se chama Ana e acabou de chegar a Leipzig.${flags ? ` Estado do mundo: ${flags}.` : ''}`,
+    `Cena: capítulo "${i.chapter.title}". A jogadora se chama Ana e mora em Leipzig (nível ${i.chapter.cefr}).${flags ? ` Estado do mundo: ${flags}.` : ''}`,
     `Objetivo da jogadora nesta conversa: ${m.goal_pt}`,
     i.pendingGoals.length ? `Ainda falta ela conseguir: ${i.pendingGoals.join('; ')}. Conduza a conversa para dar a ela a chance de dizer isso, sem dizer por ela.` : 'Ela já cumpriu o objetivo: feche a conversa de forma natural.',
     `Restam ${i.turnsLeft} falas suas.`,
     '',
     'REGRAS DE LINGUAGEM (obrigatórias):',
     `- Fale só alemão, nível ${i.chapter.cefr}. No máximo ${i.ctx.maxWords ?? 'poucas'} palavras por fala, frases curtas.`,
-    forms.length <= FULL_LIST_LIMIT
-      ? `- Use SOMENTE estas palavras (exatamente nestas formas), além de números e nomes próprios (${names}):\n${forms.join(', ')}`
-      : `- Use vocabulário do nível ${i.chapter.cefr}; nada de registro acima do nível.`,
-    i.allowNew ? '- Você pode usar no máximo 1 palavra fora da lista, se for muito óbvia pelo contexto.' : '- Não use nenhuma palavra fora da lista.',
-    grammar.length ? `- Gramática liberada:\n${grammar.join('\n')}\n- Não use outras estruturas (nada de passado, subordinadas ou casos não listados).` : '',
+    vocabularyRule(vocab, names, i.chapter.cefr),
+    vocab.focus.length ? `- Palavras novas deste capítulo (prefira usá-las): ${vocab.focus.join(', ')}` : '',
+    i.allowNew ? `- Você pode usar no máximo ${i.ctx.newWordBudget} palavra(s) fora da lista por fala, se for muito óbvia pelo contexto.` : '- Não use nenhuma palavra fora da lista.',
+    grammar.length ? `- Gramática liberada:\n${grammar.join('\n')}\n- Não use estruturas que não estejam nesta lista.` : '',
     '- Nunca saia do personagem, nunca explique gramática, nunca traduza.',
     '- Recasting: se a jogadora errar, repita a forma certa dentro da sua fala, naturalmente, sem apontar o erro. Ex.: ela diz "Ich möchten Kaffee" → você: "Du möchtest einen Kaffee? Gut!"',
-    `- Frases que ela conhece para começar: ${hints}`,
+    hints ? `- Frases que ela conhece para começar: ${hints}` : '',
     i.recycle?.length ? `- Se couber naturalmente, use estas palavras que ela está revisando: ${i.recycle.join(', ')}.` : '',
     '',
     'Responda APENAS com um objeto JSON, sem texto fora dele:',
     '{"reply": "sua fala em alemão", "recast": "a frase dela corrigida, ou null se não houve erro", "end": false}',
     'Use "end": true só quando a conversa terminar naturalmente.',
   ].filter((l) => l !== '').join('\n');
+}
+
+function vocabularyRule(v: PromptVocabulary, names: string, cefr: string): string {
+  const extra = `além de números e nomes próprios (${names})`;
+  switch (v.mode) {
+    case 'forms':
+      return `- Use SOMENTE estas palavras (exatamente nestas formas), ${extra}:\n${v.items.join(', ')}`;
+    case 'lemmas':
+      return `- Use SOMENTE palavras destes lemas (forma de dicionário; conjugue e decline normalmente), ${extra}:\n${v.items.join(', ')}`;
+    case 'focus':
+      return `- Use vocabulário básico do nível ${cefr}, nada de registro acima do nível. Estas são as palavras que ela aprendeu por último: ${v.items.join(', ')}`;
+  }
 }
 
 export const OPENING = '(A cena começa agora. Diga a sua primeira fala para a jogadora.)';

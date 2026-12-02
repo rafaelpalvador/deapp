@@ -2,7 +2,7 @@ id: de_a2_ch12
 cefr: A2
 title: Abschied
 new_lemmas: [Abschied, tschüss, auf Wiedersehen, traurig, froh, wieder, vermissen, werden, zurückfahren]
-new_grammar: []
+new_grammar: [futur1]
 scenes:
   - id: zertifikat
     image: ch12/zertifikat.webp

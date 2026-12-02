@@ -224,7 +224,7 @@ Uma única implementação, usada por **`lint-pack.ts`** (build), pela **valida�
 | L4 | Nenhum lema novo **fora** de `new_lemmas` | erro |
 | L5 | Todo lema novo tem as três dicas | erro |
 | L6 | `hints.mono` só usa lemas conhecidos até aquele capítulo (anteriores + `new_lemmas` do próprio capítulo) ou símbolos/emoji | erro |
-| L7 | Itens gramaticais usados ⊆ liberados até o capítulo + `new_grammar` | erro |
+| L7 | Itens gramaticais usados ⊆ liberados até o capítulo + `new_grammar`. Além das marcas no léxico, o anotador detecta construções com `werden`: werden + infinitivo no fim da oração = `futur1`; werden + particípio = `passiv_praesens` | erro |
 | L8 | No máximo N lemas novos por capítulo (A1: 15) | erro |
 | L9 | Orações com > X palavras (A1: 12) | aviso |
 | L10 | **Ramos de escolha não introduzem lemas novos**: a primeira ocorrência de um lema novo tem de estar numa cena por onde passam todos os caminhos. O texto das escolhas só usa palavras já vistas | erro |
@@ -376,7 +376,7 @@ jogador (STT ou texto)
 Partes do prompt de sistema:
 
 - persona do NPC (`npcs.yaml`), cena, estado do mundo (flags) e objetivo
-- **lemas permitidos:** enquanto couberem (até cerca de 800, ou seja, A1–A2), a lista completa; a partir daí, nível + lemas a reciclar + proibição explícita de registro acima do nível (o linter é a garantia real)
+- **lemas permitidos** (`promptVocabulary`): no A1–A2, todas as formas, exatamente como podem ser escritas; no B1–B2, a lista de lemas em forma de dicionário (a IA flexiona) enquanto couber (até 1.500 lemas); acima disso, só os lemas dos últimos capítulos + nível. Os lemas novos do capítulo vão destacados como preferidos. O linter é a garantia real
 - itens gramaticais liberados, com um exemplo de cada
 - limite de palavras por fala; nunca quebrar o personagem; recasting; resposta em JSON
 
@@ -429,7 +429,7 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 | Turnos da missão | 2–4 | 4–6 | 6–10 | 8–14 | livre | livre |
 | Transcrição do NPC | visível | oculta (botão) | oculta | oculta | oculta | oculta |
 | `starter_hints` | sim | sim | não | não | não | não |
-| Lista de lemas no prompt | completa | completa | recicláveis | recicláveis | — | — |
+| Lista no prompt | todas as formas | todas as formas | lemas | lemas | lemas recentes | — |
 
 \* continua controlado pela cobertura mínima.
 
@@ -502,7 +502,13 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 
 - Capítulos 17 (Besuch aus Warschau), 18 (Die Bewerbung), 19 (Heimweh) e 20 (Ein Jahr in Leipzig) com missões (Lena, Herr Becker, Frau Weber, Jonas), diálogos offline e microcenas.
 - Konjunktiv II nas formas (`würde`, `hätte`, `wäre`, `könnte`); `denen` marca a oração relativa; `sich` marca os verbos reflexivos; `des`, `Jahres`, `Abends` marcam o genitivo.
-- Limitação: `werde`/`wird` já apareciam no capítulo 12 (A2) sem marca, então `futur1` é liberado no capítulo 20 sem detecção automática pelas formas.
+- `futur1` passou a ser liberado no capítulo 12 (A2, reconhecimento), onde já aparecia; o capítulo 20 o pratica na missão (ver Fase 10).
+
+### Fase 10: Prompt do B1 e construções com werden
+
+- Prompt do NPC no B1: em vez de só "vocabulário do nível", vai a lista de lemas conhecidos e os lemas novos do capítulo (`promptVocabulary`). O A2 voltou a receber todas as formas (o capítulo 12 passava de 800 e caía no modo vago).
+- Prompt sem frases fixas do A1 ("acabou de chegar", "nada de passado") e sem linha de dicas vazia.
+- O anotador detecta werden + infinitivo (`futur1`) e werden + particípio (`passiv_praesens`) pela posição no fim da oração; `futur1` foi para o A2.
 
 ---
 
@@ -591,7 +597,7 @@ Ana fica em Leipzig depois do A2: mora sozinha, trabalha no café da Frau Krüge
 | 17 | Besuch aus Warschau | `konjunktiv2` (würde, hätte, wäre, könnte) | planos, desejos, turismo | **Lena**: planejar o fim de semana com sugestões ("Wir könnten …") |
 | 18 | Die Bewerbung | `relativsatz` | profissão, carta de candidatura, qualidades | **Herr Becker** (RH): entrevista de emprego de verdade |
 | 19 | Heimweh | `reflexive_verben` | sentimentos, família, saudade | **Frau Weber**: falar do que sente e pedir conselho |
-| 20 | Ein Jahr | `futur1`, `genitiv` (reconhecimento) | balanço, planos, festa | **Jonas**: discurso curto na festa de um ano |
+| 20 | Ein Jahr | `genitiv` (reconhecimento); pratica `futur1` (liberado no cap. 12) | balanço, planos, festa | **Jonas**: discurso curto na festa de um ano |
 
 Detecção pelo linter: cada item é marcado nas formas do léxico (`ging` → `praeteritum`, `würde` → `konjunktiv2`), no lema (`wenn`, `ob` → `nebensatz_wenn`; `sich` → `reflexive_verben`) ou no chunk (`um … zu`). A ordem do verbo no fim e a regência das preposições de duas vias não são verificadas automaticamente: entram na revisão humana do `draft-chapter.ts`.
 

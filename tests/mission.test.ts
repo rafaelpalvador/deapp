@@ -1,10 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import {
-  analyzeUtterance, compilePack, missionEvents, describeCriterion, criterionMet, dialoguePaths, matchOption, missionContext, missionNames,
+  analyzeUtterance, compilePack, missionEvents, describeCriterion, criterionMet, dialoguePaths, matchOption, missionContext, missionNames, promptVocabulary, annotate,
   offlineFieldNotes, updateCriteria, lintGenerated, renderText, type PackSource,
 } from '../src/engine';
 import { loadPackSource } from '../scripts/lib/loadPack';
 import { check, rules } from './helpers';
+import { npcSystemPrompt } from '../src/ai/prompt';
 
 const deSource = (): PackSource => structuredClone(loadPackSource('src/data/packs/de'));
 const { pack, lexicon } = compilePack(deSource());
@@ -172,5 +173,72 @@ describe('missões do A2 e B1', () => {
     expect(a.unknownForms).toEqual([]);
     const crit = byId(id).voice_mission!.success_criteria;
     expect(updateCriteria(crit, crit.map(() => false), a.lemmas).every(Boolean)).toBe(true);
+  });
+});
+
+describe('vocabulário do prompt (SPEC §9.3)', () => {
+  const byId = (id: string) => pack.chapters.find((c) => c.id === id)!;
+  const promptFor = (id: string) => {
+    const chapter = byId(id);
+    const ctx = missionContext(pack, chapter, 'base');
+    const npc = pack.npcs[chapter.voice_mission!.npc]!;
+    return npcSystemPrompt({ pack, chapter, npc, ctx, flags: {}, pendingGoals: [], allowNew: true, turnsLeft: 4 });
+  };
+
+  it('A1 e A2 recebem todas as formas, mesmo passando de 800', () => {
+    const ch12 = byId('de_a2_ch12');
+    const v = promptVocabulary(pack, ch12, missionContext(pack, ch12, 'base').known);
+    expect(v.mode).toBe('forms');
+    expect(v.items.length).toBeGreaterThan(800);
+    expect(v.items).toContain('werde');
+  });
+
+  it('B1 recebe a lista de lemas e as palavras novas do capítulo', () => {
+    const ch19 = byId('de_b1_ch19');
+    const ctx = missionContext(pack, ch19, 'base');
+    const v = promptVocabulary(pack, ch19, ctx.known);
+    expect(v.mode).toBe('lemmas');
+    expect(v.items).toContain('Heimweh');
+    expect(v.items).not.toContain('Zukunft');
+    expect(v.focus).toEqual(expect.arrayContaining(['Heimweh', 'sich']));
+    expect(v.items.every((l) => ctx.known.has(l))).toBe(true);
+  });
+
+  it('o prompt do B1 traz os lemas, sem dicas vazias e sem dizer que ela acabou de chegar', () => {
+    const p = promptFor('de_b1_ch20');
+    expect(p).toContain('Use SOMENTE palavras destes lemas');
+    expect(p).toContain('Zukunft');
+    expect(p).not.toContain('acabou de chegar');
+    expect(p).not.toContain('Frases que ela conhece para começar');
+    expect(p).not.toContain('nada de passado');
+  });
+
+  it('o prompt do A1 continua com a lista de formas e as frases iniciais', () => {
+    const p = promptFor('de_a1_ch01');
+    expect(p).toContain('exatamente nestas formas');
+    expect(p).toContain('Frases que ela conhece para começar');
+  });
+});
+
+describe('construções com werden', () => {
+  const g = (text: string) => annotate(text, lexicon).sentences.flatMap((x) => x.g);
+
+  it.each([
+    ['Ich werde morgen nach Leipzig fahren.', 'futur1'],
+    ['Wir werden die Prüfung bestehen.', 'futur1'],
+    ['Ich lerne, weil ich die Prüfung machen werde.', 'futur1'],
+    ['Das Formular wird hier gemacht.', 'passiv_praesens'],
+  ])('"%s" → %s', (text, id) => {
+    expect(g(text)).toContain(id);
+  });
+
+  it.each([
+    'Es wird dunkel, und wir gehen nach Hause.',
+    'Ich werde müde.',
+    'Ich würde gern fahren.',
+  ])('"%s" não é futuro nem passiva', (text) => {
+    const out = g(text);
+    expect(out).not.toContain('futur1');
+    expect(out).not.toContain('passiv_praesens');
   });
 });
