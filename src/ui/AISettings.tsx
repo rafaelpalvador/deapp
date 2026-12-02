@@ -35,16 +35,16 @@ export function AISettings() {
   }
 
   return (
-    <section className="flex flex-col gap-3 rounded-2xl border border-stone-200 bg-white p-4">
+    <section className="card flex flex-col gap-3 p-4">
       <h2 className="font-semibold">IA da conversa</h2>
-      <p className="text-xs text-stone-500">
+      <p className="text-xs text-muted">
         Usada nas missões de voz e digitadas. A chave fica só neste aparelho e não entra no backup.
       </p>
 
       <label className="flex flex-col gap-1 text-sm">
         Provedor
         <select
-          className="rounded-lg border border-stone-300 bg-white px-3 py-2"
+          className="field"
           value={c.provider}
           onChange={(e) => { setModels([]); setStatus(''); update({ provider: e.target.value as ProviderId, model: '', baseUrl: '' }); }}
         >
@@ -59,7 +59,7 @@ export function AISettings() {
           <input
             type="password"
             autoComplete="off"
-            className="rounded-lg border border-stone-300 px-3 py-2 font-mono"
+            className="field font-mono"
             value={c.apiKey}
             onChange={(e) => update({ apiKey: e.target.value })}
             placeholder="cole a chave aqui"
@@ -71,7 +71,7 @@ export function AISettings() {
         <label className="flex flex-col gap-1 text-sm">
           URL base (OpenAI-compatível)
           <input
-            className="rounded-lg border border-stone-300 px-3 py-2 font-mono text-xs"
+            className="field font-mono text-xs"
             value={c.baseUrl}
             onChange={(e) => update({ baseUrl: e.target.value })}
             placeholder={p.base || 'https://…/v1'}
@@ -83,7 +83,7 @@ export function AISettings() {
         Modelo
         <input
           list="ai-models"
-          className="rounded-lg border border-stone-300 px-3 py-2 font-mono text-xs"
+          className="field font-mono text-xs"
           value={c.model}
           onChange={(e) => update({ model: e.target.value })}
           placeholder={p.defaultModel || 'nome do modelo'}
@@ -94,7 +94,7 @@ export function AISettings() {
       <div className="flex flex-wrap gap-2">
         <button
           disabled={busy}
-          className="rounded-full border border-stone-300 px-4 py-2 text-sm"
+          className="btn-ghost"
           onClick={() => void run('Buscando modelos', async () => {
             const list = await listModels(c);
             setModels(list);
@@ -106,7 +106,7 @@ export function AISettings() {
         </button>
         <button
           disabled={busy}
-          className="rounded-full bg-stone-800 px-4 py-2 text-sm text-white"
+          className="btn-primary"
           onClick={() => void run('Testando', async () => {
             const out = await testAI(c);
             return `✓ Funcionou (resposta: "${out.slice(0, 40)}").`;
@@ -115,11 +115,11 @@ export function AISettings() {
           Testar
         </button>
       </div>
-      {status && <p className="text-sm text-stone-600">{status}</p>}
+      {status && <p className="text-sm text-muted">{status}</p>}
 
       <label className="flex items-center justify-between gap-4 text-sm">
         <span>Modo depuração (mostra tentativas rejeitadas pelo linter)</span>
-        <input type="checkbox" className="h-5 w-5 accent-amber-600" checked={c.debug} onChange={(e) => update({ debug: e.target.checked })} />
+        <input type="checkbox" className="h-5 w-5 accent-[#12574d]" checked={c.debug} onChange={(e) => update({ debug: e.target.checked })} />
       </label>
     </section>
   );

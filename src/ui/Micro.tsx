@@ -7,6 +7,7 @@ import { aiReady } from '../ai/config';
 import { generateMicro } from '../ai/micro';
 import { tts } from '../voice/tts';
 import { useGame } from './game';
+import { IconNext, IconPlay } from './Icons';
 import { HintPanel, type Selection } from './HintPanel';
 import { TokenText } from './TokenText';
 
@@ -96,20 +97,20 @@ export function Micro({ next, onDone }: Props) {
 
   if (phase === 'offer') {
     return (
-      <div className="mx-auto flex min-h-dvh max-w-xl flex-col gap-5 px-5 py-10">
-        <div className="text-xs uppercase tracking-wide text-stone-400">Antes do capítulo {next.index + 1}</div>
+      <div className="screen gap-5 px-5" style={{ paddingTop: 'calc(var(--sat) + 2.5rem)', paddingBottom: 'calc(var(--sab) + 1.5rem)' }}>
+        <div className="text-xs uppercase tracking-wide text-faint">Antes do capítulo {next.index + 1}</div>
         <h1 className="font-serif text-2xl font-semibold">Uma cena rápida?</h1>
-        <p className="text-stone-600">
+        <p className="text-muted">
           {queue.length} palavras estão pedindo revisão. Uma microcena de 1 minuto com elas ajuda a fixar antes de seguir.
         </p>
         <ul className="flex flex-wrap gap-2">
           {queue.slice(0, 8).map((q) => (
-            <li key={q.id} className="rounded-full border border-rose-200 bg-rose-50 px-3 py-1 font-serif">{q.id}</li>
+            <li key={q.id} className="rounded-full border border-sun/50 bg-sun-50 px-3 py-1 font-serif">{q.id}</li>
           ))}
         </ul>
         <div className="mt-auto flex gap-3">
-          <button className="flex-1 rounded-full border border-stone-300 px-6 py-3" onClick={() => void finish(false)}>Pular</button>
-          <button className="flex-1 rounded-full bg-amber-600 px-6 py-3 text-white" onClick={() => void read()}>Ler (1 min)</button>
+          <button className="btn-ghost flex-1" onClick={() => void finish(false)}>Pular</button>
+          <button className="btn-primary flex-1" onClick={() => void read()}>Ler (1 min)</button>
         </div>
       </div>
     );
@@ -117,7 +118,7 @@ export function Micro({ next, onDone }: Props) {
 
   if (phase === 'loading') {
     return (
-      <div className="flex min-h-dvh items-center justify-center text-stone-400">
+      <div className="flex min-h-dvh items-center justify-center text-faint">
         <span className="thinking-dots text-3xl">···</span>
       </div>
     );
@@ -125,20 +126,23 @@ export function Micro({ next, onDone }: Props) {
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <header className="sticky top-0 z-10 border-b border-stone-200 bg-[#faf7f2]/95 px-4 py-3 backdrop-blur">
-        <div className="text-xs uppercase tracking-wide text-stone-400">Microcena{source === 'ai' ? ' · gerada' : ''}</div>
+      <header className="topbar">
+        <div className="min-w-0 flex-1 px-2">
+          <div className="eyebrow">Revisão rápida{source === 'ai' ? ' · gerada' : ''}</div>
+          <h1 className="font-serif text-lg font-semibold leading-tight">Microcena</h1>
+        </div>
       </header>
-      <main className="reader mx-auto w-full max-w-xl flex-1 px-5 pb-64 pt-4">
+      <main className={`reader w-full flex-1 px-4 pt-5 sm:px-8 ${selected ? 'pb-72' : 'pad-bottom'}`}>
         {paragraphs.map((p) => (
-          <div key={p.id} className="mb-4 flex gap-2">
+          <div key={p.id} className="mb-5 flex gap-2.5">
             <button
-              className="mt-1 h-7 w-7 shrink-0 rounded-full text-sm text-stone-400 hover:bg-stone-200"
+              className="mt-1.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-line/50 text-muted hover:bg-line"
               onClick={() => void tts().speak(renderText(p.sentences), { rate })}
               aria-label="Ouvir parágrafo"
             >
-              ▶
+              <IconPlay size={14} className="ml-0.5" />
             </button>
-            <p className="font-serif text-[1.3rem] leading-relaxed text-stone-800">
+            <p className="min-w-0 flex-1 font-serif text-[1.28rem] leading-[1.75] text-ink sm:text-[1.4rem]">
               <TokenText
                 sentences={p.sentences}
                 prefix={p.id}
@@ -154,14 +158,14 @@ export function Micro({ next, onDone }: Props) {
             </p>
           </div>
         ))}
-        <button className="mt-6 w-full rounded-full bg-stone-800 px-6 py-3 text-white" onClick={() => void finish(true)}>
-          Seguir para o capítulo {next.index + 1} →
+        <button className="btn-primary mt-4 w-full" onClick={() => void finish(true)}>
+          Seguir para o capítulo {next.index + 1} <IconNext size={18} />
         </button>
       </main>
       {selected && <HintPanel selection={selected} onClose={() => setSelected(null)} onSpeak={(t) => void tts().speak(t, { rate })} />}
       {holding && (
         <div
-          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-lg bg-stone-900 px-3 py-2 text-base text-white shadow-lg"
+          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-xl bg-ink px-3 py-2 text-base text-white shadow-lg"
           style={{ left: holding.x, top: Math.max(8, holding.y - 64) }}
         >
           {holding.text}

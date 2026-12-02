@@ -1,9 +1,11 @@
-import { useState } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { useEffect, useState } from 'react';
 import { exportBackup, importBackup, resetAll } from '../storage/db';
 import { TEST_PHRASE } from '../voice/speechKey';
-import { tts } from '../voice/tts';
+import { openVoiceSettings, tts, voiceError, voiceOptions, type VoiceOption } from '../voice/tts';
 import { AISettings } from './AISettings';
 import { useGame } from './game';
+import { IconBack, IconSpeaker } from './Icons';
 
 export function Settings({ onBack }: { onBack(): void }) {
   const game = useGame();
@@ -41,60 +43,48 @@ export function Settings({ onBack }: { onBack(): void }) {
   }
 
   return (
-    <div className="mx-auto flex min-h-dvh max-w-xl flex-col gap-6 px-5 py-6">
-      <header className="flex items-center gap-3">
-        <button className="text-stone-500" onClick={onBack} aria-label="Voltar">←</button>
-        <h1 className="font-serif text-2xl font-semibold">Ajustes</h1>
+    <div className="screen">
+      <header className="topbar">
+        <button className="icon-btn" onClick={onBack} aria-label="Voltar"><IconBack size={22} /></button>
+        <h1 className="font-serif text-xl font-semibold">Ajustes</h1>
       </header>
+      <div className="pad-bottom flex flex-col gap-4 px-4 pt-5 sm:px-6">
 
-      <section className="flex flex-col gap-3 rounded-2xl border border-stone-200 bg-white p-4">
+      <VoiceSettings />
+
+      <section className="card flex flex-col gap-3 p-4">
+        <h2 className="font-semibold">Leitura</h2>
         <Toggle label="Narração mais lenta (0,75×)" checked={game.settings.slow} onChange={(slow) => void game.updateSettings({ slow })} />
         <Toggle label="Eu sei inglês (cognatos contam como conhecidos)" checked={game.settings.english} onChange={(english) => void game.updateSettings({ english })} />
-        <button
-          className="self-start rounded-full border border-stone-300 px-4 py-2 text-sm"
-          onClick={() => void tts().speak(TEST_PHRASE, { rate: 0.78 })}
-        >
-          🔊 Testar voz em alemão
-        </button>
-        <Toggle
-          label="Usar a voz do sistema quando faltar áudio embutido"
-          checked={game.settings.systemVoice === true}
-          onChange={(systemVoice) => void game.updateSettings({ systemVoice })}
-        />
-        <p className="text-xs text-stone-500">
-          As vozes já vêm no app (Piper, gravadas no build): funcionam sem internet e sem Google.
-          Falas novas da IA são lidas palavra por palavra com essas mesmas vozes. Ligue a opção acima só se
-          preferir a voz do sistema (Android/navegador) para essas falas.
-        </p>
       </section>
 
       <AISettings />
 
-      <section className="flex flex-col gap-3 rounded-2xl border border-stone-200 bg-white p-4">
+      <section className="card flex flex-col gap-3 p-4">
         <h2 className="font-semibold">Backup</h2>
         <div className="flex flex-wrap gap-2">
-          <button className="rounded-full bg-stone-800 px-4 py-2 text-sm text-white" onClick={() => void doExport()}>Exportar</button>
-          {code && <button className="rounded-full border border-stone-300 px-4 py-2 text-sm" onClick={download}>Baixar arquivo</button>}
-          <label className="cursor-pointer rounded-full border border-stone-300 px-4 py-2 text-sm">
+          <button className="btn-primary" onClick={() => void doExport()}>Exportar</button>
+          {code && <button className="btn-ghost" onClick={download}>Baixar arquivo</button>}
+          <label className="btn-ghost cursor-pointer">
             Importar arquivo
             <input type="file" accept="application/json,.json" className="hidden" onChange={(e) => void e.target.files?.[0]?.text().then(doImport)} />
           </label>
         </div>
         <textarea
-          className="h-28 w-full rounded-lg border border-stone-200 p-2 font-mono text-xs"
+          className="field h-28 font-mono text-xs"
           placeholder="Cole aqui um backup para restaurar"
           value={code}
           onChange={(e) => setCode(e.target.value)}
         />
-        <button className="self-start rounded-full border border-stone-300 px-4 py-2 text-sm" disabled={!code} onClick={() => void doImport(code)}>
+        <button className="btn-ghost self-start" disabled={!code} onClick={() => void doImport(code)}>
           Restaurar do texto
         </button>
-        {msg && <p className="text-sm text-stone-600">{msg}</p>}
+        {msg && <p className="text-sm text-muted">{msg}</p>}
       </section>
 
-      <section className="rounded-2xl border border-rose-200 bg-white p-4">
+      <section className="card border-rose-200 p-4">
         <button
-          className="text-sm text-rose-700"
+          className="text-sm font-medium text-rose-700"
           onClick={async () => {
             if (!confirm('Apagar todo o progresso? (ajustes são mantidos)')) return;
             await resetAll();
@@ -105,15 +95,82 @@ export function Settings({ onBack }: { onBack(): void }) {
           Apagar progresso
         </button>
       </section>
+      </div>
     </div>
+  );
+}
+
+/** Motor de voz: vozes embutidas, ou um app de voz instalado no Android (Sherpa-ONNX, RHVoice...). */
+function VoiceSettings() {
+  const game = useGame();
+  const [options, setOptions] = useState<VoiceOption[]>([]);
+  const [status, setStatus] = useState('');
+  const current = game.settings.voice || 'embedded';
+
+  useEffect(() => {
+    void voiceOptions().then(setOptions);
+    // ao voltar dos ajustes do Android (instalou um motor novo), recarrega a lista
+    const again = () => document.visibilityState === 'visible' && void voiceOptions().then(setOptions);
+    document.addEventListener('visibilitychange', again);
+    return () => document.removeEventListener('visibilitychange', again);
+  }, []);
+
+  async function test() {
+    setStatus('');
+    await tts().speak(TEST_PHRASE, { rate: 0.9 });
+    const err = voiceError();
+    if (err) setStatus(err);
+  }
+
+  return (
+    <section className="card flex flex-col gap-3 p-4">
+      <div>
+        <h2 className="font-semibold">Voz</h2>
+        <p className="mt-0.5 text-sm text-muted">Quem lê a história e fala pelos personagens.</p>
+      </div>
+      <div className="flex flex-col gap-2" role="radiogroup">
+        {options.map((o) => {
+          const on = o.id === current;
+          return (
+            <button
+              key={o.id}
+              role="radio"
+              aria-checked={on}
+              onClick={() => { setStatus(''); void game.updateSettings({ voice: o.id }); }}
+              className={`flex items-center gap-3 rounded-xl border px-3.5 py-3 text-left transition-colors ${on ? 'border-brand bg-brand-50' : 'border-line bg-card hover:bg-paper'}`}
+            >
+              <span className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 ${on ? 'border-brand' : 'border-faint'}`}>
+                {on && <span className="h-2.5 w-2.5 rounded-full bg-brand" />}
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block font-medium">{o.label}</span>
+                {o.hint && <span className="block text-xs text-muted">{o.hint}</span>}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      <div className="flex flex-wrap gap-2">
+        <button className="btn-primary" onClick={() => void test()}><IconSpeaker size={18} /> Testar voz</button>
+        {Capacitor.isNativePlatform() && (
+          <button className="btn-ghost" onClick={() => void openVoiceSettings()}>Ajustes de voz do Android</button>
+        )}
+      </div>
+      {status && <p className="text-sm text-rose-700">{status}</p>}
+      <p className="text-xs leading-relaxed text-muted">
+        Quer vozes mais naturais e offline? Instale o <b>Sherpa-ONNX TTS</b> com uma voz alemã
+        (por exemplo, Thorsten), volte aqui e escolha-o na lista. Qualquer app de voz instalado no
+        Android aparece aqui; as vozes embutidas continuam como reserva sem internet.
+      </p>
+    </section>
   );
 }
 
 function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange(v: boolean): void }) {
   return (
-    <label className="flex items-center justify-between gap-4">
-      <span>{label}</span>
-      <input type="checkbox" className="h-5 w-5 accent-amber-600" checked={checked} onChange={(e) => onChange(e.target.checked)} />
+    <label className="flex items-center justify-between gap-4 py-1">
+      <span className="text-[0.95rem]">{label}</span>
+      <input type="checkbox" className="h-5 w-5 shrink-0 accent-[#12574d]" checked={checked} onChange={(e) => onChange(e.target.checked)} />
     </label>
   );
 }

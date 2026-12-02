@@ -32,28 +32,28 @@ export function Metrics() {
       <section>
         <h2 className="mb-2 font-semibold">Leitura por capítulo</h2>
         {m.chapters.length === 0 ? (
-          <p className="text-sm text-stone-500">Leia um capítulo para ver os números.</p>
+          <p className="text-sm text-muted">Leia um capítulo para ver os números.</p>
         ) : (
-          <div className="overflow-x-auto rounded-2xl border border-stone-200 bg-white">
+          <div className="overflow-x-auto card">
             <table className="w-full text-sm">
-              <thead className="text-left text-xs text-stone-500">
+              <thead className="text-left text-xs text-muted">
                 <tr><th className="p-2">Capítulo</th><th className="p-2 text-right">Toque 1</th><th className="p-2 text-right">Toque 2</th><th className="p-2 text-right">Traduções</th><th className="p-2 text-right">Sem toque</th></tr>
               </thead>
               <tbody>
                 {m.chapters.map((c) => (
-                  <tr key={c.chapterId} className="border-t border-stone-100">
+                  <tr key={c.chapterId} className="border-t border-line/60">
                     <td className="p-2 font-serif">{c.title}</td>
                     <td className="p-2 text-right tabular-nums">{c.tap1}</td>
                     <td className="p-2 text-right tabular-nums">{c.tap2}</td>
                     <td className="p-2 text-right tabular-nums">
-                      {c.hold}{c.holdGoal !== null && <span className="text-stone-400"> / meta ≤ {c.holdGoal} {c.hold <= c.holdGoal ? '✓' : '✗'}</span>}
+                      {c.hold}{c.holdGoal !== null && <span className="text-faint"> / meta ≤ {c.holdGoal} {c.hold <= c.holdGoal ? '✓' : '✗'}</span>}
                     </td>
                     <td className="p-2 text-right tabular-nums">{pct(c.cleanShare)}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
-            <p className="px-2 pb-2 text-xs text-stone-400">"Sem toque" = parágrafos lidos sem tocar em nenhuma palavra.</p>
+            <p className="px-2 pb-2 text-xs text-faint">"Sem toque" = parágrafos lidos sem tocar em nenhuma palavra.</p>
           </div>
         )}
       </section>
@@ -61,16 +61,16 @@ export function Metrics() {
       <section>
         <h2 className="mb-2 font-semibold">Missões</h2>
         {m.missions.length === 0 ? (
-          <p className="text-sm text-stone-500">Nenhuma missão ainda.</p>
+          <p className="text-sm text-muted">Nenhuma missão ainda.</p>
         ) : (
-          <div className="overflow-x-auto rounded-2xl border border-stone-200 bg-white">
+          <div className="overflow-x-auto card">
             <table className="w-full text-sm">
-              <thead className="text-left text-xs text-stone-500">
+              <thead className="text-left text-xs text-muted">
                 <tr><th className="p-2">Missão</th><th className="p-2">Modo</th><th className="p-2 text-right">Turnos</th><th className="p-2 text-right">Não entendi</th><th className="p-2 text-right">Regenerações da IA</th></tr>
               </thead>
               <tbody>
                 {m.missions.slice().reverse().map((x) => (
-                  <tr key={x.ts} className="border-t border-stone-100">
+                  <tr key={x.ts} className="border-t border-line/60">
                     <td className="p-2"><span className="font-serif">{title(x.chapterId)}</span> {x.success ? '✓' : '✗'}</td>
                     <td className="p-2">{{ voice: 'voz', text: 'digitado', offline: 'offline' }[x.mode] ?? x.mode}</td>
                     <td className="p-2 text-right tabular-nums">{x.turns}</td>
@@ -89,9 +89,9 @@ export function Metrics() {
 
 function Tile({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-2xl border border-stone-200 bg-white p-4">
+    <div className="card p-4">
       <div className="text-2xl font-semibold tabular-nums">{value}</div>
-      <div className="text-xs text-stone-500">{label}</div>
+      <div className="text-xs text-muted">{label}</div>
     </div>
   );
 }
@@ -106,12 +106,12 @@ function StatesOverTime({ snapshots }: { snapshots: Snapshot[] }) {
   const cur = snapshots[shown]!;
 
   return (
-    <section className="rounded-2xl border border-stone-200 bg-white p-4">
+    <section className="card p-4">
       <div className="mb-2 flex items-baseline justify-between">
         <h2 className="font-semibold">Palavras por estado</h2>
-        <button className="text-xs text-stone-500 underline" onClick={() => setTable(!table)}>{table ? 'Ver gráfico' : 'Ver tabela'}</button>
+        <button className="text-xs text-muted underline" onClick={() => setTable(!table)}>{table ? 'Ver gráfico' : 'Ver tabela'}</button>
       </div>
-      <div className="mb-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-stone-600">
+      <div className="mb-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
         {KEYS.map((k) => (
           <span key={k} className="flex items-center gap-1">
             <span className={`inline-block h-2 w-2 rounded-full ${STATE_STYLE[k].color}`} />
@@ -121,12 +121,12 @@ function StatesOverTime({ snapshots }: { snapshots: Snapshot[] }) {
       </div>
       {table ? (
         <table className="w-full text-sm">
-          <thead className="text-left text-xs text-stone-500">
+          <thead className="text-left text-xs text-muted">
             <tr><th className="py-1">Dia</th>{KEYS.map((k) => <th key={k} className="py-1 text-right">{STATE_STYLE[k].label}</th>)}</tr>
           </thead>
           <tbody>
             {snapshots.map((s) => (
-              <tr key={s.day} className="border-t border-stone-100">
+              <tr key={s.day} className="border-t border-line/60">
                 <td className="py-1">{s.day.slice(5)}</td>
                 {KEYS.map((k) => <td key={k} className="py-1 text-right tabular-nums">{s.counts[k]}</td>)}
               </tr>
@@ -135,10 +135,10 @@ function StatesOverTime({ snapshots }: { snapshots: Snapshot[] }) {
         </table>
       ) : (
         <>
-          <p className="mb-2 text-xs tabular-nums text-stone-600">
+          <p className="mb-2 text-xs tabular-nums text-muted">
             {cur.day.slice(5)}: {KEYS.map((k) => `${STATE_STYLE[k].label.toLowerCase()} ${cur.counts[k]}`).join(' · ')}
           </p>
-          <div className="flex items-end gap-1 border-b border-stone-200" style={{ height: H }} onPointerLeave={() => setHover(null)}>
+          <div className="flex items-end gap-1 border-b border-line" style={{ height: H }} onPointerLeave={() => setHover(null)}>
             {snapshots.map((s, i) => (
               <div
                 key={s.day}
@@ -157,7 +157,7 @@ function StatesOverTime({ snapshots }: { snapshots: Snapshot[] }) {
               </div>
             ))}
           </div>
-          <div className="mt-1 flex justify-between text-[10px] text-stone-400">
+          <div className="mt-1 flex justify-between text-[10px] text-faint">
             <span>{snapshots[0]!.day.slice(5)}</span>
             <span>{snapshots[snapshots.length - 1]!.day.slice(5)}</span>
           </div>

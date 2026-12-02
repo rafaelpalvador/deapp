@@ -19,7 +19,7 @@ export function TokenText({ sentences, prefix, selectedKey, underline, highlight
   return (
     <>
       {sentences.map((s, si) => (
-        <span key={si} className={highlightSentence === si ? 'rounded bg-sky-100' : ''}>
+        <span key={si} className={highlightSentence === si ? 'rounded bg-brand-50' : ''}>
           {s.tokens.map((t, ti) => {
             const space = t.ws ? ' ' : '';
             if (t.k !== 'w' || !t.l) return <span key={ti}>{t.s}{space}</span>;
