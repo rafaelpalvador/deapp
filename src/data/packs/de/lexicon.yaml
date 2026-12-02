@@ -790,3 +790,52 @@
 - { lemma: Antwort, pos: noun, gender: f, plural: Antworten, hints: { visual: "💬↩️", mono: "„Wie heißt du?“ – „@Ana.“ – „@Ana“ ist die Antwort.", native: "resposta" } }
 - { lemma: Chef, pos: noun, gender: m, plural: Chefs, cognate_en: true, hints: { visual: "👨‍💼", mono: "👨‍💼", native: "chefe" } }
 - { lemma: perfekt, pos: adj, cognate_en: true, hints: { visual: "💯", mono: "💯", native: "perfeito" } }
+
+# --- Capítulo 19: Heimweh (B1) ---
+- { lemma: sich, pos: pron, grammar: [reflexive_verben], hints: { visual: "🪞", mono: "🪞 ich freue mich, du freust dich, @Ana freut sich", native: "se (reflexivo)" } }
+- { lemma: Heimweh, pos: noun, gender: n, hints: { visual: "🏠💭😢", mono: "😢 Ich vermisse mein Land und meine Familie: Ich habe Heimweh.", native: "saudade de casa" } }
+- { lemma: Heimat, pos: noun, gender: f, hints: { visual: "🏡❤️", mono: "🏡 @Brasilien ist meine Heimat: Dort bin ich zu Hause.", native: "terra natal" } }
+- { lemma: Mutter, pos: noun, gender: f, plural: Mütter, cognate_en: true, hints: { visual: "👩‍👧", mono: "👩‍👧", native: "mãe" } }
+- { lemma: Vater, pos: noun, gender: m, plural: Väter, cognate_en: true, hints: { visual: "👨‍👧", mono: "👨‍👧", native: "pai" } }
+- { lemma: Bruder, pos: noun, gender: m, plural: Brüder, cognate_en: true, hints: { visual: "👦", mono: "👦", native: "irmão" } }
+- { lemma: Eltern, pos: noun, gender: n, auto: false, forms: [Eltern], hints: { visual: "👨‍👩‍👧", mono: "👩 Mutter + 👨 Vater = Eltern", native: "pais" } }
+- { lemma: Weihnachten, pos: noun, gender: n, hints: { visual: "🎄", mono: "🎄 Das Fest im Winter, mit Familie und Geschenken", native: "Natal" } }
+- { lemma: Schnee, pos: noun, gender: m, cognate_en: true, hints: { visual: "❄️", mono: "❄️", native: "neve" } }
+- { lemma: Herz, pos: noun, gender: n, plural: Herzen, cognate_en: true, hints: { visual: "❤️", mono: "❤️", native: "coração" } }
+- { lemma: Gefühl, pos: noun, gender: n, plural: Gefühle, hints: { visual: "💭❤️", mono: "😢 traurig, 😀 froh, 😠 böse: Das sind Gefühle.", native: "sentimento" } }
+- { lemma: Video, pos: noun, gender: n, plural: Videos, cognate_en: true, hints: { visual: "📹", mono: "📹", native: "vídeo" } }
+- { lemma: allein, pos: adj, hints: { visual: "🧍", mono: "🧍 Kein Freund, keine Familie: Ich bin allein.", native: "sozinho" } }
+- { lemma: einsam, pos: adj, hints: { visual: "🧍💭", mono: "🧍 Ich bin allein, und ich bin traurig: Ich bin einsam.", native: "solitário" } }
+- { lemma: glücklich, pos: adj, hints: { visual: "😊", mono: "😊 sehr froh", native: "feliz" } }
+- lemma: freuen
+  pos: verb
+  grammar: [reflexive_verben]
+  forms: [freue, freust, freut, { f: freute, g: [praeteritum] }]
+  hints: { visual: "😃", mono: "😃 @Lena kommt! Ich freue mich.", native: "alegrar-se (sich freuen auf = estar ansioso por)" }
+- lemma: fühlen
+  pos: verb
+  grammar: [reflexive_verben]
+  forms: [fühle, fühlst, fühlt, { f: fühlte, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "💭", mono: "💭", native: "sentir(-se)" }
+- lemma: treffen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [treffe, { f: triffst, g: [praesens_vokalwechsel] }, { f: trifft, g: [praesens_vokalwechsel] }, { f: traf, g: [praeteritum] }, { f: trafen, g: [praeteritum] }, { f: getroffen, g: [perfekt_haben] }]
+  hints: { visual: "🤝", mono: "🤝 Ich sehe @Jonas im Café: Wir treffen uns.", native: "encontrar(-se)" }
+- lemma: erinnern
+  pos: verb
+  grammar: [reflexive_verben]
+  forms: [erinnere, erinnerst, erinnert, { f: erinnerte, g: [praeteritum] }]
+  hints: { visual: "💭🕰️", mono: "🕰️ Ich denke an gestern: Ich erinnere mich an gestern.", native: "lembrar(-se)" }
+- lemma: weinen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [weine, weinst, weint, { f: weinte, g: [praeteritum] }]
+  hints: { visual: "😭", mono: "😭", native: "chorar" }
+- lemma: lachen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [lache, lachst, lacht, { f: lachte, g: [praeteritum] }, { f: lachten, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "😂", mono: "😂", native: "rir" }

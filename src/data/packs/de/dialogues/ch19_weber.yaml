@@ -1,0 +1,27 @@
+id: ch19_weber
+start: hallo
+fallback: "Wie bitte, @Ana? Was meinen Sie?"
+nodes:
+  hallo:
+    npc: "Hallo, @Ana! Wie fühlen Sie sich heute?"
+    options:
+      - { say: "Ich fühle mich nicht gut. Ich habe Heimweh.", next: familie }
+      - { say: "Ich bin traurig, weil ich allein bin.", next: familie }
+  familie:
+    npc: "Das verstehe ich. Vermissen Sie Ihre Familie?"
+    options:
+      - { say: "Ja, ich vermisse meine Eltern und meinen Bruder.", next: weihnachten }
+      - { say: "Ja. Ich erinnere mich oft an Weihnachten zu Hause.", next: weihnachten }
+  weihnachten:
+    npc: "Ich hatte auch Heimweh. Was machen Sie Weihnachten?"
+    options:
+      - { say: "Ich weiß es nicht. Die Reise ist sehr teuer.", next: rat }
+      - { say: "Ich bleibe in @Leipzig. Ich fühle mich einsam.", next: rat }
+  rat:
+    npc: "Bleiben Sie nicht allein. Treffen Sie Ihre Freunde!"
+    options:
+      - { say: "Gute Idee! Ich treffe mich mit @Jonas.", next: ende }
+      - { say: "Danke, Frau @Weber. Ich freue mich auf Weihnachten.", next: ende }
+  ende:
+    npc: "Gern, @Ana. Sie sind nicht allein."
+    end: true
