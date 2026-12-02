@@ -1,0 +1,27 @@
+id: ch06_lena
+start: hallo
+fallback: "Wie bitte? Was hast du gemacht, @Ana?"
+nodes:
+  hallo:
+    npc: "Hallo, @Ana! Das Wochenende! Was hast du gemacht?"
+    options:
+      - { say: "Samstag habe ich zu Hause gelernt.", next: dann }
+      - { say: "Samstag habe ich ein Buch gelesen.", next: dann }
+  dann:
+    npc: "Toll! Und gestern? Was hast du gestern gemacht?"
+    options:
+      - { say: "Gestern habe ich Fußball gespielt.", next: du }
+      - { say: "Gestern habe ich @Jonas besucht.", next: du }
+  du:
+    npc: "Schön! Ich habe lange geschlafen."
+    options:
+      - { say: "Und was hast du dann gemacht?", next: lena }
+      - { say: "Lange geschlafen? Und dann?", next: lena }
+  lena:
+    npc: "Dann habe ich gekocht, und dann habe ich einen Film gesehen."
+    options:
+      - { say: "Toll! Samstag sehen wir zusammen einen Film?", next: ende }
+      - { say: "Schön! Und Samstag?", next: ende }
+  ende:
+    npc: "Ja! Samstag sehen wir einen Film, und dann essen wir eine Pizza."
+    end: true

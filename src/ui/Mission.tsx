@@ -53,7 +53,7 @@ export function Mission({ chapter, onExit }: Props) {
   const [nodeId, setNodeId] = useState(offline?.start ?? '');
   const [input, setInput] = useState('');
   const [showKeyboard, setShowKeyboard] = useState(false);
-  const [showTranscript, setShowTranscript] = useState(true);
+  const [showTranscript, setShowTranscript] = useState(CEFR[chapter.cefr].transcriptVisible);
   const [listening, setListening] = useState(false);
   const [partial, setPartial] = useState('');
   const [sttOk, setSttOk] = useState(false);
@@ -402,7 +402,7 @@ export function Mission({ chapter, onExit }: Props) {
   const node = mode === 'offline' && offline ? dialogueNode(offline, nodeId) : null;
   const suggestions = node && !ended
     ? node.options.map((_, i) => optionText(node, i))
-    : chapter.cefr === 'A1' && !ended ? mission.starter_hints.map((h) => renderText(h)) : [];
+    : CEFR[chapter.cefr].starterHints && !ended ? mission.starter_hints.map((h) => renderText(h)) : [];
   const typing = mode !== 'voice' || showKeyboard;
   const debug = !!game.ai?.debug;
 

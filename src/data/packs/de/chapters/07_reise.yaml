@@ -1,0 +1,79 @@
+id: de_a2_ch07
+cefr: A2
+title: Die Reise nach Berlin
+new_lemmas: [Reise, nach, Zug, Bahnhof, Fahrkarte, hin und zurück, Gleis, Stunde, spät, früh, schnell, fahren, gehen, nehmen, abfahren, ankommen]
+new_grammar: [perfekt_sein, praesens_vokalwechsel]
+scenes:
+  - id: idee
+    image: ch07/idee.webp
+    paragraphs:
+      - "Heute ist Montag. Um 12 Uhr trinken @Lena und ich einen Kaffee. @Jonas bringt den Kaffee."
+      - "„@Ana, Samstag fahre ich nach @Berlin. Kommst du mit? @Berlin ist toll!“"
+      - "„Nach @Berlin? Eine Reise? Ja! Wie fahren wir? Nehmen wir den Bus?“ – „Nein, der Bus ist nicht schnell. Wir nehmen den Zug. Der Zug ist schnell.“"
+      - "„Wie lange fährt der Zug? Eine Stunde?“ – „Ja, eine Stunde und 15 Minuten. Das ist schnell!“"
+      - "„Und die Fahrkarte? Ich brauche eine Fahrkarte.“ – „Die Fahrkarte kaufst du hier: Bahnhof, Herr @Braun. Herr @Braun ist sehr gut.“"
+    next: bahnhof
+
+  - id: bahnhof
+    image: ch07/bahnhof.webp
+    paragraphs:
+      - "Heute nehme ich den Bus. Der Bus fährt, und dann bin ich hier: der Bahnhof. Der Bahnhof ist sehr groß."
+      - "Es gibt hier viele Züge. Ein Zug fährt ab, und ein Zug kommt an. Und wo ist Herr @Braun? Dort!"
+      - "„Hallo! Ich möchte eine Fahrkarte nach @Berlin, bitte.“ – „Nach @Berlin? Hin und zurück?“ – „Ja, hin und zurück, bitte.“"
+      - "„Wann fahren Sie? Samstag?“ – „Ja, Samstag. Wann fährt der Zug ab?“ – „Der Zug fährt um 9 Uhr ab. Gleis 5.“"
+      - "„Um 9 Uhr? Das ist früh!“ – „Ja, das ist früh. Der Zug kommt um 10 Uhr 15 an.“"
+      - "„Wie viel kostet die Fahrkarte?“ – „Hin und zurück kostet die Fahrkarte 40 Euro.“ Ich zahle 40 Euro. „Danke, Herr @Braun!“"
+    next: samstag
+
+  - id: samstag
+    image: ch07/samstag.webp
+    paragraphs:
+      - "Samstag. Ich stehe um 7 Uhr auf? Nein! Ich schlafe lange. Es ist 8 Uhr 30. Ich bin spät!"
+      - "Ich nehme ein Taxi. Das Taxi fährt schnell, aber es ist 9 Uhr 5. Der Zug ist abgefahren!"
+      - "@Lena ist hier, Gleis 5. „@Ana! Du bist spät! Der Zug ist abgefahren.“ – „Entschuldigung, @Lena!“"
+      - "Was machen wir? Es gibt einen Zug um 10 Uhr. Oder wir nehmen den Bus. Der Bus fährt um 9 Uhr 30 ab."
+    choices:
+      - text: "Wir nehmen den Zug um 10 Uhr."
+        goto: zug
+      - text: "Wir nehmen den Bus."
+        goto: bus
+
+  - id: zug
+    paragraphs:
+      - "Wir warten eine Stunde. Wir trinken einen Kaffee, und um 10 Uhr fährt der Zug ab. Der Zug ist schnell."
+    next: berlin
+
+  - id: bus
+    paragraphs:
+      - "Der Bus fährt um 9 Uhr 30 ab. Der Bus ist nicht schnell: 3 Stunden! Aber der Bus kostet nicht viel."
+    next: berlin
+
+  - id: berlin
+    image: ch07/berlin.webp
+    paragraphs:
+      - "@Berlin! Wir sind angekommen. @Berlin ist sehr groß: Es gibt viele Busse, viele Züge und viele Cafés."
+      - "Wir gehen viel. Wir sehen den @Reichstag und das @Brandenburger_Tor. Wir gehen und gehen, Stunde um Stunde."
+      - "Wir essen eine Pizza, und wir trinken einen Kaffee. Ich kaufe auch ein Buch. @Berlin ist toll!"
+      - "Um 18 Uhr fährt der Zug nach @Leipzig ab. Heute sind wir früh: Um 17 Uhr 30 sind wir hier, Gleis 3."
+      - "Der Zug fährt eine Stunde, und dann kommt der Zug an. Hier ist @Leipzig. Die Reise ist schön!"
+    next: kurs
+
+  - id: kurs
+    image: ch07/kurs.webp
+    paragraphs:
+      - "Montag, Kurs. Frau @Schulz: „Und das Wochenende? Was haben Sie gemacht?“"
+      - "„Ich bin nach @Berlin gefahren. @Lena ist auch nach @Berlin gefahren. Wir sind zusammen gefahren.“"
+      - "„Ich habe lange geschlafen, und ich bin spät aufgestanden. Der Zug ist um 9 Uhr abgefahren. Ich bin spät gekommen!“"
+      - "„Dann sind wir um 10 Uhr gefahren. Wir sind viel gegangen, und wir haben viel gesehen. Um 19 Uhr sind wir angekommen.“"
+      - "„Toll, @Ana! Eine Reise nach @Berlin! Sie sind nach @Berlin gefahren, und Sie sind viel gegangen. Und die Fahrkarte? Hin und zurück?“ – „Ja, hin und zurück: 40 Euro.“"
+
+voice_mission:
+  npc: herr_braun
+  goal_pt: "Compre uma passagem de ida e volta para Berlim e pergunte quando e de qual plataforma o trem sai."
+  success_criteria:
+    - any_lemma: [Fahrkarte, Ticket]
+      and_any: [hin und zurück, nach]
+    - any_lemma: [wann, Gleis, abfahren, fahren]
+  max_turns: 5
+  starter_hints: ["Eine Fahrkarte nach … , bitte.", "Hin und zurück, bitte.", "Wann fährt der Zug ab?"]
+  offline_dialogue: ch07_braun

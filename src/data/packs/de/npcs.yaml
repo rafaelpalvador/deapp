@@ -10,3 +10,6 @@
 - id: lena
   name: Lena
   persona: "Colega do curso de alemão, 30 anos, vem da Polônia, também está aprendendo."
+- id: herr_braun
+  name: Herr Braun
+  persona: "Atendente do guichê da estação de Leipzig, 55 anos, educado, um pouco apressado, fala de forma clara."

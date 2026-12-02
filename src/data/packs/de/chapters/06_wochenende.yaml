@@ -1,0 +1,94 @@
+id: de_a2_ch06
+cefr: A2
+title: Das Wochenende
+new_lemmas: [Montag, Samstag, Sonntag, Wochenende, gestern, spielen, besuchen, essen, lesen, schlafen, schön, toll, lange, oder, dann, er, es, zu Hause]
+new_grammar: [perfekt_haben]
+scenes:
+  - id: montag
+    image: ch06/montag.webp
+    paragraphs:
+      - "Heute ist Montag. Ich habe Kurs, und @Lena ist auch hier. Der Kurs ist um 9 Uhr."
+      - "Samstag und Sonntag: Das ist das Wochenende. Das Wochenende ist toll. Samstag und Sonntag habe ich keinen Kurs."
+      - "„Hallo, @Ana! Und das Wochenende? Was hast du gemacht?“"
+      - "„Mein Wochenende? Toll! Ich habe viel gemacht. Und du, @Lena? Was hast du gemacht?“"
+      - "„Ich? Samstag habe ich lange geschlafen. Dann habe ich ein Buch gelesen. Und Sonntag habe ich eine Freundin besucht.“"
+      - "„Lange geschlafen? Ein Buch gelesen? Eine Freundin besucht? Das ist ein schönes Wochenende!“"
+    next: kurs
+
+  - id: kurs
+    image: ch06/kurs.webp
+    paragraphs:
+      - "Um 9 Uhr kommt Frau @Schulz. Frau @Schulz macht den Kurs. „Hallo! Heute ist Montag. Was haben Sie gemacht? Samstag, Sonntag – das Wochenende!“"
+      - "@Tom ist neu hier. Er ist jung, und er spielt viel Fußball. „Ich habe Fußball gespielt. Samstag und Sonntag! Ich spiele sehr viel Fußball.“"
+      - "„Toll, @Tom! Er hat Fußball gespielt. Samstag, und auch Sonntag. Und Sie, @Maria?“"
+      - "„Ich habe lange geschlafen. Dann habe ich gekocht, und dann habe ich gegessen. Ich koche viel, und ich esse viel!“"
+      - "„Und Sie, @Ana? Was haben Sie gemacht?“ – „Ich habe gelernt, und ich habe gelesen. Und ich habe auch gekocht.“"
+      - "„Gut, @Ana! Sie lernen viel. Und ich? Ich habe ein Buch gelesen. Ich lese sehr viel, und ich schlafe nicht lange.“"
+      - "@Tom hat gespielt, @Maria hat gekocht, ich habe gelesen. Und Frau @Schulz? Frau @Schulz hat auch gelesen. Wir haben viel gemacht!"
+    next: samstag
+
+  - id: samstag
+    image: ch06/samstag.webp
+    paragraphs:
+      - "Und mein Wochenende? Samstag hat es geregnet. Es hat lange geregnet. Kein schönes Wetter!"
+      - "Ich bin zu Hause. Ich habe zu Hause Deutsch gelernt, und dann habe ich ein Buch gelesen. Das Buch ist toll!"
+      - "Dann habe ich gekocht. Ich habe Tomaten und Salat gekauft, und ich habe zu Hause gegessen. Gut gegessen!"
+      - "Ich habe auch Frau @Weber gesehen. „Hallo, @Ana! Das Wetter ist kalt, ja? Hier ist ein Tee.“ – „Danke, Frau @Weber! Der Tee ist warm und gut.“"
+      - "Und dann? Dann habe ich Musik gehört, oder ich habe einen Film gesehen. Der Film ist schön."
+      - "Und gestern, Sonntag? Was habe ich gestern gemacht?"
+    choices:
+      - text: "Gestern habe ich @Jonas besucht."
+        goto: jonas
+        affinity: { jonas: 1 }
+      - text: "Gestern habe ich lange geschlafen."
+        goto: kaya
+
+  - id: jonas
+    paragraphs:
+      - "Gestern habe ich @Jonas besucht. Das Café ist warm. Wir haben Kaffee getrunken und Kuchen gegessen. Dann haben wir Fußball gespielt. Toll!"
+    next: sonntag
+
+  - id: kaya
+    paragraphs:
+      - "Gestern habe ich lange geschlafen, sehr lange. Dann habe ich Herrn @Kaya besucht. Er hat gekocht, und wir haben zusammen gegessen."
+    next: sonntag
+
+  - id: sonntag
+    image: ch06/sonntag.webp
+    paragraphs:
+      - "Und das Wetter? Gestern hat es nicht geregnet. Gestern: schönes Wetter und viel Sonne!"
+      - "„Und du, @Lena? Hast du auch Fußball gespielt?“ – „Nein. Ich spiele nicht Fußball. Ich lese oder ich höre Musik.“"
+      - "„Ich spiele Fußball, oder ich sehe einen Film. Und ich esse viel Pizza!“ – „Pizza? Ich auch!“"
+    next: familie
+
+  - id: familie
+    image: ch06/familie.webp
+    paragraphs:
+      - "Gestern habe ich auch meine Familie gesehen. Meine Familie ist nicht hier, aber ich habe einen Computer und Internet. Das ist toll!"
+      - "„Hallo, @Ana! Was hast du gemacht? Ist das Zimmer gut? Ist das Wetter schön?“"
+      - "„Das Zimmer ist klein, aber gut. Das Wetter? Samstag hat es geregnet, aber gestern: viel Sonne. Und ich lerne viel Deutsch!“"
+      - "„Was hast du gegessen? Hast du gekocht?“ – „Ja, ich habe gekocht. Ich habe Salat gegessen, und ich habe auch Kuchen gegessen. Den Kuchen habe ich gekauft.“"
+      - "„Und hast du Freunde?“ – „Ja! @Lena ist eine Freundin, und @Jonas ist ein Freund. Herr @Kaya ist mein Nachbar, und Frau @Weber ist auch sehr gut.“"
+      - "„Toll, @Ana! Und was machst du Samstag?“ – „Samstag sehe ich einen Film. @Lena kommt auch. Und dann essen wir zusammen.“"
+    next: plan
+
+  - id: plan
+    image: ch06/plan.webp
+    paragraphs:
+      - "„@Ana, was machen wir Samstag? Spielen wir Fußball, oder sehen wir einen Film?“"
+      - "„Einen Film! Und dann essen wir eine Pizza. Oder wir kochen zu Hause.“"
+      - "„Toll! Samstag um 6 Uhr. Wir sehen einen Film, und dann essen wir zusammen.“"
+      - "Um 12 Uhr trinken wir zusammen einen Kaffee. @Tom kommt auch, und @Maria kommt auch."
+      - "„@Tom, spielst du Samstag auch Fußball?“ – „Ja, ich spiele Samstag, und ich spiele Sonntag. Fußball ist toll!“ – „Und dann? Kommst du auch? Wir sehen einen Film.“ – „Ja, ich komme!“"
+      - "Heute ist Montag, und ich lerne Deutsch. Und Samstag? Samstag sehen wir einen Film, und dann essen wir zusammen eine Pizza. Toll!"
+
+voice_mission:
+  npc: lena
+  goal_pt: "Conte à Lena o que você fez no fim de semana (com o Perfekt) e pergunte o que ela fez."
+  success_criteria:
+    - any_lemma: [machen, spielen, kochen, essen, lesen, hören, sehen, besuchen, kaufen, schlafen, trinken, lernen]
+      and_any: [haben]
+    - any_lemma: [Samstag, Sonntag, Wochenende, gestern]
+  max_turns: 5
+  starter_hints: ["Samstag habe ich … gemacht.", "Gestern habe ich …", "Was hast du gemacht?"]
+  offline_dialogue: ch06_lena

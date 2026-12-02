@@ -1,0 +1,32 @@
+id: ch07_braun
+start: hallo
+fallback: "Wie bitte? Was möchten Sie?"
+nodes:
+  hallo:
+    npc: "Hallo! Was möchten Sie, bitte?"
+    options:
+      - { say: "Eine Fahrkarte nach @Berlin, bitte.", next: hin }
+      - { say: "Ich möchte eine Fahrkarte nach @Berlin.", next: hin }
+  hin:
+    npc: "Nach @Berlin. Hin und zurück?"
+    options:
+      - { say: "Ja, hin und zurück, bitte.", next: wann }
+      - { say: "Hin und zurück, ja.", next: wann }
+  wann:
+    npc: "Gut. Wann fahren Sie? Heute oder Samstag?"
+    options:
+      - { say: "Samstag. Wann fährt der Zug ab?", next: gleis }
+      - { say: "Heute. Wann fährt der Zug?", next: gleis }
+  gleis:
+    npc: "Der Zug fährt um 9 Uhr ab. Gleis 5."
+    options:
+      - { say: "Gleis 5. Wie viel kostet das?", next: preis }
+      - { say: "Danke! Was kostet die Fahrkarte?", next: preis }
+  preis:
+    npc: "Hin und zurück kostet die Fahrkarte 40 Euro."
+    options:
+      - { say: "Hier sind 40 Euro. Danke!", next: ende }
+      - { say: "Gut, ich zahle 40 Euro.", next: ende }
+  ende:
+    npc: "Danke! Hier ist die Fahrkarte. Eine schöne Reise!"
+    end: true
