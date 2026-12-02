@@ -603,7 +603,7 @@
 - { lemma: Unterschrift, pos: noun, gender: f, plural: Unterschriften, hints: { visual: "✍️", mono: "✍️ @Ana", native: "assinatura" } }
 - { lemma: Nummer, pos: noun, gender: f, plural: Nummern, cognate_en: true, hints: { visual: "🔢", mono: "🔢", native: "número" } }
 - { lemma: Lust, pos: noun, gender: f, hints: { visual: "😋👍", mono: "😋 Ich möchte das gern machen: Ich habe Lust.", native: "vontade (Lust haben = estar a fim)" } }
-- { lemma: wichtig, pos: adj, hints: { visual: "❗", mono: "❗ Das muss man machen: Das ist wichtig.", native: "importante" } }
+- { lemma: wichtig, pos: adj, forms: [{ f: wichtigste, g: [komparativ] }, { f: wichtigsten, g: [komparativ] }], hints: { visual: "❗", mono: "❗ Das muss man machen: Das ist wichtig.", native: "importante" } }
 - { lemma: schwierig, pos: adj, hints: { visual: "🧗", mono: "🧗 nicht einfach", native: "difícil" } }
 - { lemma: einfach, pos: adj, hints: { visual: "👌", mono: "👌 2 + 2 = 4: einfach!", native: "simples, fácil" } }
 - { lemma: online, pos: adv, cognate_en: true, hints: { visual: "🌐", mono: "🌐", native: "on-line" } }
@@ -937,7 +937,7 @@
 - { lemma: Kind, pos: noun, gender: n, plural: Kinder, cognate_en: true, hints: { visual: "🧒", mono: "🧒", native: "criança" } }
 - { lemma: plötzlich, pos: adv, hints: { visual: "⚡", mono: "⚡ Alles ist ruhig. Und dann, sehr schnell: Es ist laut!", native: "de repente" } }
 - { lemma: nass, pos: adj, hints: { visual: "💧👕", mono: "💧 Es regnet, und ich habe keinen Schirm: Ich bin nass.", native: "molhado" } }
-- { lemma: stark, pos: adj, hints: { visual: "💪", mono: "💪 Der Wind ist stark: Er ist nicht leicht, er ist sehr groß.", native: "forte" } }
+- { lemma: stark, pos: adj, forms: [{ f: stärker, g: [komparativ] }], hints: { visual: "💪", mono: "💪 Der Wind ist stark: Er ist nicht leicht, er ist sehr groß.", native: "forte" } }
 - lemma: retten
   pos: verb
   grammar: [praesens_regular]
@@ -1008,3 +1008,32 @@
   forms: [packe, packst, packt, { f: gepackt, g: [perfekt_haben] }, { f: packte, g: [praeteritum] }]
   cognate_en: true
   hints: { visual: "🧳", mono: "🧳", native: "fazer a mala, empacotar" }
+# --- Capítulo 24: Der Streit (B2) ---
+- { lemma: Streit, pos: noun, gender: m, plural: Streite, hints: { visual: "😠💬😠", mono: "😠 @Jonas ist sauer, ich bin sauer, wir sprechen laut: Das ist ein Streit.", native: "briga, discussão" } }
+- { lemma: Eröffnung, pos: noun, gender: f, plural: Eröffnungen, hints: { visual: "🎀✂️🏪", mono: "🏪 Das Café ist neu. Heute ist der Tag 1: die Eröffnung.", native: "inauguração" } }
+- { lemma: Freundschaft, pos: noun, gender: f, plural: Freundschaften, hints: { visual: "🤝❤️", mono: "🤝 @Jonas und ich sind Freunde: Das ist eine Freundschaft.", native: "amizade" } }
+- { lemma: sauer, pos: adj, hints: { visual: "😠", mono: "😠 nicht froh: böse", native: "bravo, irritado; azedo" } }
+- { lemma: enttäuscht, pos: adj, auto: false, forms: [enttäuscht], hints: { visual: "😞", mono: "😞 Ich habe gewartet, aber du bist nicht gekommen. Ich bin enttäuscht.", native: "decepcionado" } }
+- { lemma: ehrlich, pos: adj, hints: { visual: "🙋‍♀️✅", mono: "✅ Ich sage, was ich denke: Ich bin ehrlich.", native: "sincero, honesto" } }
+- { lemma: tut mir leid, pos: chunk, pattern: [tut, mir, leid], variants: [[es, tut, mir, leid]], hints: { visual: "🙏😔", mono: "😔 Ich habe einen Fehler gemacht. Es tut mir leid.", native: "sinto muito, desculpa" } }
+- lemma: entschuldigen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [entschuldige, entschuldigst, entschuldigt, { f: entschuldigt, g: [perfekt_haben] }, { f: entschuldigte, g: [praeteritum] }]
+  hints: { visual: "🙏", mono: "🙏 „Es tut mir leid“, sage ich. Ich entschuldige mich.", native: "desculpar(-se)" }
+- lemma: versprechen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [verspreche, { f: versprichst, g: [praesens_vokalwechsel] }, { f: verspricht, g: [praesens_vokalwechsel] }, { f: versprochen, g: [perfekt_haben] }, { f: versprach, g: [praeteritum] }]
+  hints: { visual: "🤞🤝", mono: "🤝 „Ich komme sicher!“ Das sage ich, und das mache ich: Ich verspreche es.", native: "prometer" }
+- lemma: anrufen
+  pos: verb
+  separable: { prefix: an, base: rufen }
+  grammar: [trennbare_verben]
+  forms: [{ f: angerufen, g: [perfekt_haben] }]
+  hints: { visual: "📞", mono: "📞 Ich nehme das Telefon und rufe @Jonas an.", native: "telefonar, ligar" }
+- lemma: reden
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [rede, redest, redet, { f: geredet, g: [perfekt_haben] }, { f: redete, g: [praeteritum] }]
+  hints: { visual: "🗣️💬", mono: "🗣️ sprechen", native: "conversar, falar" }

@@ -1,0 +1,7 @@
+id: m24_entschuldigung
+after: de_b2_ch24
+lemmas: [tut mir leid, Freundschaft, versprechen, anrufen, ehrlich, enttäuscht]
+paragraphs:
+  - "@Jonas, es tut mir leid. Ich hatte es dir versprochen, und ich bin nicht gekommen. Ich hätte dich anrufen können."
+  - "Ich bin ehrlich: Ich hätte nicht so lange arbeiten sollen. Du warst enttäuscht, und das verstehe ich."
+  - "Die Freundschaft mit dir ist mir sehr wichtig. Morgen bin ich um 8 Uhr im Café. Das verspreche ich nicht, das mache ich!"

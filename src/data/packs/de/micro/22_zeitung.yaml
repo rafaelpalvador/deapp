@@ -1,0 +1,7 @@
+id: m22_zeitung
+after: de_b2_ch22
+lemmas: [Zeitung, Unwetter, Baum, Feuerwehr, rufen, retten, Schaden]
+paragraphs:
+  - "In der Zeitung steht: „Nach dem Unwetter: Die Stadt ist wieder normal.“"
+  - "In der Nacht wurde die Feuerwehr sehr oft gerufen. Im Park wurden 2 Kinder gerettet, und auf der Straße wurde ein Auto von einem Baum getroffen."
+  - "Der Schaden ist groß, aber die Fenster und die Dächer wurden schnell repariert. Die Nachbarn haben zusammen viel geholfen."

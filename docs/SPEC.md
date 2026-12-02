@@ -631,3 +631,5 @@ No segundo ano, Ana trabalha como tradutora na escola Lingua, visita o Brasil no
 Detecção pelo linter: os tempos compostos são reconhecidos pela posição do verbo principal no fim da oração (§6.1, L7): `wurde` + particípio = `passiv_praeteritum`, `hatte`/`war` + particípio = `plusquamperfekt`, `hätte`/`wäre` + particípio = `konjunktiv2_vergangenheit`. `dass`, `obwohl` e as formas de Konjunktiv I (`sei`, `habe` no discurso indireto) são marcados no léxico.
 
 **Pronto quando:** os capítulos 21 a 24 estão jogáveis (Fase 11); 25 a 28 vêm na Fase 12.
+
+Notas da Fase 11: o léxico do pacote ainda não tem várias palavras comuns (`mehr`, `nichts`, `natürlich`, `wirklich`, `alle`, `unser`, `dass`); os capítulos 21–24 foram escritos sem elas. `Frage` e `Essen` continuam lidos como formas de `fragen`/`essen` (o substantivo entraria em conflito com capítulos anteriores). Novo NPC: `mutter` (Mama), que aprendeu alemão em segredo.
