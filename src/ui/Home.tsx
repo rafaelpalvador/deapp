@@ -1,12 +1,14 @@
 import { stateCounts, type Cefr, type Chapter } from '../engine';
 import { useGame } from './game';
-import { IconChevron, IconCheck, IconLock, IconMic, IconSettings, Logo } from './Icons';
+import { IconCards, IconChevron, IconCheck, IconLock, IconMic, IconSettings, Logo } from './Icons';
+import { useReviewCount } from './Review';
 
 interface Props {
   onOpen(ch: Chapter): void;
   onMission(ch: Chapter): void;
   onStats(): void;
   onSettings(): void;
+  onReview(): void;
 }
 
 /** Arcos da história (SPEC §13, §16–18). */
@@ -17,8 +19,9 @@ const ARCS: Partial<Record<Cefr, string>> = {
   B2: 'Zwei Jahre in Leipzig',
 };
 
-export function Home({ onOpen, onMission, onStats, onSettings }: Props) {
+export function Home({ onOpen, onMission, onStats, onSettings, onReview }: Props) {
   const game = useGame();
+  const dueCards = useReviewCount();
   const counts = stateCounts(game.memories.values(), Date.now());
   const met = game.memories.size;
   const chapters = game.pack.chapters;
@@ -70,6 +73,22 @@ export function Home({ onOpen, onMission, onStats, onSettings }: Props) {
                 Conversar com {game.pack.npcs[pendingMission.voice_mission!.npc]?.name} · {pendingMission.title}
               </span>
             </span>
+            <IconChevron className="text-faint" />
+          </button>
+        )}
+
+        {met > 0 && (
+          <button onClick={onReview} className="card flex items-center gap-3 p-4 text-left">
+            <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand">
+              <IconCards size={20} />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-sm font-semibold">Revisar palavras</span>
+              <span className="block truncate text-sm text-muted">
+                {dueCards ? `${dueCards} ${dueCards === 1 ? 'cartão' : 'cartões'} para hoje` : 'Tudo em dia; volte mais tarde'}
+              </span>
+            </span>
+            {dueCards > 0 && <span className="rounded-full bg-brand px-2.5 py-0.5 text-xs font-semibold tabular-nums text-white">{dueCards}</span>}
             <IconChevron className="text-faint" />
           </button>
         )}

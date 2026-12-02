@@ -1,0 +1,7 @@
+id: m27_familie
+after: de_b2_ch27
+lemmas: [Tochter, Sohn, Schwester, geben, mögen, zwei, drei, echt]
+paragraphs:
+  - "@Jonas fragt: „Hast du eine Schwester?“ – „Ja, eine Schwester und einen Bruder. Meine Schwester hat eine Tochter.“"
+  - "„Und du? Magst du Kinder?“ – „Echt? Ich habe zwei Söhne und eine Tochter, @Ana! Drei Kinder!“ – „Was? Das wusste ich nicht!“"
+  - "@Jonas lacht: „Nein, nein. Das war nur Spaß. Gib mir mal den Kaffee, bitte.“"

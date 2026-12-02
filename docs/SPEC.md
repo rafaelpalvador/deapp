@@ -418,6 +418,24 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 - Chunks podem ter variantes de ordem (`variants: [[gibt, es]]`), para a inversão V2 (*Wo gibt es…?*).
 - Os lemas da fila também ganham prioridade como `starter_hints` e como palavras a reciclar no prompt das próximas missões.
 
+### 10.1 Flashcards (revisão espaçada)
+
+- Tela **Revisar palavras** (cartão no início com o número de cartões do dia). Sessões de até 20 cartões.
+- Entra na fila todo lema já encontrado com `retention < 0,85` (curva do esquecimento, §5) ou `friction ≥ 1,5`. Prioridade = `(1 − retention) + 0,15 × friction`.
+- Frente: a palavra (com artigo), o áudio e uma frase **do próprio livro** com a palavra destacada (recordação no contexto; nunca de um capítulo ainda não lido). Verso: dica visual, monolíngue, tradução e mais exemplos.
+- Autoavaliação em 4 botões — Esqueci / Difícil / Lembrei / Fácil — que mostram o próximo intervalo. Evento `review` no engine:
+  - Esqueci: `stability × 0,5`, `friction + 4` (volta logo, e também na microcena).
+  - Demais: `stability × (1 + (fator − 1) × max(0,2; 1 − retention))`, fatores 1,3 / 2,2 / 3,2. Lembrar quando a memória já estava caindo rende mais (efeito do espaçamento); revisar cedo demais rende pouco.
+  - Próximo intervalo = `−stability × ln(0,85)` dias.
+- A revisão não conta como exposição nova: o que leva a palavra a "dominada" continua sendo encontrá-la lendo.
+
+### 10.2 Vocabulário até o B2
+
+- `npm run vocab-audit -- <lista>` mede a cobertura do pacote contra uma lista de frequência do alemão falado (ex.: FrequencyWords `de_50k`, CC-BY-SA, fora do repositório) e lista as palavras frequentes que faltam.
+- Situação na v0.15 (662 lemas): 76 % dos tokens falados; 84 % das 500 formas mais comuns, 68 % das 1000, 48 % das 2000.
+- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~30 palavras de texto; um capítulo de ~1.300 palavras ensina ~35–40.
+- Por isso o vocabulário cresce em três frentes: (1) capítulos B2 escolhidos pelas lacunas do `vocab-audit` (30–40 lemas cada, priorizando as palavras mais frequentes que faltam); (2) formas novas de lemas já conhecidos (contrações, imperativos, flexões), que não custam cobertura; (3) leitura extra gerada pela IA (`lintGenerated`) para reciclar.
+
 ---
 
 ## 11. Parâmetros por nível (`cefr.ts`)
@@ -537,6 +555,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Ajustes → Voz: vozes embutidas ou qualquer motor de TTS do Android (Sherpa-ONNX, RHVoice...), pelo plugin nativo `EngineTts`; botão para os ajustes de voz do Android.
 - Identidade: logo (um W em forma de estrada que chega a um ponto), ícone do app e tela de abertura; fontes Literata (leitura) e Inter (interface), embutidas.
 - Layout respeita as barras do Android (tela inteira), barras de topo e de baixo fixas, ícones em SVG no lugar de emojis, colunas que se ajustam a celular, tablet e desktop.
+
+### Fase 15: Revisão, escuta contínua e mais vocabulário
+
+- Flashcards com repetição espaçada (§10.1) e evento `review` no modelo de memória.
+- Escuta contínua: **Ouvir tudo** na leitura e na microcena (frase a frase, com a frase atual destacada e seguida na tela); **Ouvir conversa** na missão (cada fala na voz de quem fala) e 🔊 em cada fala.
+- `vocab-audit` (§10.2) e capítulos 27 (*Bei Familie Yilmaz*: família, números, *geben/mögen/tun*) e 28 (*Das Fahrrad ist weg*: *lassen, zurück, jemand, durch, gegen, zwischen, bevor, während*…), com +77 lemas de alta frequência e formas novas (imperativos, *zum/zur/ins*).
 
 ---
 

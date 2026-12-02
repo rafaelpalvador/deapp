@@ -34,6 +34,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   const [selected, setSelected] = useState<Selection | null>(null);
   const [holding, setHolding] = useState<{ text: string; x: number; y: number } | null>(null);
   const [playing, setPlaying] = useState<{ pid: string; si: number } | null>(null);
+  const [playingAll, setPlayingAll] = useState(false);
   const [stats, setStats] = useState<SessionStats>({ tap1: 0, tap2: 0, hold: 0 });
   const [finished, setFinished] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -99,20 +100,35 @@ export function Reader({ chapter, onExit, onMission }: Props) {
 
   // ---- áudio -------------------------------------------------------------
 
-  async function play(p: Paragraph) {
+  /** Toca orações em sequência, destacando e acompanhando a que está sendo lida. */
+  async function playSeq(items: { pid: string; si: number; text: string }[], whole: boolean) {
     const token = ++playToken.current;
     await tts().stop();
-    for (let si = 0; si < p.sentences.length; si++) {
+    setPlayingAll(whole);
+    for (const it of items) {
       if (playToken.current !== token) return;
-      setPlaying({ pid: p.id, si });
-      await tts().speak(renderText([p.sentences[si]!]), { rate });
+      setPlaying({ pid: it.pid, si: it.si });
+      document.getElementById(`s-${it.pid}-${it.si}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      await tts().speak(it.text, { rate });
     }
-    if (playToken.current === token) setPlaying(null);
+    if (playToken.current === token) {
+      setPlaying(null);
+      setPlayingAll(false);
+    }
   }
+
+  const sentencesOf = (p: Paragraph) => p.sentences.map((s, si) => ({ pid: p.id, si, text: renderText([s]) }));
+
+  /** Uma linha (parágrafo). */
+  const play = (p: Paragraph) => playSeq(sentencesOf(p), false);
+
+  /** O texto todo da cena atual, sem precisar tocar em cada parágrafo. */
+  const playAll = () => playSeq(current.paragraphs.flatMap(sentencesOf), true);
 
   function stopAudio() {
     playToken.current++;
     setPlaying(null);
+    setPlayingAll(false);
     void tts().stop();
   }
 
@@ -147,7 +163,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   function renderSentence(sceneId: string, pid: string, s: Sentence, si: number) {
     const isPlaying = playing?.pid === pid && playing.si === si;
     return (
-      <span key={si} className={isPlaying ? 'rounded bg-brand-50' : ''}>
+      <span key={si} id={`s-${pid}-${si}`} className={isPlaying ? 'rounded bg-brand-50 transition-colors' : 'transition-colors'}>
         {s.tokens.map((t, ti) => {
           const space = t.ws ? ' ' : '';
           if (t.k !== 'w' || !t.l) {
@@ -200,7 +216,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           return (
             <section key={sceneId} className="mb-6">
               {scene.paragraphs.map((p) => {
-                const on = playing?.pid === p.id;
+                const on = !playingAll && playing?.pid === p.id;
                 return (
                   <div key={p.id} className="mb-5 flex gap-2.5">
                     <button
@@ -244,6 +260,17 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           )}
         </div>
       </main>
+
+      {!selected && (
+        <div className="pointer-events-none sticky z-10 flex justify-center" style={{ bottom: 'calc(var(--sab) + 1rem)' }}>
+          <button
+            className={`pointer-events-auto btn shadow-lg ${playingAll ? 'bg-ink text-white' : 'bg-brand text-white shadow-brand/25'}`}
+            onClick={() => (playingAll ? stopAudio() : void playAll())}
+          >
+            {playingAll ? <><span className="h-2.5 w-2.5 rounded-[2px] bg-white" /> Parar</> : <><IconPlay size={14} /> Ouvir tudo</>}
+          </button>
+        </div>
+      )}
 
       {selected && (
         <HintPanel

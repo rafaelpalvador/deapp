@@ -1,0 +1,7 @@
+id: m28_fahrrad
+after: de_b2_ch28
+lemmas: [stehlen, zurück, lassen, Sorge, schließen, erste]
+paragraphs:
+  - "@Jonas fragt: „Und? Ist dein Fahrrad zurück?“ – „Ja! Der Dieb war wieder im Hof. Jetzt habe ich es zurück.“"
+  - "„Toll! Aber lass es nicht im Hof, sonst stiehlt es jemand noch einmal.“ – „Keine Sorge. Ich schließe die Tür jetzt immer. Und das Fahrrad nehme ich mit in die Wohnung.“"
+  - "„Gut. Dein erstes Fahrrad in @Leipzig ist zurück. Das müssen wir feiern!“"

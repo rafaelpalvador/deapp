@@ -1,0 +1,32 @@
+id: ch27_yilmaz
+start: hallo
+fallback: "Wie bitte, @Ana? Noch einmal, bitte."
+nodes:
+  hallo:
+    npc: "@Ana, erzählen Sie mal! Haben Sie eine Schwester oder einen Bruder?"
+    options:
+      - { say: "Ich habe einen Bruder und eine Schwester.", next: wo }
+      - { say: "Ja, ich habe eine Schwester. Sie heißt @Carla.", next: wo }
+  wo:
+    npc: "Und wo leben sie? Auch in @Deutschland?"
+    options:
+      - { say: "Nein, sie leben in @Recife, in @Brasilien.", next: alt }
+      - { say: "Meine Familie lebt in @Brasilien. Ich vermisse sie sehr.", next: alt }
+  alt:
+    npc: "Und wie alt ist Ihre Schwester? Hat sie Kinder?"
+    options:
+      - { say: "Sie ist 30. Sie hat eine Tochter, sie ist sieben.", next: kinder }
+      - { say: "Ja, sie hat eine Tochter. @Luiza ist sieben Jahre alt.", next: kinder }
+  kinder:
+    npc: "Sieben! Wie schön. @Emre ist fünf, und @Elif ist zehn."
+    options:
+      - { say: "Geht @Elif gern in die Schule?", next: schule }
+      - { say: "Mag @Emre die Schule auch?", next: schule }
+  schule:
+    npc: "@Elif mag die Schule, und die Lehrerin ist sehr nett. @Emre geht erst nächstes Jahr in die Schule."
+    options:
+      - { say: "Das ist echt schön. Die Kinder lernen bestimmt schnell Deutsch.", next: ende }
+      - { say: "Toll! Ich helfe @Elif gern mit Deutsch.", next: ende }
+  ende:
+    npc: "Danke, @Ana! Sie sind bei uns immer willkommen."
+    end: true

@@ -14,7 +14,7 @@ import { tts } from '../voice/tts';
 import { useGame } from './game';
 import { HintPanel, type Selection } from './HintPanel';
 import { Word } from './Word';
-import { IconBack, IconBook, IconCheck, IconChevron, IconClose, IconFlag, IconHelp, IconKeyboard, IconMic, IconNext, IconSend, IconSlow, IconSpeaker, IconText } from './Icons';
+import { IconBack, IconBook, IconPlay, IconCheck, IconChevron, IconClose, IconFlag, IconHelp, IconKeyboard, IconMic, IconNext, IconSend, IconSlow, IconSpeaker, IconText } from './Icons';
 
 type Mode = 'voice' | 'text' | 'offline';
 
@@ -186,6 +186,28 @@ export function Mission({ chapter, onExit }: Props) {
     log.current.notUnderstood.push(...lemmasOf(l.sentences));
     if (mode === 'offline' || !game.ai) void tts().speak(renderText(l.sentences), { rate: rate * 0.7, voice });
     else void npcTurn({ kind: 'not_understood' }, playerTurns, criteria);
+  }
+
+  const convToken = useRef(0);
+  const [playingConv, setPlayingConv] = useState(false);
+
+  /** Toca a conversa inteira, fala por fala (NPC na voz dele, Ana na voz feminina). */
+  async function playConversation() {
+    const token = ++convToken.current;
+    await tts().stop();
+    setPlayingConv(true);
+    for (const l of lines) {
+      if (convToken.current !== token) return;
+      if (l.who === 'npc') await tts().speak(renderText(l.sentences), { rate, voice });
+      else await tts().speak(l.text, { rate, voice: 'f' });
+    }
+    if (convToken.current === token) setPlayingConv(false);
+  }
+
+  function stopConversation() {
+    convToken.current++;
+    setPlayingConv(false);
+    void tts().stop();
   }
 
   function slower() {
@@ -430,7 +452,8 @@ export function Mission({ chapter, onExit }: Props) {
               </span>
               <div className="min-w-0 rounded-2xl rounded-bl-md border border-line bg-card px-4 py-3">
                 {showTranscript ? (
-                  <p className="font-serif text-[1.2rem] leading-relaxed text-ink">
+                  <div className="flex items-start gap-2">
+                  <p className="min-w-0 flex-1 font-serif text-[1.2rem] leading-relaxed text-ink">
                     {l.sentences.map((s, si) => (
                       <span key={si}>
                         {s.tokens.map((t, ti) => {
@@ -461,6 +484,10 @@ export function Mission({ chapter, onExit }: Props) {
                       </span>
                     ))}
                   </p>
+                  <button className="-mr-2 mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-muted hover:bg-line/60" onClick={() => void tts().speak(renderText(l.sentences), { rate, voice })} aria-label="Ouvir esta fala">
+                    <IconSpeaker size={17} />
+                  </button>
+                  </div>
                 ) : (
                   <button className="flex items-center gap-2 text-muted" onClick={() => void tts().speak(renderText(l.sentences), { rate, voice })}>
                     <IconSpeaker size={18} /> <span className="tracking-widest">···</span>
@@ -481,7 +508,12 @@ export function Mission({ chapter, onExit }: Props) {
             </div>
           ) : (
             <div key={l.id} className="max-w-[85%] self-end rounded-2xl rounded-br-md bg-brand px-4 py-3 text-white">
-              <p className="font-serif text-lg leading-snug">{l.text}</p>
+              <div className="flex items-start gap-2">
+                <p className="min-w-0 flex-1 font-serif text-lg leading-snug">{l.text}</p>
+                <button className="-mr-2 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-white/70 hover:bg-white/10" onClick={() => void tts().speak(l.text, { rate, voice: 'f' })} aria-label="Ouvir">
+                  <IconSpeaker size={16} />
+                </button>
+              </div>
               {l.unknown.length > 0 && <p className="mt-1 text-xs text-white/70">Fora do vocabulário: {l.unknown.join(', ')}</p>}
             </div>
           ))}
@@ -504,6 +536,9 @@ export function Mission({ chapter, onExit }: Props) {
 
       <footer className="bottombar">
         <div className="no-scrollbar -mx-4 mb-3 flex gap-2 overflow-x-auto px-4">
+          <ToolButton active={playingConv} onClick={() => (playingConv ? stopConversation() : void playConversation())}>
+            <IconPlay size={13} /> {playingConv ? 'Parar' : 'Ouvir conversa'}
+          </ToolButton>
           <ToolButton onClick={slower}><IconSlow size={16} /> Mais devagar</ToolButton>
           <ToolButton onClick={notUnderstood}><IconHelp size={16} /> Não entendi</ToolButton>
           <ToolButton active={showTranscript} onClick={() => setShowTranscript(!showTranscript)}><IconText size={16} /> Transcrição</ToolButton>
