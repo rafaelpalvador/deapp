@@ -1,0 +1,32 @@
+id: ch15_lindner
+start: hallo
+fallback: "Wie bitte? Was möchten Sie machen?"
+nodes:
+  hallo:
+    npc: "Guten Tag! Wie kann ich Ihnen helfen?"
+    options:
+      - { say: "Guten Tag. Ich habe eine neue Wohnung, und ich möchte die Anmeldung machen.", next: formular }
+      - { say: "Ich brauche eine Anmeldung, bitte.", next: formular }
+  formular:
+    npc: "Gut. Haben Sie das Formular ausgefüllt?"
+    options:
+      - { say: "Ja, hier ist das Formular.", next: pass }
+      - { say: "Nein. Haben Sie ein Formular für mich?", next: pass }
+  pass:
+    npc: "Dann brauche ich den Pass und den Mietvertrag."
+    options:
+      - { say: "Hier sind der Pass und der Mietvertrag.", next: makler }
+      - { say: "Hier ist der Pass. Brauchen Sie auch den Mietvertrag?", next: makler }
+  makler:
+    npc: "Nein, das ist genug. Aber ich brauche auch das Formular vom Makler, mit Unterschrift."
+    options:
+      - { say: "Das Formular vom Makler habe ich vergessen. Was mache ich jetzt?", next: morgen }
+      - { say: "Hier ist das Formular vom Makler. Die Unterschrift ist hier.", next: ende }
+  morgen:
+    npc: "Kein Problem. Bringen Sie das Formular morgen um 8 Uhr."
+    options:
+      - { say: "Danke! Dann komme ich morgen um 8 Uhr.", next: ende }
+      - { say: "Okay, morgen um 8 Uhr. Danke für die Hilfe!", next: ende }
+  ende:
+    npc: "Gern. Auf Wiedersehen!"
+    end: true

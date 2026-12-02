@@ -590,3 +590,55 @@
   grammar: [praesens_regular]
   forms: [kenne, kennst, kennt, { f: kannte, g: [praeteritum] }, { f: gekannt, g: [perfekt_haben] }]
   hints: { visual: "🤝👤", mono: "🤝 Ich kenne @Jonas: @Jonas ist mein Kollege.", native: "conhecer" }
+
+# --- Capítulo 15: Das Amt (B1) ---
+- { lemma: zu, pos: part, grammar: [zu_infinitiv], hints: { visual: "➡️📝", mono: "Ich habe keine Zeit, Deutsch zu lernen.", native: "(partícula do infinitivo) de, para" } }
+- { lemma: von, pos: prep, grammar: [dativ_praepositionen], forms: [vom], hints: { visual: "⬅️📍", mono: "📍 Ich komme vom Café. Das ist ein Zettel von @Jonas.", native: "de (origem, autor)" } }
+- { lemma: Amt, pos: noun, gender: n, plural: Ämter, hints: { visual: "🏛️📄", mono: "🏛️ Formulare, Nummern, warten: das Amt.", native: "repartição pública" } }
+- { lemma: Anmeldung, pos: noun, gender: f, plural: Anmeldungen, hints: { visual: "🏠📝🏛️", mono: "🏠 Neue Wohnung? Dann braucht man im Amt eine Anmeldung.", native: "registro de endereço" } }
+- { lemma: Formular, pos: noun, gender: n, plural: Formulare, cognate_en: true, hints: { visual: "📋", mono: "📋", native: "formulário" } }
+- { lemma: Pass, pos: noun, gender: m, plural: Pässe, cognate_en: true, hints: { visual: "🛂", mono: "🛂", native: "passaporte" } }
+- { lemma: Mietvertrag, pos: noun, gender: m, plural: Mietverträge, hints: { visual: "🏢📃✍️", mono: "📃 Die Wohnung, die Miete, die Unterschrift: der Mietvertrag.", native: "contrato de aluguel" } }
+- { lemma: Kopie, pos: noun, gender: f, plural: Kopien, cognate_en: true, hints: { visual: "📄📄", mono: "📄📄", native: "cópia" } }
+- { lemma: Unterschrift, pos: noun, gender: f, plural: Unterschriften, hints: { visual: "✍️", mono: "✍️ @Ana", native: "assinatura" } }
+- { lemma: Nummer, pos: noun, gender: f, plural: Nummern, cognate_en: true, hints: { visual: "🔢", mono: "🔢", native: "número" } }
+- { lemma: Lust, pos: noun, gender: f, hints: { visual: "😋👍", mono: "😋 Ich möchte das gern machen: Ich habe Lust.", native: "vontade (Lust haben = estar a fim)" } }
+- { lemma: wichtig, pos: adj, hints: { visual: "❗", mono: "❗ Das muss man machen: Das ist wichtig.", native: "importante" } }
+- { lemma: schwierig, pos: adj, hints: { visual: "🧗", mono: "🧗 nicht einfach", native: "difícil" } }
+- { lemma: einfach, pos: adj, hints: { visual: "👌", mono: "👌 2 + 2 = 4: einfach!", native: "simples, fácil" } }
+- { lemma: online, pos: adv, cognate_en: true, hints: { visual: "🌐", mono: "🌐", native: "on-line" } }
+- { lemma: genug, pos: adv, hints: { visual: "✅🔝", mono: "✅ Ich habe 10 Euro. Das Buch kostet 10 Euro. Ich habe genug Geld.", native: "suficiente" } }
+- lemma: unterschreiben
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [unterschreibe, unterschreibst, unterschreibt, { f: unterschrieb, g: [praeteritum] }, { f: unterschrieben, g: [perfekt_haben] }]
+  hints: { visual: "✍️📃", mono: "✍️ Ich schreibe @Ana im Formular.", native: "assinar" }
+- lemma: füllen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [fülle, füllst, füllt]
+  cognate_en: true
+  hints: { visual: "🫗", mono: "🫗", native: "encher, preencher" }
+- lemma: ausfüllen
+  pos: verb
+  separable: { prefix: aus, base: füllen }
+  grammar: [trennbare_verben]
+  forms: [auszufüllen, { f: ausgefüllt, g: [perfekt_haben] }]
+  hints: { visual: "📋✍️", mono: "📋 Name: @Ana. Wohnung: @Leipzig. Ich fülle das Formular aus.", native: "preencher" }
+- lemma: vergessen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [vergesse, { f: vergisst, g: [praesens_vokalwechsel] }, { f: vergaß, g: [praeteritum] }]
+  hints: { visual: "🤦", mono: "🤦 Wo ist der Schlüssel? Ich habe den Schlüssel vergessen!", native: "esquecer" }
+- lemma: versuchen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [versuche, versuchst, versucht, { f: versuchte, g: [praeteritum] }, { f: versuch, g: [imperativ] }]
+  hints: { visual: "💪🎯", mono: "🎯 Ich weiß nicht, ob ich das kann. Aber ich versuche es!", native: "tentar" }
+- lemma: bekommen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [bekomme, bekommst, bekommt, { f: bekam, g: [praeteritum] }]
+  hints: { visual: "📥🤲", mono: "🎁 Frau @Weber hat Geburtstag. Frau @Weber bekommt ein Geschenk.", native: "receber, ganhar" }
+- { lemma: ohne, pos: prep, hints: { visual: "🚫➕", mono: "☕ Kaffee mit Milch ↔ Kaffee ohne Milch", native: "sem" } }
+- { lemma: Hilfe, pos: noun, gender: f, plural: Hilfen, hints: { visual: "🆘🤝", mono: "🤝 @Jonas hilft mir: Danke für die Hilfe!", native: "ajuda" } }

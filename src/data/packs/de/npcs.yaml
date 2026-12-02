@@ -25,3 +25,6 @@
 - id: herr_vogel
   name: Herr Vogel
   persona: "Vizinho de cima, 35 anos, músico (violão), simpático mas distraído. Ensaia à noite para um show e não sabe que incomoda."
+- id: frau_lindner
+  name: Frau Lindner
+  persona: "Atendente do Bürgeramt, 45 anos, formal e eficiente, mas paciente com estrangeiros. Pede os documentos um por um."

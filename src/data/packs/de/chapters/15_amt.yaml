@@ -1,0 +1,90 @@
+id: de_b1_ch15
+cefr: B1
+title: Das Amt
+new_lemmas: [zu, von, ohne, Hilfe, Amt, Anmeldung, Mietvertrag, Unterschrift, Lust, wichtig, schwierig, einfach, genug, unterschreiben, ausfüllen, vergessen, versuchen, bekommen]
+new_grammar: [zu_infinitiv]
+scenes:
+  - id: cafe
+    image: ch15/cafe.webp
+    paragraphs:
+      - "Montag, Pause im Café. @Jonas fragt: „@Ana, hast du die Anmeldung schon gemacht?“ – „Die Anmeldung? Was ist das?“"
+      - "„Wenn man eine neue Wohnung hat, muss man in 2 Wochen in das Amt gehen.“"
+      - "„Im Amt macht man die Anmeldung. Das ist sehr wichtig! Man braucht die Anmeldung für die Bank, für die Arbeit und für den Kurs.“"
+      - "Ich wohne schon 3 Wochen in der Wohnung. Ich habe die Anmeldung vergessen!"
+      - "„Ist das schwierig?“ – „Nein, das ist einfach. Du brauchst den Pass, den Mietvertrag und ein Formular vom Makler. Das ist genug.“"
+      - "„Und ohne Anmeldung?“ – „Ohne Anmeldung ist vieles schwierig: die Bank, die Arbeit, der Kurs. Ohne Anmeldung geht es nicht.“"
+      - "@Jonas sagt: „Kein Problem. Versuch, schnell einen Termin zu bekommen. Das macht man online.“"
+    next: online
+
+  - id: online
+    image: ch15/online.webp
+    paragraphs:
+      - "Um 20 Uhr versuche ich, online einen Termin zu bekommen."
+      - "Das ist nicht einfach. Das ist schwierig! Es gibt einen Termin, aber der Termin ist in 5 Wochen."
+      - "Ich schreibe @Jonas: „5 Wochen! Das ist sehr spät, oder?“"
+      - "@Jonas antwortet: „Du kannst auch ohne Termin in das Amt gehen. Dann musst du um 7 Uhr dort sein und lange warten.“"
+      - "Ich habe keine Lust, 5 Wochen zu warten. Aber ich habe auch keine Lust, 4 Stunden im Amt zu warten."
+    choices:
+      - text: "Ich nehme den Termin in 5 Wochen."
+        goto: termin
+      - text: "Ich gehe morgen um 7 Uhr in das Amt."
+        goto: frueh
+
+  - id: termin
+    paragraphs:
+      - "Ich nehme den Termin. Mittwoch bekomme ich einen Zettel vom Amt: Ein Termin ist frei, morgen um 10 Uhr! Toll!"
+    next: amt
+
+  - id: frueh
+    paragraphs:
+      - "Ich stehe um 6 Uhr auf, und um 7 Uhr bin ich im Amt. Ich warte 3 Stunden."
+    next: amt
+
+  - id: amt
+    image: ch15/amt.webp
+    paragraphs:
+      - "Ich bekomme eine Nummer: 47. Ich warte und warte. Endlich sehe ich die Nummer 47. Ich gehe in das Zimmer 12."
+      - "Dort ist eine Frau. „Guten Tag. Ich bin Frau @Lindner. Wie kann ich Ihnen helfen?“"
+      - "„Guten Tag. Ich habe eine neue Wohnung, und ich möchte die Anmeldung machen.“ – „Gut. Haben Sie das Formular ausgefüllt?“"
+      - "„Nein, ich habe kein Formular.“ – „Kein Problem. Hier ist das Formular. Es ist nicht schwierig, das Formular auszufüllen.“"
+      - "Ich fülle das Formular aus: Name, Land, Wohnung. Dann kommt die Unterschrift. Ich unterschreibe."
+      - "„Danke. Jetzt brauche ich den Pass und den Mietvertrag.“"
+      - "Frau @Lindner bekommt den Pass und den Mietvertrag. Frau @Lindner liest den Mietvertrag."
+      - "„Und das Formular vom Makler?“ – „Ein Formular vom Makler?“"
+      - "„Der Makler muss ein Formular unterschreiben. Das ist wichtig: Ich brauche die Unterschrift vom Makler.“"
+      - "Ich habe das Formular vom Makler vergessen! Was mache ich jetzt?"
+    next: lindner
+
+  - id: lindner
+    image: ch15/lindner.webp
+    paragraphs:
+      - "Frau @Lindner ist freundlich. „Kein Problem. Das vergessen viele.“"
+      - "„Versuchen Sie, das Formular heute zu bekommen. Morgen um 8 Uhr können Sie kommen. Dann machen wir die Anmeldung.“"
+      - "„Danke, Frau @Lindner! Sie helfen mir sehr.“"
+      - "Ich nehme das Telefon und spreche mit Herr @Hoffmann. „Herr @Hoffmann, ich brauche eine Unterschrift für das Amt!“"
+      - "„Das Formular für die Anmeldung? Das ist einfach. Ich helfe Ihnen gern.“ – „Danke für die Hilfe, Herr @Hoffmann!“"
+      - "„Kein Problem, @Ana. Kommen Sie um 16 Uhr. Ich unterschreibe das Formular.“"
+      - "Um 16 Uhr unterschreibt Herr @Hoffmann. Jetzt habe ich genug: den Pass, den Mietvertrag, das Formular vom Amt und das Formular vom Makler."
+    next: morgen
+
+  - id: morgen
+    image: ch15/morgen.webp
+    paragraphs:
+      - "Es ist 8 Uhr, und ich bin wieder im Amt."
+      - "Frau @Lindner liest das Formular. „Gut. Jetzt haben wir genug. Hier ist die Anmeldung.“"
+      - "Ich bekomme die Anmeldung: ein Zettel mit Name und Wohnung. Ein kleiner Zettel, aber sehr wichtig!"
+      - "„Danke für die Hilfe! Ich habe keine Lust, jeden Tag in das Amt zu gehen.“ – „Ich verstehe, @Ana. Alles Gute!“"
+      - "Ich denke: Ohne Hilfe ist das Amt schwierig. Mit Hilfe ist das Amt einfach. Ich hatte genug Hilfe: @Jonas, Frau @Lindner und Herr @Hoffmann."
+      - "Um 15 Uhr bin ich im Café. Ich erzähle @Jonas: „Ich habe die Anmeldung!“"
+      - "„Toll! War es schwierig?“ – „Nein, es war nicht schwierig. Aber man braucht viel: Formular, Pass, Mietvertrag, Unterschrift vom Makler …“"
+      - "„Und was ist wichtig?“ – „Es ist wichtig, das Formular nicht zu vergessen!“"
+
+voice_mission:
+  npc: frau_lindner
+  goal_pt: "No Bürgeramt, peça para fazer a Anmeldung e pergunte o que precisa trazer (documentos, formulário, assinatura)."
+  success_criteria:
+    - any_lemma: [Anmeldung, Wohnung]
+      and_any: [möchten, machen, brauchen]
+    - any_lemma: [Formular, Pass, Mietvertrag, Unterschrift]
+  max_turns: 7
+  offline_dialogue: ch15_lindner
