@@ -60,7 +60,8 @@ export interface Npc {
   id: string;
   name: string;
   persona: string;
-  voice?: string;
+  /** Voz do áudio embutido: f (padrão) ou m. */
+  voice?: 'f' | 'm';
 }
 
 // ---------------------------------------------------------------------------

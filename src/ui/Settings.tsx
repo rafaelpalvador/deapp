@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { exportBackup, importBackup, resetAll } from '../storage/db';
+import { TEST_PHRASE } from '../voice/speechKey';
 import { tts } from '../voice/tts';
 import { AISettings } from './AISettings';
 import { useGame } from './game';
@@ -51,12 +52,19 @@ export function Settings({ onBack }: { onBack(): void }) {
         <Toggle label="Eu sei inglês (cognatos contam como conhecidos)" checked={game.settings.english} onChange={(english) => void game.updateSettings({ english })} />
         <button
           className="self-start rounded-full border border-stone-300 px-4 py-2 text-sm"
-          onClick={() => void tts().speak('Hallo! Ich bin Frau Weber. Das Zimmer ist hier.', { rate: 0.78 })}
+          onClick={() => void tts().speak(TEST_PHRASE, { rate: 0.78 })}
         >
           🔊 Testar voz em alemão
         </button>
+        <Toggle
+          label="Usar a voz do sistema quando faltar áudio embutido"
+          checked={game.settings.systemVoice === true}
+          onChange={(systemVoice) => void game.updateSettings({ systemVoice })}
+        />
         <p className="text-xs text-stone-500">
-          Sem som? No Android, instale a voz alemã em Configurações → Sistema → Idiomas → Saída de conversão de texto em voz.
+          As vozes já vêm no app (Piper, gravadas no build): funcionam sem internet e sem Google.
+          Falas novas da IA são lidas palavra por palavra com essas mesmas vozes. Ligue a opção acima só se
+          preferir a voz do sistema (Android/navegador) para essas falas.
         </p>
       </section>
 

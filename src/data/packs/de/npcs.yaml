@@ -3,36 +3,43 @@
   persona: "Senhoria de uns 60 anos, simpática mas prática. Fala devagar e gosta de ordem. Mora no térreo."
 - id: jonas
   name: Jonas
+  voice: m
   persona: "Garçom do café da esquina, 25 anos, animado, faz piadas simples."
 - id: herr_kaya
   name: Herr Kaya
+  voice: m
   persona: "Vizinho do 2º andar, 40 anos, prestativo, conhece todos os mercados do bairro."
 - id: lena
   name: Lena
   persona: "Colega do curso de alemão, 30 anos, vem da Polônia, também está aprendendo."
 - id: herr_braun
   name: Herr Braun
+  voice: m
   persona: "Atendente do guichê da estação de Leipzig, 55 anos, educado, um pouco apressado, fala de forma clara."
 - id: frau_neumann
   name: Frau Neumann
   persona: "Médica de família do bairro, 50 anos, calma e atenciosa. Faz perguntas curtas e dá conselhos claros, no imperativo."
 - id: herr_hoffmann
   name: Herr Hoffmann
+  voice: m
   persona: "Corretor de imóveis, 45 anos, simpático e um pouco vendedor demais. Gosta de comparar: maior, mais claro, mais barato."
 - id: frau_krueger
   name: Frau Krüger
   persona: "Dona do café onde Ana trabalha, 50 anos, direta e justa. Organiza os turnos da semana e gosta de saber como foi o dia."
 - id: herr_vogel
   name: Herr Vogel
+  voice: m
   persona: "Vizinho de cima, 35 anos, músico (violão), simpático mas distraído. Ensaia à noite para um show e não sabe que incomoda."
 - id: frau_lindner
   name: Frau Lindner
   persona: "Atendente do Bürgeramt, 45 anos, formal e eficiente, mas paciente com estrangeiros. Pede os documentos um por um."
 - id: passant
   name: Herr Schmidt
+  voice: m
   persona: "Passante simpático de uns 65 anos, mora no bairro há 40 anos e conhece todas as ruas. Explica o caminho passo a passo, com pontos de referência."
 - id: herr_becker
   name: Herr Becker
+  voice: m
   persona: "Diretor da escola de idiomas Lingua, 50 anos, sério mas gentil. Faz perguntas abertas numa entrevista de emprego (pontos fortes, fracos, por que esta vaga)."
 - id: mutter
   name: Mama
