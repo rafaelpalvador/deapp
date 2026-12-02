@@ -7,7 +7,7 @@ import {
 } from '../engine';
 import { loadAIConfig, saveAIConfig, type AIConfig } from '../ai/config';
 import { db, type ProgressRow } from '../storage/db';
-import { setSystemVoiceFallback } from '../voice/tts';
+import { setVoiceChoice } from '../voice/tts';
 
 export const PACK_ID = 'de';
 
@@ -16,8 +16,8 @@ export interface Settings {
   slow: boolean;
   /** Sabe inglês (cognatos contam como conhecidos). */
   english: boolean;
-  /** Usar a voz do sistema (Google/Android, navegador) quando faltar áudio embutido. */
-  systemVoice?: boolean;
+  /** Motor de voz: 'embedded' (padrão), 'browser' ou 'engine:<pacote do Android>' (ex.: Sherpa). */
+  voice?: string;
   /** Última vez que a microcena foi oferecida (lida ou pulada). */
   microLast?: number;
 }
@@ -85,7 +85,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
   const memRef = useRef(memories);
   memRef.current = memories;
 
-  useEffect(() => setSystemVoiceFallback(settings.systemVoice === true), [settings.systemVoice]);
+  useEffect(() => setVoiceChoice(settings.voice), [settings.voice]);
 
   const reload = useCallback(async () => {
     const [rows, prog, sets, aiConfig] = await Promise.all([

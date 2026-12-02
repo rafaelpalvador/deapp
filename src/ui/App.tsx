@@ -3,6 +3,7 @@ import { App as CapApp } from '@capacitor/app';
 import { Capacitor } from '@capacitor/core';
 import { GameProvider, useGame } from './game';
 import { Home } from './Home';
+import { Logo } from './Icons';
 import { knownAfter } from '../engine';
 import { Micro, MICRO_COOLDOWN, MICRO_MIN_QUEUE, microQueue } from './Micro';
 import { Mission } from './Mission';
@@ -41,7 +42,13 @@ function Router() {
     return () => void handle.then((h) => h.remove());
   }, []);
 
-  if (!game.ready) return <div className="p-8 text-stone-400">…</div>;
+  if (!game.ready) {
+    return (
+      <div className="flex min-h-dvh items-center justify-center">
+        <Logo size={72} className="animate-pulse" />
+      </div>
+    );
+  }
 
   const home = () => setScreen({ name: 'home' });
   switch (screen.name) {

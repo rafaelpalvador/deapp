@@ -8,6 +8,7 @@ import { ChapterEnd, type SessionStats } from './ChapterEnd';
 import { useGame } from './game';
 import { HintPanel, type Selection } from './HintPanel';
 import { Word } from './Word';
+import { IconBack, IconCheck, IconChevron, IconNext, IconPlay, IconSlow, IconSpeaker } from './Icons';
 
 interface Props {
   chapter: Chapter;
@@ -146,7 +147,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   function renderSentence(sceneId: string, pid: string, s: Sentence, si: number) {
     const isPlaying = playing?.pid === pid && playing.si === si;
     return (
-      <span key={si} className={isPlaying ? 'rounded bg-sky-100' : ''}>
+      <span key={si} className={isPlaying ? 'rounded bg-brand-50' : ''}>
         {s.tokens.map((t, ti) => {
           const space = t.ws ? ' ' : '';
           if (t.k !== 'w' || !t.l) {
@@ -155,8 +156,8 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           const k = occKey(pid, si, ti);
           const lemma = t.l;
           const cls = [
-            selected?.key === k ? 'bg-amber-200' : '',
-            firstOccurrences.has(k) ? 'underline decoration-dotted decoration-amber-500 underline-offset-4' : '',
+            selected?.key === k ? 'rounded bg-sun/30' : '',
+            firstOccurrences.has(k) ? 'underline decoration-dotted decoration-sun decoration-2 underline-offset-[5px]' : '',
           ].join(' ');
           return (
             <span key={ti}>
@@ -176,63 +177,69 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   }
 
   return (
-    <div className="flex min-h-dvh flex-col">
-      <header className="sticky top-0 z-10 flex items-center gap-3 border-b border-stone-200 bg-[#faf7f2]/95 px-4 py-3 backdrop-blur">
-        <button className="text-stone-500" onClick={() => { stopAudio(); onExit(); }} aria-label="Voltar">←</button>
-        <div className="flex-1">
-          <div className="text-xs uppercase tracking-wide text-stone-400">{chapter.cefr} · Kapitel {chapter.index + 1}</div>
-          <h1 className="font-serif text-lg font-semibold">{chapter.title}</h1>
+    <div className="screen">
+      <header className="topbar">
+        <button className="icon-btn" onClick={() => { stopAudio(); onExit(); }} aria-label="Voltar"><IconBack size={22} /></button>
+        <div className="min-w-0 flex-1">
+          <div className="eyebrow">{chapter.cefr} · Kapitel {chapter.index + 1}</div>
+          <h1 className="truncate font-serif text-lg font-semibold leading-tight">{chapter.title}</h1>
         </div>
         <button
-          className={`rounded-full border px-3 py-1 text-xs ${game.settings.slow ? 'border-sky-400 bg-sky-50 text-sky-700' : 'border-stone-300 text-stone-500'}`}
+          className={`chip ${game.settings.slow ? 'border-brand/40 bg-brand-50 text-brand' : 'text-muted'}`}
           onClick={() => void game.updateSettings({ slow: !game.settings.slow })}
+          aria-label="Velocidade da narração"
         >
-          {game.settings.slow ? '🐢 0,75×' : '🔊 1×'}
+          {game.settings.slow ? <IconSlow size={16} /> : <IconSpeaker size={16} />}
+          {game.settings.slow ? '0,75×' : '1×'}
         </button>
       </header>
 
-      <main className="reader mx-auto w-full max-w-xl flex-1 px-5 pb-64 pt-4">
+      <main className={`reader w-full flex-1 px-4 pt-5 sm:px-8 ${selected ? 'pb-72' : 'pad-bottom'}`}>
         {story.history.map((sceneId) => {
           const scene = chapter.scenes.find((s) => s.id === sceneId)!;
           return (
-            <section key={sceneId} className="mb-8">
-              {scene.paragraphs.map((p) => (
-                <div key={p.id} className="group mb-4 flex gap-2">
-                  <button
-                    className="mt-1 h-7 w-7 shrink-0 rounded-full text-sm text-stone-400 hover:bg-stone-200"
-                    onClick={() => (playing?.pid === p.id ? stopAudio() : void play(p))}
-                    aria-label="Ouvir parágrafo"
-                  >
-                    {playing?.pid === p.id ? '■' : '▶'}
-                  </button>
-                  <p className="font-serif text-[1.3rem] leading-relaxed text-stone-800">
-                    {p.sentences.map((s, si) => renderSentence(scene.id, p.id, s, si))}
-                  </p>
-                </div>
-              ))}
+            <section key={sceneId} className="mb-6">
+              {scene.paragraphs.map((p) => {
+                const on = playing?.pid === p.id;
+                return (
+                  <div key={p.id} className="mb-5 flex gap-2.5">
+                    <button
+                      className={`mt-1.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-colors ${on ? 'bg-brand text-white' : 'bg-line/50 text-muted hover:bg-line'}`}
+                      onClick={() => (on ? stopAudio() : void play(p))}
+                      aria-label={on ? 'Parar' : 'Ouvir parágrafo'}
+                    >
+                      {on ? <span className="h-2.5 w-2.5 rounded-[2px] bg-card" /> : <IconPlay size={14} className="ml-0.5" />}
+                    </button>
+                    <p className="min-w-0 flex-1 font-serif text-[1.28rem] leading-[1.75] text-ink sm:text-[1.4rem]">
+                      {p.sentences.map((s, si) => renderSentence(scene.id, p.id, s, si))}
+                    </p>
+                  </div>
+                );
+              })}
             </section>
           );
         })}
 
-        <div ref={bottomRef} className="mt-6 flex flex-col gap-3">
+        <div ref={bottomRef} className="mt-4 flex flex-col gap-2.5 pl-0 sm:pl-10">
           {current.choices.length > 0 && current.choices.map((c) => (
             <button
               key={c.id}
               disabled={busy}
-              className="rounded-xl border border-amber-300 bg-white px-4 py-3 text-left font-serif text-lg shadow-sm active:bg-amber-50"
+              className="card flex items-center gap-3 border-sun/50 px-4 py-3.5 text-left font-serif text-lg active:bg-sun-50"
               onClick={() => void step(choose(chapter, story, c.id))}
             >
-              {renderText(c.text)}
+              <span className="min-w-0 flex-1">{renderText(c.text)}</span>
+              <IconChevron className="shrink-0 text-sun" />
             </button>
           ))}
           {current.choices.length === 0 && !story.done && (
-            <button disabled={busy} className="self-end rounded-full bg-stone-800 px-6 py-3 text-white" onClick={() => void step(advance(chapter, story))}>
-              Weiter →
+            <button disabled={busy} className="btn-primary self-end px-6" onClick={() => void step(advance(chapter, story))}>
+              Weiter <IconNext size={18} />
             </button>
           )}
           {story.done && (
-            <button disabled={busy} className="self-end rounded-full bg-amber-600 px-6 py-3 text-white" onClick={() => void finish()}>
-              Ende ✓
+            <button disabled={busy} className="btn self-end bg-sun px-6 text-ink" onClick={() => void finish()}>
+              Ende <IconCheck size={18} />
             </button>
           )}
         </div>
@@ -248,7 +255,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
 
       {holding && (
         <div
-          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-lg bg-stone-900 px-3 py-2 text-base text-white shadow-lg"
+          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-xl bg-ink px-3 py-2 text-base text-white shadow-lg"
           style={{ left: holding.x, top: Math.max(8, holding.y - 64) }}
         >
           {holding.text}

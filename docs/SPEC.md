@@ -39,7 +39,7 @@ Uma história contínua em alemão, lida 100% no idioma-alvo (Nature Method), em
 | Android | Capacitor 7 | config e CI **copiados do Datum** |
 | Desktop | opcional (Electron, como no Datum) | não é prioridade |
 | Narração e NPCs | **áudio embutido**, gerado no build com o Piper (vozes CC0) | ver §8.1; sem voz do Google nem de terceiros |
-| TTS do sistema | `@capacitor-community/text-to-speech` / `speechSynthesis` | só se o jogador ligar nos Ajustes, para o que faltar |
+| Motor de voz escolhido | plugin nativo `EngineTts` (qualquer motor de TTS do Android: Sherpa-ONNX, RHVoice...) / `speechSynthesis` no navegador | escolhido nos Ajustes; padrão = vozes embutidas |
 | STT | `@capacitor-community/speech-recognition` (Android) / `webkitSpeechRecognition` (Chrome desktop) | `webkitSpeechRecognition` **não existe** na WebView do Android |
 | LLM | provedores do usuário: Gemini, Groq, Claude, OpenRouter, Ollama, compatível com OpenAI | camada **portada do `js/tutor.js` do Datum** |
 | Conteúdo | YAML (fonte) → JSON (compilado) | dependência `yaml` |
@@ -331,7 +331,7 @@ Os nomes próprios que a IA pode usar sem marcação ficam em `pack.yaml` (`name
 - Vozes (CC0): `de-kerstin-low` (f: narração e NPCs mulheres) e `de-thorsten-low` (m: NPCs com `voice: m` em `npcs.yaml`).
 - O que é pré-gerado, com o mesmo texto que a UI fala (`renderText`): cada oração dos capítulos, cada parágrafo das microcenas, cada fala dos diálogos offline (na voz do NPC), os lemas dos chunks e a frase de teste.
 - Palavras soltas: **todas as formas do léxico**, nomes do pacote e números de 0 a 100, nas duas vozes. Como o linter só deixa passar formas do léxico, qualquer fala aprovada, inclusive as geradas pela IA, pode ser lida palavra por palavra (`src/voice/plan.ts`: fala inteira → frase por frase → palavra por palavra).
-- A voz do sistema (Google/Android, navegador) fica desligada; o jogador pode ligá-la nos Ajustes para o que não tiver áudio embutido.
+- Nos Ajustes o jogador escolhe o motor: vozes embutidas (padrão) ou um app de voz instalado no Android (ex.: Sherpa-ONNX TTS com voz alemã neural, offline). O plugin nativo `EngineTts` lista os motores (`TextToSpeech.getEngines()`) e fala com o escolhido; o motor escolhido lê tudo, inclusive as falas da IA.
 - Teste: toda oração e fala offline tem áudio inteiro; toda forma do léxico tem áudio nas duas vozes.
 - Velocidade padrão por nível (`cefr.ttsRate`), botão de 0,75× e destaque da oração em reprodução.
 
@@ -531,6 +531,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Áudio pré-gerado com o Piper no build (§8.1), tocado de arquivos locais: funciona sem internet e sem voz do Google.
 - NPCs homens com voz masculina; falas da IA lidas palavra por palavra com as mesmas vozes.
 - Opção nos Ajustes para usar a voz do sistema no que faltar (desligada por padrão).
+
+### Fase 14: Motor de voz à escolha e novo visual
+
+- Ajustes → Voz: vozes embutidas ou qualquer motor de TTS do Android (Sherpa-ONNX, RHVoice...), pelo plugin nativo `EngineTts`; botão para os ajustes de voz do Android.
+- Identidade: logo (um W em forma de estrada que chega a um ponto), ícone do app e tela de abertura; fontes Literata (leitura) e Inter (interface), embutidas.
+- Layout respeita as barras do Android (tela inteira), barras de topo e de baixo fixas, ícones em SVG no lugar de emojis, colunas que se ajustam a celular, tablet e desktop.
 
 ---
 

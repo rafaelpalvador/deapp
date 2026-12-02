@@ -1,4 +1,4 @@
-import { Capacitor } from '@capacitor/core';
+import { Capacitor, registerPlugin } from '@capacitor/core';
 import { planSpeech, type SpeechStep } from './plan';
 import type { AudioManifest, VoiceId } from './speechKey';
 
@@ -19,7 +19,7 @@ export interface TTSProvider {
 
 /** Web Speech API (navegador e desktop). */
 class WebSpeechTTS implements TTSProvider {
-  readonly name = 'Web Speech';
+  readonly name = 'Voz do navegador';
 
   async available() {
     return typeof window !== 'undefined' && 'speechSynthesis' in window;
@@ -52,46 +52,52 @@ class WebSpeechTTS implements TTSProvider {
   }
 }
 
-/** TTS nativo do Android (WebView não tem speechSynthesis confiável). */
-class NativeTTS implements TTSProvider {
-  readonly name = 'Android TTS';
+// ---------------------------------------------------------------------------
+// Motores de TTS do Android (plugin nativo EngineTts: MainActivity registra)
 
-  private async plugin() {
-    return (await import('@capacitor-community/text-to-speech')).TextToSpeech;
-  }
+interface EngineInfo {
+  id: string;
+  label: string;
+}
+
+interface EngineTtsPlugin {
+  getEngines(): Promise<{ engines: EngineInfo[]; default: string }>;
+  speak(o: { text: string; engine: string; rate: number; lang: string }): Promise<void>;
+  stop(): Promise<void>;
+  openSettings(): Promise<void>;
+}
+
+const EngineTts = registerPlugin<EngineTtsPlugin>('EngineTts');
+
+/** Um motor instalado no Android: Sherpa-ONNX, RHVoice, Google... ('' = padrão do sistema). */
+class AndroidEngineTTS implements TTSProvider {
+  constructor(readonly engine: string, readonly name: string) {}
 
   async available() {
-    try {
-      const { languages } = await (await this.plugin()).getSupportedLanguages();
-      return languages.some((l) => l.toLowerCase().startsWith('de'));
-    } catch {
-      return false;
-    }
+    return true;
   }
 
   async speak(text: string, opts: SpeakOptions) {
-    try {
-      await (await this.plugin()).speak({ text, lang: opts.lang ?? 'de-DE', rate: opts.rate, category: 'playback' });
-    } catch {
-      // interrompido por stop() ou sem voz instalada
-    }
+    // a velocidade do nível foi calibrada para vozes lentas; motores neurais já falam claro
+    await EngineTts.speak({ text, engine: this.engine, rate: opts.rate, lang: opts.lang ?? 'de-DE' }).catch((e: unknown) => {
+      lastError = e instanceof Error ? e.message : String(e);
+    });
   }
 
   async stop() {
-    await (await this.plugin()).stop().catch(() => undefined);
+    await EngineTts.stop().catch(() => undefined);
   }
 }
 
+// ---------------------------------------------------------------------------
+
 /**
  * Áudio embutido no app (SPEC §8.1): falas e palavras pré-geradas no build com o
- * Piper (vozes livres, CC0). Toca arquivos locais, sem rede e sem voz do Google.
- * O que não foi pré-gerado (falas da IA) é lido palavra por palavra; a voz do
- * sistema só entra se o jogador ligar a opção nos Ajustes.
+ * Piper (vozes livres, CC0). Toca arquivos locais, sem rede. O que não foi
+ * pré-gerado (falas da IA) é lido palavra por palavra.
  */
 class EmbeddedTTS implements TTSProvider {
-  readonly name = 'Voz embutida (Piper)';
-  /** Voz do sistema para o que faltar; null = nunca usar. */
-  fallback: TTSProvider | null = null;
+  readonly name = 'Vozes embutidas (Piper)';
   private manifest: Promise<AudioManifest | null> | null = null;
   private current: HTMLAudioElement | null = null;
   private finish: (() => void) | null = null;
@@ -99,11 +105,7 @@ class EmbeddedTTS implements TTSProvider {
 
   constructor(private readonly system: TTSProvider, private readonly base = `${import.meta.env.BASE_URL}audio/de/`) {}
 
-  setSystemFallback(on: boolean) {
-    this.fallback = on ? this.system : null;
-  }
-
-  private load() {
+  load() {
     this.manifest ??= fetch(`${this.base}manifest.json`)
       .then((r) => (r.ok ? (r.json() as Promise<AudioManifest>) : null))
       .catch(() => null);
@@ -111,20 +113,17 @@ class EmbeddedTTS implements TTSProvider {
   }
 
   async available() {
-    return (await this.load()) !== null || this.system.available();
+    return (await this.load()) !== null;
   }
 
   async speak(text: string, opts: SpeakOptions) {
     await this.stop();
     const seq = this.seq;
     const m = await this.load();
-    // Sem manifest = build sem áudio (prévia web): aí só existe a voz do sistema.
+    // Sem manifest = build sem áudio (prévia web): só existe a voz do sistema.
     if (!m) return this.system.speak(text, opts);
     const plan = planSpeech(m, text, opts.voice ?? 'f');
-    if (!plan || (plan.missing > 0 && this.fallback)) {
-      if (this.fallback) await this.fallback.speak(text, opts);
-      return;
-    }
+    if (!plan) return;
     for (let i = 0; i < plan.steps.length && seq === this.seq; i++) {
       const step = plan.steps[i]!;
       await this.play(step, opts.rate, seq);
@@ -163,7 +162,7 @@ class EmbeddedTTS implements TTSProvider {
     this.current = null;
     this.finish?.();
     this.finish = null;
-    if (this.fallback || !(await this.load())) await this.system.stop();
+    if (!(await this.load())) await this.system.stop();
   }
 }
 
@@ -172,14 +171,96 @@ function gapMs(a: SpeechStep, b: SpeechStep): number {
   return a.kind === 'w' && b.kind === 'w' ? (a.end ? 280 : 60) : 300;
 }
 
-let current: EmbeddedTTS | null = null;
+// ---------------------------------------------------------------------------
+// Escolha do motor (Ajustes)
 
-export function tts(): TTSProvider {
-  current ??= new EmbeddedTTS(Capacitor.isNativePlatform() ? new NativeTTS() : new WebSpeechTTS());
-  return current;
+/** 'embedded' | 'browser' | 'engine:<pacote>' ('engine:' = motor padrão do Android). */
+export type VoiceChoice = string;
+
+export interface VoiceOption {
+  id: VoiceChoice;
+  label: string;
+  hint?: string;
 }
 
-/** Ajustes: usar a voz do sistema (Google/Android, navegador) quando faltar áudio embutido. */
-export function setSystemVoiceFallback(on: boolean) {
-  (tts() as EmbeddedTTS).setSystemFallback(on);
+let lastError = '';
+let choice: VoiceChoice = 'embedded';
+let embedded: EmbeddedTTS | null = null;
+let chosen: TTSProvider | null = null;
+
+const native = () => Capacitor.isNativePlatform();
+
+function systemDefault(): TTSProvider {
+  return native() ? new AndroidEngineTTS('', 'Voz padrão do Android') : new WebSpeechTTS();
+}
+
+function provider(): TTSProvider {
+  if (choice === 'embedded') return (embedded ??= new EmbeddedTTS(systemDefault()));
+  if (!chosen) {
+    if (choice === 'browser') chosen = new WebSpeechTTS();
+    else if (choice.startsWith('engine:') && native()) chosen = new AndroidEngineTTS(choice.slice(7), choice.slice(7) || 'Padrão do Android');
+    else return (embedded ??= new EmbeddedTTS(systemDefault()));
+  }
+  return chosen;
+}
+
+/** Fachada: tudo no app fala por aqui; o motor muda conforme os Ajustes. */
+const facade: TTSProvider = {
+  get name() {
+    return provider().name;
+  },
+  available: () => provider().available(),
+  speak: (text, opts) => {
+    lastError = '';
+    return provider().speak(text, opts);
+  },
+  stop: () => provider().stop(),
+};
+
+export function tts(): TTSProvider {
+  return facade;
+}
+
+export function setVoiceChoice(c: VoiceChoice | undefined) {
+  const next = c || 'embedded';
+  if (next === choice) return;
+  void provider().stop();
+  choice = next;
+  chosen = null;
+}
+
+/** Último erro do motor escolhido (ex.: "Este motor não tem voz em alemão."). */
+export function voiceError(): string {
+  return lastError;
+}
+
+/** Opções para os Ajustes: vozes embutidas + motores instalados (ou a voz do navegador). */
+export async function voiceOptions(): Promise<VoiceOption[]> {
+  const opts: VoiceOption[] = [
+    { id: 'embedded', label: 'Vozes embutidas (Piper)', hint: 'Já vêm no app, sem internet. Qualidade simples.' },
+  ];
+  if (native()) {
+    try {
+      const { engines, default: def } = await EngineTts.getEngines();
+      for (const e of engines) {
+        const sherpa = /sherpa/i.test(e.id) || /sherpa/i.test(e.label);
+        opts.push({
+          id: `engine:${e.id}`,
+          label: e.label,
+          hint: [sherpa ? 'Vozes neurais, offline' : '', e.id === def ? 'padrão do sistema' : ''].filter(Boolean).join(' · ') || undefined,
+        });
+      }
+    } catch {
+      // plugin indisponível
+    }
+  } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+    opts.push({ id: 'browser', label: 'Voz do navegador' });
+  }
+  return opts;
+}
+
+/** Abre os ajustes de "Saída de texto em voz" do Android. */
+export async function openVoiceSettings(): Promise<boolean> {
+  if (!native()) return false;
+  return EngineTts.openSettings().then(() => true, () => false);
 }

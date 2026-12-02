@@ -1,0 +1,68 @@
+// Ícones de traço (24×24), no lugar dos emojis: mesmo peso e alinhamento em qualquer aparelho.
+import type { ReactNode, SVGProps } from 'react';
+
+type P = SVGProps<SVGSVGElement> & { size?: number };
+
+function I({ size = 20, children, ...rest }: P & { children: ReactNode }) {
+  return (
+    <svg
+      width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...rest}
+    >
+      {children}
+    </svg>
+  );
+}
+
+export const IconBack = (p: P) => <I {...p}><path d="M15 18l-6-6 6-6" /></I>;
+export const IconNext = (p: P) => <I {...p}><path d="M5 12h14M13 6l6 6-6 6" /></I>;
+export const IconChevron = (p: P) => <I {...p}><path d="M9 18l6-6-6-6" /></I>;
+export const IconClose = (p: P) => <I {...p}><path d="M18 6L6 18M6 6l12 12" /></I>;
+export const IconCheck = (p: P) => <I {...p}><path d="M20 6L9 17l-5-5" /></I>;
+export const IconLock = (p: P) => (
+  <I {...p}><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></I>
+);
+export const IconSettings = (p: P) => (
+  <I {...p}>
+    <circle cx="12" cy="12" r="3" />
+    <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" />
+  </I>
+);
+export const IconPlay = (p: P) => <I {...p}><path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="none" /></I>;
+export const IconSpeaker = (p: P) => (
+  <I {...p}><path d="M11 5L6 9H3v6h3l5 4z" /><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" /></I>
+);
+export const IconMic = (p: P) => (
+  <I {...p}><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></I>
+);
+export const IconSend = (p: P) => <I {...p}><path d="M5 12h13M12 5l7 7-7 7" /></I>;
+export const IconSlow = (p: P) => (
+  <I {...p}><path d="M12 20a8 8 0 1 0-8-8" /><path d="M12 12l-3-4" /><path d="M4 12h2" /></I>
+);
+export const IconHelp = (p: P) => (
+  <I {...p}><circle cx="12" cy="12" r="9" /><path d="M9.5 9a2.5 2.5 0 0 1 4.9.7c0 1.7-2.4 2.3-2.4 3.8M12 17h.01" /></I>
+);
+export const IconText = (p: P) => <I {...p}><path d="M4 6h16M4 12h16M4 18h10" /></I>;
+export const IconFlag = (p: P) => <I {...p}><path d="M5 21V4M5 4h11l-2 4 2 4H5" /></I>;
+export const IconBook = (p: P) => (
+  <I {...p}><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H11v17H5.5A2.5 2.5 0 0 0 3 22.5zM21 5.5A2.5 2.5 0 0 0 18.5 3H13v17h5.5a2.5 2.5 0 0 1 2.5 2.5z" /></I>
+);
+export const IconKeyboard = (p: P) => (
+  <I {...p}><rect x="2.5" y="6" width="19" height="12" rx="2" /><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10" /></I>
+);
+export const IconChat = (p: P) => <I {...p}><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" /></I>;
+export const IconChart = (p: P) => <I {...p}><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></I>;
+export const IconSparkle = (p: P) => <I {...p}><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" /></I>;
+
+/** Marca do Wortweg: um W em forma de estrada que chega a um ponto (o destino). */
+export function Logo({ size = 36, className = '' }: { size?: number; className?: string }) {
+  const road = 'M84 168 C 112 168 120 200 132 252 L 160 360 C 166 384 194 384 202 360 L 240 236 C 246 214 266 214 272 236 L 310 360 C 318 384 346 384 352 360 L 384 236';
+  return (
+    <svg width={size} height={size} viewBox="0 0 512 512" className={className} aria-hidden="true">
+      <rect width="512" height="512" rx="116" fill="#12574d" />
+      <path d={road} fill="none" stroke="#f6efe2" strokeWidth="44" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={road} fill="none" stroke="#12574d" strokeWidth="6" strokeLinecap="round" strokeDasharray="2 26" />
+      <circle cx="404" cy="168" r="40" fill="#f2a93b" />
+    </svg>
+  );
+}

@@ -1,9 +1,113 @@
 @import "tailwindcss";
+@import "@fontsource-variable/literata";
+@import "@fontsource-variable/inter";
+
+/* Identidade: papel quente, tinta escura, verde-petróleo (logo) e âmbar (dicas). */
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Literata Variable", "Noto Serif", Georgia, serif;
+
+  --color-paper: #f7f3ec;
+  --color-card: #fffdf9;
+  --color-ink: #1f1b16;
+  --color-muted: #6f675d;
+  --color-faint: #a39a8e;
+  --color-line: #e7e0d4;
+  --color-brand: #12574d;
+  --color-brand-600: #176b5f;
+  --color-brand-50: #e7f1ee;
+  --color-sun: #f2a93b;
+  --color-sun-50: #fdf3e2;
+}
+
+/* Áreas seguras: no Android (tela inteira) a barra de status e a de gestos
+   ficam por cima do app. env() vem da WebView; as variáveis, do Capacitor. */
+:root {
+  --sat: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px));
+  --sab: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px));
+  --sal: max(env(safe-area-inset-left, 0px), var(--safe-area-inset-left, 0px));
+  --sar: max(env(safe-area-inset-right, 0px), var(--safe-area-inset-right, 0px));
+}
 
 html, body {
-  background: #faf7f2;
-  color: #1c1917;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
   -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior-y: none;
+}
+
+body {
+  padding-left: var(--sal);
+  padding-right: var(--sar);
+}
+
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+
+/* Tela: coluna central que respeita as barras do sistema. */
+@utility screen {
+  @apply mx-auto flex min-h-dvh w-full max-w-2xl flex-col;
+}
+
+/* Barra de topo fixa com o título da tela. */
+@utility topbar {
+  @apply sticky top-0 z-10 flex items-center gap-2 border-b border-line/80 bg-paper/90 px-3 pb-2 backdrop-blur-md sm:px-5;
+  padding-top: calc(var(--sat) + 0.5rem);
+}
+
+/* Barra inferior fixa (ações e composer). */
+@utility bottombar {
+  @apply sticky bottom-0 z-10 border-t border-line/80 bg-paper/95 px-4 pt-3 backdrop-blur-md sm:px-5;
+  padding-bottom: calc(var(--sab) + 0.75rem);
+}
+
+@utility pad-bottom {
+  padding-bottom: calc(var(--sab) + 1.5rem);
+}
+
+@utility card {
+  @apply rounded-2xl border border-line bg-card shadow-[0_1px_2px_rgba(31,27,22,0.04)];
+}
+
+@utility icon-btn {
+  @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-muted transition-colors hover:bg-line/60 active:bg-line;
+}
+
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 text-sm font-medium transition-colors disabled:opacity-40;
+}
+@utility btn-primary {
+  @apply btn bg-brand text-white hover:bg-brand-600 active:bg-brand-600;
+}
+@utility btn-ghost {
+  @apply btn border border-line bg-card text-ink hover:bg-paper;
+}
+
+@utility chip {
+  @apply inline-flex min-h-9 shrink-0 items-center gap-1.5 rounded-full border border-line bg-card px-3.5 text-sm text-ink transition-colors hover:bg-paper;
+}
+
+@utility eyebrow {
+  @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-faint;
+}
+
+@utility field {
+  @apply w-full rounded-xl border border-line bg-card px-3 py-2.5 text-base outline-none focus:border-brand focus:ring-2 focus:ring-brand/15;
+}
+
+/* Faixas roláveis sem barra visível (chips). */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 /* texto do leitor: sem seleção nem menu de contexto, para o "segurar" funcionar no celular */
@@ -24,4 +128,12 @@ html, body {
 }
 .thinking-dots {
   animation: thinking 1.2s ease-in-out infinite;
+}
+
+@keyframes rise {
+  from { transform: translateY(16px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.sheet-in {
+  animation: rise 0.18s ease-out;
 }

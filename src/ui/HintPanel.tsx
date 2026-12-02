@@ -1,3 +1,4 @@
+import { IconClose, IconSpeaker } from './Icons';
 import { useGame } from './game';
 
 export interface Selection {
@@ -34,24 +35,28 @@ export function HintPanel({ selection, onClose, onSpeak }: Props) {
   const headword = gender ? `${ARTICLE[gender]} ${entry!.lemma}` : selection.lemma;
 
   return (
-    <aside className="fixed inset-x-0 bottom-0 z-20 mx-auto max-w-xl rounded-t-2xl border border-stone-200 bg-white px-5 pb-6 pt-4 shadow-2xl">
-      <div className="flex items-start gap-3">
-        <div className="text-5xl leading-none">{hints.visual ?? '·'}</div>
-        <div className="flex-1">
-          <div className="font-serif text-xl">{selection.surface}</div>
+    <aside
+      className="sheet-in fixed inset-x-0 bottom-0 z-20 mx-auto max-w-2xl rounded-t-3xl border border-line bg-card px-5 pt-2 shadow-[0_-8px_30px_rgba(31,27,22,0.12)]"
+      style={{ paddingBottom: 'calc(var(--sab) + 1.25rem)' }}
+    >
+      <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-line" />
+      <div className="flex items-center gap-3">
+        <div className="flex h-14 min-w-14 shrink-0 items-center justify-center whitespace-nowrap rounded-2xl bg-paper px-2 text-3xl leading-none">{hints.visual ?? '·'}</div>
+        <div className="min-w-0 flex-1">
+          <div className="truncate font-serif text-2xl font-medium">{selection.surface}</div>
           {selection.level === 2 && (
-            <div className={`text-sm ${gender ? GENDER_COLOR[gender] : 'text-stone-500'}`}>
+            <div className={`text-sm font-medium ${gender ? GENDER_COLOR[gender] : 'text-muted'}`}>
               {selection.surface.toLowerCase() !== headword.toLowerCase() ? headword : gender ? ARTICLE[gender] : ''}
             </div>
           )}
         </div>
-        <button className="rounded-full px-2 text-stone-400" onClick={() => onSpeak(entry?.pos === 'chunk' ? selection.lemma : selection.surface)} aria-label="Ouvir">🔊</button>
-        <button className="rounded-full px-2 text-stone-400" onClick={onClose} aria-label="Fechar">✕</button>
+        <button className="icon-btn bg-brand-50 text-brand" onClick={() => onSpeak(entry?.pos === 'chunk' ? selection.lemma : selection.surface)} aria-label="Ouvir"><IconSpeaker /></button>
+        <button className="icon-btn" onClick={onClose} aria-label="Fechar"><IconClose /></button>
       </div>
       {selection.level === 2 ? (
-        <p className="mt-3 font-serif text-lg text-stone-700">{hints.mono ? plain(hints.mono) : '—'}</p>
+        <p className="mt-3 font-serif text-lg leading-relaxed text-ink">{hints.mono ? plain(hints.mono) : '—'}</p>
       ) : (
-        <p className="mt-3 text-sm text-stone-400">Toque de novo para uma explicação em alemão. Segure a palavra para ver a tradução.</p>
+        <p className="mt-3 text-sm text-muted">Toque de novo para uma explicação em alemão. Segure a palavra para ver a tradução.</p>
       )}
     </aside>
   );
