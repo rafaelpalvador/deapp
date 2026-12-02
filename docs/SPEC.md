@@ -1,0 +1,486 @@
+# SPEC: RPG Narrativo de Alemão (A1 → C2)
+
+> Nome provisório: **Wortweg**. Uso pessoal, idioma-alvo alemão, língua de apoio português (pt-BR), começando do zero absoluto (A1). O jogador sabe **português e inglês**: os cognatos do inglês entram como vocabulário conhecido desde o início (§4.2).
+> Este documento é a fonte da verdade do projeto. Cada fase da seção 12 é pedida e validada separadamente.
+
+---
+
+## 1. Visão
+
+Uma história contínua em alemão, lida 100% no idioma-alvo (Nature Method), em que o vocabulário e a gramática são introduzidos de forma controlada. Cada capítulo termina com uma **missão de conversa** com um NPC, feita por voz ou digitando, em que a IA só pode usar o que você já encontrou na leitura.
+
+**Princípio central:** o conteúdo e o controle de nível são **determinísticos**. A IA gera texto apenas em momentos delimitados, e **tudo o que ela gera passa pelo mesmo linter** que valida os capítulos.
+
+### Princípios inegociáveis
+
+1. **Nenhum texto chega ao jogador sem passar pelo linter**, seja capítulo, microcena ou fala de NPC.
+2. **Tradução nunca de primeira.** A escada de dedução vale para todo texto, inclusive a transcrição do NPC.
+3. **Sem punição.** Escolhas não têm "erro"; a missão pode falhar sem perder progresso.
+4. **Offline primeiro.** Leitura, áudio, escolhas e progresso funcionam sem internet e sem chave de API. A IA é um bônus.
+5. **Dados do jogador ficam no aparelho.** Chaves de API ficam salvas localmente e não entram no backup.
+
+### Fora de escopo (por enquanto)
+
+- Backend, contas e sincronização na nuvem (o backup é feito por arquivo/código, como no Datum)
+- Outros idiomas (a arquitetura permite, mas só existe o pacote `de`)
+- Monetização
+- Destaque de objetos na ilustração (*hotspots*): opcional, depois do MVP
+- Whisper local, Piper no aparelho e modo mãos livres: depois do MVP
+
+---
+
+## 2. Stack
+
+| Camada | Escolha | Observação |
+|---|---|---|
+| App | Vite + TypeScript + React + Tailwind | |
+| Testes | Vitest | o engine tem cobertura alta; a UI tem testes mínimos |
+| Persistência | IndexedDB via Dexie | exportar e importar em JSON |
+| Android | Capacitor 7 | config e CI **copiados do Datum** |
+| Desktop | opcional (Electron, como no Datum) | não é prioridade |
+| TTS do NPC | TTS nativo (`@capacitor-community/text-to-speech`) / `speechSynthesis` no navegador | voz alemã do Google TTS funciona offline no Android |
+| Narração | **áudio pré-gerado no build**, um arquivo por frase | ver §8.1 |
+| STT | `@capacitor-community/speech-recognition` (Android) / `webkitSpeechRecognition` (Chrome desktop) | `webkitSpeechRecognition` **não existe** na WebView do Android |
+| LLM | provedores do usuário: Gemini, Groq, Claude, OpenRouter, Ollama, compatível com OpenAI | camada **portada do `js/tutor.js` do Datum** |
+| Conteúdo | YAML (fonte) → JSON (compilado) | dependência `yaml` |
+
+---
+
+## 3. Arquitetura
+
+```
+/src
+  /engine        # TypeScript puro: zero import de React, DOM, Dexie ou IA
+    types.ts
+    lexicon/     # análise morfológica: forma → lema, separáveis, chunks
+    grammar/     # grafo de itens gramaticais e pré-requisitos
+    progress/    # modelo de memória (força, estabilidade, estados)
+    linter/      # mesmo código usado pelo script e em tempo de execução
+    story/       # máquina de estados narrativa, flags, afinidade
+    recycle/     # fila de reciclagem e seleção de microcenas
+    cefr.ts      # tabela de parâmetros por nível
+  /data
+    /packs/de/
+      pack.yaml          # metadados, vocabulário inicial, ordem dos capítulos
+      lexicon.yaml       # todos os lemas e formas do pacote
+      grammar.yaml       # itens gramaticais
+      npcs.yaml
+      /chapters/*.yaml   # fonte escrita à mão / com IA
+      /micro/*.yaml      # microcenas de reciclagem pré-escritas
+    /compiled/de/        # gerado pelo build (não editar)
+  /voice         # TTSProvider, STTProvider, AudioPlayer (narração)
+  /ai            # LLMProvider, montagem de prompt, loop de validação
+  /storage       # Dexie, export/import
+  /ui
+/scripts
+  compile-pack.ts   # YAML → JSON anotado (falha em token desconhecido)
+  lint-pack.ts      # regras da §6 sobre todos os caminhos
+  gen-audio.ts      # gera áudio por frase + manifesto
+  draft-chapter.ts  # rascunho por IA + revisão + lint
+```
+
+**Regra de dependência:** `ui → ai/voice/storage → engine`. O engine não importa nada de fora dele.
+
+---
+
+## 4. Modelo linguístico (o que faltava na spec original)
+
+### 4.1 Léxico do pacote (`lexicon.yaml`)
+
+Toda palavra que pode aparecer no pacote está aqui. O compilador **não adivinha**: se uma forma não está no léxico, o build falha.
+
+```yaml
+- lemma: Zimmer
+  pos: noun
+  gender: n
+  plural: Zimmer
+  forms: [Zimmer, Zimmers, Zimmern]
+  hints:
+    visual: "🛏️"
+    mono: "Ein Raum. Hier schläft man."   # só pode usar palavras já introduzidas (o linter checa)
+    native: "quarto"
+  tags: [wohnung]
+  cognate_en: false
+
+- lemma: aufstehen
+  pos: verb
+  separable: { prefix: auf, base: stehen }
+  forms: [aufstehen, stehe, stehst, steht, stehen, steht, aufgestanden]
+  aux: sein
+  hints: { visual: "🛏️➡️🧍", mono: "Nicht mehr im Bett sein.", native: "levantar-se" }
+
+- lemma: es gibt
+  pos: chunk
+  pattern: ["es", "gibt"]
+  hints: { visual: "✅📦", mono: "Hier ist ein …", native: "há / existe" }
+```
+
+- **Formas flexionadas** apontam para o lema; artigos (`der/die/das/den/dem/des`) e pronomes também são lemas próprios.
+- **Verbos separáveis:** o compilador reconhece o prefixo no fim da oração (`ich stehe um 7 Uhr auf`) e liga os dois tokens a `aufstehen`. Se houver ambiguidade, o autor desambigua no YAML com `{auf|aufstehen}`.
+- **Chunks** (`es gibt`, `wie geht's`, `ich hätte gern`) contam como uma unidade.
+- **Compostos** novos (`Schlüsselbund`) precisam estar no léxico; o campo `parts: [Schlüssel, Bund]` deixa a dica de nível 2 sugerir a decomposição.
+- **Nomes próprios e números:** marcados no texto com `@Name` e reconhecidos automaticamente; não contam na cobertura.
+
+### 4.2 Vocabulário inicial (`pack.yaml → seed`)
+
+Palavras que **não contam como novas** no capítulo 1:
+
+- internacionalismos: *Hotel, Taxi, Kaffee, Pizza, Bus, Telefon, Internet, okay, hallo*
+- números escritos com algarismos (`7`, `12:30`) e nomes próprios (`@Leipzig`): não contam na cobertura. Números por extenso (*sieben*) são lemas normais.
+- **cognatos do inglês** (`cognate_en: true`: *Haus, Hand, Wasser, Name, gut, alt, neu, Bett, trinken*): conhecidos desde o início no perfil **`en`, que é o padrão** (o jogador sabe inglês). Existe também o perfil `base` (sem inglês), em que um cognato pode aparecer sem estar em `new_lemmas`, mas conta como palavra nova na cobertura. O linter roda nos dois perfis; o perfil `base` existe para manter o pacote reaproveitável.
+
+### 4.3 Grafo de gramática (`grammar.yaml`)
+
+Itens gramaticais têm id, nível, pré-requisitos e um **detector** usado pelo linter (sobre tokens já anotados com classe, caso e tempo verbal):
+
+```yaml
+- id: praesens_regular
+  level: A1
+  requires: []
+- id: sein_haben
+  level: A1
+- id: v2_wortstellung
+  level: A1
+- id: akkusativ_artikel        # den/einen
+  level: A1
+  requires: [sein_haben]
+- id: trennbare_verben
+  level: A1
+  requires: [praesens_regular, v2_wortstellung]
+- id: modalverben              # können, möchten, müssen
+  level: A1
+- id: perfekt_haben
+  level: A2
+- id: perfekt_sein
+  level: A2
+  requires: [perfekt_haben]
+- id: dativ_praepositionen
+  level: A2
+```
+
+O compilador anota cada oração com os itens que ela usa. A anotação vem em parte do léxico (forma `den` → `akkusativ_artikel`; `aufgestanden` → `perfekt_sein`) e em parte de marcações manuais `[[g:item]]` quando a detecção é ambígua.
+
+---
+
+## 5. Modelo de progresso do jogador
+
+### 5.1 Memória por lema e por item gramatical
+
+```ts
+interface ItemMemory {
+  id: string;               // lema ou item gramatical
+  exposures: number;        // vezes lido no texto
+  contexts: Set<string>;    // ids de parágrafos/cenas distintos
+  stability: number;        // dias até cair para ~50% de lembrança
+  lastSeen: number;         // timestamp
+  frictionLog: Friction[];  // dicas usadas, travadas na fala
+  spokenOk: number;         // usos corretos na missão (fala ou digitação)
+  spokenContexts: Set<string>;
+}
+```
+
+`retention = exp(-(agora - lastSeen) / stability)`
+
+**Eventos e efeitos** (valores iniciais, calibráveis em `cefr.ts`):
+
+| Evento | Efeito |
+|---|---|
+| Passou pela palavra sem tocar | `exposures++`; estabilidade cresce pouco (×1,15) se `retention > 0,5` |
+| Toque 1 (visual) | fricção baixa; estabilidade ×0,9 |
+| Toque 2 (monolíngue) | fricção média; estabilidade ×0,75 |
+| Segurar (tradução) | fricção alta; estabilidade ×0,5; **vai para a fila de reciclagem** |
+| Usou certo na missão | `spokenOk++`; estabilidade ×1,6 |
+| Travou / pediu ajuda na missão | fricção alta; vai para a fila de reciclagem |
+
+### 5.2 Estados (derivados, nunca gravados)
+
+| Estado | Condição |
+|---|---|
+| `unknown` | nunca encontrado |
+| `seen` | encontrado, mas sem evidência de compreensão |
+| `deduced` | após usar uma dica, passou sem tocar em ≥ 2 contextos novos; ou nunca precisou de dica e já apareceu em ≥ 3 contextos |
+| `spoken` | `spokenOk ≥ 1` |
+| `mastered` | `spokenOk ≥ 2` em contextos distintos **e** `retention ≥ 0,85` **e** sem fricção nas últimas 3 exposições |
+
+Como `retention` cai com o tempo, uma palavra `mastered` pode voltar a `spoken`. É isso que alimenta a reciclagem.
+
+**Fricção:** cada evento atualiza `friction = friction × 0,7 + peso` (passar = 0, toque 1 = 1, toque 2 = 2, segurar = 4, travar na fala = 4). A estabilidade só cresce com exposições espaçadas (≥ 10 min desde a última), para que reler o mesmo parágrafo não infle a memória.
+
+> Observação honesta: "passou sem tocar" é um indício, não uma prova de compreensão. Por isso `mastered` exige produção (fala ou digitação).
+
+---
+
+## 6. Linter (`/src/engine/linter`)
+
+Uma única implementação, usada por **`lint-pack.ts`** (build), pela **validação de microcenas geradas** e pela **validação de cada fala do NPC**.
+
+### 6.1 Regras para capítulos (build)
+
+| # | Regra | Severidade |
+|---|---|---|
+| L1 | Toda forma está no léxico (o compilador já garante) | erro |
+| L2 | Cobertura do capítulo, **por caminho**, ≥ meta (tabela abaixo). Cobertura = 1 − (primeiras ocorrências de lemas novos ÷ palavras), excluindo nomes e números: depois da primeira ocorrência (com dica), a palavra conta como introduzida | erro |
+| L3 | Todo lema em `new_lemmas` aparece ≥ 3 vezes no capítulo, em ≥ 2 parágrafos diferentes | erro |
+| L4 | Nenhum lema novo **fora** de `new_lemmas` | erro |
+| L5 | Todo lema novo tem as três dicas | erro |
+| L6 | `hints.mono` só usa lemas conhecidos até aquele capítulo (anteriores + `new_lemmas` do próprio capítulo) ou símbolos/emoji | erro |
+| L7 | Itens gramaticais usados ⊆ liberados até o capítulo + `new_grammar` | erro |
+| L8 | No máximo N lemas novos por capítulo (A1: 15) | erro |
+| L9 | Orações com > X palavras (A1: 12) | aviso |
+| L10 | **Ramos de escolha não introduzem lemas novos**: a primeira ocorrência de um lema novo tem de estar numa cena por onde passam todos os caminhos. O texto das escolhas só usa palavras já vistas | erro |
+| L11 | Todos os caminhos do grafo de cenas são válidos (L2–L7 calculados por caminho) | erro |
+| L12 | A missão (`starter_hints`, `success_criteria`) só usa lemas conhecidos ao fim do capítulo e o NPC existe (erro); avisa se nenhum critério usa um lema novo do capítulo | erro/aviso |
+| S1–S4 | Estrutura: `goto`/`next` para cena inexistente, cena inalcançável, ciclo, cena sem saída que não é a final | erro |
+| X1–X6 | Léxico: lema duplicado, base de separável ausente, forma ambígua, item gramatical inexistente, `seed`/`new_lemmas` fora do léxico, forma desconhecida ou ambígua no texto | erro/aviso |
+
+**Meta de cobertura (L2) no A1:**
+
+| Capítulo | 1 | 2 | 3 | 4 | 5+ |
+|---|---|---|---|---|---|
+| Cobertura mínima | 80% | 88% | 92% | 94% | 95% |
+
+O capítulo 1 compensa a cobertura baixa com dica visual em todos os lemas e frases muito curtas. Um capítulo pode sobrescrever `limits.max_new` e `limits.min_coverage`; o linter aceita, mas emite aviso.
+
+### 6.2 Regras para texto gerado em tempo de execução
+
+`lintGenerated(text, playerState, chapterCtx) → { ok, unknownLemmas, grammarViolations, tooLong }`
+
+- Formas desconhecidas para o léxico **reprovam**. A IA não pode inventar palavras que não existem no pacote.
+- Até `cefr.newWordBudget` lemas fora do conhecido (A1: 1 por fala, 2 por missão) passam, mas viram **clicáveis com a escada de dicas**.
+- Gramática não liberada reprova.
+- Tamanho acima de `cefr.npcMaxWords` reprova.
+
+---
+
+## 7. Formato do capítulo
+
+### 7.1 Fonte (`chapters/01_ankunft.yaml`)
+
+```yaml
+id: de_a1_ch01
+cefr: A1
+title: Die Ankunft
+new_lemmas: [Zimmer, Schlüssel, Tisch, Bett, hier, groß, klein, wo, sein, ...]
+new_grammar: [sein_haben, v2_wortstellung]
+scenes:
+  - id: sc01
+    image: ch01/bahnhof.webp
+    paragraphs:
+      - "Das ist @Leipzig. Hier ist der Bahnhof."
+      - "Ich bin @Ana. Ich bin hier. Leipzig ist groß."
+    next: sc02
+  - id: sc02
+    paragraphs: [ ... ]
+    choices:
+      - text: "Ich nehme ein Taxi."
+        goto: sc03a
+        set: { taxi: true }
+      - text: "Ich gehe."
+        goto: sc03b
+        affinity: { herr_kaya: +1 }
+  - id: sc03a
+    paragraphs: [ ... ]
+    next: sc04            # os ramos se reencontram (diamante)
+  - id: sc03b
+    paragraphs: [ ... ]
+    next: sc04
+voice_mission:
+  npc: frau_weber
+  goal_pt: "Pergunte onde está a chave e diga se o quarto é grande ou pequeno."
+  success_criteria:       # checados de forma determinística sobre a transcrição
+    - any_lemma: [Schlüssel]
+      and_any: [wo]
+    - any_lemma: [groß, klein]
+  max_turns: 4
+  starter_hints: ["Wo ist …?", "Das Zimmer ist …"]
+  offline_dialogue: dialogs/ch01_weber.yaml
+```
+
+### 7.2 Compilado (`compiled/de/de_a1_ch01.json`)
+
+É gerado pelo `compile-pack.ts`: cada parágrafo é dividido em orações (unidade de áudio), e cada oração em tokens com `{ surface, lemma, isNew, grammar[] }`. As dicas ficam no léxico compilado, não repetidas nos tokens.
+
+---
+
+## 8. Leitura (Nature Method)
+
+### 8.1 Áudio
+
+- O `gen-audio.ts` gera um arquivo por oração (opus/mp3) com um TTS de qualidade no **build** e grava `audio/manifest.json` (oração → arquivo, duração).
+- O MVP pode usar o TTS do sistema na hora, mas o alvo é o áudio pré-gerado (qualidade constante, offline, sincronia trivial).
+- Velocidade padrão por nível (`cefr.ttsRate`), botão de 0,75× e destaque da oração em reprodução.
+
+### 8.2 Escada de dedução (por **ocorrência** de palavra)
+
+| Gesto | Mostra | Registra |
+|---|---|---|
+| Toque 1 | emoji/ícone + frase-exemplo já conhecida (ou destaque na ilustração, se houver hotspot) | fricção baixa |
+| Toque 2 | definição monolíngue (`hints.mono`) e, em compostos, a decomposição | fricção média |
+| Segurar (≥ 350 ms) | tradução pt-BR enquanto estiver pressionado | fricção alta + reciclagem |
+
+Detalhes de implementação no celular: `user-select: none` e `-webkit-touch-callout: none` no texto, `contextmenu` bloqueado, distinguir toque × arraste × segurar com limite de movimento (10 px), vibração curta ao abrir a tradução.
+
+### 8.3 Escolhas
+
+Botões com frases curtas em alemão (só vocabulário conhecido), gravando flags e afinidade. Não existe resposta errada.
+
+---
+
+## 9. Missão de conversa
+
+### 9.1 Modos
+
+- **Voz** (segurar para falar). O NPC responde com TTS.
+- **Digitado**: mesmo fluxo, com teclado. **É o modo recomendado para treinar gênero e caso** (ver 9.4).
+- **Offline**: diálogo ramificado pré-escrito; o jogador fala ou digita a opção, e o app compara por similaridade de lemas.
+
+### 9.2 Loop
+
+```
+jogador (STT ou texto)
+  → engine: lematiza a fala, marca lemas usados, checa success_criteria
+  → ai: monta o prompt (persona, objetivo, estado, lemas permitidos, regras)
+  → LLM gera a fala do NPC (JSON: { reply, recast?, goal_progress })
+  → engine.lintGenerated(reply)
+       reprovou → regenera com o motivo (até 2×) → senão, fala pré-escrita de fallback do NPC
+  → TTS + transcrição (oculta ou visível conforme o nível), com palavras clicáveis
+```
+
+- A latência esperada é de 1,5 a 3 s; a UI mostra o NPC "pensando" (animação), e não um carregamento.
+- **Recasting:** o prompt exige que, se o jogador errar, o NPC repita a forma certa dentro da própria fala, sem explicar. O campo `recast` registra o que foi corrigido, para o Caderno de Campo.
+- **Botões:** "Mais devagar" (repete com `rate` menor), "Não entendi" (o NPC reformula mais curto; vale como fricção), "Transcrição", e no A1 os `starter_hints`.
+
+### 9.3 Prompt
+
+Partes do prompt de sistema:
+
+- persona do NPC (`npcs.yaml`), cena, estado do mundo (flags) e objetivo
+- **lemas permitidos:** enquanto couberem (até cerca de 800, ou seja, A1–A2), a lista completa; a partir daí, nível + lemas a reciclar + proibição explícita de registro acima do nível (o linter é a garantia real)
+- itens gramaticais liberados, com um exemplo de cada
+- limite de palavras por fala; nunca quebrar o personagem; recasting; resposta em JSON
+
+### 9.4 Limitação do STT (precisa aparecer na UI)
+
+O reconhecedor de voz **normaliza** a fala: *der Zimmer* tende a virar *das Zimmer*. Por isso:
+
+- No modo voz, o Caderno de Campo **não aponta erros de artigo ou terminação**; avalia vocabulário, objetivo, fluência (pausas, ajudas) e fraseado.
+- No modo digitado, gênero, caso e conjugação **são** avaliados.
+
+### 9.5 Caderno de Campo
+
+Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produz:
+
+- se o objetivo foi cumprido (determinístico, pelos `success_criteria`)
+- no máximo 3 pontos: forma mais natural, recasts que aconteceram, palavra que você evitou ou trocou
+- palavras promovidas (`spokenOk++`) e palavras que entraram na reciclagem
+
+---
+
+## 10. Reciclagem
+
+- Entram na fila os itens com `friction ≥ 1,5` (um "segurar" já basta; três passagens limpas tiram o item). Prioridade = `friction × (1 − 0,5 × retention)`, para que uma palavra que acabou de travar já tenha prioridade antes do próximo capítulo.
+- Antes do próximo capítulo, se houver ≥ 5 itens na fila, o app oferece uma **microcena opcional** de cerca de 1 minuto:
+  1. **Pré-escrita:** `micro/*.yaml`, marcada com os lemas que cobre; o engine escolhe a que mais cobre a fila.
+  2. **Gerada:** se houver IA configurada, pede uma cena de 80 a 150 palavras com aqueles lemas → `lintGenerated` → regenera até 2× → senão, usa a pré-escrita.
+- Os lemas da fila também ganham prioridade como `starter_hints` e como palavras a reciclar no prompt das próximas missões.
+
+---
+
+## 11. Parâmetros por nível (`cefr.ts`)
+
+| Parâmetro | A1 | A2 | B1 | B2 | C1 | C2 |
+|---|---|---|---|---|---|---|
+| `ttsRate` | 0,78 | 0,88 | 0,95 | 1,0 | 1,05 | 1,1 |
+| Lemas novos por capítulo | ≤ 15 | ≤ 20 | ≤ 30 | ≤ 40 | livre* | livre* |
+| Cobertura mínima | 80 → 95% | 95% | 96% | 97% | 98% | 98% |
+| Palavras por oração (aviso) | 12 | 16 | 22 | 30 | — | — |
+| Palavras por fala do NPC | 12 | 22 | 40 | 60 | 90 | — |
+| Palavras novas por missão | 2 | 3 | 5 | 8 | livre | livre |
+| Turnos da missão | 2–4 | 4–6 | 6–10 | 8–14 | livre | livre |
+| Transcrição do NPC | visível | oculta (botão) | oculta | oculta | oculta | oculta |
+| `starter_hints` | sim | sim | não | não | não | não |
+| Lista de lemas no prompt | completa | completa | recicláveis | recicláveis | — | — |
+
+\* continua controlado pela cobertura mínima.
+
+---
+
+## 12. Plano de fases
+
+Cada fase termina com **critério de pronto verificável**. Só passamos para a seguinte depois de validar.
+
+### Fase 1: Fundação e engine (sem UI)
+
+- Repositório novo: Vite + TS + React + Tailwind + Vitest + Dexie (instalados, ainda sem uso), ESLint, CI rodando `test` + `lint-pack`.
+- `/src/engine`: tipos, léxico (formas, separáveis, chunks), grafo de gramática, modelo de memória (§5), linter (§6) e máquina de estados narrativa (cenas, escolhas, flags, enumeração de caminhos).
+- `scripts/compile-pack.ts` e `scripts/lint-pack.ts`.
+- Pacote de teste mínimo (um capítulo-brinquedo) e testes cobrindo: separáveis, chunks, L1–L12, ramos em diamante, transições de estado e decaimento.
+
+**Pronto quando:** `npm test` e `npm run lint-pack` passam; um capítulo com erro proposital falha com mensagem clara (arquivo, cena, oração, regra).
+
+### Fase 2: Leitor + capítulos 1–2 + APK
+
+- Capítulos 1 e 2 do arco (§13), léxico e gramática correspondentes, aprovados no linter.
+- Leitor com escada de dedução, escolhas, progresso no IndexedDB e painel de estados do grafo.
+- Áudio por oração (TTS do sistema; `gen-audio.ts` se já der).
+- Capacitor + workflow de APK **copiados do Datum**; export/import de progresso.
+
+**Pronto quando:** você lê os capítulos 1 e 2 no celular, usa os três gestos, ouve cada oração e vê o grafo mudar.
+
+### Fase 3: Missão de conversa
+
+- `LLMProvider` portado do Datum; STT/TTS nativos; modo digitado; modo offline.
+- Loop da §9 com `lintGenerated` validando cada fala; Caderno de Campo.
+
+**Pronto quando:** você completa a missão do capítulo 1 por voz **e** digitando, nenhuma fala do NPC fora do nível chega à tela (com o log de regenerações visível em modo debug), e o Caderno de Campo aparece no fim.
+
+### Fase 4: Capítulos 3–5 + reciclagem
+
+- Restante do arco A1 (§13); microcenas pré-escritas; microcenas geradas e validadas.
+- `scripts/draft-chapter.ts`: rascunho por IA → revisão por um segundo modelo (gramática/naturalidade) → compile → lint → lista de revisão.
+
+**Pronto quando:** o arco de 5 capítulos está jogável; forçar fricção em 5 palavras gera uma microcena aprovada pelo linter.
+
+### Fase 5: Polimento e métricas
+
+- Tela de métricas pessoais (§14), ajustes finos de `cefr.ts`, PWA offline, backup.
+- Planejamento do arco A2.
+
+---
+
+## 13. Arco do MVP: "Fünf Tage in Leipzig" (A1)
+
+Ana (a jogadora; o nome pode ser trocado) chega a Leipzig para um curso de 3 meses e aluga um quarto na casa da Frau Weber.
+
+| Cap. | Título | Gramática nova | Campo lexical | Missão (NPC) |
+|---|---|---|---|---|
+| 1 | Die Ankunft | `sein`, V2, artigos no nominativo | estação, rua, casa, quarto, objetos (grande/pequeno) | **Frau Weber**: perguntar onde está a chave; dizer como é o quarto |
+| 2 | Das Café | presente regular, `möchten`, acusativo (`einen`) | comida, bebida, números, preço | **Kellner Jonas**: pedir algo e pagar |
+| 3 | Der Supermarkt | `haben`, plural, `es gibt` | compras, quantidades, cores | **Herr Kaya** (vizinho): pedir ajuda para encontrar produtos |
+| 4 | Der Kurs | verbos separáveis, horário | rotina, horas, dias | **Lena** (colega): combinar um horário para estudar juntas |
+| 5 | Das Problem | `können`, `müssen`, negação (`nicht`/`kein`) | casa: aquecimento, água, internet | **Frau Weber**: explicar que o aquecimento não funciona e combinar a solução |
+
+Cada capítulo: 3 a 5 cenas, 400 a 600 palavras, ≤ 15 lemas novos, 1 a 2 pontos de escolha em diamante.
+
+---
+
+## 14. Métricas pessoais
+
+- Toques e "segurar" por capítulo (meta do capítulo 1: ≤ 3 "segurar")
+- % do texto lido sem nenhum toque
+- Missão: objetivo cumprido, turnos, quantas vezes usou "Não entendi", regenerações do NPC (qualidade da IA)
+- Distribuição de estados do grafo ao longo do tempo
+- Retenção média dos lemas `mastered`
+
+---
+
+## 15. Riscos e mitigação
+
+| Risco | Mitigação |
+|---|---|
+| Alemão gerado com erros e você ainda não consegue revisar | revisão por segundo modelo + lista de revisão; prioridade para frases simples; corrigir com o tempo |
+| LLM desobedece o nível | `lintGenerated` + regeneração + fallback pré-escrito |
+| STT normaliza os erros | modo digitado; Caderno de Campo honesto sobre o que avalia |
+| Produção de imagens cara ou inconsistente | MVP com uma imagem por cena + emojis nas dicas; hotspots depois |
+| Conteúdo vira gargalo | `draft-chapter.ts` desde a Fase 4; capítulos curtos |
+| Projeto cresce demais | só o arco A1 de 5 capítulos até validar a métrica da §14 |
