@@ -478,6 +478,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Tela de métricas pessoais (§14), ajustes finos de `cefr.ts`, PWA offline, backup.
 - Planejamento do arco A2.
 
+### Fase 6: Arco A2, capítulos 6–8
+
+- Capítulos 6 (Wochenende), 7 (Reise nach Berlin) e 8 (Beim Arzt) com missões (Lena, Herr Braun, Frau Neumann) e diálogos offline.
+- Perfekt com `haben`/`sein`, troca de vogal, dativo (mir, dir, Ihnen) e imperativo marcados nas formas do léxico.
+- Transcrição do NPC oculta e dicas iniciais conforme `CEFR[nível]`; microcenas A2 depois de cada capítulo.
+
 ---
 
 ## 13. Arco do MVP: "Fünf Tage in Leipzig" (A1)
@@ -548,6 +554,6 @@ Continua a história do A1: Ana conclui o curso em Leipzig. A partir do A2 a tra
 | 11 | Der Job | revisão + `genitiv` (só reconhecimento) | trabalho, horários, currículo | **Herr Kaya**: entrevista de emprego simulada |
 | 12 | Abschied | revisão do arco | despedida, planos, futuro com `werden` (só reconhecimento) | **todos**: despedida com cada NPC (missão em 3 partes) |
 
-Novos NPCs (`npcs.yaml`): bilheteiro, Ärztin, corretor. Cada capítulo passa por `draft-chapter.ts` → revisão humana → `lint-pack`; microcenas do A2 (`micro/`) com os campos lexicais acima.
+Novos NPCs (`npcs.yaml`): bilheteiro (Herr Braun), Ärztin (Frau Neumann), corretor. Cada capítulo passa por `draft-chapter.ts` → revisão humana → `lint-pack`; microcenas do A2 (`micro/`) com os campos lexicais acima.
 
 **Pronto quando:** os capítulos 6 a 8 estão jogáveis e as métricas do A1 (§14) foram revisadas com a tabela 14.1.

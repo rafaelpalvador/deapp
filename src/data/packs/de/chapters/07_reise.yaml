@@ -23,6 +23,7 @@ scenes:
       - "„Wann fahren Sie? Samstag?“ – „Ja, Samstag. Wann fährt der Zug ab?“ – „Der Zug fährt um 9 Uhr ab. Gleis 5.“"
       - "„Um 9 Uhr? Das ist früh!“ – „Ja, das ist früh. Der Zug kommt um 10 Uhr 15 an.“"
       - "„Wie viel kostet die Fahrkarte?“ – „Hin und zurück kostet die Fahrkarte 40 Euro.“ Ich zahle 40 Euro. „Danke, Herr @Braun!“"
+      - "Ich gehe nach Hause. Ich habe eine Fahrkarte, hin und zurück. Samstag fahre ich nach @Berlin! Das ist toll."
     next: samstag
 
   - id: samstag
@@ -54,6 +55,8 @@ scenes:
       - "@Berlin! Wir sind angekommen. @Berlin ist sehr groß: Es gibt viele Busse, viele Züge und viele Cafés."
       - "Wir gehen viel. Wir sehen den @Reichstag und das @Brandenburger_Tor. Wir gehen und gehen, Stunde um Stunde."
       - "Wir essen eine Pizza, und wir trinken einen Kaffee. Ich kaufe auch ein Buch. @Berlin ist toll!"
+      - "Es regnet nicht, und die Sonne ist warm. Das Wetter ist schön. Wir sehen viele Häuser und viele Parks."
+      - "„@Ana, wie findest du @Berlin?“ – „Toll! @Berlin ist groß, und @Leipzig ist klein. Aber @Leipzig ist auch schön.“"
       - "Um 18 Uhr fährt der Zug nach @Leipzig ab. Heute sind wir früh: Um 17 Uhr 30 sind wir hier, Gleis 3."
       - "Der Zug fährt eine Stunde, und dann kommt der Zug an. Hier ist @Leipzig. Die Reise ist schön!"
     next: kurs
@@ -65,6 +68,8 @@ scenes:
       - "„Ich bin nach @Berlin gefahren. @Lena ist auch nach @Berlin gefahren. Wir sind zusammen gefahren.“"
       - "„Ich habe lange geschlafen, und ich bin spät aufgestanden. Der Zug ist um 9 Uhr abgefahren. Ich bin spät gekommen!“"
       - "„Dann sind wir um 10 Uhr gefahren. Wir sind viel gegangen, und wir haben viel gesehen. Um 19 Uhr sind wir angekommen.“"
+      - "@Tom: „Wie lange sind Sie gefahren?“ – „Eine Stunde und 15 Minuten. Der Zug ist sehr schnell.“"
+      - "@Maria: „Und wie viel kostet die Fahrkarte nach @Berlin?“ – „Hin und zurück: 40 Euro. Das ist nicht viel.“"
       - "„Toll, @Ana! Eine Reise nach @Berlin! Sie sind nach @Berlin gefahren, und Sie sind viel gegangen. Und die Fahrkarte? Hin und zurück?“ – „Ja, hin und zurück: 40 Euro.“"
 
 voice_mission:

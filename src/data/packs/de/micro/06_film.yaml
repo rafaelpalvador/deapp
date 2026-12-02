@@ -1,0 +1,8 @@
+id: m06_film
+after: de_a2_ch06
+lemmas: [gestern, sehen, Film, lesen, Buch, schlafen, lange, essen, spielen, Wochenende]
+paragraphs:
+  - "Gestern habe ich einen Film gesehen. Der Film ist toll! @Jonas hat den Film auch gesehen."
+  - "Dann habe ich ein Buch gelesen. Das Buch ist lange, aber schön. Ich habe lange gelesen."
+  - "@Jonas hat Fußball gespielt, und dann haben wir eine Pizza gegessen."
+  - "Und heute? Heute schlafe ich lange. Das Wochenende ist schön!"

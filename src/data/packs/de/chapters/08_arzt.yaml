@@ -1,0 +1,92 @@
+id: de_a2_ch08
+cefr: A2
+title: Beim Arzt
+new_lemmas: [Ärztin, Praxis, Termin, Kopf, Kopfschmerz, Apotheke, Woche, krank, gesund, müde, bleiben]
+new_grammar: [dativ, imperativ]
+scenes:
+  - id: morgen
+    image: ch08/morgen.webp
+    paragraphs:
+      - "Es ist 7 Uhr. Ich stehe auf, aber ich bin sehr müde. Mein Kopf! Ich habe Kopfschmerzen."
+      - "Mir ist warm, sehr warm. Habe ich Fieber? Ja: 39 Grad! 39 Grad ist viel. Ich bin krank."
+      - "Heute habe ich Kurs, um 9 Uhr. Aber ich bin krank und müde. Ich nehme das Telefon."
+      - "„Hallo, @Lena! Es geht mir nicht gut. Ich habe Fieber und Kopfschmerzen. Heute komme ich nicht.“"
+      - "„Nein, @Ana! Du bist krank? Du brauchst eine Ärztin. Frau @Neumann ist Ärztin. Frau @Neumann ist sehr gut.“"
+      - "„Die Praxis ist hier, Haus 12. Du brauchst einen Termin. Du brauchst das Telefon!“"
+    next: termin
+
+  - id: termin
+    image: ch08/termin.webp
+    paragraphs:
+      - "Ich brauche einen Termin. Ich nehme das Telefon. Wann hat die Praxis Zeit?"
+      - "„Praxis @Neumann, guten Tag! Wie kann ich Ihnen helfen?“ – „Guten Tag! Ich bin krank. Ich brauche einen Termin, bitte.“"
+      - "„Was haben Sie?“ – „Ich habe Fieber, 39 Grad, und Kopfschmerzen. Und ich bin sehr müde.“"
+      - "„Okay. Heute um 11 Uhr? Ist das gut?“ – „Ja, um 11 Uhr ist sehr gut. Danke!“ Ich habe einen Termin."
+    next: praxis
+
+  - id: praxis
+    image: ch08/praxis.webp
+    paragraphs:
+      - "Um 10 Uhr 45 bin ich dort: die Praxis. Ich warte. Es gibt viele Frauen und Männer hier. Viele sind krank."
+      - "Um 11 Uhr kommt Frau @Neumann. „Guten Tag! Kommen Sie, bitte. Wie geht es Ihnen?“"
+      - "„Es geht mir nicht gut. Mein Kopf! Ich habe Kopfschmerzen und Fieber. 39 Grad!“ – „Und haben Sie gestern auch Fieber gehabt?“"
+      - "„Nein, gestern habe ich kein Fieber gehabt. Aber gestern habe ich viel gelernt, und ich habe nicht viel geschlafen.“"
+      - "„Sind Sie müde?“ – „Ja, ich bin sehr müde.“ – „Okay. Das ist kein großes Problem. Ich helfe Ihnen.“"
+      - "„Bleiben Sie eine Woche zu Hause. Schlafen Sie viel, und trinken Sie viel Wasser und Tee.“"
+      - "„Und nehmen Sie eine Tablette um 8 Uhr und eine Tablette um 20 Uhr. Die Tabletten kaufen Sie dort. Dort ist die Apotheke.“"
+      - "„Eine Woche zu Hause? Okay. Danke, Frau @Neumann!“ – „Kein Problem! Und dann sind Sie gesund.“"
+    choices:
+      - text: "Ich kaufe die Tabletten."
+        goto: apotheke
+      - text: "Ich bin müde. Ich gehe nach Hause."
+        goto: hause
+
+  - id: apotheke
+    image: ch08/apotheke.webp
+    paragraphs:
+      - "Die Apotheke ist dort. „Hallo! Ich brauche die Tabletten, bitte. Ich habe Fieber.“"
+      - "„Hier, bitte. Nehmen Sie eine Tablette um 8 Uhr und eine um 20 Uhr. Das kostet 6 Euro.“ Ich zahle und gehe nach Hause."
+    next: lena
+
+  - id: hause
+    paragraphs:
+      - "Ich bin sehr müde. Ich gehe nach Hause und schlafe. Die Apotheke? Morgen!"
+      - "Um 14 Uhr kommt @Lena. @Lena hilft mir: @Lena kauft die Tabletten. Die Apotheke ist hier."
+    next: lena
+
+  - id: lena
+    image: ch08/lena.webp
+    paragraphs:
+      - "@Lena ist hier. „@Ana, wie geht es dir?“ – „Es geht mir nicht gut. Ich bin krank und sehr müde.“"
+      - "„Du bist krank? Dann bleib zu Hause! Trink viel Tee! Schlaf viel! Und nimm die Tablette!“"
+      - "@Lena kocht einen Tee, und wir trinken den Tee zusammen. „Danke, @Lena. Du hilfst mir sehr.“"
+      - "„Kein Problem! Und der Kurs? Kein Problem. Ich bringe dir das Buch, und du lernst zu Hause.“"
+    next: woche
+
+  - id: woche
+    image: ch08/woche.webp
+    paragraphs:
+      - "Eine Woche bleibe ich zu Hause. Ich schlafe viel, ich trinke viel Tee, und ich nehme die Tabletten. Die Apotheke hat gute Tabletten."
+      - "Ich lese das Buch, und ich lerne Deutsch. Ich höre Musik. @Lena kommt und bringt mir Brot und Äpfel."
+      - "Sonntag habe ich kein Fieber: 37 Grad. Keine Kopfschmerzen! Mein Kopf ist gut. Ich bin nicht müde. Ich bin gesund!"
+    next: kurs
+
+  - id: kurs
+    image: ch08/kurs.webp
+    paragraphs:
+      - "Montag, Kurs. Frau @Schulz: „@Ana! Wie geht es Ihnen?“ – „Danke, gut! Ich bin gesund.“"
+      - "„Ich habe Fieber gehabt, 39 Grad, und Kopfschmerzen. Ich bin eine Woche zu Hause geblieben.“"
+      - "„Frau @Neumann ist Ärztin. Frau @Neumann hat mir geholfen. Und @Lena hat mir auch geholfen.“"
+      - "Frau @Schulz: „Gut! Und haben Sie zu Hause gelernt?“ – „Ja! Ich habe viel gelesen, und @Lena hat mir das Buch gebracht.“"
+      - "@Tom: „Ich bin nicht krank. Ich trinke viel Tee, und ich schlafe viel. Ich bin gesund!“"
+      - "@Lena: „Kein Problem, @Ana! Und heute bist du gesund. Das ist toll!“"
+
+voice_mission:
+  npc: frau_neumann
+  goal_pt: "Explique à médica o que você está sentindo e pergunte o que fazer (remédio, quanto tempo ficar em casa)."
+  success_criteria:
+    - any_lemma: [Kopfschmerz, Fieber, krank, müde, Kopf]
+    - any_lemma: [Tablette, Apotheke, Woche, bleiben, nehmen, wann]
+  max_turns: 5
+  starter_hints: ["Ich habe Kopfschmerzen.", "Es geht mir nicht gut.", "Wann nehme ich die Tablette?"]
+  offline_dialogue: ch08_neumann

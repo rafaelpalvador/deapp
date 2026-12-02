@@ -49,7 +49,7 @@
 - { lemma: neu, pos: adj, cognate_en: true, hints: { visual: "✨", mono: "✨", native: "novo" } }
 - { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
 - { lemma: kalt, pos: adj, cognate_en: true, hints: { visual: "🥶", mono: "🥶", native: "frio" } }
-- { lemma: trinken, pos: verb, grammar: [praesens_regular], forms: [trinke, trinkst, trinkt, { f: getrunken, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
+- { lemma: trinken, pos: verb, grammar: [praesens_regular], forms: [trinke, trinkst, trinkt, { f: getrunken, g: [perfekt_haben] }, { f: trink, g: [imperativ] }], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
 - { lemma: bringen, pos: verb, grammar: [praesens_regular], forms: [bringe, bringst, bringt, { f: gebracht, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
 - { lemma: finden, pos: verb, grammar: [praesens_regular], forms: [finde, findest, findet, { f: gefunden, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🔍✅", mono: "🔍✅", native: "encontrar, achar" } }
 - lemma: mein
@@ -59,8 +59,8 @@
   hints: { visual: "🙋➡️🏠", mono: "🙋➡️🏠", native: "meu, minha" }
 
 # --- Capítulo 1: Die Ankunft ---
-- { lemma: ich, pos: pron, hints: { visual: "🙋", mono: "🙋 Ich bin @Ana.", native: "eu" } }
-- { lemma: Sie, pos: pron, hints: { visual: "🫵🙂", mono: "🙋 ich, 🫵🙂 Sie: Sind Sie Frau @Weber?", native: "o senhor, a senhora (formal)" } }
+- { lemma: ich, pos: pron, forms: [{ f: mir, g: [dativ] }], hints: { visual: "🙋", mono: "🙋 Ich bin @Ana.", native: "eu" } }
+- { lemma: Sie, pos: pron, forms: [{ f: Ihnen, g: [dativ] }], hints: { visual: "🫵🙂", mono: "🙋 ich, 🫵🙂 Sie: Sind Sie Frau @Weber?", native: "o senhor, a senhora (formal)" } }
 - lemma: sein
   pos: verb
   grammar: [sein_haben]
@@ -87,7 +87,7 @@
 - { lemma: klein, pos: adj, hints: { visual: "🐭", mono: "🐭 klein ↔ groß 🐘", native: "pequeno" } }
 
 # --- Capítulo 2: Das Café ---
-- { lemma: du, pos: pron, hints: { visual: "🫵😀", mono: "🙋 ich, 🫵😀 du: Wie heißt du?", native: "você (informal)" } }
+- { lemma: du, pos: pron, forms: [{ f: dir, g: [dativ] }], hints: { visual: "🫵😀", mono: "🙋 ich, 🫵😀 du: Wie heißt du?", native: "você (informal)" } }
 - lemma: möchten
   pos: verb
   grammar: [modalverben]
@@ -262,7 +262,7 @@
 - lemma: schlafen
   pos: verb
   grammar: [praesens_regular]
-  forms: [schlafe, { f: schläfst, g: [praesens_vokalwechsel] }, { f: schläft, g: [praesens_vokalwechsel] }, { f: geschlafen, g: [perfekt_haben] }]
+  forms: [schlafe, { f: schläfst, g: [praesens_vokalwechsel] }, { f: schläft, g: [praesens_vokalwechsel] }, { f: geschlafen, g: [perfekt_haben] }, { f: schlaf, g: [imperativ] }]
   hints: { visual: "😴🛏️", mono: "😴🛏️ Das Bett ist warm. Ich schlafe.", native: "dormir" }
 - { lemma: schön, pos: adj, hints: { visual: "🌸✨", mono: "☀️ Das Wetter ist schön. 🌧️ Das Wetter ist nicht schön.", native: "bonito, agradável" } }
 - { lemma: toll, pos: adj, hints: { visual: "🤩", mono: "🤩 sehr gut!", native: "ótimo, incrível" } }
@@ -299,7 +299,7 @@
 - lemma: nehmen
   pos: verb
   grammar: [praesens_regular]
-  forms: [nehme, { f: nimmst, g: [praesens_vokalwechsel] }, { f: nimmt, g: [praesens_vokalwechsel] }, { f: genommen, g: [perfekt_haben] }]
+  forms: [nehme, { f: nimmst, g: [praesens_vokalwechsel] }, { f: nimmt, g: [praesens_vokalwechsel] }, { f: genommen, g: [perfekt_haben] }, { f: nimm, g: [imperativ] }]
   hints: { visual: "🤲", mono: "🤲 Ich nehme den Zug. Ich nehme ein Taxi.", native: "pegar, tomar" }
 - lemma: abfahren
   pos: verb
@@ -313,3 +313,29 @@
   grammar: [trennbare_verben]
   forms: [{ f: angekommen, g: [perfekt_sein] }]
   hints: { visual: "🚆📍", mono: "🚆📍 @Berlin! Wir sind angekommen.", native: "chegar" }
+
+# --- Capítulo 8: Beim Arzt (A2) ---
+- { lemma: Ärztin, pos: noun, gender: f, plural: Ärztinnen, hints: { visual: "👩‍⚕️", mono: "👩‍⚕️ Frau @Neumann ist Ärztin. Ich bin krank, und Frau @Neumann hilft mir.", native: "médica" } }
+- { lemma: Praxis, pos: noun, gender: f, plural: Praxen, hints: { visual: "🏥👩‍⚕️", mono: "🏥 Hier ist die Ärztin: die Praxis.", native: "consultório" } }
+- { lemma: Termin, pos: noun, gender: m, plural: Termine, hints: { visual: "📅🕙", mono: "📅 Die Ärztin, 11 Uhr: Das ist mein Termin.", native: "horário marcado, consulta" } }
+- { lemma: Kopf, pos: noun, gender: m, plural: Köpfe, hints: { visual: "🗣️", mono: "🗣️ der Kopf", native: "cabeça" } }
+- { lemma: Kopfschmerz, pos: noun, gender: m, plural: Kopfschmerzen, hints: { visual: "🤕", mono: "🤕 Mein Kopf ist nicht gut: Ich habe Kopfschmerzen.", native: "dor de cabeça" } }
+- { lemma: Fieber, pos: noun, gender: n, plural: Fieber, cognate_en: true, hints: { visual: "🤒🌡️", mono: "🌡️ 39 Grad: Fieber!", native: "febre" } }
+- { lemma: Grad, pos: noun, gender: n, plural: Grad, cognate_en: true, hints: { visual: "🌡️", mono: "🌡️ 37 Grad", native: "grau(s)" } }
+- { lemma: Tablette, pos: noun, gender: f, plural: Tabletten, cognate_en: true, hints: { visual: "💊", mono: "💊", native: "comprimido" } }
+- { lemma: Apotheke, pos: noun, gender: f, plural: Apotheken, hints: { visual: "💊🏪", mono: "💊🏪 Hier kaufe ich Tabletten.", native: "farmácia" } }
+- { lemma: Woche, pos: noun, gender: f, plural: Wochen, hints: { visual: "📅7️⃣", mono: "📅 Montag … Sonntag: eine Woche", native: "semana" } }
+- { lemma: krank, pos: adj, hints: { visual: "🤒", mono: "🤒 Ich habe Fieber. Ich bin krank.", native: "doente" } }
+- { lemma: gesund, pos: adj, hints: { visual: "💪😀", mono: "🤒 krank ↔ 💪 gesund", native: "saudável" } }
+- { lemma: müde, pos: adj, hints: { visual: "😴", mono: "😴 Ich brauche das Bett.", native: "cansado" } }
+- lemma: bleiben
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [bleibe, bleibst, bleibt, { f: geblieben, g: [perfekt_sein] }, { f: bleib, g: [imperativ] }]
+  hints: { visual: "🏠⏸️", mono: "🏠⏸️ Ich bin krank. Ich bleibe zu Hause.", native: "ficar, permanecer" }
+- lemma: helfen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [helfe, { f: hilfst, g: [praesens_vokalwechsel] }, { f: hilft, g: [praesens_vokalwechsel] }, { f: geholfen, g: [perfekt_haben] }]
+  cognate_en: true
+  hints: { visual: "🤝", mono: "🤝", native: "ajudar" }

@@ -1,0 +1,8 @@
+id: m07_zug
+after: de_a2_ch07
+lemmas: [Zug, Bahnhof, Gleis, fahren, abfahren, ankommen, spät, früh, Fahrkarte, Stunde]
+paragraphs:
+  - "Heute fahre ich nach @Berlin. Es ist 8 Uhr. Ich bin früh hier: der Bahnhof."
+  - "Ich habe eine Fahrkarte. Der Zug fährt um 8 Uhr 30 ab, Gleis 2. Ich warte eine Stunde? Nein, 30 Minuten."
+  - "Aber der Zug kommt nicht. Der Zug ist spät! Um 9 Uhr fährt der Zug ab."
+  - "Der Zug fährt schnell. Um 10 Uhr 15 kommt der Zug an. Ich bin angekommen!"

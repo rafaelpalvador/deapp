@@ -1,0 +1,32 @@
+id: ch08_neumann
+start: hallo
+fallback: "Wie bitte? Was haben Sie?"
+nodes:
+  hallo:
+    npc: "Guten Tag! Wie geht es Ihnen?"
+    options:
+      - { say: "Es geht mir nicht gut. Ich bin krank.", next: was }
+      - { say: "Nicht gut. Ich habe Kopfschmerzen.", next: was }
+  was:
+    npc: "Haben Sie Fieber?"
+    options:
+      - { say: "Ja, ich habe Fieber: 39 Grad.", next: muede }
+      - { say: "Ja, 39 Grad. Und ich bin sehr müde.", next: muede }
+  muede:
+    npc: "Okay. Bleiben Sie eine Woche zu Hause, und schlafen Sie viel."
+    options:
+      - { say: "Eine Woche? Und brauche ich Tabletten?", next: tablette }
+      - { say: "Okay. Und die Tabletten?", next: tablette }
+  tablette:
+    npc: "Ja. Nehmen Sie eine Tablette um 8 Uhr und eine um 20 Uhr."
+    options:
+      - { say: "Wo kaufe ich die Tabletten?", next: apotheke }
+      - { say: "Danke! Wo ist die Apotheke?", next: apotheke }
+  apotheke:
+    npc: "Die Apotheke ist dort. Trinken Sie auch viel Wasser!"
+    options:
+      - { say: "Danke, Frau @Neumann!", next: ende }
+      - { say: "Okay, viel Wasser. Danke!", next: ende }
+  ende:
+    npc: "Kein Problem! Dann sind Sie gesund."
+    end: true

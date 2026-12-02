@@ -128,3 +128,29 @@ describe('memória da missão', () => {
     expect(describeCriterion({ any_lemma: ['Schlüssel'], and_any: ['wo'] })).toBe('dizer "Schlüssel" junto com "wo"');
   });
 });
+
+describe('missões do A2', () => {
+  const byId = (id: string) => pack.chapters.find((c) => c.id === id)!;
+
+  it('reconhece Perfekt, verbos separáveis e chunks nas falas do A2', () => {
+    const a = analyzeUtterance('Eine Fahrkarte nach Berlin, hin und zurück. Wann fährt der Zug ab?', lexicon, missionNames(pack));
+    expect(a.lemmas).toEqual(expect.arrayContaining(['Fahrkarte', 'nach', 'hin und zurück', 'wann', 'Zug']));
+    expect(a.unknownForms).toEqual([]);
+    const crit = byId('de_a2_ch07').voice_mission!.success_criteria;
+    expect(updateCriteria(crit, [false, false], a.lemmas)).toEqual([true, true]);
+  });
+
+  it('a missão com a médica aceita sintomas no plural e dativo', () => {
+    const a = analyzeUtterance('Es geht mir nicht gut. Ich habe Kopfschmerzen. Wann nehme ich die Tablette?', lexicon, missionNames(pack));
+    expect(a.unknownForms).toEqual([]);
+    const crit = byId('de_a2_ch08').voice_mission!.success_criteria;
+    expect(updateCriteria(crit, [false, false], a.lemmas)).toEqual([true, true]);
+  });
+
+  it('todo diálogo offline do A2 tem caminho até o fim', () => {
+    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08']) {
+      const d = byId(id).voice_mission!.offline!;
+      expect(dialoguePaths(d).length).toBeGreaterThan(0);
+    }
+  });
+});

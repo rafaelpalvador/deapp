@@ -1,0 +1,8 @@
+id: m08_krank
+after: de_a2_ch08
+lemmas: [krank, Fieber, Kopfschmerz, Termin, Ärztin, Tablette, bleiben, helfen, gesund, müde]
+paragraphs:
+  - "@Jonas ist krank. Er hat Fieber und Kopfschmerzen, und er ist sehr müde."
+  - "„@Jonas, du brauchst einen Termin! Frau @Neumann ist Ärztin. Frau @Neumann hilft dir.“"
+  - "„Bleiben Sie zu Hause, und nehmen Sie eine Tablette um 8 Uhr.“"
+  - "@Jonas bleibt zu Hause. Ich helfe @Jonas: Ich bringe Tee und Brot. Dann ist @Jonas gesund."
