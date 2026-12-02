@@ -111,14 +111,16 @@ class EmbeddedTTS implements TTSProvider {
   }
 
   async available() {
-    return (await this.load()) !== null || (await this.fallback?.available()) === true;
+    return (await this.load()) !== null || this.system.available();
   }
 
   async speak(text: string, opts: SpeakOptions) {
     await this.stop();
     const seq = this.seq;
     const m = await this.load();
-    const plan = m ? planSpeech(m, text, opts.voice ?? 'f') : null;
+    // Sem manifest = build sem áudio (prévia web): aí só existe a voz do sistema.
+    if (!m) return this.system.speak(text, opts);
+    const plan = planSpeech(m, text, opts.voice ?? 'f');
     if (!plan || (plan.missing > 0 && this.fallback)) {
       if (this.fallback) await this.fallback.speak(text, opts);
       return;
@@ -161,7 +163,7 @@ class EmbeddedTTS implements TTSProvider {
     this.current = null;
     this.finish?.();
     this.finish = null;
-    await this.fallback?.stop();
+    if (this.fallback || !(await this.load())) await this.system.stop();
   }
 }
 
