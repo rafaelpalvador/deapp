@@ -377,7 +377,7 @@
 - lemma: sagen
   pos: verb
   grammar: [praesens_regular]
-  forms: [sage, sagst, sagt, { f: gesagt, g: [perfekt_haben] }, { f: sagte, g: [praeteritum] }, { f: sagten, g: [praeteritum] }]
+  forms: [sage, sagst, sagt, { f: gesagt, g: [perfekt_haben] }, { f: sagte, g: [praeteritum] }, { f: sagten, g: [praeteritum] }, { f: sag, g: [imperativ] }]
   cognate_en: true
   hints: { visual: "🗣️💬", mono: "🗣️💬", native: "dizer" }
 
@@ -1037,3 +1037,42 @@
   grammar: [praesens_regular]
   forms: [rede, redest, redet, { f: geredet, g: [perfekt_haben] }, { f: redete, g: [praeteritum] }]
   hints: { visual: "🗣️💬", mono: "🗣️ sprechen", native: "conversar, falar" }
+# --- Capítulo 25: Ein ganz normaler Tag (B2, vocabulário do dia a dia) ---
+- { lemma: Frühstück, pos: noun, gender: n, hints: { visual: "🥐☕🌅", mono: "🌅 Am Morgen esse ich Brot und trinke Kaffee: Das ist das Frühstück.", native: "café da manhã" } }
+- { lemma: Brötchen, pos: noun, gender: n, plural: Brötchen, hints: { visual: "🥖", mono: "🥖 ein kleines Brot", native: "pãozinho" } }
+- { lemma: Hunger, pos: noun, gender: m, cognate_en: true, hints: { visual: "😋🍽️", mono: "😋", native: "fome" } }
+- { lemma: Essen, pos: noun, gender: n, hints: { visual: "🍲", mono: "🍲 Wir essen zusammen. Das Essen ist gut.", native: "comida, refeição" } }
+- { lemma: Frage, pos: noun, gender: f, plural: Fragen, hints: { visual: "❓", mono: "❓ „Wo ist der Bahnhof?“ ist eine Frage.", native: "pergunta" } }
+- { lemma: lecker, pos: adj, hints: { visual: "😋👍", mono: "😋 Der Kuchen ist sehr gut!", native: "gostoso" } }
+- { lemma: richtig, pos: adj, hints: { visual: "✅", mono: "✅ 2 + 2 = 4: Das ist richtig.", native: "certo, correto" } }
+- { lemma: ganz, pos: adj, hints: { visual: "🟢💯", mono: "💯 Ich esse den Kuchen, alles: den ganzen Kuchen.", native: "inteiro, todo; bem (ganz gut = bem bom)" } }
+- { lemma: ander, pos: adj, hints: { visual: "🔄", mono: "🔄 Nicht der Kaffee hier, ein anderer Kaffee.", native: "outro" } }
+- { lemma: mehr, pos: adv, hints: { visual: "➕", mono: "➕ 2 Brötchen? Nein, 3: Ich möchte mehr.", native: "mais; (nicht mehr) não … mais" } }
+- { lemma: nichts, pos: pron, hints: { visual: "🚫0️⃣", mono: "🚫 Ich habe kein Geld, kein Brot, kein Wasser: Ich habe nichts.", native: "nada" } }
+- { lemma: etwas, pos: pron, hints: { visual: "❓📦", mono: "📦 Möchtest du etwas trinken? Einen Kaffee? Einen Tee?", native: "algo, alguma coisa" } }
+- { lemma: alle, pos: pron, auto: false, forms: [alle, allen], hints: { visual: "👥👥👥", mono: "👥 @Jonas, @Lena, Frau @Weber: Alle sind hier.", native: "todos" } }
+- { lemma: wer, pos: pron, auto: false, forms: [wer, wen, wem], hints: { visual: "❓🧑", mono: "❓🧑 Wer ist das? Das ist @Jonas.", native: "quem" } }
+- { lemma: natürlich, pos: adv, hints: { visual: "👍💯", mono: "👍 Kommst du? Ja, natürlich!", native: "claro, naturalmente" } }
+- { lemma: wirklich, pos: adv, hints: { visual: "😮❓", mono: "😮 Ist das so? Wirklich?", native: "de verdade, realmente" } }
+- { lemma: doch, pos: adv, hints: { visual: "↩️👍", mono: "↩️ Kommst du nicht? Doch, ich komme!", native: "sim (contra um 'não'); mas, afinal" } }
+- { lemma: mal, pos: adv, hints: { visual: "👉🙂", mono: "🙂 Komm mal! Sag mal, wie geht es dir?", native: "(suaviza o pedido); uma vez" } }
+- { lemma: gleich, pos: adv, hints: { visual: "⏱️", mono: "⏱️ nicht jetzt, aber in 1 Minute: Ich komme gleich.", native: "já, logo; igual" } }
+- lemma: unser
+  pos: art
+  forms: [unsere, { f: unseren, g: [akkusativ_artikel] }, { f: unserem, g: [dativ] }, unserer, unseres]
+  hints: { visual: "🙋🙋‍♂️📦", mono: "🙋🙋‍♂️ wir: unser Café, unsere Wohnung", native: "nosso, nossa" }
+- lemma: bezahlen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [bezahle, bezahlst, bezahlt, { f: bezahlt, g: [perfekt_haben] }, { f: bezahlte, g: [praeteritum] }]
+  hints: { visual: "💶", mono: "💶 Der Kaffee kostet 3 Euro. Ich bezahle.", native: "pagar" }
+- { lemma: Teller, pos: noun, gender: m, plural: Teller, hints: { visual: "🍽️", mono: "🍽️ Das Essen ist auf dem Teller.", native: "prato" } }
+- { lemma: frisch, pos: adj, cognate_en: true, hints: { visual: "🌿✨", mono: "🌿", native: "fresco" } }
+- { lemma: falsch, pos: adj, hints: { visual: "❌", mono: "❌ 2 + 2 = 5: Das ist nicht richtig, das ist falsch.", native: "errado" } }
+- { lemma: niemand, pos: pron, hints: { visual: "🚫🧑", mono: "🚫🧑 Wer ist hier? Niemand: kein Freund, keine Familie.", native: "ninguém" } }
+- { lemma: denn, pos: adv, hints: { visual: "🤔", mono: "🤔 Was machst du denn hier?", native: "(partícula de pergunta: então, afinal); pois" } }
+- lemma: holen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [hole, holst, holt, { f: geholt, g: [perfekt_haben] }, { f: holte, g: [praeteritum] }]
+  hints: { visual: "🏃➡️📦➡️🏃", mono: "🏃 Ich gehe in die Küche und hole den Kaffee.", native: "buscar, pegar" }

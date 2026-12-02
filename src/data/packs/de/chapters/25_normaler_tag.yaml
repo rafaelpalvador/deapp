@@ -1,0 +1,116 @@
+id: de_b2_ch25
+cefr: B2
+title: Ein ganz normaler Tag
+new_lemmas: [Teller, falsch, niemand, denn, holen, Frühstück, Brötchen, Essen, Frage, lecker, richtig, ganz, ander, mehr, nichts, etwas, alle, wer, natürlich, wirklich, doch, mal, gleich, unser, bezahlen]
+new_grammar: []
+scenes:
+  - id: fruehstueck
+    image: ch25/fruehstueck.webp
+    paragraphs:
+      - "Es ist Sonntag, 9 Uhr. Heute ist ein ganz normaler Tag. Frau @Weber hat mich zu einem Frühstück eingeladen."
+      - "„Guten Morgen, @Ana! Haben Sie Hunger?“ – „Ja, sehr! Ich habe heute noch nichts gegessen.“"
+      - "„Gut! Es gibt Brötchen, Käse, Eier und Kaffee. Nehmen Sie, was Sie möchten.“ – „Danke! Das Frühstück ist wirklich lecker.“"
+      - "„Möchten Sie noch etwas Kaffee?“ – „Ja, gern, noch ein bisschen mehr. Ihr Kaffee ist immer ganz frisch.“"
+      - "„Und noch ein Brötchen?“ – „Nein danke, ich habe keinen Hunger mehr. Ich habe schon 2 Brötchen gegessen!“"
+      - "Frau @Weber lacht: „2 Brötchen? Das ist doch nichts! Mein Mann hat früher jeden Morgen 4 Brötchen gegessen.“ – „Wirklich? 4 Brötchen?“ – „Ja, wirklich!“"
+      - "Wir reden über die Woche. „Und wie ist die Arbeit bei @Lingua?“ – „Gut, aber ich habe viel Arbeit. In der Woche habe ich 3 Aufträge.“ – „3 Aufträge! Dann müssen Sie heute richtig essen.“"
+      - "Dann hat Frau @Weber eine Frage: „@Ana, heute Abend kommen alle Nachbarn zu mir. Wir machen zusammen ein Essen. Kommen Sie auch?“ – „Natürlich komme ich!“"
+      - "„Was kann ich bringen?“ – „Bringen Sie mal einen Salat. Alle bringen etwas: Herr @Kaya macht Fisch, und Herr @Vogel bringt Wein.“"
+    next: supermarkt
+
+  - id: supermarkt
+    image: ch25/supermarkt.webp
+    paragraphs:
+      - "Nach dem Frühstück gehe ich in meine Wohnung. Ich mache das Bett und höre ein bisschen Musik. Am Sonntag mache ich gern nichts."
+      - "Um 11 Uhr gehe ich in den Supermarkt. Ich brauche etwas für den Salat: Tomaten, Käse und Brot."
+      - "Die Frau im Supermarkt fragt: „Ist das alles?“ – „Nein, ich möchte noch 4 Brötchen, bitte. Für das Frühstück morgen.“"
+      - "„Das macht 12 Euro 50. Bezahlen Sie mit Karte?“ – „Ja, mit Karte, bitte.“ Ich bezahle, und dann sehe ich: Das ist nicht mein Käse!"
+      - "Im Supermarkt ist es voll. Am Sonntag ist das so, und ich warte 10 Minuten. Aber das ist normal."
+      - "Ich habe einen anderen Käse genommen. „Entschuldigung, das ist der falsche Käse. Ich möchte einen anderen Käse. Geht das?“"
+      - "„Natürlich, kein Problem. Holen Sie den richtigen Käse, und dann bezahlen Sie noch 1 Euro mehr.“ Ich hole den richtigen Käse und bezahle 1 Euro mehr. Jetzt ist alles richtig."
+    next: telefon
+
+  - id: telefon
+    image: ch25/telefon.webp
+    paragraphs:
+      - "Um 12 Uhr ruft meine Mutter an. „Hallo, @Ana! Sag mal, was machst du heute?“ – „Ich mache einen Salat. Heute Abend essen alle Nachbarn zusammen.“"
+      - "„Wer kommt denn alles?“ – „Frau @Weber, Herr @Kaya, Herr @Vogel und die anderen Nachbarn von unserem Haus. Unser Haus hat 6 Wohnungen.“"
+      - "„Und was bringen die anderen?“ – „Herr @Kaya macht Fisch, und Herr @Vogel bringt Wein. Und Musik, natürlich!“"
+      - "„Und dein Bruder? Wie geht es @Pedro und dem Baby?“, frage ich. – „Gut! @Luiza schläft jetzt in der Nacht. Und @Pedro hat eine neue Arbeit. Alle sind gesund.“"
+      - "„Und isst du auch richtig, @Ana?“ – „Ja, @Mama! Ich habe heute schon ein ganz großes Frühstück gegessen.“"
+      - "Meine Mutter fragt immer: Isst du richtig? Hast du Hunger? Ich lache. Alle Mütter sind gleich. Dann sage ich: „Ich muss jetzt kochen, @Mama. Ich rufe dich morgen an!“"
+    next: jonas
+
+  - id: jonas
+    image: ch25/jonas.webp
+    paragraphs:
+      - "Um 15 Uhr mache ich den Salat. Dann ist @Jonas an der Tür."
+      - "„Hallo, @Ana! Was machst du denn?“ – „Ich mache einen Salat. Heute Abend gibt es ein Essen mit allen Nachbarn.“"
+      - "„Lecker! Ich möchte mal etwas Salat, bitte!“ – „Nein! Der Salat ist für die Nachbarn. Aber du kannst ein Brötchen haben.“"
+      - "@Jonas hat eine Frage: „Wer kommt denn heute Abend?“ – „Alle Nachbarn. Niemand bleibt zu Hause.“"
+      - "„Und warum bin ich nicht eingeladen?“ – „Weil du nicht in unserem Haus wohnst!“ Wir lachen."
+      - "„Okay. Dann komme ich morgen um 9 Uhr, und wir essen zusammen Frühstück. Ich bringe frische Brötchen.“ – „Gute Idee! Aber nicht zu früh. Morgen bin ich sicher müde.“"
+      - "Dann geht @Jonas. Ich mache den Salat fertig, und ich hole die Teller und die Gläser für heute Abend."
+    next: treppe
+
+  - id: treppe
+    image: ch25/treppe.webp
+    paragraphs:
+      - "Um 17 Uhr treffe ich Herr @Kaya im Haus. Er hat viel Fisch."
+      - "„Hallo, Herr @Kaya! Ist das der Fisch für heute Abend?“ – „Ja! Das ist ein Fisch wie bei meiner Mutter.“"
+      - "„Wie machen Sie den Fisch?“ – „Mit Tomaten und ein bisschen Wein. Das ist ganz leicht.“"
+      - "„Und Sie, @Ana? Was bringen Sie?“ – „Einen Salat. Aber ich hatte zuerst den falschen Käse gekauft!“ Herr @Kaya lacht: „Falscher Käse? Das passiert mir auch immer.“"
+      - "„Bis heute Abend, Herr @Kaya!“ – „Bis gleich, @Ana! Und kommen Sie mit Hunger!“"
+    next: tisch
+
+  - id: tisch
+    image: ch25/tisch.webp
+    paragraphs:
+      - "Um 19 Uhr helfe ich Frau @Weber. Wir holen die Teller und die Gläser."
+      - "„Wir brauchen 9 Teller, @Ana. Niemand soll ohne Teller essen!“ Frau @Weber lacht."
+      - "„Ist das richtig so?“, frage ich. – „Nein, das ist falsch: Das Glas ist rechts, nicht links. Aber das ist doch nicht so wichtig!“"
+      - "Dann kommen die Nachbarn. Wer kommt zuerst? Natürlich Herr @Vogel, mit der Gitarre. Frau @Weber ruft: „Kommen Sie, das Essen ist gleich fertig!“"
+    next: abend
+
+  - id: abend
+    image: ch25/abend.webp
+    paragraphs:
+      - "Am Abend sind alle in der Wohnung von Frau @Weber. Heute sind wir 9 Nachbarn: Unser Haus ist ganz voll!"
+      - "Herr @Kaya fragt: „Wer hat den Salat gemacht? Der Salat ist wirklich lecker!“ – „Ich!“, sage ich. „Mit Käse und Tomaten. Und mit dem richtigen Käse!“"
+      - "Herr @Vogel hat eine Frage: „@Ana, wie sagt man „lecker“ auf Portugiesisch?“ Ich sage das Wort, und Herr @Vogel sagt das Wort auch. Aber nicht richtig! Alle lachen."
+      - "Frau @Weber fragt: „Wer möchte noch etwas Fisch? Es gibt noch mehr!“ – „Ich, bitte!“, sagt Herr @Vogel. „Das Essen ist wirklich gut.“"
+    choices:
+      - text: "Ich helfe Frau @Weber in der Küche."
+        goto: kueche
+      - text: "Ich spreche mit Herr @Vogel."
+        goto: vogel
+
+  - id: kueche
+    paragraphs:
+      - "Ich helfe Frau @Weber in der Küche. „Kann ich etwas machen?“ – „Ja, bringen Sie mal die Teller in die Küche. Ich mache gleich den Kaffee.“"
+      - "Frau @Weber sagt: „Danke, @Ana. Sie helfen immer. Ohne Sie wäre unser Essen nicht so schön.“"
+    next: ende
+
+  - id: vogel
+    paragraphs:
+      - "Ich spreche mit Herr @Vogel über Musik. „Spielen Sie mal etwas auf der Gitarre?“ – „Natürlich! Ich hole gleich die Gitarre.“"
+      - "Herr @Vogel spielt, und alle singen. Es ist laut, aber heute sagt niemand etwas. Heute ist es doch ein Fest!"
+    next: ende
+
+  - id: ende
+    image: ch25/ende.webp
+    paragraphs:
+      - "Um 23 Uhr ist das Essen zu Ende. Ich habe keinen Hunger mehr. Ich kann nichts mehr essen, nicht ein Brötchen!"
+      - "Frau @Weber sagt: „Das machen wir jetzt jeden Monat, oder? Unser Haus ist doch wie eine Familie.“ Alle sagen: „Ja, natürlich!“ Niemand möchte nach Hause gehen."
+      - "Ich helfe noch ein bisschen. Wir bringen die Teller in die Küche,. Dann sagt Frau @Weber: „Gute Nacht, alle! Bis nächsten Monat!“"
+      - "Am Montag um 9 Uhr ist @Jonas an der Tür, mit frischen Brötchen. „Und? Wie war das Essen?“ – „Wirklich schön! Aber heute habe ich keinen Hunger. Ich esse nur ein Brötchen.“"
+      - "In meiner Wohnung denke ich: Ein ganz normaler Tag. Frühstück, Supermarkt, Telefon, ein Essen mit den Nachbarn. Aber es war wirklich ein schöner Tag."
+
+voice_mission:
+  npc: frau_weber
+  goal_pt: "No jantar dos vizinhos, converse com a Frau Weber sobre a comida: diga se quer mais, aceite ou recuse; use palavras do dia a dia (mehr, nichts, etwas, natürlich, wirklich, lecker)."
+  success_criteria:
+    - any_lemma: [mehr, nichts, etwas]
+    - any_lemma: [lecker, Hunger, Essen, Salat, Brötchen, Frühstück]
+  max_turns: 8
+  offline_dialogue: ch25_weber

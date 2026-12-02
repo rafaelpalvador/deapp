@@ -22,7 +22,7 @@ scenes:
       - "„Zuerst wird der Text übersetzt. Das machen Sie, @Ana. Die Datei mit dem Text bekommen Sie heute.“"
       - "„Dann wird die Übersetzung von einer Kollegin geprüft. Frau @Sofia prüft jeden Text sehr genau. Sie ist meine beste Kollegin.“"
       - "„Danach werden die Fehler korrigiert. Zuletzt wird die Datei an den Kunden geschickt, und die Broschüre wird gedruckt.“"
-      - "„Haben Sie noch Fragen?“ – „Nein, danke. Sie erklären das sehr gut.“ Ich denke: 4 Schritte. Das ist nicht schwer, oder?"
+      - "„Ist das so gut für Sie?“ – „Nein, danke. Sie erklären das sehr gut.“ Ich denke: 4 Schritte. Das ist nicht schwer, oder?"
     next: kollegin
 
   - id: kollegin

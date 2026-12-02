@@ -1,0 +1,27 @@
+id: ch25_weber
+start: hallo
+fallback: "Wie bitte, @Ana?"
+nodes:
+  hallo:
+    npc: "@Ana, schön, Sie zu sehen! Haben Sie Hunger?"
+    options:
+      - { say: "Ja, ich habe heute noch nichts gegessen.", next: fisch }
+      - { say: "Ja, sehr! Das Essen ist wirklich lecker.", next: fisch }
+  fisch:
+    npc: "Möchten Sie etwas Fisch? Herr @Kaya hat Fisch gemacht."
+    options:
+      - { say: "Ja, natürlich! Ein bisschen, bitte.", next: mehr }
+      - { say: "Nein danke, ich esse lieber etwas Salat.", next: mehr }
+  mehr:
+    npc: "Und? Möchten Sie noch mehr?"
+    options:
+      - { say: "Nein danke, ich habe keinen Hunger mehr.", next: kaffee }
+      - { say: "Ja, noch etwas mehr, bitte. Das ist wirklich lecker!", next: kaffee }
+  kaffee:
+    npc: "Ich mache gleich Kaffee. Wer möchte Kaffee?"
+    options:
+      - { say: "Ich, bitte! Ihr Kaffee ist immer ganz frisch.", next: ende }
+      - { say: "Ich möchte nichts mehr, danke. Alles war sehr lecker.", next: ende }
+  ende:
+    npc: "Das freut mich, @Ana. Unser Haus ist doch wie eine Familie."
+    end: true
