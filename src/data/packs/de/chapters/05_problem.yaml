@@ -1,0 +1,71 @@
+id: de_a1_ch05
+cefr: A1
+title: Das Problem
+new_lemmas: [können, müssen, nicht, kein, Heizung, kaputt, Entschuldigung, warten, machen, aber, sehr]
+new_grammar: [negation]
+scenes:
+  - id: kalt
+    image: ch05/kalt.webp
+    paragraphs:
+      - "Heute ist ein neuer Tag. Ich stehe um 7 Uhr auf. Das Zimmer ist kalt. Sehr kalt!"
+      - "Mein Zimmer ist klein, aber gut. Ich habe ein Bett, einen Tisch und eine Lampe. Aber heute ist das Zimmer nicht gut."
+      - "Wo ist die Heizung? Hier ist die Heizung. Die Heizung ist kalt. Die Heizung ist nicht warm."
+      - "Die Heizung funktioniert nicht. Ist die Heizung kaputt? Ja, die Heizung ist kaputt."
+      - "Und das Wasser? Das Wasser ist auch kalt. Ich habe kein warmes Wasser!"
+      - "Was mache ich? Ich muss Frau @Weber finden. Ich kann hier nicht warten."
+    next: weber
+
+  - id: weber
+    image: ch05/weber.webp
+    paragraphs:
+      - "„Entschuldigung, Frau @Weber! Die Heizung funktioniert nicht. Das Zimmer ist sehr kalt.“"
+      - "„Die Heizung ist kaputt? Nein! Und das Wasser?“ – „Das Wasser ist auch kalt. Ich habe kein warmes Wasser.“"
+      - "„Entschuldigung, @Ana! Das ist ein Problem. Ich kann die Heizung nicht machen. Ich brauche einen Techniker.“"
+      - "„Wann kommt der Techniker?“ – „Der Techniker kann heute nicht kommen. Der Techniker kommt morgen um 10 Uhr.“"
+      - "„Morgen? Ich muss warten?“ – „Ja, wir müssen warten. Entschuldigung!“"
+    choices:
+      - text: "Kein Problem. Ich warte."
+        goto: warten
+        affinity: { frau_weber: 1 }
+      - text: "Ich kann nicht warten! Das Zimmer ist kalt!"
+        goto: kaya
+
+  - id: warten
+    paragraphs:
+      - "„Danke, @Ana! Das ist sehr gut.“ Frau @Weber bringt einen Tee. „Hier, ein Tee. Der Tee ist warm.“"
+    next: kaya2
+
+  - id: kaya
+    paragraphs:
+      - "„Ja, das Zimmer ist sehr kalt. Entschuldigung, @Ana! Aber ich kann nicht…“ Und dort kommt Herr @Kaya."
+    next: kaya2
+
+  - id: kaya2
+    image: ch05/kaya.webp
+    paragraphs:
+      - "Herr @Kaya kommt. „Hallo, @Ana! Was ist das Problem?“ – „Die Heizung ist kaputt.“"
+      - "„Die Heizung? Ich kann die Heizung nicht machen. Ich bin kein Techniker.“"
+      - "„Aber ich habe eine Heizung. Eine kleine Heizung! Sie können die Heizung haben. Morgen kommt der Techniker.“"
+      - "„Danke, Herr @Kaya! Das ist sehr gut. Mein Zimmer ist warm!“"
+    next: abend
+
+  - id: abend
+    image: ch05/abend.webp
+    paragraphs:
+      - "Um 3 Uhr kommt @Lena. Das Café ist warm. Wir lernen dort zusammen, und @Jonas bringt einen Kaffee und einen Tee."
+      - "„@Ana, wie ist das Zimmer?“ – „Mein Zimmer ist kalt. Die Heizung ist kaputt. Aber Herr @Kaya hat eine kleine Heizung.“"
+      - "„Und morgen?“ – „Morgen kommt der Techniker. Um 10 Uhr. Ich muss warten.“"
+      - "@Lena trinkt einen Tee. „Mein Zimmer ist auch kalt, @Ana. Aber das ist kein Problem. Wir haben hier Kaffee, Tee und Kuchen!“"
+      - "Wir lernen heute: Ich kann. Ich muss. Ich kann nicht. Ich muss nicht. Kein Problem!"
+      - "Hier ist @Leipzig. Ich habe ein Zimmer, einen Kurs und viele Nachbarn. @Leipzig ist gut!"
+
+voice_mission:
+  npc: frau_weber
+  goal_pt: "Explique à Frau Weber que o aquecimento não funciona e combine quando o técnico vem."
+  success_criteria:
+    - any_lemma: [Heizung, Wasser]
+      and_any: [nicht, kaputt, kein]
+    - any_lemma: [wann, morgen, Uhr, warten, können, müssen]
+  max_turns: 4
+  starter_hints: ["Die Heizung funktioniert nicht.", "Das Wasser ist kalt.", "Wann kommt der Techniker?"]
+  offline_dialogue: ch05_weber

@@ -1,0 +1,8 @@
+id: m01_schluessel
+after: de_a1_ch01
+lemmas: [Schlüssel, wo, Zimmer, groß, klein, hier]
+paragraphs:
+  - "Wo ist der Schlüssel? Hier ist das Bett. Das Bett ist groß. Hier ist die Lampe. Die Lampe ist klein."
+  - "Ist der Schlüssel hier? Nein. Ist der Schlüssel hier? Nein! Wo ist der Schlüssel?"
+  - "Ja! Der Schlüssel ist hier. Das Zimmer ist mein Zimmer. Das Zimmer ist klein, und das Haus ist groß."
+  - "Frau @Weber ist hier. „Wo ist der Schlüssel, @Ana?“ – „Hier, Frau @Weber! Danke!“"

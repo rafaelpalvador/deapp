@@ -1,0 +1,8 @@
+id: m03_einkauf
+after: de_a1_ch03
+lemmas: [brauchen, kaufen, es gibt, Brot, Käse, Ei, rot, grün, viel, haben, dort, Nachbar]
+paragraphs:
+  - "Ich brauche Brot, Käse und Eier. Es gibt einen Supermarkt dort."
+  - "Der Supermarkt ist groß. Es gibt viel Brot und viel Käse. Es gibt rote Äpfel und grüne Äpfel."
+  - "Ich kaufe ein Brot, Käse und 6 Eier. Ich habe viel!"
+  - "Mein Nachbar, Herr @Kaya, ist auch dort. „Was brauchen Sie, @Ana?“ – „Danke, Herr @Kaya! Ich habe Brot, Käse und Eier.“"

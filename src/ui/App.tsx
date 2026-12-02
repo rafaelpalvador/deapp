@@ -3,6 +3,8 @@ import { App as CapApp } from '@capacitor/app';
 import { Capacitor } from '@capacitor/core';
 import { GameProvider, useGame } from './game';
 import { Home } from './Home';
+import { knownAfter } from '../engine';
+import { Micro, MICRO_COOLDOWN, MICRO_MIN_QUEUE, microQueue } from './Micro';
 import { Mission } from './Mission';
 import { Reader } from './Reader';
 import { Settings } from './Settings';
@@ -12,6 +14,7 @@ type Screen =
   | { name: 'home' }
   | { name: 'reader'; chapterId: string }
   | { name: 'mission'; chapterId: string }
+  | { name: 'micro'; chapterId: string }
   | { name: 'stats' } | { name: 'settings' };
 
 export function App() {
@@ -46,6 +49,10 @@ function Router() {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
       return <Reader key={ch.id} chapter={ch} onExit={home} onMission={() => setScreen({ name: 'mission', chapterId: ch.id })} />;
     }
+    case 'micro': {
+      const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
+      return <Micro key={ch.id} next={ch} onDone={() => setScreen({ name: 'reader', chapterId: ch.id })} />;
+    }
     case 'mission': {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
       return <Mission key={ch.id} chapter={ch} onExit={home} />;
@@ -57,7 +64,13 @@ function Router() {
     default:
       return (
         <Home
-          onOpen={(ch) => setScreen({ name: 'reader', chapterId: ch.id })}
+          onOpen={(ch) => {
+            // microcena de reciclagem antes de começar um capítulo novo (SPEC §10)
+            const fresh = ch.index > 0 && !game.isCompleted(ch) && game.progress.current?.chapterId !== ch.id;
+            const cooled = Date.now() - (game.settings.microLast ?? 0) > MICRO_COOLDOWN;
+            const queue = fresh && cooled ? microQueue(game.memories.values(), knownAfter(game.pack, ch.index - 1, game.profile)) : [];
+            setScreen(queue.length >= MICRO_MIN_QUEUE ? { name: 'micro', chapterId: ch.id } : { name: 'reader', chapterId: ch.id });
+          }}
           onMission={(ch) => setScreen({ name: 'mission', chapterId: ch.id })}
           onStats={() => setScreen({ name: 'stats' })}
           onSettings={() => setScreen({ name: 'settings' })}

@@ -86,7 +86,9 @@ export function buildLexicon(
           message: `Chunk "${src.lemma}" sem "pattern".`,
         });
       } else {
-        chunks.push({ lemma: src.lemma, pattern: src.pattern.map((p) => p.toLowerCase()) });
+        for (const pat of [src.pattern, ...(src.variants ?? [])]) {
+          chunks.push({ lemma: src.lemma, pattern: pat.map((p) => p.toLowerCase()) });
+        }
       }
     }
 

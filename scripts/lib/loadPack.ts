@@ -1,7 +1,7 @@
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
-import type { ChapterSource, GrammarItem, LexEntrySource, Npc, OfflineDialogueSource, PackMeta, PackSource } from '../../src/engine/types';
+import type { ChapterSource, GrammarItem, LexEntrySource, MicroSceneSource, Npc, OfflineDialogueSource, PackMeta, PackSource } from '../../src/engine/types';
 
 function readYaml<T>(file: string, fallback?: T): T {
   if (!existsSync(file)) {
@@ -25,6 +25,10 @@ export function loadPackSource(dir: string): PackSource {
       dialogues[d.id] = d;
     }
   }
+  const microDir = join(dir, 'micro');
+  const micro: MicroSceneSource[] = existsSync(microDir)
+    ? readdirSync(microDir).filter((x) => x.endsWith('.yaml')).sort().map((f) => readYaml<MicroSceneSource>(join(microDir, f)))
+    : [];
   return {
     meta,
     lexicon: readYaml<LexEntrySource[]>(join(dir, 'lexicon.yaml'), []),
@@ -32,6 +36,7 @@ export function loadPackSource(dir: string): PackSource {
     npcs: readYaml<Npc[]>(join(dir, 'npcs.yaml'), []),
     chapters,
     dialogues,
+    micro,
   };
 }
 

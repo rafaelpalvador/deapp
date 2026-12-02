@@ -10,7 +10,7 @@ const src: LexEntrySource[] = [
   { lemma: 'stehen', pos: 'verb', forms: ['stehe', 'stehst', 'steht'] },
   { lemma: 'aufstehen', pos: 'verb', separable: { prefix: 'auf', base: 'stehen' }, forms: ['aufgestanden'] },
   { lemma: 'geben', pos: 'verb', forms: ['gebe', 'gibst', 'gibt'] },
-  { lemma: 'es gibt', pos: 'chunk', pattern: ['es', 'gibt'] },
+  { lemma: 'es gibt', pos: 'chunk', pattern: ['es', 'gibt'], variants: [['gibt', 'es']] },
   { lemma: 'wie', pos: 'adv' },
   { lemma: "wie geht's", pos: 'chunk', pattern: ['wie', "geht's"] },
   { lemma: 'um', pos: 'prep' },
@@ -100,6 +100,12 @@ describe('annotate', () => {
     const [a, b] = r.sentences;
     expect(a!.tokens.slice(0, 2).map((t) => [t.l, !!t.tail])).toEqual([['es gibt', false], ['es gibt', true]]);
     expect(b!.tokens.slice(0, 2).map((t) => t.l)).toEqual(["wie geht's", "wie geht's"]);
+  });
+
+  it('chunk com ordem invertida (V2): Wo gibt es…?', () => {
+    const r = annotate('Wie gibt es ein Bett?', lexicon);
+    expect(r.issues).toEqual([]);
+    expect(r.sentences[0]!.tokens.slice(1, 3).map((t) => [t.l, !!t.tail])).toEqual([['es gibt', false], ['es gibt', true]]);
   });
 
   it('gramática por forma e marcação manual', () => {

@@ -13,6 +13,8 @@ export interface NpcPromptInput {
   /** Pode usar palavras novas nesta fala? */
   allowNew: boolean;
   turnsLeft: number;
+  /** Lemas da fila de reciclagem que a fala pode usar (SPEC §10). */
+  recycle?: string[];
 }
 
 /** Até ~800 formas cabe a lista completa (A1–A2). */
@@ -46,6 +48,7 @@ export function npcSystemPrompt(i: NpcPromptInput): string {
     '- Nunca saia do personagem, nunca explique gramática, nunca traduza.',
     '- Recasting: se a jogadora errar, repita a forma certa dentro da sua fala, naturalmente, sem apontar o erro. Ex.: ela diz "Ich möchten Kaffee" → você: "Du möchtest einen Kaffee? Gut!"',
     `- Frases que ela conhece para começar: ${hints}`,
+    i.recycle?.length ? `- Se couber naturalmente, use estas palavras que ela está revisando: ${i.recycle.join(', ')}.` : '',
     '',
     'Responda APENAS com um objeto JSON, sem texto fora dele:',
     '{"reply": "sua fala em alemão", "recast": "a frase dela corrigida, ou null se não houve erro", "end": false}',

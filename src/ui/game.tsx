@@ -15,6 +15,8 @@ export interface Settings {
   slow: boolean;
   /** Sabe inglês (cognatos contam como conhecidos). */
   english: boolean;
+  /** Última vez que a microcena foi oferecida (lida ou pulada). */
+  microLast?: number;
 }
 
 const DEFAULT_SETTINGS: Settings = { slow: false, english: true };

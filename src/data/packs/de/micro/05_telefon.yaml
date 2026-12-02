@@ -1,0 +1,8 @@
+id: m05_telefon
+after: de_a1_ch05
+lemmas: [nicht, kein, können, müssen, kaputt, machen, sehr, aber, Entschuldigung, warten]
+paragraphs:
+  - "Das Telefon funktioniert nicht. Das Telefon ist kaputt! Was mache ich?"
+  - "Ich muss @Lena finden, aber das Telefon ist kaputt. Ich habe kein Telefon!"
+  - "„Entschuldigung, Herr @Kaya! Mein Telefon ist kaputt.“ – „Kein Problem. Sie können mein Telefon haben.“"
+  - "Das ist sehr gut! Ich muss nicht warten. Herr @Kaya ist ein guter Nachbar."

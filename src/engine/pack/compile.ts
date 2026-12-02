@@ -1,7 +1,7 @@
 import { annotate, type AnnotateIssue } from '../lexicon/annotate';
 import { buildLexicon, type Lexicon } from '../lexicon/lexicon';
 import type {
-  Chapter, ChapterSource, CompiledPack, Diagnostic, DialogueNode, GrammarItem, Mission,
+  Chapter, ChapterSource, CompiledPack, Diagnostic, DialogueNode, GrammarItem, MicroScene, Mission,
   OfflineDialogue, OfflineDialogueSource, PackSource, Paragraph, Scene, Sentence, Where,
 } from '../types';
 
@@ -188,6 +188,22 @@ export function compilePack(src: PackSource): CompileResult {
 
   const npcs = Object.fromEntries(src.npcs.map((n) => [n.id, n]));
 
+  const micro: MicroScene[] = (src.micro ?? []).map((m) => {
+    const after = src.chapters.findIndex((c) => c.id === m.after);
+    if (after < 0) {
+      diagnostics.push({ rule: 'L14', severity: 'error', where: { scene: `micro:${m.id}` }, message: `Microcena "${m.id}": capítulo "${m.after}" não existe.` });
+    }
+    return {
+      id: m.id,
+      after,
+      lemmas: [...(m.lemmas ?? [])],
+      paragraphs: (m.paragraphs ?? []).map((text, pi) => {
+        const id = `${m.id}.p${pi + 1}`;
+        return { id, sentences: annotateWithDiagnostics(text, lexicon, { scene: `micro:${m.id}`, paragraph: id }, diagnostics) };
+      }),
+    };
+  });
+
   return {
     pack: {
       id: src.meta.id,
@@ -200,6 +216,7 @@ export function compilePack(src: PackSource): CompileResult {
       grammar,
       npcs,
       chapters,
+      micro,
     },
     lexicon,
     diagnostics,

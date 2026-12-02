@@ -29,6 +29,8 @@ export interface LexEntrySource {
   separable?: { prefix: string; base: string };
   /** Só para pos: chunk. Sequência de palavras, ex.: ["es", "gibt"]. */
   pattern?: string[];
+  /** Outras ordens do mesmo chunk, ex.: ["gibt", "es"] para "es gibt" (Wo gibt es…?). */
+  variants?: string[][];
   parts?: string[];
   /** Itens gramaticais ativados por qualquer forma deste lema (ex.: möchten → modalverben). */
   grammar?: string[];
@@ -92,6 +94,16 @@ export interface OfflineDialogueSource {
   nodes: Record<string, DialogueNodeSource>;
 }
 
+/** Microcena de reciclagem pré-escrita (SPEC §10): micro/*.yaml. */
+export interface MicroSceneSource {
+  id: string;
+  /** Disponível depois deste capítulo (id). Só usa o vocabulário conhecido até ele. */
+  after: string;
+  /** Lemas que a cena recicla. */
+  lemmas: string[];
+  paragraphs: string[];
+}
+
 export interface ChoiceSource {
   text: string;
   goto: string;
@@ -144,6 +156,7 @@ export interface PackSource {
   npcs: Npc[];
   chapters: ChapterSource[];
   dialogues?: Record<string, OfflineDialogueSource>;
+  micro?: MicroSceneSource[];
 }
 
 // ---------------------------------------------------------------------------
@@ -205,6 +218,14 @@ export interface OfflineDialogue {
   nodes: Record<string, DialogueNode>;
 }
 
+export interface MicroScene {
+  id: string;
+  /** Índice do capítulo depois do qual a cena fica disponível. */
+  after: number;
+  lemmas: string[];
+  paragraphs: Paragraph[];
+}
+
 export interface Mission extends Omit<MissionSource, 'starter_hints'> {
   starter_hints: Sentence[][];
   offline?: OfflineDialogue;
@@ -237,6 +258,7 @@ export interface CompiledPack {
   grammar: Record<string, GrammarItem>;
   npcs: Record<string, Npc>;
   chapters: Chapter[];
+  micro: MicroScene[];
 }
 
 // ---------------------------------------------------------------------------

@@ -11,7 +11,7 @@ Projeto pessoal. A especificação completa está em [docs/SPEC.md](docs/SPEC.md
 | 1. Engine + linter (sem UI) | ✅ |
 | 2. Leitor + capítulos 1–2 + APK | ✅ |
 | 3. Missão de conversa | ✅ |
-| 4. Capítulos 3–5 + reciclagem | — |
+| 4. Capítulos 3–5 + reciclagem | ✅ |
 | 5. Polimento e métricas | — |
 
 ## Comandos
@@ -23,6 +23,8 @@ npm test               # testes (Vitest)
 npm run lint-pack      # valida src/data/packs/* (ou: npm run lint-pack -- <dir>)
 npm run compile-pack   # gera src/data/compiled/<id>.json (falha se o lint falhar)
 npm run dev            # app no navegador (http://localhost:5173)
+npm run draft-chapter -- --file 06_x --id de_a1_ch06 --title "…" --brief "…"
+                       # rascunho de capítulo por IA (precisa de ANTHROPIC_API_KEY); sai em drafts/
 ```
 
 ## Instalar no Android
@@ -39,6 +41,10 @@ O APK é assinado com a chave de sideload em `android/keystore/` (sempre a mesma
 - ▶ ao lado de cada parágrafo lê o texto em voz alta, frase por frase; 🔊/🐢 no topo alterna a velocidade.
 - Palavras novas têm sublinhado pontilhado na primeira vez que aparecem.
 - As palavras que você traduz ou consulta várias vezes vão para "Para reciclar" (toque no contador da tela inicial).
+
+### Reciclagem
+
+Quando 5 ou mais palavras estão "travando" (você traduziu ou consultou várias vezes), o app oferece uma **microcena** de 1 minuto antes do próximo capítulo. Com IA configurada, ela é escrita na hora com essas palavras (e validada pelo linter); sem IA, usa uma das cenas pré-escritas. As mesmas palavras aparecem nas falas dos NPCs das missões.
 
 ### Missão de conversa
 
@@ -80,5 +86,6 @@ tests/                 # testes + pacote-brinquedo em tests/fixtures/toy
 - Todo texto fica em `src/data/packs/de/chapters/*.yaml` e toda forma usada precisa estar em `lexicon.yaml`.
 - Marcações no texto: `@Leipzig` (nome próprio), `{auf|aufstehen}` (força o lema), `[[g:perfekt_sein]]` (marca gramática na oração).
 - Substantivos geram plural e dativo plural; adjetivos geram as terminações. Verbos listam as formas à mão.
-- Diálogos offline das missões ficam em `src/data/packs/de/dialogues/*.yaml` (regra L13).
+- Diálogos offline das missões ficam em `src/data/packs/de/dialogues/*.yaml` (regra L13); microcenas de reciclagem em `micro/*.yaml` (regra L14).
+- `npm run draft-chapter` gera um rascunho (IA → revisão por um segundo modelo → lint) em `drafts/`, com uma lista de revisão. Nada entra no jogo sem você mover o capítulo e o `lint-pack` passar.
 - Rode `npm run lint-pack` e corrija tudo o que for `ERRO` antes de commitar.

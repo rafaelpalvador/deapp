@@ -231,6 +231,7 @@ Uma única implementação, usada por **`lint-pack.ts`** (build), pela **valida�
 | L11 | Todos os caminhos do grafo de cenas são válidos (L2–L7 calculados por caminho) | erro |
 | L12 | A missão (`starter_hints`, `success_criteria`) só usa lemas conhecidos ao fim do capítulo e o NPC existe (erro); avisa se nenhum critério usa um lema novo do capítulo | erro/aviso |
 | L13 | Diálogo offline: existe; falas do NPC e a de reserva passam no `lintGenerated` com o vocabulário do fim do capítulo e sem palavras novas; opções dentro do limite de palavras; toda opção aponta para um nó existente; todo nó sem opções é final; há caminho até um final (erro). Avisa se nenhum caminho de opções cumpre todos os `success_criteria` | erro/aviso |
+| L14 | Microcenas (`micro/*.yaml`): o capítulo `after` existe; o texto passa no `lintGenerated` com o vocabulário e a gramática do fim desse capítulo, sem palavras novas; todo lema de `lemmas` aparece no texto (erro). Avisa se tiver menos de 40 palavras | erro/aviso |
 | S1–S4 | Estrutura: `goto`/`next` para cena inexistente, cena inalcançável, ciclo, cena sem saída que não é a final | erro |
 | X1–X6 | Léxico: lema duplicado, base de separável ausente, forma ambígua, item gramatical inexistente, `seed`/`new_lemmas` fora do léxico, forma desconhecida ou ambígua no texto | erro/aviso |
 
@@ -400,8 +401,17 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 
 - Entram na fila os itens com `friction ≥ 1,5` (um "segurar" já basta; três passagens limpas **espaçadas** tiram o item — reencontrar a palavra minutos depois, no mesmo capítulo, não conta). Prioridade = `friction × (1 − 0,5 × retention)`, para que uma palavra que acabou de travar já tenha prioridade antes do próximo capítulo.
 - Antes do próximo capítulo, se houver ≥ 5 itens na fila, o app oferece uma **microcena opcional** de cerca de 1 minuto:
-  1. **Pré-escrita:** `micro/*.yaml`, marcada com os lemas que cobre; o engine escolhe a que mais cobre a fila.
+  1. **Pré-escrita:** `micro/*.yaml`, marcada com os lemas que cobre e com `after` (id do capítulo a partir do qual pode aparecer); o engine escolhe a que mais cobre a fila.
+     ```yaml
+     id: m03_einkauf
+     after: de_a1_ch03
+     lemmas: [brauchen, kaufen, es gibt, Brot, Käse]
+     paragraphs:
+       - "Ich brauche Brot, Käse und Eier. Es gibt einen Supermarkt dort."
+     ```
   2. **Gerada:** se houver IA configurada, pede uma cena de 80 a 150 palavras com aqueles lemas → `lintGenerated` → regenera até 2× → senão, usa a pré-escrita.
+- A oferta aparece ao abrir um capítulo novo, no máximo uma vez a cada 12 h (lida ou pulada).
+- Chunks podem ter variantes de ordem (`variants: [[gibt, es]]`), para a inversão V2 (*Wo gibt es…?*).
 - Os lemas da fila também ganham prioridade como `starter_hints` e como palavras a reciclar no prompt das próximas missões.
 
 ---

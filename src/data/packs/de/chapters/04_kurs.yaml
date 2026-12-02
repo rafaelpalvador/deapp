@@ -1,0 +1,82 @@
+id: de_a1_ch04
+cefr: A1
+title: Der Kurs
+new_lemmas: [Kurs, Deutsch, Uhr, um, heute, morgen, Tag, wann, zusammen, Zeit, kommen, aufstehen, einkaufen, mitkommen]
+new_grammar: [trennbare_verben]
+scenes:
+  - id: morgen
+    image: ch04/morgen.webp
+    paragraphs:
+      - "Heute ist ein neuer Tag. Ich stehe um 7 Uhr auf. Um 7 Uhr? Ja, um 7 Uhr."
+      - "Mein Zimmer ist klein und warm. Das Bett ist gut, und die Lampe ist neu."
+      - "Ich trinke einen Kaffee. Ich habe auch Milch, Brot und Käse. Gut!"
+      - "Heute habe ich einen Kurs. Ich lerne Deutsch. Der Kurs ist um 9 Uhr."
+      - "Wann ist der Kurs? Um 9 Uhr. Und wann stehe ich auf? Um 7 Uhr. Gut!"
+    next: kurs
+
+  - id: kurs
+    image: ch04/kurs.webp
+    paragraphs:
+      - "Der Kurs ist groß. Hier sind viele Frauen und Männer. Wir lernen hier Deutsch."
+      - "Eine Frau ist auch neu hier. Das ist @Lena. @Lena ist jung."
+      - "„Hallo! Ich heiße @Lena. Ich lerne auch Deutsch. Und du?“"
+      - "Der Kurs ist neu, und wir sind neu. Wir lernen zusammen Deutsch. Deutsch ist gut!"
+    choices:
+      - text: "Ist der Tisch hier frei?"
+        goto: tisch
+      - text: "Hallo, @Lena! Ich bin @Ana."
+        goto: hallo
+        affinity: { lena: 1 }
+
+  - id: tisch
+    paragraphs:
+      - "„Ja, der Tisch ist frei. Bitte!“ – „Danke, @Lena! Ich heiße @Ana.“"
+    next: lernen
+
+  - id: hallo
+    paragraphs:
+      - "„Hallo, @Ana! Du bist auch neu hier?“ – „Ja, ich bin neu. Ich lerne Deutsch.“"
+    next: lernen
+
+  - id: lernen
+    image: ch04/lernen.webp
+    paragraphs:
+      - "Der Kurs ist gut. Wir lernen heute: Ich stehe auf. Du stehst auf. Wir stehen auf."
+      - "„@Lena, wann stehst du auf?“ – „Ich stehe um 6 Uhr auf. Und du?“ – „Um 7 Uhr.“"
+      - "„Wann kommst du morgen?“ – „Ich komme um 9 Uhr. Und du?“ – „Ich komme auch um 9 Uhr.“"
+      - "Heute lernen wir viel. Um 12 Uhr trinken wir einen Kaffee. Wann? Um 12 Uhr."
+    next: pause
+
+  - id: pause
+    image: ch04/pause.webp
+    paragraphs:
+      - "„@Ana, ich kaufe heute ein. Kommst du mit?“"
+      - "„Heute? Nein, danke. Heute lerne ich. Ich lerne Deutsch.“"
+      - "Was kaufe ich morgen ein? Ich brauche Brot, Milch und Eier. Und ich brauche auch Äpfel."
+      - "„Und morgen? Hast du morgen Zeit?“ – „Morgen? Ja, morgen habe ich Zeit.“"
+      - "„Gut! Morgen kaufe ich ein, und du kommst mit. Wir lernen auch zusammen.“"
+    choices:
+      - text: "Ja! Wir lernen zusammen."
+        goto: plan
+      - text: "Wann? Um 9 Uhr?"
+        goto: plan
+
+  - id: plan
+    image: ch04/plan.webp
+    paragraphs:
+      - "„Wann hast du Zeit? Um 3 Uhr?“ – „Um 3 Uhr? Ja, um 3 Uhr habe ich Zeit.“"
+      - "„Wir lernen zusammen. Wo? Das Café ist gut, und @Jonas ist dort.“"
+      - "Heute ist ein guter Tag. Ich habe einen Kurs, und ich lerne Deutsch."
+      - "Morgen kaufe ich ein. @Lena kommt mit. Wir lernen zusammen. Wann? Um 3 Uhr!"
+      - "Morgen ist auch ein guter Tag. @Lena kommt um 3 Uhr, und @Jonas ist auch dort. Ich trinke einen Kaffee, und @Lena trinkt einen Tee."
+
+voice_mission:
+  npc: lena
+  goal_pt: "Combine com a Lena um horário para estudarem juntas."
+  success_criteria:
+    - any_lemma: [lernen]
+      and_any: [zusammen, wir]
+    - any_lemma: [Uhr, heute, morgen, wann]
+  max_turns: 4
+  starter_hints: ["Wir lernen zusammen?", "Hast du morgen Zeit?", "Um … Uhr?"]
+  offline_dialogue: ch04_lena

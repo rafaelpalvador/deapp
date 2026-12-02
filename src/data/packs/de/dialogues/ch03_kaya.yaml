@@ -1,0 +1,22 @@
+id: ch03_kaya
+start: hallo
+fallback: "Wie bitte? Was brauchen Sie, @Ana?"
+nodes:
+  hallo:
+    npc: "Hallo, @Ana! Wir sind Nachbarn. Was brauchen Sie hier?"
+    options:
+      - { say: "Ich brauche Brot und Käse.", next: wo }
+      - { say: "Ich brauche Eier und Milch.", next: wo }
+  wo:
+    npc: "Gut! Es gibt hier viel Brot und viel Käse."
+    options:
+      - { say: "Wo gibt es Käse?", next: dort }
+      - { say: "Wo sind die Eier?", next: dort }
+  dort:
+    npc: "Dort! Es gibt dort Käse, Eier und Brot."
+    options:
+      - { say: "Danke, Herr @Kaya!", next: ende }
+      - { say: "Dort? Gut, danke!", next: ende }
+  ende:
+    npc: "Gut, @Ana! Wir sind Nachbarn. Danke!"
+    end: true

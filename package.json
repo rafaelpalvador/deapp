@@ -1,6 +1,6 @@
 {
   "name": "wortweg",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "description": "RPG narrativo para aprender alemão (Nature Method + missões de conversa)",
@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "compile-pack": "tsx scripts/compile-pack.ts",
     "lint-pack": "tsx scripts/lint-pack.ts",
-    "check": "npm run typecheck && npm test && npm run lint-pack"
+    "check": "npm run typecheck && npm test && npm run lint-pack",
+    "draft-chapter": "tsx scripts/draft-chapter.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",

@@ -7,7 +7,7 @@ export { compilePack, type CompileResult } from './pack/compile';
 export { lexiconFromPack } from './pack/lexiconFromPack';
 export { analyzeGraph, MAX_PATHS, type GraphReport } from './story/graph';
 export * from './story/state';
-export { lintPack, hasErrors, formatDiagnostic, type LintOptions } from './linter/lintPack';
+export { lintPack, lintMicro, hasErrors, formatDiagnostic, type LintOptions } from './linter/lintPack';
 export { lintGenerated, type GeneratedContext, type GeneratedLint } from './linter/lintGenerated';
 export { knownBefore, knownAfter, grammarBefore, cognateSet } from './linter/known';
 export * from './progress/memory';

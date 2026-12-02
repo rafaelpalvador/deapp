@@ -3,7 +3,7 @@ import { annotate, countableWords } from '../lexicon/annotate';
 import type { Lexicon } from '../lexicon/lexicon';
 import { analyzeGraph } from '../story/graph';
 import type { Chapter, CompiledPack, Diagnostic, Profile, Sentence, Where } from '../types';
-import { cognateSet, grammarBefore, knownBefore } from './known';
+import { cognateSet, grammarBefore, knownAfter, knownBefore } from './known';
 import { lintGenerated } from './lintGenerated';
 import { criterionMet, dialoguePaths, missionNames } from '../mission/mission';
 import { renderText } from '../lexicon/annotate';
@@ -265,6 +265,41 @@ function lintChapter(
   return out;
 }
 
+/**
+ * L14: microcenas de reciclagem. Só vocabulário e gramática conhecidos ao fim do
+ * capítulo `after` (perfil en), sem palavras novas; cada lema anunciado aparece no texto.
+ */
+export function lintMicro(pack: CompiledPack, lexicon: Lexicon): Diagnostic[] {
+  const out: Diagnostic[] = [];
+  const ids = new Set<string>();
+  for (const m of pack.micro) {
+    const where: Where = { scene: `micro:${m.id}` };
+    if (ids.has(m.id)) out.push({ rule: 'L14', severity: 'error', where, message: `Microcena duplicada: "${m.id}".` });
+    ids.add(m.id);
+    if (m.after < 0) continue;
+    const ch = pack.chapters[m.after]!;
+    const ctx = {
+      known: knownAfter(pack, m.after, 'en'),
+      grammar: grammarBefore(pack, m.after + 1),
+      maxWords: null,
+      newWordBudget: 0,
+      names: missionNames(pack),
+    };
+    const used = new Set<string>();
+    let words = 0;
+    for (const p of m.paragraphs) {
+      const r = lintGenerated(renderText(p.sentences), lexicon, ctx);
+      words += r.wordCount;
+      r.sentences.forEach((s) => countableWords(s).forEach((t) => { if (t.l) used.add(t.l); }));
+      if (!r.ok) out.push({ rule: 'L14', severity: 'error', where: { ...where, paragraph: p.id }, message: `Microcena (depois de ${ch.id}): ${r.reasons.join(' ')}` });
+    }
+    const missing = m.lemmas.filter((l) => !used.has(l));
+    if (missing.length) out.push({ rule: 'L14', severity: 'error', where, message: `Lemas anunciados que não aparecem no texto: ${missing.join(', ')}.` });
+    if (words < 40) out.push({ rule: 'L14', severity: 'warning', where, message: `Microcena curta (${words} palavras; o alvo é cerca de 1 minuto, 60–150).` });
+  }
+  return out;
+}
+
 function keyOf(d: Diagnostic): string {
   return JSON.stringify([d.rule, d.severity, d.message, d.where ?? null, d.lemma ?? null]);
 }
@@ -279,6 +314,8 @@ export function lintPack(pack: CompiledPack, lexicon: Lexicon, opts: LintOptions
     }
     return { profile, map };
   });
+
+  for (const d of lintMicro(pack, lexicon)) perProfile[0]?.map.set(keyOf(d), d);
 
   const merged = new Map<string, Diagnostic>();
   for (const { profile, map } of perProfile) {

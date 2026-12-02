@@ -1,0 +1,22 @@
+id: ch04_lena
+start: hallo
+fallback: "Wie bitte? Wann hast du Zeit, @Ana?"
+nodes:
+  hallo:
+    npc: "Hallo, @Ana! Der Kurs ist gut, ja? Lernen wir zusammen?"
+    options:
+      - { say: "Ja! Wir lernen zusammen.", next: wann }
+      - { say: "Ja, gut! Lernen wir zusammen.", next: wann }
+  wann:
+    npc: "Gut! Wann hast du Zeit? Heute? Morgen?"
+    options:
+      - { say: "Ich habe morgen Zeit.", next: uhr }
+      - { say: "Heute habe ich Zeit.", next: uhr }
+  uhr:
+    npc: "Gut! Und um wie viel Uhr? Um 3 Uhr?"
+    options:
+      - { say: "Um 3 Uhr ist gut.", next: ende }
+      - { say: "Um 4 Uhr, bitte.", next: ende }
+  ende:
+    npc: "Gut! Wir lernen zusammen. Danke, @Ana!"
+    end: true

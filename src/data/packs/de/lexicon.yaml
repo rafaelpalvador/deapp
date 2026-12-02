@@ -118,3 +118,105 @@
 - { lemma: frei, pos: adj, hints: { visual: "🪑✅", mono: "🪑✅ Der Tisch ist frei.", native: "livre" } }
 - { lemma: auch, pos: adv, hints: { visual: "➕", mono: "➕ Ich bin hier. Du auch!", native: "também" } }
 - { lemma: jung, pos: adj, cognate_en: true, hints: { visual: "🧑", mono: "🧑 jung ↔ alt 👴", native: "jovem" } }
+
+# --- Capítulo 3: Der Supermarkt ---
+- lemma: haben
+  pos: verb
+  grammar: [sein_haben]
+  forms: [habe, hast, hat, habt]
+  hints: { visual: "🤲🔑", mono: "🤲🔑 Ich habe einen Schlüssel.", native: "ter" }
+- { lemma: es gibt, pos: chunk, pattern: [es, gibt], variants: [[gibt, es]], hints: { visual: "👉📦", mono: "🏪 Es gibt hier Brot und Käse.", native: "há, tem (existe)" } }
+- { lemma: Herr, pos: noun, gender: m, plural: Herren, forms: [Herrn], auto: false, hints: { visual: "👨‍🦱", mono: "👩 Frau @Weber, 👨‍🦱 Herr @Kaya", native: "senhor (Sr.)" } }
+- { lemma: Brot, pos: noun, gender: n, plural: Brote, hints: { visual: "🍞", mono: "🍞 das Brot", native: "pão" } }
+- { lemma: Käse, pos: noun, gender: m, hints: { visual: "🧀", mono: "🧀 der Käse", native: "queijo" } }
+- { lemma: Ei, pos: noun, gender: n, plural: Eier, hints: { visual: "🥚", mono: "🥚 ein Ei, 🥚🥚🥚 Eier", native: "ovo" } }
+- { lemma: rot, pos: adj, hints: { visual: "🔴", mono: "🔴🍎🍅 rot", native: "vermelho" } }
+- { lemma: grün, pos: adj, hints: { visual: "🟢", mono: "🟢🥗🍏 grün", native: "verde" } }
+- lemma: brauchen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [brauche, brauchst, braucht]
+  hints: { visual: "🙋❗🍞", mono: "🙋❗🍞 Ich brauche Brot.", native: "precisar" }
+- lemma: kaufen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [kaufe, kaufst, kauft]
+  hints: { visual: "🛒💶", mono: "🛒💶 Ich kaufe Brot und zahle 2 Euro.", native: "comprar" }
+- { lemma: viel, pos: adj, hints: { visual: "🍎🍎🍎🍎", mono: "🍎 ↔ 🍎🍎🍎🍎🍎 viele Äpfel", native: "muito(s)" } }
+- { lemma: wir, pos: pron, forms: [uns], hints: { visual: "🙋🙋‍♂️", mono: "🙋 ich + 🙋‍♂️ du = wir", native: "nós" } }
+- { lemma: Nachbar, pos: noun, gender: m, plural: Nachbarn, hints: { visual: "🏠🤝🏠", mono: "🏠🤝🏠 Herr @Kaya ist mein Nachbar.", native: "vizinho" } }
+- { lemma: Farbe, pos: noun, gender: f, plural: Farben, hints: { visual: "🎨", mono: "🔴🟢🟡 = Farben", native: "cor" } }
+- { lemma: dort, pos: adv, hints: { visual: "👉📍", mono: "📍 hier ↔ dort 👉", native: "lá, ali" } }
+
+# --- Capítulo 4: Der Kurs ---
+- { lemma: lernen, pos: verb, grammar: [praesens_regular], forms: [lerne, lernst, lernt], cognate_en: true, hints: { visual: "📚🧠", mono: "📚🧠", native: "aprender, estudar" } }
+- { lemma: Kurs, pos: noun, gender: m, plural: Kurse, hints: { visual: "🏫📚", mono: "🏫📚 Wir lernen Deutsch. Der Kurs ist um 9 Uhr.", native: "curso" } }
+- { lemma: Deutsch, pos: noun, gender: n, hints: { visual: "🇩🇪💬", mono: "🇩🇪💬 Ich lerne Deutsch.", native: "alemão (língua)" } }
+- { lemma: Uhr, pos: noun, gender: f, plural: Uhren, hints: { visual: "🕗", mono: "🕗 8 Uhr", native: "relógio; hora (8 Uhr = 8 horas)" } }
+- { lemma: um, pos: prep, hints: { visual: "🕗👉", mono: "🕗 Der Kurs ist um 9 Uhr.", native: "às (horário)" } }
+- { lemma: heute, pos: adv, hints: { visual: "📅👇", mono: "📅 heute → morgen", native: "hoje" } }
+- { lemma: morgen, pos: adv, hints: { visual: "📅➡️", mono: "📅 heute → morgen", native: "amanhã" } }
+- { lemma: Tag, pos: noun, gender: m, plural: Tage, hints: { visual: "☀️📅", mono: "☀️ heute ist ein Tag, morgen ist ein Tag", native: "dia" } }
+- { lemma: wann, pos: adv, hints: { visual: "🕗❓", mono: "🕗❓ Wann ist der Kurs? Um 9 Uhr.", native: "quando" } }
+- { lemma: zusammen, pos: adv, hints: { visual: "🙋🤝🙋‍♀️", mono: "🙋 + 🙋‍♀️ = wir: Wir lernen zusammen.", native: "juntos, juntas" } }
+- { lemma: Zeit, pos: noun, gender: f, plural: Zeiten, hints: { visual: "⏳", mono: "⏳ Hast du heute Zeit? Ja!", native: "tempo" } }
+- lemma: kommen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [komme, kommst, kommt]
+  hints: { visual: "🚶➡️📍", mono: "🚶➡️📍 Ich komme um 9 Uhr.", native: "vir, chegar" }
+- lemma: stehen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [stehe, stehst, steht]
+  hints: { visual: "🧍", native: "estar de pé" }
+- lemma: aufstehen
+  pos: verb
+  separable: { prefix: auf, base: stehen }
+  grammar: [trennbare_verben]
+  hints: { visual: "🛏️➡️🧍", mono: "🛏️➡️🧍 Ich stehe um 7 Uhr auf.", native: "levantar(-se)" }
+- lemma: einkaufen
+  pos: verb
+  separable: { prefix: ein, base: kaufen }
+  grammar: [trennbare_verben]
+  hints: { visual: "🛒🛍️", mono: "🛒 Ich kaufe heute ein: Brot, Käse, Milch.", native: "fazer compras" }
+- lemma: mitkommen
+  pos: verb
+  separable: { prefix: mit, base: kommen }
+  grammar: [trennbare_verben]
+  hints: { visual: "🚶🚶‍♀️", mono: "🚶🚶‍♀️ Ich kaufe ein. Kommst du mit? Ja, wir kommen zusammen.", native: "vir junto, acompanhar" }
+
+# --- Capítulo 5: Das Problem ---
+- { lemma: funktionieren, pos: verb, grammar: [praesens_regular], forms: [funktioniere, funktionierst, funktioniert], cognate_en: true, hints: { visual: "⚙️✅", mono: "⚙️✅", native: "funcionar" } }
+- { lemma: Techniker, pos: noun, gender: m, plural: Techniker, cognate_en: true, hints: { visual: "👷🔧", mono: "👷🔧", native: "técnico" } }
+- lemma: können
+  pos: verb
+  grammar: [modalverben]
+  forms: [kann, kannst, könnt]
+  hints: { visual: "💪✅", mono: "💪✅ Ich kann Deutsch lernen.", native: "poder, conseguir" }
+- lemma: müssen
+  pos: verb
+  grammar: [modalverben]
+  forms: [muss, musst, müsst]
+  hints: { visual: "❗👉", mono: "❗ Der Kurs ist um 9 Uhr. Ich muss um 7 Uhr aufstehen.", native: "ter de, precisar" }
+- { lemma: nicht, pos: part, grammar: [negation], hints: { visual: "🚫", mono: "🚫 Der Tisch ist frei. ↔ Der Tisch ist nicht frei.", native: "não (nega verbo, adjetivo)" } }
+- lemma: kein
+  pos: art
+  grammar: [negation]
+  forms: [keine, { f: keinen, g: [akkusativ_artikel] }, { f: keinem, g: [dativ] }, keiner, keines]
+  hints: { visual: "0️⃣", mono: "0️⃣ Ich habe ein Brot. ↔ Ich habe kein Brot.", native: "nenhum, não (nega substantivo)" }
+- { lemma: Heizung, pos: noun, gender: f, plural: Heizungen, hints: { visual: "♨️🏠", mono: "♨️ Die Heizung ist warm. Das Zimmer ist warm.", native: "aquecimento, aquecedor" } }
+- { lemma: kaputt, pos: adj, hints: { visual: "💥🔧", mono: "💥 Die Heizung funktioniert nicht. Die Heizung ist kaputt.", native: "quebrado" } }
+- { lemma: Entschuldigung, pos: interj, hints: { visual: "🙇", mono: "🙇 Entschuldigung, Frau @Weber!", native: "desculpe, com licença" } }
+- lemma: warten
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [warte, wartest, wartet]
+  hints: { visual: "⏳🧍", mono: "⏳🧍 Der Techniker kommt morgen. Ich warte.", native: "esperar" }
+- lemma: machen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [mache, machst, macht]
+  hints: { visual: "🛠️", mono: "🛠️ Was machst du heute? Ich lerne Deutsch.", native: "fazer" }
+- { lemma: aber, pos: conj, hints: { visual: "↔️", mono: "Das Zimmer ist klein, aber gut.", native: "mas" } }
+- { lemma: sehr, pos: adv, hints: { visual: "➕➕", mono: "🥶 kalt → 🥶🥶 sehr kalt", native: "muito (intensidade)" } }

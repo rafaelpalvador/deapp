@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import {
   analyzeUtterance, CEFR, describeCriterion, dialogueNode, matchOption, missionContext, missionEvents, missionNames,
-  offlineFieldNotes, optionText, renderText, updateCriteria,
+  offlineFieldNotes, optionText, recycleQueue, renderText, updateCriteria,
   type Chapter, type FieldNote, type HintLevel, type MissionSummaryInput, type Sentence,
 } from '../engine';
 import { aiReady } from '../ai/config';
@@ -108,6 +108,7 @@ export function Mission({ chapter, onExit }: Props) {
       pendingGoals: mission.success_criteria.filter((_, i) => !crit[i]).map(describeCriterion),
       allowNew,
       turnsLeft: Math.max(1, mission.max_turns - turnsUsed),
+      recycle: recycleQueue(game.memories.values(), Date.now(), { limit: 12 }).map((r) => r.id).filter((l) => ctx.known.has(l)).slice(0, 6),
     });
     abort.current = new AbortController();
     try {

@@ -1,0 +1,9 @@
+id: m02_kuchen
+after: de_a1_ch02
+lemmas: [möchten, kosten, zahlen, Kuchen, Tisch, frei, bitte, wie viel]
+paragraphs:
+  - "Hier ist das Café. Ist ein Tisch frei? Ja, der Tisch hier ist frei."
+  - "„Hallo! Was möchtest du?“ – „Ich möchte einen Tee und einen Kuchen, bitte.“"
+  - "„Wie viel kostet der Kuchen?“ – „Der Kuchen kostet 4 Euro, und der Tee kostet 2 Euro.“"
+  - "„Ich möchte zahlen, bitte.“ – „6 Euro, bitte.“ Ich zahle 6 Euro. „Danke!“"
+  - "Das Café ist klein und gut. Der Kuchen ist gut, und der Tisch ist frei."

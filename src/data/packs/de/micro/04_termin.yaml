@@ -1,0 +1,8 @@
+id: m04_termin
+after: de_a1_ch04
+lemmas: [aufstehen, Uhr, um, wann, heute, morgen, Zeit, zusammen, einkaufen, mitkommen, kommen, Kurs]
+paragraphs:
+  - "Wann stehst du auf? Ich stehe um 7 Uhr auf. @Lena steht um 6 Uhr auf."
+  - "Wann ist der Kurs? Der Kurs ist um 9 Uhr. Wir lernen zusammen Deutsch."
+  - "Heute kaufe ich ein. „Kommst du mit, @Lena?“ – „Ja, heute habe ich Zeit. Ich komme mit!“"
+  - "Und morgen? Morgen kommt @Lena um 3 Uhr. Wir lernen zusammen. Wann? Um 3 Uhr."

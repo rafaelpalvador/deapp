@@ -1,0 +1,27 @@
+id: ch05_weber
+start: hallo
+fallback: "Wie bitte? Was ist das Problem, @Ana?"
+nodes:
+  hallo:
+    npc: "Hallo, @Ana! Was ist das Problem?"
+    options:
+      - { say: "Die Heizung funktioniert nicht.", next: wasser }
+      - { say: "Entschuldigung! Die Heizung ist kaputt.", next: wasser }
+  wasser:
+    npc: "Die Heizung ist kaputt? Und das Wasser? Ist das Wasser warm?"
+    options:
+      - { say: "Nein, das Wasser ist kalt.", next: techniker }
+      - { say: "Ich habe kein warmes Wasser.", next: techniker }
+  techniker:
+    npc: "Entschuldigung! Ich brauche einen Techniker."
+    options:
+      - { say: "Wann kommt der Techniker?", next: morgen }
+      - { say: "Kann der Techniker heute kommen?", next: morgen }
+  morgen:
+    npc: "Der Techniker kann heute nicht kommen. Der Techniker kommt morgen um 10 Uhr."
+    options:
+      - { say: "Gut. Ich warte.", next: ende }
+      - { say: "Morgen um 10 Uhr? Kein Problem.", next: ende }
+  ende:
+    npc: "Danke, @Ana! Hier ist ein Tee. Der Tee ist warm."
+    end: true

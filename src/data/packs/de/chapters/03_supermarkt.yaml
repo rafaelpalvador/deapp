@@ -1,0 +1,81 @@
+id: de_a1_ch03
+cefr: A1
+title: Der Supermarkt
+new_lemmas: [haben, es gibt, Herr, Brot, Käse, Ei, rot, grün, brauchen, kaufen, viel, wir, Nachbar, Farbe, dort]
+new_grammar: [plural]
+scenes:
+  - id: zimmer
+    image: ch03/zimmer.webp
+    paragraphs:
+      - "Hier ist mein Zimmer. Ich habe ein Bett und einen Tisch. Ich habe auch eine Lampe."
+      - "Was habe ich hier? Ich habe Wasser, Kaffee und Milch. Und Brot? Nein. Und Käse? Nein."
+      - "Ich brauche Brot. Ich brauche auch Käse und ein Ei. Ich brauche einen Supermarkt!"
+    next: weber
+
+  - id: weber
+    image: ch03/weber.webp
+    paragraphs:
+      - "„Frau @Weber, ich brauche Brot und Käse. Wo gibt es einen Supermarkt?“"
+      - "„Es gibt einen Supermarkt hier, und es gibt einen Supermarkt dort. Der Supermarkt dort ist groß.“"
+      - "„Groß ist gut! Es gibt dort viel Brot?“ – „Ja, es gibt dort viel Brot und viel Käse.“"
+    choices:
+      - text: "Ein Taxi, bitte!"
+        goto: taxi
+        set: { weg: taxi }
+      - text: "Ein Bus, bitte!"
+        goto: bus
+        set: { weg: bus }
+
+  - id: taxi
+    paragraphs:
+      - "Das Taxi ist klein und alt. Das Taxi kostet 8 Euro. Ich zahle 8 Euro. Danke!"
+    next: markt
+
+  - id: bus
+    paragraphs:
+      - "Der Bus ist groß und alt. Das Ticket kostet 3 Euro. Ich zahle 3 Euro. Danke!"
+    next: markt
+
+  - id: markt
+    image: ch03/markt.webp
+    paragraphs:
+      - "Der Supermarkt ist groß. Es gibt hier viel: Brot, Käse, Milch, Äpfel und Bananen."
+      - "Es gibt rote Äpfel und grüne Äpfel. Die Tomaten sind rot. Der Salat ist grün."
+      - "Rot und Grün sind Farben. Rot ist eine Farbe, und Grün ist eine Farbe."
+      - "Ich kaufe 3 rote Äpfel und ein Brot. Ich kaufe auch Milch. Und wo ist der Käse?"
+    next: kaya
+
+  - id: kaya
+    image: ch03/kaya.webp
+    paragraphs:
+      - "Ein Mann ist hier. „Hallo! Ich bin Herr @Kaya. Sie sind @Ana, ja? Wir sind Nachbarn!“"
+      - "Herr @Kaya ist mein Nachbar. Wir sind Nachbarn. Das ist gut!"
+      - "„Hallo, Herr @Kaya! Ich brauche Käse und Eier. Wo gibt es Käse?“"
+      - "„Käse? Es gibt Käse dort. Und die Eier sind auch dort.“"
+    choices:
+      - text: "Danke, Herr @Kaya!"
+        goto: kasse
+        affinity: { herr_kaya: 1 }
+      - text: "Dort? Danke!"
+        goto: kasse
+
+  - id: kasse
+    image: ch03/kasse.webp
+    paragraphs:
+      - "Ich habe viel: Äpfel, ein Brot, Milch, Käse und 6 Eier. Ich kaufe viel!"
+      - "„Wie viel kostet das?“ – „Das kostet 14 Euro, bitte.“ Ich zahle 14 Euro."
+      - "Herr @Kaya kauft auch viel: Wasser, Tomaten und grüne Äpfel. Wir haben viel!"
+      - "Meine Äpfel sind rot. Und die Äpfel hier? Grün. Rot und Grün: 2 Farben!"
+      - "Mein Nachbar ist gut. Und mein Zimmer? Mein Zimmer hat Brot und Käse. Gut!"
+
+voice_mission:
+  npc: herr_kaya
+  goal_pt: "Diga ao Herr Kaya do que você precisa e pergunte onde encontrar."
+  success_criteria:
+    - any_lemma: [brauchen, möchten]
+      and_any: [Brot, Käse, Ei, Apfel, Milch, Tomate, Banane]
+    - any_lemma: [wo]
+      and_any: [es gibt, sein]
+  max_turns: 4
+  starter_hints: ["Ich brauche …", "Wo gibt es …?", "Wo ist der Käse?"]
+  offline_dialogue: ch03_kaya
