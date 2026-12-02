@@ -3,10 +3,15 @@ name: CI
 on:
   push:
     branches: ['**']
-  pull_request:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   check:
+    name: Testes e lint do conteúdo
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -16,4 +21,64 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run lint-pack
-      - run: npx vite build
+
+  android:
+    name: Android (APK)
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21', cache: gradle }
+      - run: npm ci
+      - run: npx vite build && npx cap sync android
+      - name: Chave privada (opcional, via secrets)
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        if: env.KEYSTORE_B64 != ''
+        run: |
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+          echo "ANDROID_KEYSTORE_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
+      - name: Compilar APK
+        working-directory: android
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          export VERSION_NAME=$(node -p "require('../package.json').version")
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon
+          mkdir -p ../release
+          cp app/build/outputs/apk/release/app-release.apk "../release/Wortweg-$VERSION_NAME-android.apk"
+      - uses: actions/upload-artifact@v4
+        with: { name: Wortweg-Android, path: release/*.apk }
+
+  release:
+    name: Publicar release
+    needs: android
+    # cria/atualiza a Release "v<versão do package.json>" (o Obtainium acompanha esta página)
+    # só no main ou em tags; commits com [skip release] não mexem na Release
+    if: (github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')) && !contains(github.event.head_commit.message, '[skip release]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with: { pattern: Wortweg-*, merge-multiple: true, path: dist }
+      - name: Publicar com novas tentativas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          V="v${{ steps.v.outputs.version }}"
+          retry() { for i in 1 2 3 4 5 6; do "$@" && return 0; echo "tentativa $i falhou: $*"; sleep $((i * 20)); done; return 1; }
+          if ! gh release view "$V" >/dev/null 2>&1; then
+            retry gh release create "$V" --target "$GITHUB_SHA" --title "Wortweg ${V#v}" --generate-notes --draft
+          fi
+          for f in dist/*; do retry gh release upload "$V" "$f" --clobber; done
+          retry gh release edit "$V" --draft=false --latest

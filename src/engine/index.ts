@@ -12,3 +12,4 @@ export { lintGenerated, type GeneratedContext, type GeneratedLint } from './lint
 export { knownBefore, knownAfter, grammarBefore, cognateSet } from './linter/known';
 export * from './progress/memory';
 export * from './progress/recycle';
+export * from './progress/reading';

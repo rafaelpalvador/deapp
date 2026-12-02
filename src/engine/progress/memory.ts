@@ -101,15 +101,21 @@ export function applyEvent(
   if (first) m.stability = p.initialStability;
 
   const weight = ev.type === 'hint' ? p.frictionWeight[ev.level] : p.frictionWeight[ev.type];
-  m.friction = m.friction * p.frictionDecay + weight;
-  m.recent = [...m.recent, weight].slice(-RECENT);
+  // Fricção só "esfria" com exposições limpas espaçadas: reencontrar a palavra
+  // no parágrafo seguinte, minutos depois de traduzi-la, não prova que ela foi aprendida.
+  const clean = weight === 0;
+  if (!clean || spaced) {
+    m.friction = m.friction * p.frictionDecay + weight;
+    m.recent = [...m.recent, weight].slice(-RECENT);
+  }
 
   switch (ev.type) {
     case 'pass': {
       m.exposures++;
       m.contexts = addUnique(m.contexts, ev.ctx);
       if (!first && spaced && r > 0.5) m.stability = clamp(m.stability * p.passGrowth, p);
-      if (m.hinted && ev.ctx !== m.hintCtx) m.cleanSinceHint = addUnique(m.cleanSinceHint, ev.ctx);
+      // dedução depois de uma dica só conta com passagens espaçadas (mesma regra da fricção)
+      if (m.hinted && spaced && ev.ctx !== m.hintCtx) m.cleanSinceHint = addUnique(m.cleanSinceHint, ev.ctx);
       break;
     }
     case 'hint': {

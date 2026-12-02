@@ -198,13 +198,13 @@ interface ItemMemory {
 |---|---|
 | `unknown` | nunca encontrado |
 | `seen` | encontrado, mas sem evidência de compreensão |
-| `deduced` | após usar uma dica, passou sem tocar em ≥ 2 contextos novos; ou nunca precisou de dica e já apareceu em ≥ 3 contextos |
+| `deduced` | após usar uma dica, passou sem tocar em ≥ 2 contextos novos, em exposições espaçadas (≥ 10 min); ou nunca precisou de dica e já apareceu em ≥ 3 contextos |
 | `spoken` | `spokenOk ≥ 1` |
 | `mastered` | `spokenOk ≥ 2` em contextos distintos **e** `retention ≥ 0,85` **e** sem fricção nas últimas 3 exposições |
 
 Como `retention` cai com o tempo, uma palavra `mastered` pode voltar a `spoken`. É isso que alimenta a reciclagem.
 
-**Fricção:** cada evento atualiza `friction = friction × 0,7 + peso` (passar = 0, toque 1 = 1, toque 2 = 2, segurar = 4, travar na fala = 4). A estabilidade só cresce com exposições espaçadas (≥ 10 min desde a última), para que reler o mesmo parágrafo não infle a memória.
+**Fricção:** cada evento atualiza `friction = friction × 0,7 + peso` (passar = 0, toque 1 = 1, toque 2 = 2, segurar = 4, travar na fala = 4). A estabilidade só cresce, e a fricção só diminui, com exposições espaçadas (≥ 10 min desde a última), para que reler o mesmo parágrafo ou reencontrar a palavra logo em seguida não infle a memória.
 
 > Observação honesta: "passou sem tocar" é um indício, não uma prova de compreensão. Por isso `mastered` exige produção (fala ou digitação).
 
@@ -378,7 +378,7 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 
 ## 10. Reciclagem
 
-- Entram na fila os itens com `friction ≥ 1,5` (um "segurar" já basta; três passagens limpas tiram o item). Prioridade = `friction × (1 − 0,5 × retention)`, para que uma palavra que acabou de travar já tenha prioridade antes do próximo capítulo.
+- Entram na fila os itens com `friction ≥ 1,5` (um "segurar" já basta; três passagens limpas **espaçadas** tiram o item — reencontrar a palavra minutos depois, no mesmo capítulo, não conta). Prioridade = `friction × (1 − 0,5 × retention)`, para que uma palavra que acabou de travar já tenha prioridade antes do próximo capítulo.
 - Antes do próximo capítulo, se houver ≥ 5 itens na fila, o app oferece uma **microcena opcional** de cerca de 1 minuto:
   1. **Pré-escrita:** `micro/*.yaml`, marcada com os lemas que cobre; o engine escolhe a que mais cobre a fila.
   2. **Gerada:** se houver IA configurada, pede uma cena de 80 a 150 palavras com aqueles lemas → `lintGenerated` → regenera até 2× → senão, usa a pré-escrita.

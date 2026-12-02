@@ -1,0 +1,10 @@
+{
+  "appId": "app.wortweg.mobile",
+  "appName": "Wortweg",
+  "webDir": "dist",
+  "backgroundColor": "#faf7f2",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

@@ -21,15 +21,25 @@ describe('modelo de memória', () => {
     expect(m.stability).toBe(1);
   });
 
-  it('dica seguida de 2 contextos novos sem dica → deduced', () => {
+  it('dica seguida de 2 contextos novos sem dica, espaçados → deduced', () => {
     const m = run([
       [T0, { type: 'hint', level: 1, ctx: 'p1' }],
-      [T0 + MIN, { type: 'pass', ctx: 'p1' }], // mesmo contexto da dica: não conta
-      [T0 + 2 * MIN, { type: 'pass', ctx: 'p2' }],
+      [T0 + HOUR, { type: 'pass', ctx: 'p1' }], // mesmo contexto da dica: não conta
+      [T0 + 2 * HOUR, { type: 'pass', ctx: 'p2' }],
     ]);
-    expect(deriveState(m, T0 + 2 * MIN)).toBe('seen');
-    const m2 = applyEvent(m, { type: 'pass', ctx: 'p3' }, T0 + 3 * MIN);
-    expect(deriveState(m2, T0 + 3 * MIN)).toBe('deduced');
+    expect(deriveState(m, T0 + 2 * HOUR)).toBe('seen');
+    const m2 = applyEvent(m, { type: 'pass', ctx: 'p3' }, T0 + 3 * HOUR);
+    expect(deriveState(m2, T0 + 3 * HOUR)).toBe('deduced');
+  });
+
+  it('passagens logo depois da dica não contam como dedução', () => {
+    const m = run([
+      [T0, { type: 'hint', level: 3, ctx: 'p1' }],
+      [T0 + MIN, { type: 'pass', ctx: 'p2' }],
+      [T0 + 2 * MIN, { type: 'pass', ctx: 'p3' }],
+      [T0 + 3 * MIN, { type: 'pass', ctx: 'p4' }],
+    ]);
+    expect(deriveState(m, T0 + 3 * MIN)).toBe('seen');
   });
 
   it('sem nenhuma dica, 3 contextos → deduced', () => {
@@ -90,7 +100,13 @@ describe('reciclagem', () => {
     expect(recycleQueue([hard, easy, medium], T0, { threshold: 2.5 }).map((r) => r.id)).toEqual(['Schlüssel']);
   });
 
-  it('três passagens limpas tiram o item da fila', () => {
+  it('passagens logo em seguida não tiram o item da fila', () => {
+    let m = hard;
+    for (let i = 1; i <= 5; i++) m = applyEvent(m, { type: 'pass', ctx: `p${i + 1}` }, T0 + i * MIN);
+    expect(recycleQueue([m], T0 + 5 * MIN).map((r) => r.id)).toEqual(['Schlüssel']);
+  });
+
+  it('três passagens limpas espaçadas tiram o item da fila', () => {
     let m = hard;
     for (let i = 1; i <= 3; i++) m = applyEvent(m, { type: 'pass', ctx: `p${i + 1}` }, T0 + i * HOUR);
     expect(recycleQueue([m], T0 + 3 * HOUR)).toEqual([]);

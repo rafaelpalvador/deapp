@@ -5,5 +5,5 @@ title: Fünf Tage in Leipzig
 # Internacionalismos: conhecidos em qualquer perfil.
 # Cognatos do inglês ficam marcados com cognate_en no léxico (conhecidos no perfil "en").
 seed: [hallo, okay, Hotel, Taxi, Kaffee, Tee, Pizza, Bus, Telefon, Internet, Computer, Musik, Restaurant, Supermarkt, Café, Problem, Sofa, Lampe, Banane, Tomate, Salat, Park, Bank, Ticket]
-# Capítulos em ordem (arquivos em chapters/). Os do arco A1 entram na Fase 2.
-chapters: []
+# Capítulos em ordem (arquivos em chapters/).
+chapters: [01_ankunft, 02_cafe]

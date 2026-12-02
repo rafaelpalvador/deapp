@@ -1,9 +1,12 @@
 import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
+import { packsPlugin } from './scripts/vite-plugin-packs';
 
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  // caminhos relativos: o mesmo build serve para o navegador e para o APK (Capacitor)
+  base: './',
+  plugins: [react(), tailwindcss(), packsPlugin()],
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],

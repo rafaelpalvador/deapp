@@ -1,7 +1,6 @@
 # Léxico do pacote "de". Toda forma que aparece no texto precisa estar aqui.
 # Formas automáticas: substantivo → plural e dativo plural; adjetivo → -e/-en/-er/-es/-em.
 # Use "auto: false" para desligar e listar à mão (ex.: hoch → hohe).
-# Na Fase 2 entram os lemas do arco A1.
 
 # --- Internacionalismos (seed) ---
 - { lemma: hallo, pos: interj, hints: { visual: "👋", native: "olá, oi" } }
@@ -50,6 +49,72 @@
 - { lemma: neu, pos: adj, cognate_en: true, hints: { visual: "✨", mono: "✨", native: "novo" } }
 - { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
 - { lemma: kalt, pos: adj, cognate_en: true, hints: { visual: "🥶", mono: "🥶", native: "frio" } }
-- { lemma: trinken, pos: verb, forms: [trinke, trinkst, trinkt, getrunken], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
-- { lemma: bringen, pos: verb, forms: [bringe, bringst, bringt, gebracht], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
-- { lemma: finden, pos: verb, forms: [finde, findest, findet, gefunden], cognate_en: true, hints: { visual: "🔍✅", mono: "🔍✅", native: "encontrar, achar" } }
+- { lemma: trinken, pos: verb, grammar: [praesens_regular], forms: [trinke, trinkst, trinkt, { f: getrunken, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
+- { lemma: bringen, pos: verb, grammar: [praesens_regular], forms: [bringe, bringst, bringt, { f: gebracht, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
+- { lemma: finden, pos: verb, grammar: [praesens_regular], forms: [finde, findest, findet, { f: gefunden, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🔍✅", mono: "🔍✅", native: "encontrar, achar" } }
+- lemma: mein
+  pos: pron
+  forms: [meine, { f: meinen, g: [akkusativ_artikel] }, { f: meinem, g: [dativ] }, meiner, meines]
+  cognate_en: true
+  hints: { visual: "🙋➡️🏠", mono: "🙋➡️🏠", native: "meu, minha" }
+
+# --- Capítulo 1: Die Ankunft ---
+- { lemma: ich, pos: pron, hints: { visual: "🙋", mono: "🙋 Ich bin @Ana.", native: "eu" } }
+- { lemma: Sie, pos: pron, hints: { visual: "🫵🙂", mono: "🙋 ich, 🫵🙂 Sie: Sind Sie Frau @Weber?", native: "o senhor, a senhora (formal)" } }
+- lemma: sein
+  pos: verb
+  grammar: [sein_haben]
+  forms: [bin, bist, ist, sind, seid]
+  hints: { visual: "🟰", mono: "Ich bin @Ana. Das ist ein Haus.", native: "ser, estar" }
+- lemma: der
+  pos: art
+  forms: [die, das, { f: den, g: [akkusativ_artikel] }, { f: dem, g: [dativ] }, { f: des, g: [genitiv] }]
+  hints: { visual: "🔤", mono: "der Schlüssel, die Frau, das Zimmer", native: "o, a (artigo); isso" }
+- lemma: ein
+  pos: art
+  forms: [eine, { f: einen, g: [akkusativ_artikel] }, { f: einem, g: [dativ] }, { f: einer, g: [dativ] }, { f: eines, g: [genitiv] }]
+  hints: { visual: "1️⃣", mono: "ein Haus, eine Frau, ein Schlüssel", native: "um, uma" }
+- { lemma: und, pos: conj, hints: { visual: "➕", mono: "🏠 und 🛏️", native: "e" } }
+- { lemma: hier, pos: adv, hints: { visual: "📍", mono: "📍 Ich bin hier.", native: "aqui" } }
+- { lemma: wo, pos: adv, hints: { visual: "📍❓", mono: "📍❓ Wo ist der Schlüssel? Hier!", native: "onde" } }
+- { lemma: ja, pos: part, hints: { visual: "✅", mono: "✅ ja ↔ nein ❌", native: "sim" } }
+- { lemma: nein, pos: part, hints: { visual: "❌", mono: "❌ nein ↔ ja ✅", native: "não" } }
+- { lemma: danke, pos: interj, hints: { visual: "🙏", mono: "🙏 Danke!", native: "obrigado(a)" } }
+- { lemma: Frau, pos: noun, gender: f, plural: Frauen, hints: { visual: "👩", mono: "👩 Frau @Weber ist eine Frau.", native: "mulher; senhora (Sra.)" } }
+- { lemma: Zimmer, pos: noun, gender: n, plural: Zimmer, hints: { visual: "🚪🛏️", mono: "🛏️ + 🛋️ + 💡 = ein Zimmer", native: "quarto, cômodo" } }
+- { lemma: Schlüssel, pos: noun, gender: m, plural: Schlüssel, hints: { visual: "🔑", mono: "🔑 der Schlüssel", native: "chave" } }
+- { lemma: groß, pos: adj, hints: { visual: "🐘", mono: "🐘 groß ↔ klein 🐭", native: "grande" } }
+- { lemma: klein, pos: adj, hints: { visual: "🐭", mono: "🐭 klein ↔ groß 🐘", native: "pequeno" } }
+
+# --- Capítulo 2: Das Café ---
+- { lemma: du, pos: pron, hints: { visual: "🫵😀", mono: "🙋 ich, 🫵😀 du: Wie heißt du?", native: "você (informal)" } }
+- lemma: möchten
+  pos: verb
+  grammar: [modalverben]
+  forms: [möchte, möchtest, möchtet]
+  hints: { visual: "🙂💭", mono: "🙂💭☕ Ich möchte einen Kaffee.", native: "gostaria, queria" }
+- { lemma: bitte, pos: part, hints: { visual: "🙏", mono: "🙏 Einen Tee, bitte.", native: "por favor" } }
+- { lemma: was, pos: pron, hints: { visual: "❓", mono: "❓ Was ist das? Das ist ein Kuchen.", native: "o que" } }
+- { lemma: wie, pos: adv, hints: { visual: "❓🙂", mono: "❓ Wie ist der Kuchen? Gut!", native: "como" } }
+- { lemma: wie viel, pos: chunk, pattern: [wie, viel], hints: { visual: "💶❓", mono: "💶❓ Wie viel kostet das? 3 Euro.", native: "quanto" } }
+- lemma: heißen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [heiße, heißt]
+  hints: { visual: "🏷️", mono: "🏷️ Ich heiße @Ana. Mein Name ist @Ana.", native: "chamar-se" }
+- lemma: kosten
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [koste, kostest, kostet]
+  hints: { visual: "💶🏷️", mono: "💶 Der Kuchen kostet 3 Euro.", native: "custar" }
+- lemma: zahlen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [zahle, zahlst, zahlt]
+  hints: { visual: "💶➡️", mono: "💶➡️ Ich zahle 5 Euro.", native: "pagar" }
+- { lemma: Euro, pos: noun, gender: m, hints: { visual: "💶", mono: "💶 €", native: "euro" } }
+- { lemma: Kuchen, pos: noun, gender: m, plural: Kuchen, hints: { visual: "🍰", mono: "🍰 der Kuchen", native: "bolo, torta" } }
+- { lemma: Tisch, pos: noun, gender: m, plural: Tische, hints: { visual: "🪑", mono: "🪑 Hier ist ein Tisch.", native: "mesa" } }
+- { lemma: frei, pos: adj, hints: { visual: "🪑✅", mono: "🪑✅ Der Tisch ist frei.", native: "livre" } }
+- { lemma: auch, pos: adv, hints: { visual: "➕", mono: "➕ Ich bin hier. Du auch!", native: "também" } }
+- { lemma: jung, pos: adj, cognate_en: true, hints: { visual: "🧑", mono: "🧑 jung ↔ alt 👴", native: "jovem" } }

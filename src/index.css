@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+html, body {
+  background: #faf7f2;
+  color: #1c1917;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* texto do leitor: sem seleção nem menu de contexto, para o "segurar" funcionar no celular */
+.reader {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.word {
+  touch-action: manipulation;
+}

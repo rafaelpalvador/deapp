@@ -9,7 +9,7 @@ Projeto pessoal. A especificação completa está em [docs/SPEC.md](docs/SPEC.md
 | Fase | Status |
 |---|---|
 | 1. Engine + linter (sem UI) | ✅ |
-| 2. Leitor + capítulos 1–2 + APK | — |
+| 2. Leitor + capítulos 1–2 + APK | ✅ |
 | 3. Missão de conversa | — |
 | 4. Capítulos 3–5 + reciclagem | — |
 | 5. Polimento e métricas | — |
@@ -22,8 +22,23 @@ npm run check          # typecheck + testes + lint de todos os pacotes
 npm test               # testes (Vitest)
 npm run lint-pack      # valida src/data/packs/* (ou: npm run lint-pack -- <dir>)
 npm run compile-pack   # gera src/data/compiled/<id>.json (falha se o lint falhar)
-npm run dev            # app (por enquanto, só um placeholder)
+npm run dev            # app no navegador (http://localhost:5173)
 ```
+
+## Instalar no Android
+
+Cada push gera o APK no GitHub Actions (aba *Actions* → run → *Artifacts* → `Wortweg-Android`). Pushes no `main` também publicam em *Releases* (`v<versão do package.json>`), que o [Obtainium](https://github.com/ImranR98/Obtainium) acompanha: adicione o repositório no Obtainium para receber as atualizações.
+
+O APK é assinado com a chave de sideload em `android/keystore/` (sempre a mesma, para que as atualizações instalem por cima). Para usar uma chave própria, configure os secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` e `ANDROID_KEY_PASSWORD`.
+
+**Voz:** a narração usa o TTS do sistema. Se não sair som, instale a voz alemã em Configurações → Sistema → Idiomas → Saída de conversão de texto em voz (Google).
+
+## Como jogar
+
+- **Toque** numa palavra: pista visual. **Toque de novo**: explicação em alemão. **Segure**: tradução, só enquanto o dedo estiver na tela.
+- ▶ ao lado de cada parágrafo lê o texto em voz alta, frase por frase; 🔊/🐢 no topo alterna a velocidade.
+- Palavras novas têm sublinhado pontilhado na primeira vez que aparecem.
+- As palavras que você traduz ou consulta várias vezes vão para "Para reciclar" (toque no contador da tela inicial).
 
 ## Estrutura
 
@@ -38,7 +53,11 @@ src/engine/            # TypeScript puro, sem UI/IA/armazenamento
   progress/            # modelo de memória (SPEC §5) e fila de reciclagem (§10)
   cefr.ts              # parâmetros por nível
 src/data/packs/de/     # pacote alemão (YAML)
-scripts/               # lint-pack, compile-pack
+src/ui/                # telas (React): início, leitor, margem de dicas, fim de capítulo, estatísticas, ajustes
+src/storage/db.ts      # IndexedDB (Dexie): memória, progresso, ajustes, telemetria, backup
+src/voice/tts.ts       # TTS: Web Speech no navegador, plugin nativo no Android
+scripts/               # lint-pack, compile-pack, plugin do Vite que compila/linta os pacotes no build
+android/               # projeto Android (Capacitor)
 tests/                 # testes + pacote-brinquedo em tests/fixtures/toy
 ```
 

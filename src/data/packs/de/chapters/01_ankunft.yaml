@@ -1,0 +1,72 @@
+id: de_a1_ch01
+cefr: A1
+title: Die Ankunft
+new_lemmas: [ich, Sie, sein, der, ein, und, hier, wo, ja, nein, danke, Frau, Zimmer, Schlüssel, groß, klein]
+new_grammar: [sein_haben, v2_wortstellung]
+limits: { max_new: 16 }
+scenes:
+  - id: taxi
+    image: ch01/taxi.webp
+    paragraphs:
+      - "Hallo! Ich bin @Ana. Ich bin neu hier."
+      - "Hier ist @Leipzig. @Leipzig ist groß. Das Taxi ist klein."
+      - "Das Taxi ist hier. „Danke!“ Ich bin hier. Hallo, @Leipzig!"
+      - "Hier ist ein Haus. Das Haus ist alt und groß. Ist das mein Haus? Ja!"
+      - "Hier ist eine Frau. Die Frau ist alt. Wo ist mein Zimmer?"
+    next: weber
+
+  - id: weber
+    image: ch01/weber.webp
+    paragraphs:
+      - "„Hallo! Sind Sie Frau @Weber?“"
+      - "„Ja, ich bin Frau @Weber. Und Sie? Sie sind @Ana?“"
+      - "„Ja, ich bin @Ana. Hallo, Frau @Weber!“"
+      - "„Hallo, @Ana! Das ist mein Haus. Das Haus ist alt, und das Haus ist gut.“"
+    choices:
+      - text: "Das Haus ist groß!"
+        goto: haus_gross
+        affinity: { frau_weber: 1 }
+      - text: "Wo ist mein Zimmer?"
+        goto: wo_zimmer
+
+  - id: haus_gross
+    paragraphs:
+      - "„Danke, @Ana! Ja, das Haus ist groß. Und das Zimmer ist hier.“"
+    next: zimmer
+
+  - id: wo_zimmer
+    paragraphs:
+      - "„Das Zimmer? Das Zimmer ist hier, @Ana.“"
+    next: zimmer
+
+  - id: zimmer
+    image: ch01/zimmer.webp
+    paragraphs:
+      - "Das ist das Zimmer. Das Zimmer ist klein. Hier ist ein Bett."
+      - "Das Bett ist klein. Hier ist ein Sofa. Das Sofa ist alt. Hier ist eine Lampe. Die Lampe ist neu."
+      - "„Und, @Ana? Ist das Zimmer groß?“ – „Nein, das Zimmer ist klein. Klein und gut. Danke!“"
+      - "Ich bin hier. Das Bett ist hier. Und der Schlüssel? Wo ist der Schlüssel?"
+    choices:
+      - text: "Frau @Weber, wo ist der Schlüssel?"
+        goto: schluessel
+      - text: "Der Schlüssel? Hallo? Ja?"
+        goto: schluessel
+
+  - id: schluessel
+    image: ch01/schluessel.webp
+    paragraphs:
+      - "„Wo ist der Schlüssel? Hier! Hier ist der Schlüssel, @Ana.“ Ein Schlüssel? Nein, 2 Schlüssel! Ein Schlüssel ist groß, und ein Schlüssel ist klein."
+      - "Der Schlüssel ist groß, und das Haus ist groß. Der Schlüssel ist klein, und das Zimmer ist klein."
+      - "„Danke, Frau @Weber! Sie sind gut.“ – „Nein, nein. Danke, @Ana!“"
+      - "Hier ist mein Zimmer. Hier ist mein Bett. Hier ist mein Schlüssel. Hallo, @Leipzig!"
+
+voice_mission:
+  npc: frau_weber
+  goal_pt: "Pergunte à Frau Weber onde está a chave e diga se o quarto é grande ou pequeno."
+  success_criteria:
+    - any_lemma: [Schlüssel]
+      and_any: [wo]
+    - any_lemma: [groß, klein]
+      and_any: [Zimmer]
+  max_turns: 4
+  starter_hints: ["Wo ist …?", "Das Zimmer ist …"]

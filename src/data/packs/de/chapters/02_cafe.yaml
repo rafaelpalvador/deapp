@@ -1,0 +1,70 @@
+id: de_a1_ch02
+cefr: A1
+title: Das Café
+new_lemmas: [du, möchten, bitte, was, wie, wie viel, heißen, kosten, zahlen, Euro, Kuchen, Tisch, frei, auch]
+new_grammar: [praesens_regular, modalverben, akkusativ_artikel]
+scenes:
+  - id: cafe
+    image: ch02/cafe.webp
+    paragraphs:
+      - "Hier ist mein Haus, und hier ist ein Café. Was ist das? Das ist ein Café."
+      - "Das Café ist klein und alt. Das Café ist gut."
+      - "Hier ist ein Tisch. Ist der Tisch frei? Ja, der Tisch ist frei."
+      - "Ein Mann ist auch hier. Der Mann ist jung. Das ist @Jonas."
+    next: jonas
+
+  - id: jonas
+    image: ch02/jonas.webp
+    paragraphs:
+      - "„Hallo! Ich heiße @Jonas. Und du? Wie heißt du?“"
+      - "„Hallo, @Jonas! Ich heiße @Ana. Ich bin neu hier.“"
+      - "„Neu hier? Hallo, @Ana! Bitte, was möchtest du?“"
+    choices:
+      - text: "Ich möchte einen Kaffee, bitte."
+        goto: kaffee
+        set: { getraenk: kaffee }
+      - text: "Ich möchte einen Tee, bitte."
+        goto: tee
+        set: { getraenk: tee }
+
+  - id: kaffee
+    paragraphs:
+      - "„Einen Kaffee? Gut! Möchtest du auch Milch?“ – „Ja, bitte. Kaffee und Milch.“"
+    next: kuchen
+
+  - id: tee
+    paragraphs:
+      - "„Einen Tee? Gut! Möchtest du auch Milch?“ – „Nein, danke. Tee ist gut.“"
+    next: kuchen
+
+  - id: kuchen
+    image: ch02/kuchen.webp
+    paragraphs:
+      - "„Und was ist das?“ – „Das ist ein Kuchen. Der Kuchen ist hier gut.“"
+      - "„Wie ist der Kuchen? Groß?“ – „Ja, der Kuchen ist groß. Und gut!“"
+      - "Ich möchte einen Kuchen, bitte! Der Kuchen ist groß. Wie ist der Kuchen? Gut. Gut!"
+    choices:
+      - text: "Der Kuchen ist gut, @Jonas!"
+        goto: zahlen
+        affinity: { jonas: 1 }
+      - text: "Danke, @Jonas."
+        goto: zahlen
+
+  - id: zahlen
+    image: ch02/zahlen.webp
+    paragraphs:
+      - "„@Jonas, ich möchte zahlen, bitte. Wie viel kostet das?“"
+      - "„Der Kuchen kostet 3 Euro. Und das hier kostet 2 Euro.“ – „Wie viel kostet der Kuchen? 3 Euro?“"
+      - "„Wie viel ist das? Ich zahle 5 Euro?“ – „Ja, 5 Euro, bitte.“"
+      - "Ich zahle. „Hier sind 5 Euro. Danke, @Jonas!“ – „Danke, @Ana!“"
+      - "Das Café ist gut. Der Kuchen ist gut. Und der Tisch? Der Tisch ist frei. Und @Jonas? @Jonas ist auch gut!"
+
+voice_mission:
+  npc: jonas
+  goal_pt: "Peça uma bebida e um bolo ao Jonas, pergunte quanto custa e pague."
+  success_criteria:
+    - any_lemma: [möchten]
+      and_any: [Kaffee, Tee, Kuchen]
+    - any_lemma: [wie viel, kosten, zahlen]
+  max_turns: 4
+  starter_hints: ["Ich möchte einen …, bitte.", "Wie viel kostet …?", "Ich zahle, bitte."]
