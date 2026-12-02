@@ -28,3 +28,6 @@
 - id: frau_lindner
   name: Frau Lindner
   persona: "Atendente do Bürgeramt, 45 anos, formal e eficiente, mas paciente com estrangeiros. Pede os documentos um por um."
+- id: passant
+  name: Herr Schmidt
+  persona: "Passante simpático de uns 65 anos, mora no bairro há 40 anos e conhece todas as ruas. Explica o caminho passo a passo, com pontos de referência."

@@ -1,0 +1,27 @@
+id: ch16_schmidt
+start: hallo
+fallback: "Wie bitte? Wohin möchten Sie?"
+nodes:
+  hallo:
+    npc: "Guten Tag! Kann ich Ihnen helfen?"
+    options:
+      - { say: "Entschuldigung, ich suche den Bahnhof. Wie ist der Weg?", next: geradeaus }
+      - { say: "Ja, bitte! Wo ist der Bahnhof?", next: geradeaus }
+  geradeaus:
+    npc: "Der Bahnhof? Fahren Sie hier geradeaus bis an die Ampel."
+    options:
+      - { say: "Geradeaus bis an die Ampel. Und dann?", next: ampel }
+      - { say: "Okay. Und an der Ampel?", next: ampel }
+  ampel:
+    npc: "An der Ampel fahren Sie rechts, und dann über die Brücke."
+    options:
+      - { say: "An der Ampel rechts, dann über die Brücke, ja?", next: bahnhof }
+      - { say: "Rechts und über die Brücke. Und dann?", next: bahnhof }
+  bahnhof:
+    npc: "Ja. Hinter der Brücke ist eine Kreuzung. Der Bahnhof ist an der Kreuzung, links."
+    options:
+      - { say: "Danke! Ist der Weg mit dem Fahrrad gefährlich?", next: ende }
+      - { say: "An der Kreuzung links. Danke für die Hilfe!", next: ende }
+  ende:
+    npc: "Gern! Mit Helm sind Sie sicher. Tschüss!"
+    end: true

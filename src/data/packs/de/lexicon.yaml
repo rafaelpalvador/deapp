@@ -169,7 +169,7 @@
   pos: verb
   grammar: [praesens_regular]
   forms: [stehe, stehst, steht, { f: stand, g: [praeteritum] }]
-  hints: { visual: "🧍", native: "estar de pé" }
+  hints: { visual: "🧍", mono: "🧍 Das Fahrrad steht vor dem Haus. Der Helm liegt auf dem Tisch.", native: "estar de pé; estar (em pé)" }
 - lemma: aufstehen
   pos: verb
   separable: { prefix: auf, base: stehen }
@@ -642,3 +642,57 @@
   hints: { visual: "📥🤲", mono: "🎁 Frau @Weber hat Geburtstag. Frau @Weber bekommt ein Geschenk.", native: "receber, ganhar" }
 - { lemma: ohne, pos: prep, hints: { visual: "🚫➕", mono: "☕ Kaffee mit Milch ↔ Kaffee ohne Milch", native: "sem" } }
 - { lemma: Hilfe, pos: noun, gender: f, plural: Hilfen, hints: { visual: "🆘🤝", mono: "🤝 @Jonas hilft mir: Danke für die Hilfe!", native: "ajuda" } }
+
+# --- Capítulo 16: Das Fahrrad (B1) ---
+- { lemma: auf, pos: prep, grammar: [wechselpraepositionen], forms: [aufs], hints: { visual: "⬆️📦", mono: "📦 Das Buch liegt auf dem Tisch.", native: "sobre, em cima de" } }
+- { lemma: an, pos: prep, grammar: [wechselpraepositionen], forms: [am, ans], hints: { visual: "🧱📌", mono: "📌 Der Zettel ist an der Tür.", native: "em, junto a (encostado)" } }
+- { lemma: über, pos: prep, grammar: [wechselpraepositionen], hints: { visual: "🌉⬆️", mono: "🌉 Ich fahre über die Brücke.", native: "sobre, por cima de; através" } }
+- { lemma: unter, pos: prep, grammar: [wechselpraepositionen], hints: { visual: "⬇️📦", mono: "📦 Der Schlüssel liegt unter dem Tisch.", native: "debaixo de" } }
+- { lemma: vor, pos: prep, grammar: [wechselpraepositionen], hints: { visual: "🚲🏠", mono: "🏠 Das Fahrrad ist vor dem Haus.", native: "na frente de" } }
+- { lemma: hinter, pos: prep, grammar: [wechselpraepositionen], hints: { visual: "🏠🚲", mono: "🏠 vor dem Haus ↔ hinter dem Haus", native: "atrás de" } }
+- { lemma: neben, pos: prep, grammar: [wechselpraepositionen], hints: { visual: "🏠🏠", mono: "🏠🏠 Das Café ist neben dem Park.", native: "ao lado de" } }
+- { lemma: Fahrrad, pos: noun, gender: n, plural: Fahrräder, hints: { visual: "🚲", mono: "🚲", native: "bicicleta" } }
+- { lemma: Straße, pos: noun, gender: f, plural: Straßen, cognate_en: true, hints: { visual: "🛣️", mono: "🛣️", native: "rua" } }
+- { lemma: Ecke, pos: noun, gender: f, plural: Ecken, hints: { visual: "📐🛣️", mono: "📐 Hier gehen 2 Straßen zusammen: die Ecke.", native: "esquina" } }
+- { lemma: Ampel, pos: noun, gender: f, plural: Ampeln, hints: { visual: "🚦", mono: "🚦 Rot: warten. Grün: fahren.", native: "semáforo" } }
+- { lemma: Kreuzung, pos: noun, gender: f, plural: Kreuzungen, hints: { visual: "✖️🛣️", mono: "✖️ Hier gehen 4 Straßen zusammen.", native: "cruzamento" } }
+- { lemma: Brücke, pos: noun, gender: f, plural: Brücken, cognate_en: true, hints: { visual: "🌉", mono: "🌉", native: "ponte" } }
+- { lemma: Fluss, pos: noun, gender: m, plural: Flüsse, hints: { visual: "🏞️", mono: "🏞️ Wasser, Wasser, Wasser … und eine Brücke.", native: "rio" } }
+- { lemma: links, pos: adv, hints: { visual: "⬅️", mono: "⬅️ links ↔ rechts ➡️", native: "à esquerda" } }
+- { lemma: rechts, pos: adv, hints: { visual: "➡️", mono: "⬅️ links ↔ rechts ➡️", native: "à direita" } }
+- { lemma: geradeaus, pos: adv, hints: { visual: "⬆️", mono: "⬆️ nicht links, nicht rechts", native: "em frente, reto" } }
+- { lemma: Weg, pos: noun, gender: m, plural: Wege, cognate_en: true, hints: { visual: "🧭", mono: "🧭", native: "caminho" } }
+- { lemma: Werkstatt, pos: noun, gender: f, plural: Werkstätten, hints: { visual: "🔧🚲", mono: "🔧 Das Fahrrad ist kaputt. In der Werkstatt repariert man das Fahrrad.", native: "oficina" } }
+- { lemma: Reifen, pos: noun, gender: m, plural: Reifen, hints: { visual: "🛞", mono: "🛞", native: "pneu" } }
+- { lemma: Helm, pos: noun, gender: m, plural: Helme, cognate_en: true, hints: { visual: "⛑️", mono: "⛑️", native: "capacete" } }
+- { lemma: Karte, pos: noun, gender: f, plural: Karten, hints: { visual: "🗺️", mono: "🗺️ Wo ist der Bahnhof? Ich sehe auf die Karte.", native: "mapa; cartão" } }
+- { lemma: gefährlich, pos: adj, hints: { visual: "⚠️", mono: "⚠️ nicht sicher", native: "perigoso" } }
+- { lemma: sicher, pos: adj, hints: { visual: "🛡️", mono: "🛡️ nicht gefährlich", native: "seguro; com certeza" } }
+- lemma: liegen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [liege, liegst, liegt, { f: lag, g: [praeteritum] }, { f: gelegen, g: [perfekt_haben] }]
+  hints: { visual: "📕➖", mono: "📕 Das Buch liegt auf dem Tisch.", native: "estar deitado, estar (colocado)" }
+- lemma: legen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [lege, legst, legt, { f: legte, g: [praeteritum] }, { f: gelegt, g: [perfekt_haben] }]
+  hints: { visual: "🤲📕➖", mono: "📕 Ich lege das Buch auf den Tisch. Jetzt liegt das Buch auf dem Tisch.", native: "pôr (deitado)" }
+- lemma: stellen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [stelle, stellst, stellt, { f: stellte, g: [praeteritum] }, { f: gestellt, g: [perfekt_haben] }]
+  hints: { visual: "🤲🚲⬆️", mono: "🚲 Ich stelle das Fahrrad vor das Haus. Jetzt steht das Fahrrad vor dem Haus.", native: "pôr (em pé)" }
+- lemma: suchen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [suche, suchst, sucht, { f: suchte, g: [praeteritum] }, { f: gesucht, g: [perfekt_haben] }]
+  cognate_en: true
+  hints: { visual: "🔍", mono: "🔍 Wo ist der Schlüssel? Ich suche den Schlüssel.", native: "procurar" }
+- lemma: reparieren
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [repariere, reparierst, repariert, { f: reparierte, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "🔧", mono: "🔧", native: "consertar" }
+- { lemma: wohin, pos: adv, grammar: [wechselpraepositionen], hints: { visual: "❓➡️📍", mono: "Wo bin ich? Im Café. Wohin gehe ich? In das Café.", native: "para onde" } }

@@ -1,0 +1,106 @@
+id: de_b1_ch16
+cefr: B1
+title: Das Fahrrad
+new_lemmas: [stehen, Wand, wohin, auf, an, über, unter, vor, hinter, neben, Fahrrad, Ecke, Ampel, Kreuzung, Fluss, links, rechts, geradeaus, Werkstatt, Reifen, Karte, gefährlich, sicher, liegen, legen, stellen]
+new_grammar: [wechselpraepositionen]
+scenes:
+  - id: vogel
+    image: ch16/vogel.webp
+    paragraphs:
+      - "Ich fahre jeden Tag mit dem Bus in das Café. Der Bus ist oft voll, und manchmal ist der Bus spät. Ich brauche ein Fahrrad!"
+      - "Ich erzähle Herr @Vogel von meinem Problem. „Ein Fahrrad? Ich habe 2 Fahrräder. Ein Fahrrad steht hinter dem Haus. Sie können das Fahrrad haben!“"
+      - "Wir gehen hinter das Haus. Dort steht ein altes, rotes Fahrrad. Das Fahrrad ist nicht neu, aber es ist schön."
+      - "„Ein Reifen ist ein bisschen alt. Aber das Fahrrad fährt gut. Sie können es für 50 Euro haben.“"
+      - "„50 Euro? Das ist billig! Danke!“ Herr @Vogel bringt auch einen Helm. „Mit Helm ist es sicher. Ohne Helm ist es gefährlich.“"
+      - "Um 18 Uhr stelle ich das Fahrrad vor das Haus. Jetzt steht mein Fahrrad vor dem Haus, neben dem Fahrrad von Herr @Vogel."
+      - "Wohin lege ich den Helm? Ich lege den Helm auf den Tisch. Der Helm liegt jetzt auf dem Tisch, neben dem Schlüssel. Morgen fahre ich mit dem Fahrrad!"
+    next: weg
+
+  - id: weg
+    image: ch16/weg.webp
+    paragraphs:
+      - "Mittwoch. Ich nehme den Helm vom Tisch und den Schlüssel. Wo ist der Schlüssel? Der Schlüssel liegt unter dem Tisch!"
+      - "Ich suche den Weg auf der Karte. Bis in das Café sind es 15 Minuten mit dem Fahrrad."
+      - "Zuerst fahre ich die Straße geradeaus. An der Ampel fahre ich links. Die Ampel ist rot, und ich warte."
+      - "Dann fahre ich über die Brücke. Unter der Brücke ist der Fluss. Der Fluss ist schön."
+      - "An der Kreuzung fahre ich rechts. Hier gibt es viele Busse. Das ist ein bisschen gefährlich, aber mit Helm bin ich sicher."
+      - "An der Ecke ist das Café, neben dem Park. Wohin stelle ich das Fahrrad? Ich stelle das Fahrrad vor das Café. Ich bin früh: Es ist 6 Uhr 45!"
+      - "@Jonas sieht das Fahrrad. „Ein Fahrrad! Toll! Wo hast du das Fahrrad gekauft?“ – „Von Herr @Vogel, für 50 Euro.“"
+    next: sonntag
+
+  - id: sonntag
+    image: ch16/sonntag.webp
+    paragraphs:
+      - "Sonntag. Herr @Vogel spielt heute ein Konzert, aber nicht im Café @Luna. Das Konzert ist in einem Garten neben dem Fluss."
+      - "Ich kenne den Weg nicht. Herr @Vogel hat mir einen Zettel geschrieben: „Über die Brücke, dann geradeaus, an der Ampel rechts, dann links.“"
+      - "Ich fahre über die Brücke und geradeaus. Aber an der Ampel: rechts oder links? Ich weiß es nicht."
+    choices:
+      - text: "Ich sehe auf die Karte."
+        goto: karte
+      - text: "Ich fahre rechts."
+        goto: rechts
+
+  - id: karte
+    paragraphs:
+      - "Ich sehe auf die Karte. Aber die Karte ist klein, und es gibt viele Straßen. Ich fahre links. Hier ist kein Garten."
+    next: reifen
+
+  - id: rechts
+    paragraphs:
+      - "Ich fahre rechts, dann links. Ich sehe keinen Garten und keinen Fluss."
+    next: reifen
+
+  - id: reifen
+    image: ch16/reifen.webp
+    paragraphs:
+      - "Und dann: Der Reifen ist kaputt! Ich kann nicht fahren. Ich stehe an einer Ecke, und ich weiß den Weg nicht."
+      - "Ein Mann kommt. „Entschuldigung! Können Sie mir helfen? Ich weiß nicht, wohin ich fahren muss. Ich suche den Garten neben dem Fluss. Und eine Werkstatt.“"
+      - "„Guten Tag! Ich bin Herr @Schmidt. Ich wohne schon 40 Jahre hier, ich kenne jede Straße.“"
+      - "„Die Werkstatt? Das ist einfach. Gehen Sie hier geradeaus bis an die Ampel.“"
+      - "„An der Ampel gehen Sie links. Dann sehen Sie eine Kreuzung. An der Kreuzung ist die Werkstatt, neben der Bank.“"
+      - "„Und der Garten?“ – „Der Garten ist hinter der Werkstatt, am Fluss. Sie gehen über die Straße, und dann sind Sie dort.“"
+      - "„Geradeaus, an der Ampel links, und an der Kreuzung ist die Werkstatt?“ – „Ja! Sie verstehen sehr gut.“"
+    next: werkstatt
+
+  - id: werkstatt
+    image: ch16/werkstatt.webp
+    paragraphs:
+      - "Ich gehe geradeaus, an der Ampel links, und an der Kreuzung ist die Werkstatt. Toll!"
+      - "In der Werkstatt ist ein Mann. Der Mann sieht den Reifen: „Der Reifen ist alt. Sie brauchen einen neuen Reifen.“"
+      - "Der neue Reifen kostet 20 Euro. Der Mann repariert das Fahrrad in 15 Minuten. Jetzt ist das Fahrrad wie neu."
+      - "Ich gehe über die Straße. Hinter der Werkstatt, am Fluss, ist der Garten. Ich höre schon die Gitarre!"
+      - "Ich stelle das Fahrrad an die Wand. Dann höre ich das Konzert. Die Musik ist toll."
+    next: abend
+
+  - id: abend
+    image: ch16/abend.webp
+    paragraphs:
+      - "Um 21 Uhr fahre ich nach Hause. Jetzt kenne ich den Weg: über die Straße, rechts, an der Ampel geradeaus, über die Brücke."
+      - "Zu Hause stelle ich das Fahrrad vor das Haus. Ich lege den Helm auf das Sofa und die Karte auf den Tisch."
+      - "Herr @Vogel klingelt. „Und? Haben Sie den Garten gefunden?“ – „Ja, aber der Weg war nicht einfach. Der Reifen war kaputt!“"
+      - "„Entschuldigung! Der Reifen war alt.“ – „Kein Problem. Jetzt hat das Fahrrad einen neuen Reifen. Und ich kenne viele neue Straßen!“"
+      - "Im Tagebuch schreibe ich: „Heute war ich an der Ampel, auf der Brücke, über dem Fluss und in einer Werkstatt. @Leipzig ist groß, aber mit dem Fahrrad ist @Leipzig klein.“"
+
+    next: montag
+
+  - id: montag
+    image: ch16/montag.webp
+    paragraphs:
+      - "Montag. Ich fahre mit dem Fahrrad in das Café. Ich kenne den Weg: geradeaus, an der Ampel links, über die Brücke, an der Kreuzung rechts."
+      - "An der Ecke steht das Café. Ich stelle das Fahrrad an die Wand. Jetzt steht das Fahrrad an der Wand, neben dem Fahrrad von @Jonas."
+      - "@Jonas fragt: „Ist Fahrrad fahren in @Leipzig nicht gefährlich?“ – „Ein bisschen. An der Kreuzung ist es gefährlich, aber mit Helm bin ich sicher.“"
+      - "„Und wohin legst du den Helm?“ – „Unter den Tisch. Der Helm liegt jetzt unter dem Tisch, und die Karte liegt auf dem Tisch.“"
+      - "„Eine Karte? Du hast eine Karte?“ – „Ja! Ohne Karte weiß ich nicht, wohin ich fahren muss. An jeder Ecke gibt es eine neue Straße.“"
+      - "@Jonas sagt: „Ich fahre auch Fahrrad. Wenn du möchtest, fahren wir Sonntag zusammen über den Fluss. Ich zeige dir den Weg.“"
+      - "„Gern! Aber nicht an der Kreuzung, dort ist es gefährlich.“ – „Kein Problem. Ich kenne einen Weg. Der Weg ist ruhig und sicher.“"
+
+
+voice_mission:
+  npc: passant
+  goal_pt: "Você está perdida com a bicicleta. Peça ao Herr Schmidt o caminho até a estação e confirme as indicações (links, rechts, geradeaus …)."
+  success_criteria:
+    - any_lemma: [wo, Weg, wie]
+      and_any: [Bahnhof, Werkstatt, Straße, Café, suchen]
+    - any_lemma: [links, rechts, geradeaus, Ampel, Ecke, Kreuzung, Brücke]
+  max_turns: 7
+  offline_dialogue: ch16_schmidt
