@@ -1,0 +1,8 @@
+id: m09_wohnung
+after: de_a2_ch09
+lemmas: [Wohnung, Miete, teuer, billig, hell, dunkel, wohnen, in, mit, als]
+paragraphs:
+  - "@Jonas wohnt in einer Wohnung beim Bahnhof. Die Wohnung ist dunkel, und die Miete ist teuer."
+  - "@Jonas braucht eine Wohnung. Herr @Hoffmann zeigt @Jonas eine Wohnung mit Balkon."
+  - "Die Wohnung ist heller als die Wohnung beim Bahnhof, und die Miete ist billiger."
+  - "„Toll!“, sagt @Jonas. „Hier wohne ich!“"

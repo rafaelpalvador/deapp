@@ -1,0 +1,8 @@
+id: m12_nachricht
+after: de_a2_ch12
+lemmas: [vermissen, werden, wieder, froh, traurig, tschüss, schreiben, besuchen]
+paragraphs:
+  - "@Lena schreibt mir: „Hallo, @Ana! @Warschau ist schön, aber ich vermisse dich.“"
+  - "Ich schreibe: „Ich vermisse dich auch! Ich war traurig, aber heute bin ich froh.“"
+  - "„Ich werde dich besuchen: Samstag nehme ich den Zug nach @Warschau!“"
+  - "@Lena: „Toll! Dann sehen wir uns wieder. Tschüss!“"

@@ -148,9 +148,21 @@ describe('missões do A2', () => {
   });
 
   it('todo diálogo offline do A2 tem caminho até o fim', () => {
-    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08']) {
+    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12']) {
       const d = byId(id).voice_mission!.offline!;
       expect(dialoguePaths(d).length).toBeGreaterThan(0);
     }
+  });
+
+  it.each([
+    ['de_a2_ch09', 'Die Wohnung beim Park ist heller als die Wohnung beim Bahnhof. Wann ist ein Termin frei?'],
+    ['de_a2_ch10', 'Leider kann ich nicht kommen, weil ich lernen muss.'],
+    ['de_a2_ch11', 'Ich habe Erfahrung, und ich spreche Englisch und Portugiesisch.'],
+    ['de_a2_ch12', 'Ich werde dich vermissen. Ich besuche dich in Warschau.'],
+  ])('a missão de %s aceita uma resposta típica', (id, utterance) => {
+    const a = analyzeUtterance(utterance, lexicon, missionNames(pack));
+    expect(a.unknownForms).toEqual([]);
+    const crit = byId(id).voice_mission!.success_criteria;
+    expect(updateCriteria(crit, crit.map(() => false), a.lemmas).every(Boolean)).toBe(true);
   });
 });

@@ -1,0 +1,8 @@
+id: m11_arbeit
+after: de_a2_ch11
+lemmas: [Arbeit, arbeiten, Kellnerin, Gast, sprechen, Sprache, Geld, verdienen, Erfahrung, ein bisschen]
+paragraphs:
+  - "Samstag arbeite ich im Café. Ich bin Kellnerin, und die Arbeit ist gut."
+  - "Ein Gast spricht Englisch. Ein Gast spricht Portugiesisch."
+  - "Ich spreche Englisch, und ich spreche ein bisschen Deutsch. 3 Sprachen! Das ist gut für die Arbeit."
+  - "Ich verdiene Geld, und ich habe Erfahrung. Frau @Krüger sagt: „Sehr gut, @Ana!“"

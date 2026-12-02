@@ -1,0 +1,81 @@
+id: de_a2_ch12
+cefr: A2
+title: Abschied
+new_lemmas: [Abschied, tschüss, auf Wiedersehen, traurig, froh, wieder, vermissen, werden, zurückfahren]
+new_grammar: []
+scenes:
+  - id: zertifikat
+    image: ch12/zertifikat.webp
+    paragraphs:
+      - "Heute ist Freitag. Ich bin 3 Monate in @Leipzig. Heute haben wir Kurs, und heute ist auch der Abschied im Kurs."
+      - "Frau @Schulz hat Zertifikate für uns. „@Ana, hier ist das Zertifikat: @A2!“"
+      - "@A2! Ich bin sehr froh. Ich habe viel gelernt: 3 Monate, viele Gespräche."
+      - "@Tom und @Maria sind auch froh. @Tom hat ein Zertifikat, und @Maria hat auch ein Zertifikat."
+      - "Aber @Lena ist traurig. „@Ana, Sonntag fahre ich nach @Polen zurück. Ich wohne in @Warschau, und ich arbeite dort.“"
+      - "„Du fährst zurück? Sonntag?“ Ich bin auch traurig. @Lena ist meine Freundin."
+      - "Frau @Schulz: „Und Sie, @Ana? Fahren Sie auch zurück?“ – „Nein! Ich bleibe in @Leipzig. Ich habe eine Wohnung und einen Job. Und ich werde @B1 lernen!“"
+      - "„Toll! Dann sehen wir uns wieder im Kurs. Auf Wiedersehen, @Lena! Und alles Gute in @Warschau!“"
+    next: fest
+
+  - id: fest
+    image: ch12/fest.webp
+    paragraphs:
+      - "Samstag feiern wir den Abschied im Café. @Jonas ist hier, Frau @Weber, Herr @Kaya und Frau @Krüger. @Tom und @Maria kommen auch."
+      - "Wir essen Kuchen, und wir trinken Kaffee und Wein. @Jonas: „@Lena, du fährst zurück? Wir werden dich vermissen!“"
+      - "Frau @Weber: „@Lena, Sie kommen wieder, oder?“ – „Ja, ich komme wieder! @Leipzig ist toll, und Sie sind toll.“"
+      - "@Lena sagt mir: „@Ana, ich werde dich vermissen. Du bist eine sehr gute Freundin.“ – „Ich werde dich auch vermissen, @Lena.“"
+      - "Um 22 Uhr gehen Frau @Weber und Herr @Kaya nach Hause. „Auf Wiedersehen, @Lena!“ – „Auf Wiedersehen, Frau @Weber! Auf Wiedersehen, Herr @Kaya!“"
+      - "Herr @Kaya: „@Lena, Sie haben in 3 Monaten viel gelernt. Sie sprechen sehr gut Deutsch!“ – „Danke, Herr @Kaya!“"
+      - "Frau @Krüger: „Und @Ana bleibt hier, und @Ana arbeitet im Café. Das ist gut für mich!“ Frau @Krüger ist froh."
+      - "Ich bin traurig, aber ich bin auch froh: Wir hatten 3 Monate zusammen, und das war schön."
+      - "Ich möchte @Lena ein Geschenk bringen. Was kaufe ich?"
+    choices:
+      - text: "Ich kaufe ein Buch für @Lena."
+        goto: buch
+      - text: "Ich kaufe Blumen für @Lena."
+        goto: blumen
+
+  - id: buch
+    paragraphs:
+      - "Ich kaufe ein Buch für @Lena. @Lena liest gern, und das Buch ist schön."
+    next: bahnhof
+
+  - id: blumen
+    paragraphs:
+      - "Ich kaufe Blumen für @Lena. Die Blumen sind rot. @Lena findet Blumen schön."
+    next: bahnhof
+
+  - id: bahnhof
+    image: ch12/bahnhof.webp
+    paragraphs:
+      - "Sonntag, 10 Uhr, Bahnhof. Der Zug nach @Warschau fährt um 10 Uhr 30 ab, Gleis 4."
+      - "@Lena ist hier, und @Jonas ist auch hier. Ich habe ein Geschenk für @Lena."
+      - "„Hier, @Lena, das Geschenk ist für dich.“ – „Toll! Danke, @Ana! Das ist sehr schön.“"
+      - "„@Ana, du besuchst mich in @Warschau, okay? Mit dem Zug ist das nicht lange.“ – „Ja! Ich werde dich besuchen. Ich nehme den Zug.“"
+      - "Ein Abschied ist traurig. Aber @Warschau ist mit dem Zug nicht lange, und ich werde @Lena besuchen."
+      - "Der Zug kommt an. @Lena geht. „Tschüss, @Ana! Tschüss, @Jonas!“ – „Tschüss, @Lena! Gute Reise!“"
+      - "Der Zug fährt ab. @Lena fährt nach @Polen zurück. Ich bin traurig. @Jonas: „Kein Problem, @Ana. @Lena kommt wieder.“"
+    next: morgen
+
+  - id: morgen
+    image: ch12/morgen.webp
+    paragraphs:
+      - "Montag. Es ist 7 Uhr. Ich stehe auf, und ich trinke einen Kaffee. Ich vermisse @Lena. Aber heute ist ein neuer Tag."
+      - "Ich habe eine Wohnung in @Leipzig, ich habe einen Job, und ich habe Freunde: @Jonas, Frau @Weber, Herr @Kaya."
+      - "Ich spreche Deutsch. Nicht sehr gut, aber gut! Und ich werde besser. Ich werde viel lernen, und ich werde @B1 machen."
+      - "Heute habe ich Kurs um 9 Uhr: @B1! Frau @Schulz ist wieder hier, und @Tom und @Maria sind auch hier. Samstag und Sonntag arbeite ich im Café mit @Jonas."
+      - "Und Freitag? Freitag besuche ich Frau @Weber. Wir trinken Kaffee zusammen, und wir essen Kuchen."
+      - "Mein Telefon: @Lena!"
+      - "„Hallo, @Ana! Ich bin angekommen. @Warschau ist schön, aber ich vermisse @Leipzig.“"
+      - "„Ich vermisse dich auch, @Lena! Wir sehen uns wieder!“"
+      - "Ich bin froh. Ich bin hier, in @Leipzig, und ich bleibe. Tschüss, @A2!"
+
+voice_mission:
+  npc: lena
+  goal_pt: "Despeça-se da Lena: agradeça, diga que vai sentir falta dela e combine uma visita."
+  success_criteria:
+    - any_lemma: [danke, vermissen, traurig, tschüss, auf Wiedersehen]
+    - any_lemma: [besuchen, wieder, Telefon, schreiben, kommen]
+  max_turns: 6
+  starter_hints: ["Ich werde dich vermissen.", "Danke, @Lena!", "Ich besuche dich in @Warschau."]
+  offline_dialogue: ch12_lena

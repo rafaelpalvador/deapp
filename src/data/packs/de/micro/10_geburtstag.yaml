@@ -1,0 +1,8 @@
+id: m10_geburtstag
+after: de_a2_ch10
+lemmas: [Geburtstag, Einladung, Geschenk, Gast, weil, warum, leider, gern, sein, haben]
+paragraphs:
+  - "Gestern hatte @Jonas Geburtstag. Ich hatte eine Einladung, aber ich war leider krank."
+  - "@Jonas: „Warum warst du nicht hier?“ – „Weil ich Fieber hatte.“"
+  - "Heute bringe ich ein Geschenk für @Jonas: einen Kuchen. @Jonas isst gern Kuchen."
+  - "„Danke, @Ana! Das Fest war toll. Wir hatten viele Gäste.“"

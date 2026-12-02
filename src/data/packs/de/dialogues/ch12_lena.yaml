@@ -1,0 +1,27 @@
+id: ch12_lena
+start: hallo
+fallback: "Wie bitte, @Ana?"
+nodes:
+  hallo:
+    npc: "@Ana, Sonntag fahre ich nach @Polen zurück."
+    options:
+      - { say: "Das ist traurig! Ich werde dich vermissen.", next: danke }
+      - { say: "Du fährst zurück? Ich werde dich vermissen, @Lena.", next: danke }
+  danke:
+    npc: "Ich werde dich auch vermissen. Du bist eine gute Freundin."
+    options:
+      - { say: "Danke, @Lena! Du hast mir viel geholfen.", next: besuch }
+      - { say: "Danke für die Zeit, @Lena!", next: besuch }
+  besuch:
+    npc: "Besuchst du mich in @Warschau?"
+    options:
+      - { say: "Ja! Ich besuche dich in @Warschau. Ich nehme den Zug.", next: tschuess }
+      - { say: "Ja, ich komme mit dem Zug.", next: tschuess }
+  tschuess:
+    npc: "Toll! Und du schreibst mir, okay?"
+    options:
+      - { say: "Okay! Tschüss, @Lena!", next: ende }
+      - { say: "Ja, ich schreibe dir. Tschüss!", next: ende }
+  ende:
+    npc: "Tschüss, @Ana! Wir sehen uns wieder!"
+    end: true

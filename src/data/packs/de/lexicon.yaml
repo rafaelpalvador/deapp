@@ -59,7 +59,7 @@
   hints: { visual: "🙋➡️🏠", mono: "🙋➡️🏠", native: "meu, minha" }
 
 # --- Capítulo 1: Die Ankunft ---
-- { lemma: ich, pos: pron, forms: [{ f: mir, g: [dativ] }], hints: { visual: "🙋", mono: "🙋 Ich bin @Ana.", native: "eu" } }
+- { lemma: ich, pos: pron, forms: [{ f: mir, g: [dativ] }, { f: mich, g: [akkusativ_artikel] }], hints: { visual: "🙋", mono: "🙋 Ich bin @Ana.", native: "eu" } }
 - { lemma: Sie, pos: pron, forms: [{ f: Ihnen, g: [dativ] }], hints: { visual: "🫵🙂", mono: "🙋 ich, 🫵🙂 Sie: Sind Sie Frau @Weber?", native: "o senhor, a senhora (formal)" } }
 - lemma: sein
   pos: verb
@@ -87,7 +87,7 @@
 - { lemma: klein, pos: adj, forms: [{ f: kleiner, g: [komparativ] }], hints: { visual: "🐭", mono: "🐭 klein ↔ groß 🐘", native: "pequeno" } }
 
 # --- Capítulo 2: Das Café ---
-- { lemma: du, pos: pron, forms: [{ f: dir, g: [dativ] }], hints: { visual: "🫵😀", mono: "🙋 ich, 🫵😀 du: Wie heißt du?", native: "você (informal)" } }
+- { lemma: du, pos: pron, forms: [{ f: dir, g: [dativ] }, { f: dich, g: [akkusativ_artikel] }], hints: { visual: "🫵😀", mono: "🙋 ich, 🫵😀 du: Wie heißt du?", native: "você (informal)" } }
 - lemma: möchten
   pos: verb
   grammar: [modalverben]
@@ -458,3 +458,27 @@
   grammar: [praesens_regular]
   forms: [schreibe, schreibst, schreibt, { f: geschrieben, g: [perfekt_haben] }]
   hints: { visual: "✍️", mono: "✍️📄 Ich schreibe den Lebenslauf.", native: "escrever" }
+
+# --- Capítulo 12: Abschied (A2) ---
+- { lemma: Abschied, pos: noun, gender: m, plural: Abschiede, hints: { visual: "👋😢", mono: "👋 @Lena fährt nach @Polen. Wir sagen: „Tschüss!“ Das ist der Abschied.", native: "despedida" } }
+- { lemma: Zertifikat, pos: noun, gender: n, plural: Zertifikate, cognate_en: true, hints: { visual: "📜✅", mono: "📜", native: "certificado" } }
+- { lemma: tschüss, pos: interj, hints: { visual: "👋", mono: "👋 hallo ↔ tschüss", native: "tchau" } }
+- { lemma: auf Wiedersehen, pos: chunk, pattern: [auf, Wiedersehen], hints: { visual: "👋🙂", mono: "👋 Tschüss! (Sie)", native: "até logo, adeus (formal)" } }
+- { lemma: traurig, pos: adj, hints: { visual: "😢", mono: "😀 froh ↔ 😢 traurig", native: "triste" } }
+- { lemma: froh, pos: adj, hints: { visual: "😀", mono: "😀 froh ↔ 😢 traurig", native: "contente, feliz" } }
+- { lemma: wieder, pos: adv, hints: { visual: "🔁", mono: "🔁 Ich komme, ich gehe, und ich komme wieder.", native: "de novo, outra vez" } }
+- lemma: vermissen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [vermisse, vermisst, { f: vermisst, g: [perfekt_haben] }]
+  hints: { visual: "💭😢", mono: "😢 @Lena ist nicht hier. Ich vermisse @Lena.", native: "sentir falta de" }
+- lemma: werden
+  pos: verb
+  forms: [werde, wirst, wird, werden, werdet]
+  hints: { visual: "🔮", mono: "🔮 Morgen wird es schön.", native: "vir a ser; (futuro) vou…" }
+- lemma: zurückfahren
+  pos: verb
+  separable: { prefix: zurück, base: fahren }
+  grammar: [trennbare_verben]
+  forms: [{ f: zurückgefahren, g: [perfekt_sein] }]
+  hints: { visual: "🚆⬅️", mono: "🚆⬅️ @Lena fährt nach @Polen zurück.", native: "voltar (de viagem)" }
