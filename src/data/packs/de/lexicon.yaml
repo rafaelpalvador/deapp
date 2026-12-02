@@ -64,7 +64,7 @@
 - lemma: sein
   pos: verb
   grammar: [sein_haben]
-  forms: [bin, bist, ist, sind, seid, { f: gewesen, g: [perfekt_sein] }, { f: war, g: [praeteritum_sein_haben] }, { f: warst, g: [praeteritum_sein_haben] }, { f: waren, g: [praeteritum_sein_haben] }, { f: wart, g: [praeteritum_sein_haben] }]
+  forms: [bin, bist, ist, sind, seid, { f: gewesen, g: [perfekt_sein] }, { f: war, g: [praeteritum_sein_haben] }, { f: warst, g: [praeteritum_sein_haben] }, { f: waren, g: [praeteritum_sein_haben] }, { f: wart, g: [praeteritum_sein_haben] }, { f: wäre, g: [konjunktiv2] }, { f: wärst, g: [konjunktiv2] }, { f: wären, g: [konjunktiv2] }]
   hints: { visual: "🟰", mono: "Ich bin @Ana. Das ist ein Haus.", native: "ser, estar" }
 - lemma: der
   pos: art
@@ -123,7 +123,7 @@
 - lemma: haben
   pos: verb
   grammar: [sein_haben]
-  forms: [habe, hast, hat, habt, { f: gehabt, g: [perfekt_haben] }, { f: hatte, g: [praeteritum_sein_haben] }, { f: hattest, g: [praeteritum_sein_haben] }, { f: hatten, g: [praeteritum_sein_haben] }, { f: hattet, g: [praeteritum_sein_haben] }]
+  forms: [habe, hast, hat, habt, { f: gehabt, g: [perfekt_haben] }, { f: hatte, g: [praeteritum_sein_haben] }, { f: hattest, g: [praeteritum_sein_haben] }, { f: hatten, g: [praeteritum_sein_haben] }, { f: hattet, g: [praeteritum_sein_haben] }, { f: hätte, g: [konjunktiv2] }, { f: hättest, g: [konjunktiv2] }, { f: hätten, g: [konjunktiv2] }]
   hints: { visual: "🤲🔑", mono: "🤲🔑 Ich habe einen Schlüssel.", native: "ter" }
 - { lemma: es gibt, pos: chunk, pattern: [es, gibt], variants: [[gibt, es]], hints: { visual: "👉📦", mono: "🏪 Es gibt hier Brot und Käse.", native: "há, tem (existe)" } }
 - { lemma: Herr, pos: noun, gender: m, plural: Herren, forms: [Herrn], auto: false, hints: { visual: "👨‍🦱", mono: "👩 Frau @Weber, 👨‍🦱 Herr @Kaya", native: "senhor (Sr.)" } }
@@ -193,7 +193,7 @@
 - lemma: können
   pos: verb
   grammar: [modalverben]
-  forms: [kann, kannst, könnt, { f: konnte, g: [praeteritum] }, { f: konnten, g: [praeteritum] }]
+  forms: [kann, kannst, könnt, { f: konnte, g: [praeteritum] }, { f: konnten, g: [praeteritum] }, { f: könnte, g: [konjunktiv2] }, { f: könntest, g: [konjunktiv2] }, { f: könnten, g: [konjunktiv2] }]
   hints: { visual: "💪✅", mono: "💪✅ Ich kann Deutsch lernen.", native: "poder, conseguir" }
 - lemma: müssen
   pos: verb
@@ -412,7 +412,7 @@
   cognate_en: true
   hints: { visual: "🎤", mono: "🎤", native: "cantar" }
 - { lemma: warum, pos: adv, hints: { visual: "❓💡", mono: "„Warum bleiben Sie zu Hause?“ – „Weil ich krank bin.“", native: "por quê" } }
-- { lemma: gern, pos: adv, hints: { visual: "😊👍", mono: "😊 Ich lese gern: Lesen ist toll!", native: "com prazer, de bom grado" } }
+- { lemma: gern, pos: adv, forms: [{ f: lieber, g: [komparativ] }], hints: { visual: "😊👍", mono: "😊 Ich lese gern: Lesen ist toll!", native: "com prazer, de bom grado" } }
 - { lemma: schade, pos: adj, auto: false, hints: { visual: "😕", mono: "😕 Sie kommen nicht? Schade!", native: "que pena" } }
 - { lemma: alles Gute, pos: chunk, pattern: [alles, Gute], hints: { visual: "🎂🥂", mono: "🎂 Alles Gute! Heute haben Sie Geburtstag!", native: "felicidades, tudo de bom" } }
 - lemma: wissen
@@ -474,7 +474,7 @@
   hints: { visual: "💭😢", mono: "😢 @Lena ist nicht hier. Ich vermisse @Lena.", native: "sentir falta de" }
 - lemma: werden
   pos: verb
-  forms: [werde, wirst, wird, werden, werdet]
+  forms: [werde, wirst, wird, werden, werdet, { f: würde, g: [konjunktiv2] }, { f: würdest, g: [konjunktiv2] }, { f: würden, g: [konjunktiv2] }]
   hints: { visual: "🔮", mono: "🔮 Morgen wird es schön.", native: "vir a ser; (futuro) vou…" }
 - lemma: zurückfahren
   pos: verb
@@ -696,3 +696,48 @@
   cognate_en: true
   hints: { visual: "🔧", mono: "🔧", native: "consertar" }
 - { lemma: wohin, pos: adv, grammar: [wechselpraepositionen], hints: { visual: "❓➡️📍", mono: "Wo bin ich? Im Café. Wohin gehe ich? In das Café.", native: "para onde" } }
+
+# --- Capítulo 17: Besuch aus Warschau (B1) ---
+- { lemma: Besuch, pos: noun, gender: m, plural: Besuche, hints: { visual: "🧳🏠", mono: "🧳 @Lena kommt nach @Leipzig: @Lena ist mein Besuch.", native: "visita" } }
+- { lemma: Wunsch, pos: noun, gender: m, plural: Wünsche, hints: { visual: "🌠", mono: "🌠 Ich würde gern nach @Berlin fahren: Das ist mein Wunsch.", native: "desejo" } }
+- { lemma: Vorschlag, pos: noun, gender: m, plural: Vorschläge, hints: { visual: "💡🗣️", mono: "💡 „Wir könnten in den Park gehen!“ Das ist ein Vorschlag.", native: "sugestão" } }
+- { lemma: Idee, pos: noun, gender: f, plural: Ideen, cognate_en: true, hints: { visual: "💡", mono: "💡", native: "ideia" } }
+- { lemma: Ausflug, pos: noun, gender: m, plural: Ausflüge, hints: { visual: "🚌🌳", mono: "🚌🌳 Wir fahren einen Tag zusammen: ein Ausflug.", native: "passeio, excursão" } }
+- { lemma: Stadt, pos: noun, gender: f, plural: Städte, hints: { visual: "🏙️", mono: "🏙️ @Leipzig ist eine Stadt. @Berlin ist eine große Stadt.", native: "cidade" } }
+- { lemma: Altstadt, pos: noun, gender: f, plural: Altstädte, hints: { visual: "🏰🏘️", mono: "🏘️ Die Stadt ist neu, aber die Altstadt ist alt.", native: "centro histórico" } }
+- { lemma: Kirche, pos: noun, gender: f, plural: Kirchen, hints: { visual: "⛪", mono: "⛪", native: "igreja" } }
+- { lemma: Turm, pos: noun, gender: m, plural: Türme, cognate_en: true, hints: { visual: "🗼", mono: "🗼", native: "torre" } }
+- { lemma: Museum, pos: noun, gender: n, plural: Museen, cognate_en: true, hints: { visual: "🏛️🖼️", mono: "🖼️", native: "museu" } }
+- { lemma: Zoo, pos: noun, gender: m, plural: Zoos, cognate_en: true, hints: { visual: "🦁🐘", mono: "🦁", native: "zoológico" } }
+- { lemma: See, pos: noun, gender: m, plural: Seen, cognate_en: true, hints: { visual: "🏞️🚣", mono: "🏞️", native: "lago" } }
+- { lemma: Boot, pos: noun, gender: n, plural: Boote, cognate_en: true, hints: { visual: "🚣", mono: "🚣", native: "barco" } }
+- { lemma: Regen, pos: noun, gender: m, cognate_en: true, hints: { visual: "🌧️", mono: "🌧️ Es regnet: Regen!", native: "chuva" } }
+- { lemma: Schirm, pos: noun, gender: m, plural: Schirme, hints: { visual: "☂️", mono: "☂️ Es regnet. Ich brauche einen Schirm.", native: "guarda-chuva" } }
+- { lemma: Straßenbahn, pos: noun, gender: f, plural: Straßenbahnen, hints: { visual: "🚋", mono: "🚋 nicht Bus, nicht Zug: Straßenbahn", native: "bonde" } }
+- { lemma: Eis, pos: noun, gender: n, cognate_en: true, hints: { visual: "🍦", mono: "🍦", native: "sorvete; gelo" } }
+- { lemma: am liebsten, pos: chunk, pattern: [am, liebsten], grammar: [komparativ], hints: { visual: "🥇❤️", mono: "Ich trinke gern Tee, lieber Kaffee, Am liebsten trinke ich Wein.", native: "de preferência, o que mais gosto" } }
+- { lemma: langweilig, pos: adj, hints: { visual: "🥱", mono: "🥱 nicht interessant", native: "chato, entediante" } }
+- { lemma: interessant, pos: adj, cognate_en: true, hints: { visual: "🤩", mono: "🤩", native: "interessante" } }
+- { lemma: sonnig, pos: adj, cognate_en: true, hints: { visual: "☀️", mono: "☀️", native: "ensolarado" } }
+- lemma: besichtigen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [besichtige, besichtigst, besichtigt, { f: besichtigten, g: [praeteritum] }]
+  hints: { visual: "👀🏛️", mono: "👀 Wir gehen in die Altstadt und sehen viel: Wir besichtigen die Altstadt.", native: "visitar (lugar turístico)" }
+- lemma: mieten
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [miete, mietest, mietet, { f: mieteten, g: [praeteritum] }]
+  hints: { visual: "💶🔑", mono: "💶 Das Boot ist nicht mein Boot. Ich zahle 10 Euro, und ich habe das Boot eine Stunde: Ich miete das Boot.", native: "alugar" }
+- lemma: wandern
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [wandere, wanderst, wandert, { f: wanderten, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "🥾⛰️", mono: "🥾", native: "fazer trilha, caminhar" }
+- { lemma: Plan, pos: noun, gender: m, plural: Pläne, cognate_en: true, hints: { visual: "🗒️", mono: "🗒️", native: "plano" } }
+- lemma: dein
+  pos: art
+  forms: [deine, { f: deinen, g: [akkusativ_artikel] }, { f: deinem, g: [dativ] }, deiner, deines]
+  hints: { visual: "🫵📦", mono: "🙋 mein Fahrrad, 🫵 dein Fahrrad", native: "teu, tua (seu, sua)" }
+- { lemma: nur, pos: adv, hints: { visual: "☝️", mono: "☝️ Ich habe 1 Euro, nicht 10 Euro: nur 1 Euro.", native: "só, apenas" } }
