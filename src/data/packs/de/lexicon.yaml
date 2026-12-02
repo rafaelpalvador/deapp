@@ -44,7 +44,7 @@
 - { lemma: Winter, pos: noun, gender: m, plural: Winter, cognate_en: true, hints: { visual: "❄️", mono: "❄️", native: "inverno" } }
 - { lemma: Mann, pos: noun, gender: m, plural: Männer, cognate_en: true, hints: { visual: "👨", mono: "👨", native: "homem" } }
 - { lemma: Familie, pos: noun, gender: f, plural: Familien, cognate_en: true, hints: { visual: "👨‍👩‍👧", mono: "👨‍👩‍👧", native: "família" } }
-- { lemma: gut, pos: adj, forms: [{ f: besser, g: [komparativ] }], cognate_en: true, hints: { visual: "👍", mono: "👍", native: "bom, bem" } }
+- { lemma: gut, pos: adj, forms: [{ f: besser, g: [komparativ] }, { f: beste, g: [komparativ] }, { f: besten, g: [komparativ] }], cognate_en: true, hints: { visual: "👍", mono: "👍", native: "bom, bem" } }
 - { lemma: alt, pos: adj, cognate_en: true, hints: { visual: "👴", mono: "👴", native: "velho" } }
 - { lemma: neu, pos: adj, cognate_en: true, hints: { visual: "✨", mono: "✨", native: "novo" } }
 - { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
@@ -388,7 +388,7 @@
 - { lemma: Geschenk, pos: noun, gender: n, plural: Geschenke, hints: { visual: "🎁", mono: "🎁", native: "presente" } }
 - { lemma: Blume, pos: noun, gender: f, plural: Blumen, cognate_en: true, hints: { visual: "🌷", mono: "🌷", native: "flor" } }
 - { lemma: Gast, pos: noun, gender: m, plural: Gäste, hints: { visual: "🧑‍🤝‍🧑🎉", mono: "🎉 Frau @Weber hat ein Fest. Viele Gäste kommen.", native: "convidado, hóspede" } }
-- { lemma: Jahr, pos: noun, gender: n, plural: Jahre, cognate_en: true, hints: { visual: "📆", mono: "📆 12 Monate: ein Jahr.", native: "ano" } }
+- { lemma: Jahr, pos: noun, gender: n, plural: Jahre, cognate_en: true, forms: [{ f: Jahres, g: [genitiv] }], hints: { visual: "📆", mono: "📆 12 Monate: ein Jahr.", native: "ano" } }
 - { lemma: Wein, pos: noun, gender: m, plural: Weine, cognate_en: true, hints: { visual: "🍷", mono: "🍷", native: "vinho" } }
 - { lemma: Prüfung, pos: noun, gender: f, plural: Prüfungen, hints: { visual: "📝✅", mono: "📝 Montag haben wir im Kurs eine Prüfung. Ich muss viel lernen.", native: "prova, exame" } }
 - { lemma: für, pos: prep, hints: { visual: "🎁➡️🙋", mono: "🎁 Das Geschenk ist für Frau @Weber.", native: "para, por" } }
@@ -489,7 +489,7 @@
 - { lemma: Dienstag, pos: noun, gender: m, plural: Dienstage, hints: { visual: "📅2️⃣", mono: "📅 Montag, Dienstag, Mittwoch", native: "terça-feira" } }
 - { lemma: Mittwoch, pos: noun, gender: m, plural: Mittwoche, hints: { visual: "📅3️⃣", mono: "📅 Dienstag, Mittwoch, Donnerstag", native: "quarta-feira" } }
 - { lemma: Donnerstag, pos: noun, gender: m, plural: Donnerstage, hints: { visual: "📅4️⃣", mono: "📅 Mittwoch, Donnerstag, Freitag", native: "quinta-feira" } }
-- { lemma: Abend, pos: noun, gender: m, plural: Abende, hints: { visual: "🌆", mono: "🌆 18 Uhr, 19 Uhr, 20 Uhr: Das ist der Abend.", native: "noite (início), fim de tarde" } }
+- { lemma: Abend, pos: noun, gender: m, plural: Abende, forms: [{ f: Abends, g: [genitiv] }], hints: { visual: "🌆", mono: "🌆 18 Uhr, 19 Uhr, 20 Uhr: Das ist der Abend.", native: "noite (início), fim de tarde" } }
 - { lemma: Mittag, pos: noun, gender: m, plural: Mittage, hints: { visual: "🕛🍽️", mono: "🕛 12 Uhr: Mittag", native: "meio-dia" } }
 - lemma: jeder
   pos: art
@@ -839,3 +839,27 @@
   forms: [lache, lachst, lacht, { f: lachte, g: [praeteritum] }, { f: lachten, g: [praeteritum] }]
   cognate_en: true
   hints: { visual: "😂", mono: "😂", native: "rir" }
+# --- Capítulo 20: Ein Jahr (B1) ---
+- { lemma: Zukunft, pos: noun, gender: f, hints: { visual: "🔮", mono: "🔮 Heute, morgen, nächstes Jahr: Das ist die Zukunft.", native: "futuro" } }
+- { lemma: Rede, pos: noun, gender: f, plural: Reden, hints: { visual: "🎤", mono: "🎤 Ich stehe vor den Freunden und spreche: Das ist eine Rede.", native: "discurso" } }
+- { lemma: Ende, pos: noun, gender: n, cognate_en: true, hints: { visual: "🏁", mono: "🏁", native: "fim" } }
+- { lemma: Anfang, pos: noun, gender: m, plural: Anfänge, hints: { visual: "🚦", mono: "🚦 Der Anfang ist vor dem Ende.", native: "começo, início" } }
+- { lemma: stolz, pos: adj, hints: { visual: "😌🏆", mono: "😌 Ich habe die Prüfung bestanden! Ich bin froh und stolz.", native: "orgulhoso" } }
+- { lemma: nächste, pos: adj, auto: false, forms: [nächste, nächsten, nächster, nächstes], hints: { visual: "➡️📆", mono: "➡️ 2026, dann 2027: Das ist das nächste Jahr.", native: "próximo" } }
+- lemma: hoffen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [hoffe, hoffst, hofft, { f: gehofft, g: [perfekt_haben] }, { f: hoffte, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "🤞", mono: "🤞", native: "esperar (ter esperança)" }
+- { lemma: Party, pos: noun, gender: f, plural: Partys, cognate_en: true, hints: { visual: "🎉", mono: "🎉", native: "festa" } }
+- lemma: bestehen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [bestehe, bestehst, besteht, { f: bestanden, g: [perfekt_haben] }]
+  hints: { visual: "✅📝", mono: "✅ Die Prüfung ist gut: Ich bestehe die Prüfung.", native: "passar (numa prova)" }
+- lemma: halten
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [halte, hältst, hält, { f: gehalten, g: [perfekt_haben] }, { f: hielt, g: [praeteritum] }]
+  hints: { visual: "✋🎤", mono: "🎤 eine Rede halten", native: "segurar; (discurso) fazer" }

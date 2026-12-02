@@ -148,7 +148,7 @@ describe('missões do A2 e B1', () => {
   });
 
   it('todo diálogo offline do A2 tem caminho até o fim', () => {
-    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12', 'de_b1_ch13', 'de_b1_ch14', 'de_b1_ch15', 'de_b1_ch16']) {
+    for (const id of ['de_a2_ch06', 'de_a2_ch07', 'de_a2_ch08', 'de_a2_ch09', 'de_a2_ch10', 'de_a2_ch11', 'de_a2_ch12', 'de_b1_ch13', 'de_b1_ch14', 'de_b1_ch15', 'de_b1_ch16', 'de_b1_ch17', 'de_b1_ch18', 'de_b1_ch19', 'de_b1_ch20']) {
       const d = byId(id).voice_mission!.offline!;
       expect(dialoguePaths(d).length).toBeGreaterThan(0);
     }
@@ -163,6 +163,10 @@ describe('missões do A2 e B1', () => {
     ['de_b1_ch14', 'Die Gitarre ist in der Nacht laut. Wenn Sie bis 22 Uhr üben, kann ich schlafen.'],
     ['de_b1_ch15', 'Ich möchte die Anmeldung machen. Brauchen Sie den Pass und den Mietvertrag?'],
     ['de_b1_ch16', 'Entschuldigung, wo ist der Bahnhof? An der Ampel links oder rechts?'],
+    ['de_b1_ch17', 'Wir könnten am Samstag einen Ausflug in die Altstadt machen, wenn das Wetter gut ist.'],
+    ['de_b1_ch18', 'Ich bin zuverlässig und pünktlich. Deshalb möchte ich die Stelle.'],
+    ['de_b1_ch19', 'Ich fühle mich einsam, weil ich Heimweh habe.'],
+    ['de_b1_ch20', 'Nächstes Jahr werde ich die Prüfung machen.'],
   ])('a missão de %s aceita uma resposta típica', (id, utterance) => {
     const a = analyzeUtterance(utterance, lexicon, missionNames(pack));
     expect(a.unknownForms).toEqual([]);
