@@ -1,0 +1,27 @@
+id: ch13_krueger
+start: hallo
+fallback: "Wie bitte? Wann haben Sie Zeit, @Ana?"
+nodes:
+  hallo:
+    npc: "Guten Tag, @Ana! Wir machen die Schichten für die Woche. Wann können Sie arbeiten?"
+    options:
+      - { say: "Montag und Mittwoch kann ich arbeiten.", next: wochenende }
+      - { say: "Dienstag und Donnerstag habe ich Kurs. Montag habe ich Zeit.", next: wochenende }
+  wochenende:
+    npc: "Gut. Und Samstag? Das Café ist Samstag immer voll."
+    options:
+      - { say: "Samstag kann ich arbeiten, aber Sonntag möchte ich frei haben.", next: gestern }
+      - { say: "Ja, Samstag habe ich Zeit.", next: gestern }
+  gestern:
+    npc: "Gut. Und wie war die Schicht gestern?"
+    options:
+      - { say: "Die Schicht war ruhig. Es kamen nicht viele Kunden.", next: kunde }
+      - { say: "Das Café war voll, und wir hatten keine Pause.", next: kunde }
+  kunde:
+    npc: "Und die Kunden? Waren die Kunden gut?"
+    options:
+      - { say: "Ein Kunde war laut, aber @Jonas blieb ruhig.", next: ende }
+      - { say: "Ja, die Kunden waren gut.", next: ende }
+  ende:
+    npc: "Gut gemacht, @Ana! Danke."
+    end: true

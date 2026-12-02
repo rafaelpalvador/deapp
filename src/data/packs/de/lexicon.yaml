@@ -49,9 +49,9 @@
 - { lemma: neu, pos: adj, cognate_en: true, hints: { visual: "✨", mono: "✨", native: "novo" } }
 - { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
 - { lemma: kalt, pos: adj, cognate_en: true, hints: { visual: "🥶", mono: "🥶", native: "frio" } }
-- { lemma: trinken, pos: verb, grammar: [praesens_regular], forms: [trinke, trinkst, trinkt, { f: getrunken, g: [perfekt_haben] }, { f: trink, g: [imperativ] }], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
-- { lemma: bringen, pos: verb, grammar: [praesens_regular], forms: [bringe, bringst, bringt, { f: gebracht, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
-- { lemma: finden, pos: verb, grammar: [praesens_regular], forms: [finde, findest, findet, { f: gefunden, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🔍✅", mono: "🔍✅", native: "encontrar, achar" } }
+- { lemma: trinken, pos: verb, grammar: [praesens_regular], forms: [trinke, trinkst, trinkt, { f: getrunken, g: [perfekt_haben] }, { f: trink, g: [imperativ] }, { f: trank, g: [praeteritum] }, { f: tranken, g: [praeteritum] }], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
+- { lemma: bringen, pos: verb, grammar: [praesens_regular], forms: [bringe, bringst, bringt, { f: gebracht, g: [perfekt_haben] }, { f: brachte, g: [praeteritum] }], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
+- { lemma: finden, pos: verb, grammar: [praesens_regular], forms: [finde, findest, findet, { f: gefunden, g: [perfekt_haben] }, { f: fand, g: [praeteritum] }, { f: fanden, g: [praeteritum] }], cognate_en: true, hints: { visual: "🔍✅", mono: "🔍✅", native: "encontrar, achar" } }
 - lemma: mein
   pos: pron
   forms: [meine, { f: meinen, g: [akkusativ_artikel] }, { f: meinem, g: [dativ] }, meiner, meines]
@@ -110,7 +110,7 @@
 - lemma: zahlen
   pos: verb
   grammar: [praesens_regular]
-  forms: [zahle, zahlst, zahlt, { f: gezahlt, g: [perfekt_haben] }]
+  forms: [zahle, zahlst, zahlt, { f: gezahlt, g: [perfekt_haben] }, { f: zahlte, g: [praeteritum] }]
   hints: { visual: "💶➡️", mono: "💶➡️ Ich zahle 5 Euro.", native: "pagar" }
 - { lemma: Euro, pos: noun, gender: m, hints: { visual: "💶", mono: "💶 €", native: "euro" } }
 - { lemma: Kuchen, pos: noun, gender: m, plural: Kuchen, hints: { visual: "🍰", mono: "🍰 der Kuchen", native: "bolo, torta" } }
@@ -140,7 +140,7 @@
 - lemma: kaufen
   pos: verb
   grammar: [praesens_regular]
-  forms: [kaufe, kaufst, kauft, { f: gekauft, g: [perfekt_haben] }]
+  forms: [kaufe, kaufst, kauft, { f: gekauft, g: [perfekt_haben] }, { f: kaufte, g: [praeteritum] }]
   hints: { visual: "🛒💶", mono: "🛒💶 Ich kaufe Brot und zahle 2 Euro.", native: "comprar" }
 - { lemma: viel, pos: adj, hints: { visual: "🍎🍎🍎🍎", mono: "🍎 ↔ 🍎🍎🍎🍎🍎 viele Äpfel", native: "muito(s)" } }
 - { lemma: wir, pos: pron, forms: [uns], hints: { visual: "🙋🙋‍♂️", mono: "🙋 ich + 🙋‍♂️ du = wir", native: "nós" } }
@@ -149,7 +149,7 @@
 - { lemma: dort, pos: adv, hints: { visual: "👉📍", mono: "📍 hier ↔ dort 👉", native: "lá, ali" } }
 
 # --- Capítulo 4: Der Kurs ---
-- { lemma: lernen, pos: verb, grammar: [praesens_regular], forms: [lerne, lernst, lernt, { f: gelernt, g: [perfekt_haben] }, { f: lern, g: [imperativ] }], cognate_en: true, hints: { visual: "📚🧠", mono: "📚🧠", native: "aprender, estudar" } }
+- { lemma: lernen, pos: verb, grammar: [praesens_regular], forms: [lerne, lernst, lernt, { f: gelernt, g: [perfekt_haben] }, { f: lern, g: [imperativ] }, { f: lernte, g: [praeteritum] }, { f: lernten, g: [praeteritum] }], cognate_en: true, hints: { visual: "📚🧠", mono: "📚🧠", native: "aprender, estudar" } }
 - { lemma: Kurs, pos: noun, gender: m, plural: Kurse, hints: { visual: "🏫📚", mono: "🏫📚 Wir lernen Deutsch. Der Kurs ist um 9 Uhr.", native: "curso" } }
 - { lemma: Deutsch, pos: noun, gender: n, hints: { visual: "🇩🇪💬", mono: "🇩🇪💬 Ich lerne Deutsch.", native: "alemão (língua)" } }
 - { lemma: Uhr, pos: noun, gender: f, plural: Uhren, hints: { visual: "🕗", mono: "🕗 8 Uhr", native: "relógio; hora (8 Uhr = 8 horas)" } }
@@ -163,12 +163,12 @@
 - lemma: kommen
   pos: verb
   grammar: [praesens_regular]
-  forms: [komme, kommst, kommt, { f: gekommen, g: [perfekt_sein] }, { f: komm, g: [imperativ] }]
+  forms: [komme, kommst, kommt, { f: gekommen, g: [perfekt_sein] }, { f: komm, g: [imperativ] }, { f: kam, g: [praeteritum] }, { f: kamen, g: [praeteritum] }]
   hints: { visual: "🚶➡️📍", mono: "🚶➡️📍 Ich komme um 9 Uhr.", native: "vir, chegar" }
 - lemma: stehen
   pos: verb
   grammar: [praesens_regular]
-  forms: [stehe, stehst, steht]
+  forms: [stehe, stehst, steht, { f: stand, g: [praeteritum] }]
   hints: { visual: "🧍", native: "estar de pé" }
 - lemma: aufstehen
   pos: verb
@@ -193,12 +193,12 @@
 - lemma: können
   pos: verb
   grammar: [modalverben]
-  forms: [kann, kannst, könnt]
+  forms: [kann, kannst, könnt, { f: konnte, g: [praeteritum] }, { f: konnten, g: [praeteritum] }]
   hints: { visual: "💪✅", mono: "💪✅ Ich kann Deutsch lernen.", native: "poder, conseguir" }
 - lemma: müssen
   pos: verb
   grammar: [modalverben]
-  forms: [muss, musst, müsst]
+  forms: [muss, musst, müsst, { f: musste, g: [praeteritum] }, { f: mussten, g: [praeteritum] }]
   hints: { visual: "❗👉", mono: "❗ Der Kurs ist um 9 Uhr. Ich muss um 7 Uhr aufstehen.", native: "ter de, precisar" }
 - { lemma: nicht, pos: part, grammar: [negation], hints: { visual: "🚫", mono: "🚫 Der Tisch ist frei. ↔ Der Tisch ist nicht frei.", native: "não (nega verbo, adjetivo)" } }
 - lemma: kein
@@ -212,21 +212,21 @@
 - lemma: warten
   pos: verb
   grammar: [praesens_regular]
-  forms: [warte, wartest, wartet, { f: gewartet, g: [perfekt_haben] }]
+  forms: [warte, wartest, wartet, { f: gewartet, g: [perfekt_haben] }, { f: wartete, g: [praeteritum] }]
   hints: { visual: "⏳🧍", mono: "⏳🧍 Der Techniker kommt morgen. Ich warte.", native: "esperar" }
 - lemma: machen
   pos: verb
   grammar: [praesens_regular]
-  forms: [mache, machst, macht, { f: gemacht, g: [perfekt_haben] }]
+  forms: [mache, machst, macht, { f: gemacht, g: [perfekt_haben] }, { f: machte, g: [praeteritum] }, { f: machten, g: [praeteritum] }]
   hints: { visual: "🛠️", mono: "🛠️ Was machst du heute? Ich lerne Deutsch.", native: "fazer" }
 - { lemma: aber, pos: conj, hints: { visual: "↔️", mono: "Das Zimmer ist klein, aber gut.", native: "mas" } }
 - { lemma: sehr, pos: adv, hints: { visual: "➕➕", mono: "🥶 kalt → 🥶🥶 sehr kalt", native: "muito (intensidade)" } }
 
 # --- Capítulo 6: Das Wochenende (A2) ---
-- { lemma: hören, pos: verb, grammar: [praesens_regular], forms: [höre, hörst, hört, { f: gehört, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "👂🎵", mono: "👂🎵", native: "ouvir" } }
-- { lemma: kochen, pos: verb, grammar: [praesens_regular], forms: [koche, kochst, kocht, { f: gekocht, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "👩‍🍳", mono: "👩‍🍳🍲", native: "cozinhar" } }
-- { lemma: sehen, pos: verb, grammar: [praesens_regular], forms: [sehe, { f: siehst, g: [praesens_vokalwechsel] }, { f: sieht, g: [praesens_vokalwechsel] }, { f: gesehen, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "👀", mono: "👀", native: "ver" } }
-- { lemma: regnen, pos: verb, grammar: [praesens_regular], forms: [regnet, { f: geregnet, g: [perfekt_haben] }], cognate_en: true, hints: { visual: "🌧️", mono: "🌧️", native: "chover" } }
+- { lemma: hören, pos: verb, grammar: [praesens_regular], forms: [höre, hörst, hört, { f: gehört, g: [perfekt_haben] }, { f: hörte, g: [praeteritum] }], cognate_en: true, hints: { visual: "👂🎵", mono: "👂🎵", native: "ouvir" } }
+- { lemma: kochen, pos: verb, grammar: [praesens_regular], forms: [koche, kochst, kocht, { f: gekocht, g: [perfekt_haben] }, { f: kochte, g: [praeteritum] }, { f: kochten, g: [praeteritum] }], cognate_en: true, hints: { visual: "👩‍🍳", mono: "👩‍🍳🍲", native: "cozinhar" } }
+- { lemma: sehen, pos: verb, grammar: [praesens_regular], forms: [sehe, { f: siehst, g: [praesens_vokalwechsel] }, { f: sieht, g: [praesens_vokalwechsel] }, { f: gesehen, g: [perfekt_haben] }, { f: sah, g: [praeteritum] }, { f: sahen, g: [praeteritum] }], cognate_en: true, hints: { visual: "👀", mono: "👀", native: "ver" } }
+- { lemma: regnen, pos: verb, grammar: [praesens_regular], forms: [regnet, { f: geregnet, g: [perfekt_haben] }, { f: regnete, g: [praeteritum] }], cognate_en: true, hints: { visual: "🌧️", mono: "🌧️", native: "chover" } }
 - { lemma: Film, pos: noun, gender: m, plural: Filme, cognate_en: true, hints: { visual: "🎬", mono: "🎬", native: "filme" } }
 - { lemma: Fußball, pos: noun, gender: m, cognate_en: true, hints: { visual: "⚽", mono: "⚽", native: "futebol" } }
 - { lemma: Wetter, pos: noun, gender: n, cognate_en: true, hints: { visual: "🌦️", mono: "🌦️", native: "tempo (clima)" } }
@@ -242,34 +242,34 @@
 - lemma: spielen
   pos: verb
   grammar: [praesens_regular]
-  forms: [spiele, spielst, spielt, { f: gespielt, g: [perfekt_haben] }]
+  forms: [spiele, spielst, spielt, { f: gespielt, g: [perfekt_haben] }, { f: spielte, g: [praeteritum] }]
   hints: { visual: "⚽🎮", mono: "⚽ Wir spielen Fußball.", native: "jogar, brincar, tocar" }
 - lemma: besuchen
   pos: verb
   grammar: [praesens_regular]
-  forms: [besuche, besuchst, besucht]
+  forms: [besuche, besuchst, besucht, { f: besuchte, g: [praeteritum] }]
   hints: { visual: "🚪🙋", mono: "🚪🙋 @Lena ist zu Hause. Ich komme: Ich besuche @Lena.", native: "visitar" }
 - lemma: essen
   pos: verb
   grammar: [praesens_regular]
-  forms: [esse, { f: isst, g: [praesens_vokalwechsel] }, { f: gegessen, g: [perfekt_haben] }]
+  forms: [esse, { f: isst, g: [praesens_vokalwechsel] }, { f: gegessen, g: [perfekt_haben] }, { f: aß, g: [praeteritum] }, { f: aßen, g: [praeteritum] }]
   hints: { visual: "🍽️", mono: "🍽️ Ich esse Brot und Käse.", native: "comer" }
 - lemma: lesen
   pos: verb
   grammar: [praesens_regular]
-  forms: [lese, { f: liest, g: [praesens_vokalwechsel] }, { f: gelesen, g: [perfekt_haben] }]
+  forms: [lese, { f: liest, g: [praesens_vokalwechsel] }, { f: gelesen, g: [perfekt_haben] }, { f: las, g: [praeteritum] }]
   hints: { visual: "📖👀", mono: "📖👀 Ich lese ein Buch.", native: "ler" }
 - lemma: schlafen
   pos: verb
   grammar: [praesens_regular]
-  forms: [schlafe, { f: schläfst, g: [praesens_vokalwechsel] }, { f: schläft, g: [praesens_vokalwechsel] }, { f: geschlafen, g: [perfekt_haben] }, { f: schlaf, g: [imperativ] }]
+  forms: [schlafe, { f: schläfst, g: [praesens_vokalwechsel] }, { f: schläft, g: [praesens_vokalwechsel] }, { f: geschlafen, g: [perfekt_haben] }, { f: schlaf, g: [imperativ] }, { f: schlief, g: [praeteritum] }]
   hints: { visual: "😴🛏️", mono: "😴🛏️ Das Bett ist warm. Ich schlafe.", native: "dormir" }
 - { lemma: schön, pos: adj, forms: [{ f: schöner, g: [komparativ] }], hints: { visual: "🌸✨", mono: "☀️ Das Wetter ist schön. 🌧️ Das Wetter ist nicht schön.", native: "bonito, agradável" } }
 - { lemma: toll, pos: adj, hints: { visual: "🤩", mono: "🤩 sehr gut!", native: "ótimo, incrível" } }
 - { lemma: lange, pos: adv, hints: { visual: "⏳⏳", mono: "😴 22 Uhr → 10 Uhr: Ich schlafe lange.", native: "por muito tempo" } }
 - { lemma: oder, pos: conj, hints: { visual: "🔀", mono: "☕ oder 🍵? Kaffee oder Tee?", native: "ou" } }
 - { lemma: dann, pos: adv, hints: { visual: "1️⃣➡️2️⃣", mono: "Ich trinke einen Kaffee, und dann lerne ich.", native: "depois, então" } }
-- { lemma: er, pos: pron, forms: [{ f: ihn, g: [akkusativ_artikel] }], hints: { visual: "👨👉", mono: "Herr @Kaya? Er ist mein Nachbar.", native: "ele" } }
+- { lemma: er, pos: pron, forms: [{ f: ihn, g: [akkusativ_artikel] }, { f: ihm, g: [dativ] }], hints: { visual: "👨👉", mono: "Herr @Kaya? Er ist mein Nachbar.", native: "ele" } }
 - { lemma: es, pos: pron, hints: { visual: "👉📦", mono: "Das Wetter? Es regnet.", native: "ele, ela (coisa); (sujeito de regnen)" } }
 - { lemma: zu Hause, pos: chunk, pattern: [zu, Hause], hints: { visual: "🏠🧍", mono: "🏠 Ich bin zu Hause. Mein Zimmer ist hier.", native: "em casa" } }
 
@@ -289,17 +289,17 @@
 - lemma: fahren
   pos: verb
   grammar: [praesens_regular]
-  forms: [fahre, { f: fährst, g: [praesens_vokalwechsel] }, { f: fährt, g: [praesens_vokalwechsel] }, { f: gefahren, g: [perfekt_sein] }]
+  forms: [fahre, { f: fährst, g: [praesens_vokalwechsel] }, { f: fährt, g: [praesens_vokalwechsel] }, { f: gefahren, g: [perfekt_sein] }, { f: fuhr, g: [praeteritum] }, { f: fuhren, g: [praeteritum] }]
   hints: { visual: "🚆➡️", mono: "🚆➡️ Ich fahre nach @Berlin. Der Zug fährt.", native: "ir (de veículo), viajar" }
 - lemma: gehen
   pos: verb
   grammar: [praesens_regular]
-  forms: [gehe, gehst, geht, { f: gegangen, g: [perfekt_sein] }]
+  forms: [gehe, gehst, geht, { f: gegangen, g: [perfekt_sein] }, { f: ging, g: [praeteritum] }, { f: gingen, g: [praeteritum] }]
   hints: { visual: "🚶", mono: "🚶 Ich nehme kein Taxi. Ich gehe.", native: "ir (a pé), andar" }
 - lemma: nehmen
   pos: verb
   grammar: [praesens_regular]
-  forms: [nehme, { f: nimmst, g: [praesens_vokalwechsel] }, { f: nimmt, g: [praesens_vokalwechsel] }, { f: genommen, g: [perfekt_haben] }, { f: nimm, g: [imperativ] }]
+  forms: [nehme, { f: nimmst, g: [praesens_vokalwechsel] }, { f: nimmt, g: [praesens_vokalwechsel] }, { f: genommen, g: [perfekt_haben] }, { f: nimm, g: [imperativ] }, { f: nahm, g: [praeteritum] }, { f: nahmen, g: [praeteritum] }]
   hints: { visual: "🤲", mono: "🤲 Ich nehme den Zug. Ich nehme ein Taxi.", native: "pegar, tomar" }
 - lemma: abfahren
   pos: verb
@@ -331,12 +331,12 @@
 - lemma: bleiben
   pos: verb
   grammar: [praesens_regular]
-  forms: [bleibe, bleibst, bleibt, { f: geblieben, g: [perfekt_sein] }, { f: bleib, g: [imperativ] }]
+  forms: [bleibe, bleibst, bleibt, { f: geblieben, g: [perfekt_sein] }, { f: bleib, g: [imperativ] }, { f: blieb, g: [praeteritum] }]
   hints: { visual: "🏠⏸️", mono: "🏠⏸️ Ich bin krank. Ich bleibe zu Hause.", native: "ficar, permanecer" }
 - lemma: helfen
   pos: verb
   grammar: [praesens_regular]
-  forms: [helfe, { f: hilfst, g: [praesens_vokalwechsel] }, { f: hilft, g: [praesens_vokalwechsel] }, { f: geholfen, g: [perfekt_haben] }]
+  forms: [helfe, { f: hilfst, g: [praesens_vokalwechsel] }, { f: hilft, g: [praesens_vokalwechsel] }, { f: geholfen, g: [perfekt_haben] }, { f: half, g: [praeteritum] }]
   cognate_en: true
   hints: { visual: "🤝", mono: "🤝", native: "ajudar" }
 
@@ -372,12 +372,12 @@
 - lemma: zeigen
   pos: verb
   grammar: [praesens_regular]
-  forms: [zeige, zeigst, zeigt, { f: gezeigt, g: [perfekt_haben] }]
+  forms: [zeige, zeigst, zeigt, { f: gezeigt, g: [perfekt_haben] }, { f: zeigte, g: [praeteritum] }]
   hints: { visual: "👉👀", mono: "👉 Herr @Hoffmann zeigt die Küche: „Hier ist die Küche.“", native: "mostrar" }
 - lemma: sagen
   pos: verb
   grammar: [praesens_regular]
-  forms: [sage, sagst, sagt, { f: gesagt, g: [perfekt_haben] }]
+  forms: [sage, sagst, sagt, { f: gesagt, g: [perfekt_haben] }, { f: sagte, g: [praeteritum] }, { f: sagten, g: [praeteritum] }]
   cognate_en: true
   hints: { visual: "🗣️💬", mono: "🗣️💬", native: "dizer" }
 
@@ -397,12 +397,12 @@
 - lemma: feiern
   pos: verb
   grammar: [praesens_regular]
-  forms: [feiere, feierst, feiert, { f: gefeiert, g: [perfekt_haben] }]
+  forms: [feiere, feierst, feiert, { f: gefeiert, g: [perfekt_haben] }, { f: feierte, g: [praeteritum] }]
   hints: { visual: "🥳", mono: "🥳 Wir haben ein Fest: Wir feiern!", native: "comemorar, festejar" }
 - lemma: tanzen
   pos: verb
   grammar: [praesens_regular]
-  forms: [tanze, tanzt, { f: getanzt, g: [perfekt_haben] }]
+  forms: [tanze, tanzt, { f: getanzt, g: [perfekt_haben] }, { f: tanzte, g: [praeteritum] }]
   cognate_en: true
   hints: { visual: "💃", mono: "💃", native: "dançar" }
 - lemma: singen
@@ -418,7 +418,7 @@
 - lemma: wissen
   pos: verb
   grammar: [praesens_regular]
-  forms: [{ f: weiß, g: [praesens_vokalwechsel] }, { f: weißt, g: [praesens_vokalwechsel] }, wisst, { f: gewusst, g: [perfekt_haben] }]
+  forms: [{ f: weiß, g: [praesens_vokalwechsel] }, { f: weißt, g: [praesens_vokalwechsel] }, wisst, { f: gewusst, g: [perfekt_haben] }, { f: wusste, g: [praeteritum] }]
   hints: { visual: "🧠✅", mono: "„Wann ist die Prüfung?“ – „Ich weiß es: Montag!“", native: "saber" }
 
 # --- Capítulo 11: Der Job (A2) ---
@@ -438,12 +438,12 @@
 - lemma: arbeiten
   pos: verb
   grammar: [praesens_regular]
-  forms: [arbeite, arbeitest, arbeitet, { f: gearbeitet, g: [perfekt_haben] }]
+  forms: [arbeite, arbeitest, arbeitet, { f: gearbeitet, g: [perfekt_haben] }, { f: arbeitete, g: [praeteritum] }, { f: arbeiteten, g: [praeteritum] }]
   hints: { visual: "👷💼", mono: "💼 Ich habe einen Job. Ich arbeite.", native: "trabalhar" }
 - lemma: sprechen
   pos: verb
   grammar: [praesens_regular]
-  forms: [spreche, { f: sprichst, g: [praesens_vokalwechsel] }, { f: spricht, g: [praesens_vokalwechsel] }, { f: gesprochen, g: [perfekt_haben] }]
+  forms: [spreche, { f: sprichst, g: [praesens_vokalwechsel] }, { f: spricht, g: [praesens_vokalwechsel] }, { f: gesprochen, g: [perfekt_haben] }, { f: sprach, g: [praeteritum] }, { f: sprachen, g: [praeteritum] }]
   hints: { visual: "🗣️", mono: "🗣️ Ich spreche Deutsch.", native: "falar" }
 - lemma: verdienen
   pos: verb
@@ -456,7 +456,7 @@
 - lemma: schreiben
   pos: verb
   grammar: [praesens_regular]
-  forms: [schreibe, schreibst, schreibt, { f: geschrieben, g: [perfekt_haben] }]
+  forms: [schreibe, schreibst, schreibt, { f: geschrieben, g: [perfekt_haben] }, { f: schrieb, g: [praeteritum] }, { f: schrieben, g: [praeteritum] }]
   hints: { visual: "✍️", mono: "✍️📄 Ich schreibe den Lebenslauf.", native: "escrever" }
 
 # --- Capítulo 12: Abschied (A2) ---
@@ -482,3 +482,53 @@
   grammar: [trennbare_verben]
   forms: [{ f: zurückgefahren, g: [perfekt_sein] }]
   hints: { visual: "🚆⬅️", mono: "🚆⬅️ @Lena fährt nach @Polen zurück.", native: "voltar (de viagem)" }
+
+# --- Capítulo 13: Der neue Alltag (B1) ---
+- { lemma: Alltag, pos: noun, gender: m, plural: Alltage, hints: { visual: "🔁📅", mono: "🔁 Jeden Tag: aufstehen, arbeiten, lernen, schlafen. Das ist der Alltag.", native: "dia a dia, rotina" } }
+- { lemma: Tagebuch, pos: noun, gender: n, plural: Tagebücher, hints: { visual: "📔✍️", mono: "📔 Jeden Abend schreibe ich: Was habe ich heute gemacht?", native: "diário" } }
+- { lemma: Dienstag, pos: noun, gender: m, plural: Dienstage, hints: { visual: "📅2️⃣", mono: "📅 Montag, Dienstag, Mittwoch", native: "terça-feira" } }
+- { lemma: Mittwoch, pos: noun, gender: m, plural: Mittwoche, hints: { visual: "📅3️⃣", mono: "📅 Dienstag, Mittwoch, Donnerstag", native: "quarta-feira" } }
+- { lemma: Donnerstag, pos: noun, gender: m, plural: Donnerstage, hints: { visual: "📅4️⃣", mono: "📅 Mittwoch, Donnerstag, Freitag", native: "quinta-feira" } }
+- { lemma: Abend, pos: noun, gender: m, plural: Abende, hints: { visual: "🌆", mono: "🌆 18 Uhr, 19 Uhr, 20 Uhr: Das ist der Abend.", native: "noite (início), fim de tarde" } }
+- { lemma: Mittag, pos: noun, gender: m, plural: Mittage, hints: { visual: "🕛🍽️", mono: "🕛 12 Uhr: Mittag", native: "meio-dia" } }
+- lemma: jeder
+  pos: art
+  forms: [jede, jeden, jedem, jedes]
+  hints: { visual: "🔁", mono: "🔁 Montag, Dienstag, Mittwoch …: jeden Tag", native: "cada, todo" }
+- { lemma: man, pos: pron, hints: { visual: "👥", mono: "👥 Im Café trinkt man Kaffee.", native: "a gente, se (impessoal)" } }
+- { lemma: schon, pos: adv, hints: { visual: "✅⏱️", mono: "⏱️ Es ist 7 Uhr, und @Jonas ist schon hier.", native: "já" } }
+- { lemma: noch, pos: adv, hints: { visual: "⏳", mono: "⏳ Es ist 23 Uhr. Ich lerne noch.", native: "ainda; mais" } }
+- { lemma: immer, pos: adv, hints: { visual: "♾️", mono: "♾️ Jeden Tag: immer", native: "sempre" } }
+- { lemma: oft, pos: adv, hints: { visual: "🔁🔁", mono: "🔁🔁 Ich trinke oft Kaffee: jeden Tag 3 Tassen.", native: "frequentemente" } }
+- { lemma: manchmal, pos: adv, hints: { visual: "🔁❓", mono: "Ich trinke oft Kaffee. Manchmal trinke ich Tee.", native: "às vezes" } }
+- { lemma: nie, pos: adv, hints: { visual: "🚫♾️", mono: "immer ↔ nie", native: "nunca" } }
+- { lemma: zuerst, pos: adv, hints: { visual: "1️⃣", mono: "1️⃣ zuerst, 2️⃣ danach", native: "primeiro" } }
+- { lemma: danach, pos: adv, hints: { visual: "2️⃣", mono: "1️⃣ zuerst, 2️⃣ danach", native: "depois (disso)" } }
+- { lemma: endlich, pos: adv, hints: { visual: "😮‍💨✅", mono: "😮‍💨 Ich warte lange, lange … und endlich kommt der Bus!", native: "finalmente" } }
+- { lemma: Schicht, pos: noun, gender: f, plural: Schichten, hints: { visual: "🕗➡️🕑💼", mono: "💼 Ich arbeite 8 Uhr – 14 Uhr: Das ist meine Schicht.", native: "turno" } }
+- { lemma: Kunde, pos: noun, gender: m, plural: Kunden, hints: { visual: "🧑‍💼🛒", mono: "☕ Im Café: Ein Kunde kauft einen Kaffee.", native: "cliente" } }
+- { lemma: Kollege, pos: noun, gender: m, plural: Kollegen, hints: { visual: "🤝💼", mono: "💼 @Jonas und ich arbeiten zusammen: @Jonas ist mein Kollege.", native: "colega de trabalho" } }
+- { lemma: Tasse, pos: noun, gender: f, plural: Tassen, hints: { visual: "☕", mono: "☕ eine Tasse Kaffee", native: "xícara" } }
+- { lemma: Pause, pos: noun, gender: f, plural: Pausen, cognate_en: true, hints: { visual: "⏸️☕", mono: "⏸️", native: "intervalo, pausa" } }
+- { lemma: Spaß, pos: noun, gender: m, hints: { visual: "😄", mono: "😄 Die Arbeit ist toll: Die Arbeit macht Spaß!", native: "diversão (Spaß machen = ser divertido)" } }
+- { lemma: voll, pos: adj, hints: { visual: "🈵", mono: "🈵 Viele Kunden, kein Tisch frei: Das Café ist voll.", native: "cheio" } }
+- { lemma: fertig, pos: adj, hints: { visual: "✅", mono: "✅ Ich habe den Lebenslauf geschrieben. Der Lebenslauf ist fertig.", native: "pronto, terminado" } }
+- { lemma: laut, pos: adj, hints: { visual: "🔊", mono: "🔊 laut ↔ ruhig 🤫", native: "alto, barulhento" } }
+- { lemma: ruhig, pos: adj, hints: { visual: "🤫", mono: "🤫 ruhig ↔ laut 🔊", native: "calmo, silencioso" } }
+- lemma: beginnen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [beginne, beginnst, beginnt, { f: begann, g: [praeteritum] }, { f: begonnen, g: [perfekt_haben] }]
+  hints: { visual: "▶️", mono: "▶️ Der Kurs beginnt um 9 Uhr.", native: "começar" }
+- lemma: erzählen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [erzähle, erzählst, erzählt, { f: erzählte, g: [praeteritum] }, { f: erzählten, g: [praeteritum] }]
+  hints: { visual: "🗣️📖", mono: "🗣️ „Gestern war ich in @Berlin …“ – @Ana erzählt.", native: "contar (uma história)" }
+- lemma: denken
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [denke, denkst, denkt, { f: dachte, g: [praeteritum] }, { f: gedacht, g: [perfekt_haben] }]
+  cognate_en: true
+  hints: { visual: "🤔", mono: "🤔", native: "pensar" }
+- { lemma: so, pos: adv, hints: { visual: "👉✨", mono: "👉 Ich schreibe jeden Abend: So lerne ich viel.", native: "assim; tão" } }

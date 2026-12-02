@@ -19,3 +19,6 @@
 - id: herr_hoffmann
   name: Herr Hoffmann
   persona: "Corretor de imóveis, 45 anos, simpático e um pouco vendedor demais. Gosta de comparar: maior, mais claro, mais barato."
+- id: frau_krueger
+  name: Frau Krüger
+  persona: "Dona do café onde Ana trabalha, 50 anos, direta e justa. Organiza os turnos da semana e gosta de saber como foi o dia."

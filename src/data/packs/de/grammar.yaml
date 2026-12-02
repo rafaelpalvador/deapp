@@ -76,3 +76,48 @@
   level: B1
   requires: [dativ]
   label: "genitivo"
+- id: praeteritum
+  level: B1
+  requires: [praeteritum_sein_haben, perfekt_sein]
+  label: "Präteritum na narração (ging, kam, machte)"
+  example: "Gestern ging ich in den Park."
+- id: nebensatz_wenn
+  level: B1
+  requires: [nebensatz_weil]
+  label: "subordinadas com wenn/ob (condição, pergunta indireta)"
+  example: "Wenn es regnet, bleibe ich zu Hause."
+- id: zu_infinitiv
+  level: B1
+  requires: [modalverben]
+  label: "infinitivo com zu (um … zu, Lust … zu)"
+  example: "Ich habe keine Zeit, Deutsch zu lernen."
+- id: reflexive_verben
+  level: B1
+  requires: [akkusativ_artikel]
+  label: "verbos reflexivos (sich freuen, sich treffen)"
+  example: "Ich freue mich auf das Wochenende."
+- id: wechselpraepositionen
+  level: B1
+  requires: [dativ_praepositionen]
+  label: "preposições de duas vias (auf, an, über: Wo? / Wohin?)"
+  example: "Das Buch liegt auf dem Tisch. Ich lege das Buch auf den Tisch."
+- id: konjunktiv2
+  level: B1
+  requires: [modalverben, praeteritum_sein_haben]
+  label: "Konjunktiv II de cortesia e desejo (würde, hätte, wäre, könnte)"
+  example: "Ich hätte gern einen Kaffee. Könnten Sie mir helfen?"
+- id: relativsatz
+  level: B1
+  requires: [nebensatz_weil, dativ]
+  label: "orações relativas (der Mann, der …)"
+  example: "Das ist die Frau, die im Café arbeitet."
+- id: passiv_praesens
+  level: B1
+  requires: [perfekt_haben]
+  label: "voz passiva no presente (wird gemacht)"
+  example: "Das Formular wird hier abgegeben."
+- id: futur1
+  level: B1
+  requires: [praesens_regular]
+  label: "futuro com werden"
+  example: "Ich werde nächstes Jahr B2 machen."

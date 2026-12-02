@@ -1,0 +1,113 @@
+id: de_b1_ch13
+cefr: B1
+title: Der neue Alltag
+new_lemmas: [so, Alltag, Tagebuch, Dienstag, Mittwoch, Donnerstag, Abend, jeder, man, schon, noch, immer, oft, manchmal, nie, zuerst, danach, endlich, Schicht, Kunde, Kollege, Tasse, Spaß, voll, fertig, laut, ruhig, beginnen, erzählen]
+new_grammar: [praeteritum]
+scenes:
+  - id: tagebuch
+    image: ch13/tagebuch.webp
+    paragraphs:
+      - "@Lena ist in @Warschau, und ich bin in @Leipzig. Ich habe eine Wohnung, einen Job und einen Kurs. Das ist mein neuer Alltag."
+      - "Frau @Schulz hat im Kurs gesagt: „Schreiben Sie ein Tagebuch! Jeden Abend ein bisschen. So lernt man viel.“"
+      - "Ich kaufe ein Tagebuch, und ich beginne heute. Jeden Abend schreibe ich: Was habe ich gemacht? Wie war der Tag?"
+      - "Im Tagebuch schreibe ich: ich ging, ich kam, ich machte. Frau @Schulz sagt: „Im Tagebuch und im Buch schreibt man oft so.“"
+    next: montag
+
+  - id: montag
+    image: ch13/montag.webp
+    paragraphs:
+      - "Montag. Ich stand um 6 Uhr auf. Ich war noch sehr müde, aber ich trank zuerst einen Kaffee, und danach ging es mir gut."
+      - "Um 7 Uhr begann meine Schicht im Café. @Jonas war schon hier. @Jonas ist immer früh, und ich bin manchmal spät."
+      - "Zuerst machten wir Kaffee, und danach kamen die Kunden. Ein Kunde nahm immer 2 Tassen Kaffee. Ein Kunde nahm nie Kaffee, immer Tee."
+      - "Um 12 Uhr war das Café voll und laut. Wir hatten keine Pause. Ich brachte Kaffee, Kuchen und Wasser."
+      - "Um 14 Uhr war meine Schicht fertig. Endlich! Ich ging nach Hause, und ich schlief eine Stunde."
+      - "Dann, um 19 Uhr, lernte ich Deutsch. Danach schrieb ich das Tagebuch. Der Tag war voll, aber die Arbeit macht Spaß."
+    next: dienstag
+
+  - id: dienstag
+    image: ch13/dienstag.webp
+    paragraphs:
+      - "Dienstag. Heute hatte ich keine Schicht, aber ich hatte Kurs. Der Kurs begann um 9 Uhr."
+      - "Im Kurs @B1 sind wir 12. @Tom und @Maria sind auch hier."
+      - "Frau @Schulz erzählte: „Gestern ging ich in den Park. Es regnete, aber ich ging lange in den Park.“ Dann lernten wir: ging, regnete, hatte."
+      - "Dann erzählte jeder ein bisschen. @Tom erzählte: „Samstag fuhr ich nach @Berlin. Ich sah den @Reichstag.“"
+      - "Ich erzählte: „Gestern arbeitete ich im Café. Das Café war voll, und wir hatten keine Pause. Aber es machte Spaß.“"
+      - "Frau @Schulz: „Sehr gut, @Ana! Sie sprechen schon sehr gut.“"
+    next: mittwoch
+
+  - id: mittwoch
+    image: ch13/mittwoch.webp
+    paragraphs:
+      - "Mittwoch. Ich hatte die Schicht um 16 Uhr."
+      - "Um 20 Uhr ist das Café ruhig. Es kommen nicht viele Kunden. @Jonas und ich hatten Zeit, und @Jonas erzählte viel."
+      - "@Jonas erzählte: „Ich arbeite schon 4 Jahre hier. Zuerst war ich nicht gut. Ich brachte oft den Kaffee kalt!“"
+      - "Ein Kunde kam um 21 Uhr. Der Kunde war laut, und der Kunde trank viel Wein. @Jonas blieb ruhig, und ich blieb auch ruhig."
+      - "Um 22 Uhr war die Schicht endlich fertig. Ich war sehr müde, aber ich schrieb noch das Tagebuch."
+    next: donnerstag
+
+  - id: donnerstag
+    image: ch13/donnerstag.webp
+    paragraphs:
+      - "Donnerstag. Heute hatte ich frei: kein Kurs, keine Schicht. Was mache ich?"
+      - "@Jonas schrieb mir: „Ich habe um 15 Uhr Pause. Trinken wir einen Kaffee?“ Und Herr @Kaya sagte gestern: „Kommen Sie Donnerstag, wir kochen zusammen!“"
+    choices:
+      - text: "Ich trinke einen Kaffee mit @Jonas."
+        goto: jonas
+      - text: "Ich koche mit Herr @Kaya."
+        goto: kaya
+
+  - id: jonas
+    paragraphs:
+      - "Ich ging um 15 Uhr in das Café. @Jonas hatte Pause, und wir tranken eine Tasse Kaffee zusammen."
+      - "@Jonas erzählte: „Frau @Krüger braucht dich Samstag und Sonntag. Hast du Zeit?“ – „Ja, ich denke schon.“"
+    next: freitag
+
+  - id: kaya
+    paragraphs:
+      - "Herr @Kaya kam um 17 Uhr, und wir kochten zusammen: Pizza und Salat."
+      - "Herr @Kaya erzählte: „Ich wohne schon 20 Jahre in @Leipzig. Zuerst sprach ich kein Deutsch. Ich lernte jeden Abend.“"
+    next: freitag
+
+  - id: freitag
+    image: ch13/freitag.webp
+    paragraphs:
+      - "Freitag. Frau @Krüger kam um 8 Uhr in das Café. „@Ana, wir machen die Schichten für die Woche. Wann haben Sie Zeit?“"
+      - "„Montag habe ich Zeit. Dienstag und Donnerstag habe ich Kurs. Mittwoch kann ich um 16 Uhr arbeiten.“"
+      - "„Gut. Und das Wochenende?“ – „Samstag kann ich arbeiten. Sonntag möchte ich frei haben, weil ich lernen muss.“"
+      - "„Kein Problem. Und wie war die Schicht Mittwoch?“ – „Ruhig. Aber ein Kunde war sehr laut. @Jonas blieb ruhig, und dann ging der Kunde.“"
+      - "„Gut. Dann arbeiten Sie Montag, Mittwoch und Samstag. Montag beginnt die Schicht um 7 Uhr, und Mittwoch beginnt die Schicht um 16 Uhr.“ – „Okay, danke!“"
+      - "Frau @Krüger: „Gut gemacht! Sie arbeiten schon sehr gut, @Ana. Die Kunden finden Sie toll.“"
+    next: samstag
+
+  - id: samstag
+    image: ch13/samstag.webp
+    paragraphs:
+      - "Samstag. Das Café war schon um 9 Uhr voll. Samstag ist das Café immer voll, und man hat nie Zeit."
+      - "Zuerst kam eine Familie: 2 Tassen Kaffee, 2 Tassen Tee und viel Kuchen. Danach kamen noch 10 Kunden."
+      - "Ein Kunde wartete lange, und der Kunde war nicht froh. „Ich warte schon 20 Minuten!“ – „Entschuldigung! Der Kaffee ist fertig.“"
+      - "Mein Kollege @Jonas half mir. @Jonas ist ein sehr guter Kollege: @Jonas ist nie laut, und @Jonas ist immer ruhig."
+      - "Um 15 Uhr hatten wir endlich eine Pause. Wir tranken eine Tasse Kaffee, und @Jonas erzählte viel."
+      - "„Wie findest du den Alltag im Café?“ – „Der Alltag ist gut. Man arbeitet viel, aber man lernt auch viel.“"
+      - "„Und der Kurs?“ – „Der Kurs ist toll, aber ich muss noch viel lernen. So ist das: Man lernt nie fertig!“"
+      - "Um 18 Uhr war die Schicht endlich fertig. Ich ging nach Hause, ich aß eine Pizza, und ich schlief früh."
+    next: sonntag
+
+  - id: sonntag
+    image: ch13/sonntag.webp
+    paragraphs:
+      - "Sonntag. Ich lese das Tagebuch: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag. Jeder Tag war neu."
+      - "Manchmal war ich müde, und manchmal war das Café sehr voll. Aber die Arbeit macht Spaß, und der Kurs macht auch Spaß."
+      - "Um 20 Uhr schreibe ich: „Mein neuer Alltag ist gut. Ich habe Kollegen, Freunde und ein Tagebuch.“"
+      - "Ich denke oft: Wie war der Alltag in @São_Paulo? Ich arbeitete viel, und ich hatte oft keine Zeit. Hier arbeite ich auch viel, aber ich habe Zeit für Deutsch, für Freunde und für das Tagebuch."
+      - "Und @Lena? @Lena schreibt mir oft. Gestern schrieb @Lena: „Ich vermisse dich und @Leipzig! Ich komme wieder!“"
+      - "Dann schreibe ich @Lena: „Wie geht es dir? Ich schreibe ein Tagebuch, jeden Abend!“"
+
+voice_mission:
+  npc: frau_krueger
+  goal_pt: "Combine com a Frau Krüger os seus turnos da semana e conte como foi a sua última Schicht (no passado)."
+  success_criteria:
+    - any_lemma: [Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag, Schicht]
+      and_any: [arbeiten, können, Zeit, frei]
+    - any_lemma: [gestern, Kunde, voll, ruhig, laut]
+  max_turns: 7
+  offline_dialogue: ch13_krueger

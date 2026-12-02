@@ -564,3 +564,24 @@ Continua a história do A1: Ana conclui o curso em Leipzig. A partir do A2 a tra
 Novos NPCs (`npcs.yaml`): bilheteiro (Herr Braun), Ärztin (Frau Neumann), corretor (Herr Hoffmann); a chefe do café, Frau Krüger, aparece só no texto. Cada capítulo passa por `draft-chapter.ts` → revisão humana → `lint-pack`; microcenas do A2 (`micro/`) com os campos lexicais acima.
 
 **Pronto quando:** os capítulos 6 a 8 estão jogáveis e as métricas do A1 (§14) foram revisadas com a tabela 14.1.
+
+## 17. Arco B1: "Ein Jahr in Leipzig" (planejamento)
+
+Ana fica em Leipzig depois do A2: mora sozinha, trabalha no café da Frau Krüger e faz o curso B1. O B1 segue `CEFR.B1`: até 30 lemas novos por capítulo, cobertura ≥ 96%, frases de até 22 palavras, missões de 6 a 10 turnos, **sem** dicas iniciais e com a transcrição oculta. Cada capítulo: 5 a 7 cenas, 700 a 1.100 palavras.
+
+| Cap. | Título | Gramática nova | Campo lexical | Missão (NPC) |
+|---|---|---|---|---|
+| 13 | Der neue Alltag | `praeteritum` (ging, kam, machte) | rotina, trabalho no café, diário | **Frau Krüger**: combinar os horários da semana e contar como foi ontem |
+| 14 | Der Nachbar | `nebensatz_wenn` (wenn, ob) | barulho, regras da casa, vizinhança | **Herr Vogel**: resolver o barulho com educação ("Wenn Sie …, dann …") |
+| 15 | Das Amt | `zu_infinitiv`, `passiv_praesens` (reconhecimento) | prefeitura, formulário, documentos | **Frau Lindner** (Bürgeramt): fazer a Anmeldung e perguntar o que falta |
+| 16 | Das Fahrrad | `wechselpraepositionen` | bicicleta, cidade, direções, oficina | **Passant**: pedir e entender o caminho |
+| 17 | Besuch aus Warschau | `konjunktiv2` (würde, hätte, wäre, könnte) | planos, desejos, turismo | **Lena**: planejar o fim de semana com sugestões ("Wir könnten …") |
+| 18 | Die Bewerbung | `relativsatz` | profissão, carta de candidatura, qualidades | **Herr Becker** (RH): entrevista de emprego de verdade |
+| 19 | Heimweh | `reflexive_verben` | sentimentos, família, saudade | **Frau Weber**: falar do que sente e pedir conselho |
+| 20 | Ein Jahr | `futur1`, `genitiv` (reconhecimento) | balanço, planos, festa | **Jonas**: discurso curto na festa de um ano |
+
+Detecção pelo linter: cada item é marcado nas formas do léxico (`ging` → `praeteritum`, `würde` → `konjunktiv2`), no lema (`wenn`, `ob` → `nebensatz_wenn`; `sich` → `reflexive_verben`) ou no chunk (`um … zu`). A ordem do verbo no fim e a regência das preposições de duas vias não são verificadas automaticamente: entram na revisão humana do `draft-chapter.ts`.
+
+Novos NPCs (`npcs.yaml`): Frau Krüger, Herr Vogel, Frau Lindner, um passante, Herr Becker.
+
+**Pronto quando:** os capítulos 13 a 16 estão jogáveis (primeira metade); a segunda metade (17 a 20) vem numa fase seguinte.
