@@ -510,6 +510,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Prompt sem frases fixas do A1 ("acabou de chegar", "nada de passado") e sem linha de dicas vazia.
 - O anotador detecta werden + infinitivo (`futur1`) e werden + particípio (`passiv_praesens`) pela posição no fim da oração; `futur1` foi para o A2.
 
+### Fase 11: Arco B2, capítulos 21–24
+
+- Planejamento do B2 (§18) e itens gramaticais do nível em `grammar.yaml`.
+- Detecção também de `wurde` + particípio, `hatte`/`war` + particípio e `hätte`/`wäre` + particípio.
+- Capítulos 21 (Der Auftrag), 22 (Das Unwetter), 23 (Zu Hause in Recife) e 24 (Der Streit) com missões, diálogos offline e microcenas.
+
 ---
 
 ## 13. Arco do MVP: "Fünf Tage in Leipzig" (A1)
@@ -604,3 +610,24 @@ Detecção pelo linter: cada item é marcado nas formas do léxico (`ging` → `
 Novos NPCs (`npcs.yaml`): Frau Krüger, Herr Vogel, Frau Lindner, Herr Schmidt (passante), Herr Becker.
 
 **Pronto quando:** os capítulos 13 a 20 estão jogáveis (Fases 8 e 9).
+
+---
+
+## 18. Arco B2: "Zwei Jahre in Leipzig" (planejamento)
+
+No segundo ano, Ana trabalha como tradutora na escola Lingua, visita o Brasil no verão e se prepara para a prova B2. O B2 segue `CEFR.B2`: até 40 lemas novos por capítulo, cobertura ≥ 97%, orações de até 30 palavras, missões de 8 a 14 turnos, sem dicas iniciais. Com cobertura de 97%, cada caminho precisa de cerca de 1.000 palavras para 25–30 lemas novos.
+
+| Cap. | Título | Gramática nova | Campo lexical | Missão (NPC) |
+|---|---|---|---|---|
+| 21 | Der Auftrag | `passiv_praesens` (wird übersetzt, muss gemacht werden) | tradução, escritório, processos, prazos | **Herr Becker**: explicar como um trabalho é feito, passo a passo |
+| 22 | Das Unwetter | `passiv_praeteritum` (wurde gebaut, wurde gerettet) | tempo, notícia, cidade, danos | **Herr Kaya**: contar o que aconteceu no temporal |
+| 23 | Zu Hause in Recife | `plusquamperfekt` (hatte gemacht, war gegangen) | família, lembranças, infância | **Mutter** (videochamada): contar o que tinha mudado desde a última visita |
+| 24 | Der Streit | `konjunktiv2_vergangenheit` (hätte gemacht, wäre gekommen) | amizade, conflito, desculpas | **Jonas**: fazer as pazes depois de uma briga |
+| 25 | Die Diskussion | `nebensatz_dass` (dass, obwohl) | opinião, cidade, meio ambiente | **Frau Lindner**: discussão numa reunião do bairro |
+| 26 | Das Interview | `konjunktiv1` (er sagt, er sei) | jornal, entrevista, biografia | **Frau Weber**: entrevista para o jornal da escola |
+| 27 | Der Kollege | `n_deklination` (den Kollegen, dem Kunden) | trabalho em equipe, reuniões | **Herr Becker** e um colega novo |
+| 28 | Die Prüfung | revisão do arco | prova, nervosismo, futuro | **Prüferin** (nova): prova oral B2 |
+
+Detecção pelo linter: os tempos compostos são reconhecidos pela posição do verbo principal no fim da oração (§6.1, L7): `wurde` + particípio = `passiv_praeteritum`, `hatte`/`war` + particípio = `plusquamperfekt`, `hätte`/`wäre` + particípio = `konjunktiv2_vergangenheit`. `dass`, `obwohl` e as formas de Konjunktiv I (`sei`, `habe` no discurso indireto) são marcados no léxico.
+
+**Pronto quando:** os capítulos 21 a 24 estão jogáveis (Fase 11); 25 a 28 vêm na Fase 12.

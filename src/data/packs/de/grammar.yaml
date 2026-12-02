@@ -68,7 +68,7 @@
 - id: nebensatz_weil
   level: A2
   requires: [v2_wortstellung]
-  label: "subordinadas com weil/dass (verbo no fim)"
+  label: "subordinadas com weil (verbo no fim)"
 - id: komparativ
   level: A2
   label: "comparativo e superlativo"
@@ -121,3 +121,34 @@
   requires: [praesens_regular]
   label: "futuro com werden"
   example: "Ich werde nächstes Jahr B2 machen."
+# --- B2 ---
+- id: passiv_praeteritum
+  level: B2
+  requires: [passiv_praesens, praeteritum]
+  label: "voz passiva no passado (wurde gemacht)"
+  example: "Die Brücke wurde 1900 gebaut."
+- id: plusquamperfekt
+  level: B2
+  requires: [praeteritum, perfekt_sein]
+  label: "mais-que-perfeito (hatte gemacht, war gegangen)"
+  example: "Als ich ankam, war der Zug schon abgefahren."
+- id: konjunktiv2_vergangenheit
+  level: B2
+  requires: [konjunktiv2, perfekt_sein]
+  label: "Konjunktiv II no passado (hätte gemacht, wäre gekommen)"
+  example: "Wenn ich das gewusst hätte, wäre ich früher gekommen."
+- id: nebensatz_dass
+  level: B2
+  requires: [nebensatz_weil]
+  label: "orações com dass e obwohl (verbo no fim)"
+  example: "Ich finde, dass das eine gute Idee ist, obwohl es teuer ist."
+- id: konjunktiv1
+  level: B2
+  requires: [konjunktiv2]
+  label: "discurso indireto (er sagt, er sei / er habe)"
+  example: "Frau Weber sagt, sie sei sehr zufrieden."
+- id: n_deklination
+  level: B2
+  requires: [dativ]
+  label: "n-Deklination (den Kollegen, dem Nachbarn)"
+  example: "Ich helfe dem Nachbarn."

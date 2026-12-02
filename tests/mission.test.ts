@@ -220,7 +220,7 @@ describe('vocabulário do prompt (SPEC §9.3)', () => {
   });
 });
 
-describe('construções com werden', () => {
+describe('tempos compostos (werden, hatte, hätte)', () => {
   const g = (text: string) => annotate(text, lexicon).sentences.flatMap((x) => x.g);
 
   it.each([
@@ -228,6 +228,12 @@ describe('construções com werden', () => {
     ['Wir werden die Prüfung bestehen.', 'futur1'],
     ['Ich lerne, weil ich die Prüfung machen werde.', 'futur1'],
     ['Das Formular wird hier gemacht.', 'passiv_praesens'],
+    ['Das Formular muss heute gemacht werden.', 'passiv_praesens'],
+    ['Der Brief wurde gestern geschrieben.', 'passiv_praeteritum'],
+    ['Ich hatte schon gegessen.', 'plusquamperfekt'],
+    ['Der Zug war schon gefahren.', 'plusquamperfekt'],
+    ['Ich wäre gern gekommen.', 'konjunktiv2_vergangenheit'],
+    ['Ich hätte das gern gemacht.', 'konjunktiv2_vergangenheit'],
   ])('"%s" → %s', (text, id) => {
     expect(g(text)).toContain(id);
   });
@@ -236,9 +242,15 @@ describe('construções com werden', () => {
     'Es wird dunkel, und wir gehen nach Hause.',
     'Ich werde müde.',
     'Ich würde gern fahren.',
+    'Ich habe gestern gearbeitet.',
+    'Es wurde kalt.',
+    'Ich hatte keine Zeit.',
   ])('"%s" não é futuro nem passiva', (text) => {
     const out = g(text);
     expect(out).not.toContain('futur1');
     expect(out).not.toContain('passiv_praesens');
+    expect(out).not.toContain('passiv_praeteritum');
+    expect(out).not.toContain('plusquamperfekt');
+    expect(out).not.toContain('konjunktiv2_vergangenheit');
   });
 });

@@ -474,7 +474,7 @@
   hints: { visual: "💭😢", mono: "😢 @Lena ist nicht hier. Ich vermisse @Lena.", native: "sentir falta de" }
 - lemma: werden
   pos: verb
-  forms: [werde, wirst, wird, werden, werdet, { f: würde, g: [konjunktiv2] }, { f: würdest, g: [konjunktiv2] }, { f: würden, g: [konjunktiv2] }]
+  forms: [werde, wirst, wird, werden, werdet, { f: würde, g: [konjunktiv2] }, { f: würdest, g: [konjunktiv2] }, { f: würden, g: [konjunktiv2] }, { f: wurde, g: [praeteritum] }, { f: wurdest, g: [praeteritum] }, { f: wurden, g: [praeteritum] }, { f: wurdet, g: [praeteritum] }]
   hints: { visual: "🔮", mono: "🔮 Morgen wird es schön.", native: "vir a ser; (futuro) vou…" }
 - lemma: zurückfahren
   pos: verb
