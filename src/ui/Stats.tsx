@@ -1,6 +1,7 @@
 import { deriveState, recycleQueue, retention, stateCounts, type LexState } from '../engine';
 import { useGame } from './game';
 import { STATE_STYLE, StateBar } from './Home';
+import { Metrics } from './Metrics';
 
 export function Stats({ onBack }: { onBack(): void }) {
   const game = useGame();
@@ -18,7 +19,7 @@ export function Stats({ onBack }: { onBack(): void }) {
     <div className="mx-auto flex min-h-dvh max-w-xl flex-col gap-6 px-5 py-6">
       <header className="flex items-center gap-3">
         <button className="text-stone-500" onClick={onBack} aria-label="Voltar">←</button>
-        <h1 className="font-serif text-2xl font-semibold">Seu vocabulário</h1>
+        <h1 className="font-serif text-2xl font-semibold">Seu progresso</h1>
       </header>
 
       <section className="rounded-2xl border border-stone-200 bg-white p-4">
@@ -40,6 +41,8 @@ export function Stats({ onBack }: { onBack(): void }) {
           </ul>
         )}
       </section>
+
+      <Metrics />
 
       {(['mastered', 'spoken', 'deduced', 'seen'] as const).map((s) => (
         <section key={s}>

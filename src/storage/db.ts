@@ -32,10 +32,12 @@ export interface LogRow {
   ts: number;
   pack: string;
   chapter: string;
-  type: 'hint' | 'scene_done' | 'chapter_done' | 'mission_done';
+  type: 'hint' | 'scene_done' | 'chapter_done' | 'mission_done' | 'snapshot';
   lemma?: string;
   level?: number;
   ctx?: string;
+  /** Dados extras (missão: turnos, regenerações…; snapshot: estados do grafo). */
+  data?: Record<string, number | string>;
 }
 
 export const db = new Dexie('wortweg') as Dexie & {

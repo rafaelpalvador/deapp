@@ -249,7 +249,15 @@ export function Mission({ chapter, onExit }: Props) {
     const touched = new Set([...L.hints.keys(), ...L.notUnderstood]);
     const recycled = changed.filter((m) => touched.has(m.id) && m.friction >= 1.5).map((m) => m.id);
     const success = criteria.every(Boolean);
-    await game.completeMission(chapter, success);
+    const npcLines = lines.filter((l): l is Extract<Line, { who: 'npc' }> => l.who === 'npc');
+    await game.completeMission(chapter, success, {
+      mode,
+      turns: playerTurns,
+      notUnderstood: L.notUnderstoodCount,
+      translations: L.translations,
+      regenerations: npcLines.reduce((n, l) => n + Math.max(0, (l.attempts?.length ?? 1) - 1), 0),
+      fallbacks: npcLines.filter((l) => l.fallback && mode !== 'offline').length,
+    });
 
     const input: MissionSummaryInput = {
       criteriaStatus: criteria,

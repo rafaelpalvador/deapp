@@ -14,3 +14,4 @@ export * from './progress/memory';
 export * from './progress/recycle';
 export * from './progress/reading';
 export * from './mission/mission';
+export * from './progress/metrics';

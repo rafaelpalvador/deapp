@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import packs from 'virtual:packs';
 import {
-  applyEvent, lexiconFromPack, newMemory, sceneEvents,
+  applyEvent, lexiconFromPack, newMemory, sceneEvents, stateCounts,
   type Chapter, type CompiledPack, type HintLevel, type ItemMemory, type Lexicon, type MemoryEvent, type Profile,
   type Scene, type StoryState,
 } from '../engine';
@@ -44,12 +44,22 @@ interface Game {
   /** Aplica eventos de memória (missão de conversa) de uma vez. Devolve as memórias novas. */
   applyEvents(events: { lemma: string; event: MemoryEvent }[]): Promise<ItemMemory[]>;
   /** Fim da missão: registra no log e, se cumprida, no progresso. */
-  completeMission(chapter: Chapter, success: boolean): Promise<void>;
+  completeMission(chapter: Chapter, success: boolean, data?: Record<string, number | string>): Promise<void>;
   isMissionDone(ch: Chapter): boolean;
   reload(): Promise<void>;
 }
 
 const Ctx = createContext<Game | null>(null);
+
+/** Uma foto por dia dos estados do grafo (SPEC §14: distribuição ao longo do tempo). */
+async function dailySnapshot(mems: ItemMemory[]) {
+  if (!mems.length) return;
+  const day = new Date().toISOString().slice(0, 10);
+  const last = await db.log.where('type').equals('snapshot').last();
+  if (last?.data?.day === day) return;
+  const now = Date.now();
+  await db.log.add({ ts: now, pack: PACK_ID, chapter: '', type: 'snapshot', data: { day, ...stateCounts(mems, now) } });
+}
 
 export function useGame(): Game {
   const g = useContext(Ctx);
@@ -81,6 +91,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
     ]);
     setAI(aiConfig);
     setMemories(new Map(rows.map((r) => [r.mem.id, r.mem])));
+    await dailySnapshot(rows.map((r) => r.mem));
     setProgress(prog ?? emptyProgress());
     setSettings({ ...DEFAULT_SETTINGS, ...((sets?.value as Partial<Settings>) ?? {}) });
     setReady(true);
@@ -169,8 +180,8 @@ export function GameProvider({ children }: { children: ReactNode }) {
       return changed;
     },
 
-    async completeMission(chapter, success) {
-      await db.log.add({ ts: Date.now(), pack: PACK_ID, chapter: chapter.id, type: 'mission_done', level: success ? 1 : 0 });
+    async completeMission(chapter, success, data) {
+      await db.log.add({ ts: Date.now(), pack: PACK_ID, chapter: chapter.id, type: 'mission_done', level: success ? 1 : 0, ...(data ? { data } : {}) });
       if (success && !progress.missions?.includes(chapter.id)) {
         await saveProgress({ ...progress, missions: [...(progress.missions ?? []), chapter.id] });
       }

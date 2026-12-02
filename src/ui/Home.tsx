@@ -72,10 +72,11 @@ export function Home({ onOpen, onMission, onStats, onSettings }: Props) {
 
 export const STATE_STYLE = {
   unknown: { label: 'Desconhecidas', color: 'bg-stone-200' },
-  seen: { label: 'Vistas', color: 'bg-amber-200' },
-  deduced: { label: 'Deduzidas', color: 'bg-amber-400' },
-  spoken: { label: 'Faladas', color: 'bg-sky-400' },
-  mastered: { label: 'Dominadas', color: 'bg-emerald-500' },
+  // progressão = escala sequencial de um tom (claro → escuro)
+  seen: { label: 'Vistas', color: 'bg-emerald-200' },
+  deduced: { label: 'Deduzidas', color: 'bg-emerald-400' },
+  spoken: { label: 'Faladas', color: 'bg-emerald-600' },
+  mastered: { label: 'Dominadas', color: 'bg-emerald-800' },
 } as const;
 
 export function StateBar({ counts, total }: { counts: Record<keyof typeof STATE_STYLE, number>; total: number }) {
