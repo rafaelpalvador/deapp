@@ -516,6 +516,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Detecção também de `wurde` + particípio, `hatte`/`war` + particípio e `hätte`/`wäre` + particípio.
 - Capítulos 21 (Der Auftrag), 22 (Das Unwetter), 23 (Zu Hause in Recife) e 24 (Der Streit) com missões, diálogos offline e microcenas.
 
+### Fase 12: Vocabulário do dia a dia (capítulos 25–26)
+
+- Dois capítulos só de situações cotidianas, em forma de diálogo, para as palavras básicas que faltavam: mehr, nichts, etwas, natürlich, wirklich, alle, unser, ander, wer, richtig, falsch, doch, mal, gleich, denn, niemand, holen, bezahlen, Frage, Essen, Frühstück (cap. 25); dass, sie, lang, Leute, da, also, eigentlich, egal, wenig, fast, sofort, bestimmt, gerade, einmal, keine Ahnung, glauben, Müll, Stock (cap. 26).
+- `Frage`, `Essen` e `sie` viraram lemas próprios; os poucos usos anteriores foram reescritos.
+- Imperativos comuns: sag, bring, erzähl.
+
 ---
 
 ## 13. Arco do MVP: "Fünf Tage in Leipzig" (A1)
@@ -623,13 +629,15 @@ No segundo ano, Ana trabalha como tradutora na escola Lingua, visita o Brasil no
 | 22 | Das Unwetter | `passiv_praeteritum` (wurde gebaut, wurde gerettet) | tempo, notícia, cidade, danos | **Herr Kaya**: contar o que aconteceu no temporal |
 | 23 | Zu Hause in Recife | `plusquamperfekt` (hatte gemacht, war gegangen) | família, lembranças, infância | **Mutter** (videochamada): contar o que tinha mudado desde a última visita |
 | 24 | Der Streit | `konjunktiv2_vergangenheit` (hätte gemacht, wäre gekommen) | amizade, conflito, desculpas | **Jonas**: fazer as pazes depois de uma briga |
-| 25 | Die Diskussion | `nebensatz_dass` (dass, obwohl) | opinião, cidade, meio ambiente | **Frau Lindner**: discussão numa reunião do bairro |
-| 26 | Das Interview | `konjunktiv1` (er sagt, er sei) | jornal, entrevista, biografia | **Frau Weber**: entrevista para o jornal da escola |
-| 27 | Der Kollege | `n_deklination` (den Kollegen, dem Kunden) | trabalho em equipe, reuniões | **Herr Becker** e um colega novo |
-| 28 | Die Prüfung | revisão do arco | prova, nervosismo, futuro | **Prüferin** (nova): prova oral B2 |
+| 25 | Ein ganz normaler Tag | — (vocabulário do dia a dia) | café da manhã, mercado, telefone, jantar com vizinhos | **Frau Weber**: aceitar e recusar comida (mehr, nichts, etwas) |
+| 26 | Unter Nachbarn | `nebensatz_dass` (ich finde/glaube, dass …) | vizinhos novos, encomenda, lixo, reunião no pátio | **Herr Kaya**: dar opinião e propor solução |
+| 27 | Der Kollege | `n_deklination` (den Kollegen, dem Kunden) | rotina de trabalho, reuniões, pedir favores | **Herr Becker** e um colega novo |
+| 28 | Die Prüfung | revisão do arco | prova oral sobre o dia a dia | **Prüferin** (nova): prova oral B2 |
 
 Detecção pelo linter: os tempos compostos são reconhecidos pela posição do verbo principal no fim da oração (§6.1, L7): `wurde` + particípio = `passiv_praeteritum`, `hatte`/`war` + particípio = `plusquamperfekt`, `hätte`/`wäre` + particípio = `konjunktiv2_vergangenheit`. `dass`, `obwohl` e as formas de Konjunktiv I (`sei`, `habe` no discurso indireto) são marcados no léxico.
 
-**Pronto quando:** os capítulos 21 a 24 estão jogáveis (Fase 11); 25 a 28 vêm na Fase 12.
+**Pronto quando:** os capítulos 21 a 24 estão jogáveis (Fase 11); 25 e 26 (Fase 12); 27 e 28 vêm na Fase 13.
+
+**Prioridade (pedido do jogador):** diálogos do dia a dia e vocabulário de uso frequente. Palavra rara ou técnica só entra se a situação cotidiana pedir. O Konjunktiv I (`konjunktiv1`) saiu do arco: quase não se usa na fala; o discurso indireto do dia a dia é com `dass` ("Er hat gesagt, dass …").
 
 Notas da Fase 11: o léxico do pacote ainda não tem várias palavras comuns (`mehr`, `nichts`, `natürlich`, `wirklich`, `alle`, `unser`, `dass`); os capítulos 21–24 foram escritos sem elas. `Frage` e `Essen` continuam lidos como formas de `fragen`/`essen` (o substantivo entraria em conflito com capítulos anteriores). Novo NPC: `mutter` (Mama), que aprendeu alemão em segredo.

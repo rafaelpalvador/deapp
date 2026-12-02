@@ -1,0 +1,7 @@
+id: m25_cafe
+after: de_b2_ch25
+lemmas: [mehr, nichts, etwas, natürlich, wirklich, doch, mal, gleich, bezahlen]
+paragraphs:
+  - "Im Café fragt @Jonas: „Möchtest du etwas trinken?“ – „Ja, natürlich! Einen Kaffee, bitte. Und hast du mal ein Brötchen?“"
+  - "„Möchtest du noch mehr Kaffee?“ – „Nein danke, ich möchte nichts mehr. Der Kaffee war wirklich lecker.“"
+  - "„Bezahlst du gleich?“ – „Ja, ich bezahle mit Karte.“ – „Heute bezahlst du doch nichts! Du bist meine Freundin.“"

@@ -1,0 +1,7 @@
+id: m26_meinung
+after: de_b2_ch26
+lemmas: [dass, glauben, eigentlich, egal, keine Ahnung, bestimmt, also]
+paragraphs:
+  - "@Jonas fragt: „Film oder Café heute Abend?“ – „Eigentlich ist mir das egal. Ich glaube, dass der Film gut ist.“"
+  - "„Wann beginnt der Film?“ – „Keine Ahnung! Ich finde, dass wir zuerst essen sollen.“"
+  - "„Also gut: zuerst essen, dann der Film. Das wird bestimmt ein schöner Abend.“"

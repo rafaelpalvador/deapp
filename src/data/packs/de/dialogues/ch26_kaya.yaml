@@ -1,0 +1,27 @@
+id: ch26_kaya
+start: hallo
+fallback: "Wie bitte, @Ana?"
+nodes:
+  hallo:
+    npc: "@Ana, was denken Sie? Ist der Müll wirklich ein Problem?"
+    options:
+      - { say: "Ja, ich finde, dass der Müll ein Problem ist.", next: warum }
+      - { say: "Eigentlich nicht. Ich glaube, dass die Familie die Regeln nicht kennt.", next: warum }
+  warum:
+    npc: "Und warum ist der Müll falsch?"
+    options:
+      - { say: "Ich glaube, dass die neuen Leute die Regeln nicht kennen.", next: loesung }
+      - { say: "Keine Ahnung. Aber die Familie ist ja neu hier.", next: loesung }
+  loesung:
+    npc: "Was sollen wir also machen?"
+    options:
+      - { say: "Ich finde, dass wir die Regeln erklären müssen.", next: bild }
+      - { say: "Wir können ein Bild mit den Regeln im Treppenhaus machen.", next: bild }
+  bild:
+    npc: "Gute Idee. Glauben Sie, dass das hilft?"
+    options:
+      - { say: "Ja, bestimmt. Dann ist es für alle Leute klar.", next: ende }
+      - { say: "Ja, ich glaube, dass das sofort hilft.", next: ende }
+  ende:
+    npc: "Klar. Dann machen wir das so, @Ana."
+    end: true
