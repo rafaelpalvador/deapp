@@ -1,0 +1,32 @@
+id: ch28_polizei
+start: hallo
+fallback: "Wie bitte? Noch einmal, bitte. Ganz ruhig."
+nodes:
+  hallo:
+    npc: "Guten Tag. Was kann ich für Sie tun?"
+    options:
+      - { say: "Jemand hat mein Fahrrad gestohlen.", next: wo }
+      - { say: "Mein Fahrrad ist weg. Ich glaube, ein Dieb hat es gestohlen.", next: wo }
+  wo:
+    npc: "Das tut mir leid. Wo war das Fahrrad?"
+    options:
+      - { say: "Im Hof, zwischen der Tür und dem Müll.", next: wann }
+      - { say: "Es stand bei uns im Hof.", next: wann }
+  wann:
+    npc: "Wann haben Sie das Fahrrad zum letzten Mal gesehen?"
+    options:
+      - { say: "Gestern Abend, gegen 19 Uhr.", next: aussehen }
+      - { say: "Zum letzten Mal gestern, am Abend.", next: aussehen }
+  aussehen:
+    npc: "Und wie sieht das Fahrrad aus?"
+    options:
+      - { say: "Es ist rot und ziemlich alt.", next: tuer }
+      - { say: "Es ist rot und hoch, mit einer großen Lampe.", next: tuer }
+  tuer:
+    npc: "War die Tür zum Hof geschlossen?"
+    options:
+      - { say: "Nein, leider nicht. Die Tür war offen.", next: ende }
+      - { say: "Ich weiß es nicht. Ich glaube, nicht.", next: ende }
+  ende:
+    npc: "Gut, ich schreibe alles auf. Schließen Sie die Tür bitte immer. Keine Sorge, vielleicht finden wir das Fahrrad."
+    end: true

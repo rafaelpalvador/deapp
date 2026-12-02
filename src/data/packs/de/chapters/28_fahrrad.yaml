@@ -1,0 +1,103 @@
+id: de_b2_ch28
+cefr: B2
+title: Das Fahrrad ist weg
+new_lemmas: [los, eins, wahrscheinlich, Platz, leer, offen, lassen, zurück, jemand, durch, gegen, zwischen, beide, selbst, damit, wahr, erste, letzte, kurz, schlecht, hoch, ernst, ziemlich, sogar, sonst, bevor, während, Polizist, Geschichte, Grund, Sorge, Auge, Gesicht, stehlen, Dieb, schließen]
+scenes:
+  - id: morgen
+    image: ch28/morgen.webp
+    paragraphs:
+      - "Montag, 7:30 Uhr. Ich trinke schnell einen Kaffee, bevor ich zur Arbeit fahre. Heute ist der erste Tag im neuen Kurs, und ich möchte nicht zu spät kommen."
+      - "Ich gehe durch das Treppenhaus in den Hof. Mein Fahrrad steht immer da, zwischen der Tür und dem Müll. Aber heute steht da kein Fahrrad. Der Platz zwischen der Tür und dem Müll ist leer. Was ist los?"
+      - "Ich sehe mit großen Augen in den Hof. Wo ist mein Fahrrad? Ich gehe durch den ganzen Hof, noch einmal und noch einmal. Nichts. Der Platz ist leer. Nur der Schlüssel für das Fahrrad ist noch bei mir, in meiner Hand."
+      - "Jemand hat mein Fahrrad gestohlen! Ich kann es nicht glauben. Das ist mein erstes Fahrrad in @Deutschland. Ich habe es im letzten Sommer gekauft."
+    next: nachbarn
+
+  - id: nachbarn
+    image: ch28/nachbarn.webp
+    paragraphs:
+      - "Frau @Weber kommt in den Hof. Sie sieht mein Gesicht. „@Ana, was ist los? Sie sind ja ganz weiß im Gesicht!“ – „Mein Fahrrad ist weg. Jemand hat es gestohlen.“"
+      - "„Was? Ist das wahr?“ Frau @Weber ist ziemlich sauer. „Das ist nicht das erste Fahrrad in diesem Jahr! Im letzten Monat war es das Fahrrad von Herrn @Vogel.“"
+      - "Dann kommt auch Herr @Vogel. „Ich weiß, warum“, sagt er. „Gestern Abend war die Tür zum Hof offen. Niemand hat sie geschlossen. Durch diese Tür kann jeder in den Hof gehen.“"
+      - "„Das ist der Grund!“, sagt Frau @Weber. „Ich sage es immer wieder: Schließen Sie die Tür! Sonst kommen Diebe in den Hof.“ Sie sieht mich ernst an. „Gehen Sie sofort zur Polizei, @Ana.“"
+      - "Aber ich muss zur Arbeit. Es ist schon 7:50 Uhr. „Ich gehe nach der Arbeit zur Polizei“, sage ich. „Sonst komme ich am ersten Tag zu spät.“"
+    next: arbeit
+
+  - id: arbeit
+    image: ch28/arbeit.webp
+    paragraphs:
+      - "Ich fahre mit dem Bus zur Arbeit. Während ich im Bus sitze, denke ich nur an mein Fahrrad. Wer stiehlt ein altes Fahrrad? Ich mache mir große Sorgen. Ohne Fahrrad brauche ich jeden Tag eine Stunde zur Arbeit."
+      - "Ich komme kurz vor 8:30 Uhr an. Der erste Tag im Kurs ist gut, aber ich bin nicht ganz da. Während die Leute im Kurs sprechen, sehe ich immer wieder auf mein Telefon."
+      - "Gegen 12 Uhr haben wir eine kurze Pause. Ich esse nichts. Mein Kopf ist ganz leer. Eine Frau aus dem Kurs fragt: „Ist alles gut? Sie sehen schlecht aus.“ – „Ja, das ist ein schlechter Tag. Jemand hat mein Fahrrad gestohlen.“ – „Das ist ernst. Gehen Sie zur Polizei, bevor Sie nach Hause gehen. Sonst vergessen Sie es vielleicht.“"
+      - "In der Pause rufe ich @Jonas an. „Mein Fahrrad ist weg. Jemand hat es gestohlen!“ – „Nein! Das ist echt schlecht. Hast du die Polizei schon angerufen?“ – „Nein, ich gehe nach der Arbeit selbst zur Polizei.“"
+      - "„Soll ich mitkommen? Ich habe heute nicht viel Arbeit.“ – „Ja, gern! Dann sind wir beide da, damit ich nichts vergesse. Das ist besser.“ – „Gut. Ich warte um 17 Uhr vor der Polizei.“"
+    next: polizei
+
+  - id: polizei
+    image: ch28/polizei.webp
+    paragraphs:
+      - "Um 17 Uhr sind wir beide bei der Polizei. Ein Polizist sitzt hinter einem Tisch. Er hat ein freundliches Gesicht. „Guten Tag. Was kann ich für Sie tun?“"
+      - "„Mein Fahrrad ist gestohlen. Es stand im Hof, zwischen der Tür und dem Müll.“ Der Polizist schreibt. „Wann haben Sie das Fahrrad zum letzten Mal gesehen?“ – „Gestern Abend, gegen 19 Uhr.“"
+      - "„Und wie sieht das Fahrrad aus?“ – „Es ist rot und ziemlich alt. Es ist auch ziemlich hoch, weil ich groß bin. Und es hat eine große Lampe.“"
+      - "„War die Tür zum Hof geschlossen?“ – „Nein, leider nicht. Die Tür war offen.“ Der Polizist sieht mich ernst an: „Das ist der Grund. Diebe suchen offene Türen. Eine offene Tür ist für einen Dieb wie ein Geschenk. Schließen Sie die Tür immer.“"
+      - "„Finden Sie das Fahrrad wieder?“ – „Ehrlich gesagt: vielleicht. Manchmal finden wir die Fahrräder. Ich schreibe alles auf, damit wir das Fahrrad schnell finden.“ Er gibt mir ein Formular. „Das ist für Sie. Lassen Sie es zu Hause, bei Ihren Sachen.“"
+      - "Ich unterschreibe das Formular. „Muss ich selbst etwas tun?“ – „Nein, Sie müssen nichts selbst tun. Aber schließen Sie immer die Tür, damit kein Dieb mehr in den Hof kommt. Eine offene Tür ist oft der Grund für ein Problem.“"
+      - "Vor der Tür sagt @Jonas: „Der Polizist war sehr nett. Aber ich glaube, das Fahrrad kommt nicht zurück.“ Ich bin ein bisschen traurig. „Ja, das glaube ich auch.“"
+    next: jonas
+
+  - id: jonas
+    image: ch28/jonas.webp
+    paragraphs:
+      - "@Jonas denkt kurz nach. „Hör mal, ich habe zwei Fahrräder. Ich brauche wahrscheinlich nur eins. Eins ist genug für mich. Ich lasse dir mein altes Fahrrad, bis dein Fahrrad zurück ist.“ – „Echt? Das ist sehr nett, @Jonas!“"
+      - "„Kein Problem. Aber es ist nicht schön, und es ist sogar sehr alt.“ Ich lache: „Das ist mir egal. Ein Fahrrad ist ein Fahrrad.“"
+    choices:
+      - text: "Ich nehme das Fahrrad von @Jonas gern."
+        goto: nehmen
+      - text: "Ich fahre lieber eine Woche mit dem Bus."
+        goto: bus
+
+  - id: nehmen
+    paragraphs:
+      - "Am Abend bringt @Jonas das Fahrrad. Es ist wirklich alt, aber es fährt gut. Zwei Fahrräder hat er, jetzt hat er nur noch eins. Dieses Mal stelle ich es nicht in den Hof. Ich nehme es mit in die Wohnung."
+    next: dieb
+
+  - id: bus
+    paragraphs:
+      - "„Danke, @Jonas. Aber ich fahre eine Woche mit dem Bus. Vielleicht kommt mein Fahrrad ja zurück.“ – „Gut. Aber wenn du es brauchst, rufst du mich an. Ich habe zwei, und eins ist genug für mich.“"
+    next: dieb
+
+  - id: dieb
+    image: ch28/dieb.webp
+    paragraphs:
+      - "Mittwoch, 22 Uhr. Es klingelt. Vor der Tür steht @Emre, mit großen Augen. „@Ana, komm schnell! Ein Mann ist im Hof. Er hat ein rotes Fahrrad!“"
+      - "Ich gehe mit @Emre ans Fenster im Treppenhaus. Im Hof steht ein Mann, zwischen den Fahrrädern. Er hat ein rotes, hohes Fahrrad mit einer großen Lampe. Das ist mein Fahrrad! Ich sehe sein Gesicht nur kurz. Er ist jung und groß."
+      - "Der Dieb ist zurück! Wahrscheinlich will er noch ein Fahrrad stehlen. Die Tür zum Hof ist wahrscheinlich wieder offen. Ich rufe sofort die Polizei an. „Bitte kommen Sie schnell! Der Dieb ist hier, in unserem Hof!“"
+      - "Während ich mit der Polizei spreche, kommt sogar Herr @Vogel aus der Wohnung. „Was ist los?“ – „Der Dieb ist im Hof!“ Herr @Vogel ist schnell: Er geht nach unten und schließt die Tür zum Hof. Jetzt kann der Mann nicht mehr durch die Tür."
+      - "Nach zehn Minuten ist die Polizei da. Es ist der Polizist vom Montag. Er spricht mit dem Mann im Hof. Der Mann sagt nichts. Er sieht nur nach unten."
+    next: zurueck
+
+  - id: zurueck
+    image: ch28/zurueck.webp
+    paragraphs:
+      - "Der Polizist kommt mit meinem Fahrrad zu mir. „Ist das Ihr Fahrrad?“ – „Ja! Das ist es! Rot, alt, hoch und mit einer großen Lampe.“ – „Dann haben Sie es zurück.“"
+      - "„Sie waren sehr schnell“, sagt der Polizist. „Und der kleine Junge hat gute Augen.“ @Emre ist sehr stolz. „Ich habe ihn als erster gesehen!“, sagt er. Das ist wahr."
+      - "In der Wohnung von Herrn @Vogel steht noch ein Fahrrad. „Ist das nicht Ihr altes Fahrrad?“, fragt der Polizist. Herr @Vogel sieht es mit großen Augen an: „Doch! Das ist mein Fahrrad! Der Dieb hat es im letzten Monat gestohlen und jetzt wieder in den Hof gestellt!“ Wir lachen alle. Jetzt haben wir beide unsere Fahrräder zurück. Ich rufe @Jonas an: „Ich habe mein Fahrrad zurück! Ich brauche nur eins, und das ist jetzt wieder da.“"
+    next: ende
+
+  - id: ende
+    image: ch28/ende.webp
+    paragraphs:
+      - "Am Freitag sprechen alle Nachbarn kurz im Hof zusammen. Alle Nachbarn sind da, sogar Familie @Yilmaz mit den Kindern. Frau @Weber hat eine neue Regel für die Hausordnung geschrieben."
+      - "„Wer am Abend als Letzter nach Hause kommt, schließt die Tür zum Hof. Und: Lassen Sie die Tür nie offen, auch nicht für eine kurze Zeit.“ Alle sagen ja. Niemand will noch eine Geschichte mit einem Dieb."
+      - "Am Abend rufe ich meine Mutter an und erzähle ihr die ganze Geschichte. „Was für eine Geschichte! Und hattest du keine Angst?“ – „Nein, @Mama. Keine Sorge. Die Polizei war schnell da.“"
+      - "„Ich mache mir immer Sorgen um dich“, sagt sie. „Aber du hast gute Nachbarn. Das ist wahr.“ Ich lache: „Ja. Und einen kleinen Nachbarn mit sehr guten Augen.“ Was ist los mit mir? Ich bin wahrscheinlich ein bisschen müde. Aber ich bin glücklich."
+      - "Bevor ich schlafen gehe, sehe ich noch einmal durch das Fenster in den Hof. Der Platz zwischen der Tür und dem Müll ist nicht mehr leer: Da steht mein Fahrrad, und die Tür ist geschlossen. Ich habe es selbst geprüft. Gegen 23 Uhr schlafe ich, endlich ohne Sorgen."
+
+voice_mission:
+  npc: polizist
+  goal_pt: "Você está na delegacia. Explique ao policial que roubaram sua bicicleta: onde ela estava, quando você a viu pela última vez e como ela é."
+  success_criteria:
+    - any_lemma: [Fahrrad, stehlen, Dieb]
+    - any_lemma: [gestern, Abend, Uhr, letzte, gegen]
+    - any_lemma: [rot, alt, groß, klein, hoch, Farbe]
+  max_turns: 10
+  offline_dialogue: ch28_polizei

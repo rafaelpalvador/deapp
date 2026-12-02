@@ -1,0 +1,115 @@
+id: de_b2_ch27
+cefr: B2
+title: Bei Familie Yilmaz
+new_lemmas: [aus, anders, seit, nett, weit, Zahl, sitzen, sechs, gewinnen, willkommen, Tochter, Sohn, Schwester, Mädchen, Junge, Mensch, Leben, leben, Schule, Lehrerin, Klasse, Arzt, Krankenhaus, Welt, zwei, drei, vier, fünf, sieben, acht, zehn, geben, mögen, tun, dieser, erst, echt, Sache, Spiel]
+scenes:
+  - id: zettel
+    image: ch27/zettel.webp
+    paragraphs:
+      - "Freitag, 17 Uhr. Es klingelt. Vor der Tür steht @Emre, der Sohn von Frau @Yilmaz. Er ist erst fünf Jahre alt, aber er ist sehr stolz. Er gibt mir einen Zettel."
+      - "Auf dem Zettel steht: „Hallo @Ana! Wir laden Sie am Samstag um 18 Uhr ein. Wir kochen für Sie. Familie @Yilmaz.“ Unter dem Text ist ein Bild: ein Haus, vier Menschen und eine Sonne."
+      - "„Hast du dieses Bild gemacht?“, frage ich. „Nein, das war meine Schwester. Sie ist schon zehn. Sie macht echt schöne Bilder!“ Ich wusste nicht, dass @Emre eine Schwester hat."
+      - "Die Familie wohnt erst seit zwei Wochen im Haus. Seit dieser Zeit ist es im Haus ein bisschen anders: mehr Leben, mehr Kinder, mehr Lachen. Ich finde das schön."
+      - "„Sag deiner Mutter danke. Ich komme gern!“ @Emre lacht und geht schnell die Treppe nach oben. Fünf Jahre alt, und so schnell!"
+    next: ankommen
+
+  - id: ankommen
+    image: ch27/ankommen.webp
+    paragraphs:
+      - "Samstag, 18 Uhr. Ich gehe in den 3. Stock. Ich bringe einen Kuchen und eine Blume mit. Frau @Yilmaz öffnet die Tür: „Hallo, @Ana! Kommen Sie, kommen Sie!“"
+      - "Die Wohnung ist jetzt ganz anders. Vor zwei Wochen war da fast nichts. Jetzt stehen da ein Sofa, ein großer Tisch, viele Bücher und Lampen. „Echt schön hier!“, sage ich."
+      - "Ein Mädchen kommt aus dem Zimmer. „Das ist @Elif, meine Tochter“, sagt Frau @Yilmaz. „Sie ist zehn Jahre alt.“ – „Hallo, @Elif! Hast du das Bild auf dem Zettel gemacht?“ – „Ja! Mögen Sie das Bild?“ – „Ich mag es sehr!“"
+      - "Dann kommt ein Mann aus der Küche. „Guten Abend! Ich bin @Murat, der Vater von @Elif und @Emre. Sagen Sie einfach @Murat.“ – „Und ich bin @Ana. Das ist für Sie.“ Ich gebe ihm den Kuchen und die Blume."
+      - "„Danke! Willkommen bei uns!“ – „Danke. Sie haben mich ja eingeladen.“ @Murat lacht: „Also gut. Aber jetzt essen wir. Ich habe den ganzen Tag gekocht!“"
+      - "Auch @Emre sagt: „Willkommen!“ Er nimmt meine Hand und zeigt mir den Tisch. „Hier sitzen Sie, neben mir! Und @Elif sitzt da.“ So viel Willkommen! Ich fühle mich gleich wie zu Hause."
+    next: essen
+
+  - id: essen
+    image: ch27/essen.webp
+    paragraphs:
+      - "Auf dem Tisch stehen sieben oder acht Teller: Salat, Brot, Fisch und viele andere Sachen. Ich kenne fast nichts. „Was ist das alles?“ – „Das sind Sachen aus der @Türkei. Essen Sie alles!“"
+      - "Wir essen, und wir reden viel. Frau @Yilmaz erzählt: „Wir kommen aus @Izmir. Das ist eine große Stadt am Meer. Meine Schwester lebt noch dort, mit drei Kindern.“"
+      - "„Haben Sie nur eine Schwester?“ – „Nein, zwei! Die andere Schwester lebt in @Berlin. Sie ist Lehrerin an einer Schule dort.“"
+      - "„Und Sie, @Murat? Was tun Sie in @Leipzig?“ – „Ich bin Arzt. Ich arbeite im Krankenhaus, nicht weit vom Bahnhof.“ Das wusste ich nicht."
+      - "„Ein Arzt im Haus! Das ist echt gut zu wissen.“ @Murat lacht: „Ja, aber bitte nicht in der Nacht klingeln. Im Krankenhaus arbeite ich oft bis zehn Uhr am Abend.“"
+      - "„Arbeiten Sie gern im Krankenhaus?“ – „Ja, sehr gern. Die Arbeit ist schwer, aber man hilft jeden Tag Menschen. Das ist für mich das Wichtigste.“"
+    next: familie
+
+  - id: familie
+    image: ch27/familie.webp
+    paragraphs:
+      - "Dann fragt @Elif: „Und Sie, @Ana? Haben Sie eine Schwester oder einen Bruder?“ – „Ich habe einen Bruder, @Pedro, und eine Schwester, @Carla. Sie leben in @Recife, in @Brasilien.“"
+      - "„Und Kinder?“ – „Nein, noch keine Kinder. Aber @Carla hat eine Tochter. Sie ist sieben Jahre alt und heißt @Luiza.“"
+      - "„Sieben, wie meine Freundin @Sofia!“, sagt @Emre. „Nein, @Emre, @Sofia ist acht“, sagt @Elif. „Du weißt das nicht, du bist erst fünf.“ @Emre ist sauer: „Ich bin fast sechs!“ – „Ja, in zwei Monaten bist du sechs“, sagt die Mutter. „Dann bist du ein großer Junge.“"
+      - "Alle lachen. Frau @Yilmaz sagt: „Ein Sohn und eine Tochter: Das ist manchmal viel Arbeit. Aber es ist auch ein schönes Leben. Ich möchte kein anderes Leben auf der Welt.“"
+      - "Ich zeige auf dem Telefon ein Bild von meiner Familie: meine Mutter, mein Vater, @Pedro, @Carla und @Luiza. „Fünf Menschen, und alle in @Recife“, sage ich. „Und ich bin hier. Manchmal ist das schwer.“"
+      - "„Das kennen wir“, sagt @Murat. „Unsere Familie lebt auch weit weg. Aber jetzt ist hier unser Leben.“"
+    next: schule
+
+  - id: schule
+    image: ch27/schule.webp
+    paragraphs:
+      - "Nach dem Essen frage ich @Elif: „Gehst du hier in die Schule?“ – „Ja, seit zwei Wochen. Ich bin in der Klasse vier.“ – „Und? Wie ist die neue Schule?“"
+      - "„Die Schule ist gut. Aber in meiner Klasse sind viele Kinder, und ich kenne fast niemand. Und Deutsch ist echt schwer.“ – „Das kenne ich! Deutsch war für mich auch schwer.“"
+      - "„Meine Lehrerin heißt Frau @Fischer. Sie ist sehr freundlich. Sie gibt mir jeden Tag ein Buch, und ich lese ein bisschen.“ – „Das ist eine gute Lehrerin. Lesen hilft viel.“"
+      - "„Aber die anderen Mädchen in der Klasse spielen nicht mit mir“, sagt @Elif leise. „Nur ein Junge spielt manchmal mit mir. Er heißt @Tim, und er ist sehr nett.“"
+      - "„Gib den anderen Mädchen ein bisschen Zeit“, sage ich. „Am Anfang war ich hier auch allein. Und jetzt? Jetzt habe ich viele Freunde. Das kommt bestimmt.“"
+      - "Frau @Yilmaz sagt: „Hören Sie, @Elif? @Ana sagt das auch. Ich sage es dir jeden Tag!“ @Elif lacht ein bisschen."
+      - "„Was tun Sie, wenn Sie in der Schule allein sind?“, fragt @Elif. „Ich habe immer ein Buch bei mir“, sage ich. „Ein Buch ist nie anders als gestern. Es ist immer da.“ @Elif findet das gut. „Ich lese auch gern. Und @Tim ist ein netter Junge. Er sitzt in der Schule neben mir.“"
+    next: spiel
+
+  - id: spiel
+    image: ch27/spiel.webp
+    paragraphs:
+      - "Dann holt @Emre ein Spiel aus dem Zimmer. „Spielen Sie mit uns? Bitte, bitte!“ – „Was ist das für ein Spiel?“ – „Ein Spiel mit Zahlen! Das mag ich am liebsten! Wer am Ende mehr Karten hat, gewinnt.“"
+      - "Das Spiel ist einfach: Man nimmt eine Karte, liest die Zahl laut und legt die Karte auf den Tisch. Wer die Zahl richtig liest, gewinnt die Karte. @Emre beginnt: „Zwei! Vier! Sieben!“ – „Sehr gut, @Emre!“"
+      - "Dann kommt @Elif: „Acht, drei, zehn.“ Dann komme ich: „Fünf, zwei, vier.“ @Emre ruft: „Falsch! Das ist nicht vier, das ist sieben!“ Er hat die Zahl richtig gesehen. Alle lachen, und @Emre gewinnt die Karte."
+    choices:
+      - text: "Ich spiele noch ein Spiel mit @Emre."
+        goto: noch_ein_spiel
+      - text: "Ich lese mit @Elif ein bisschen im Buch."
+        goto: buch
+
+  - id: noch_ein_spiel
+    paragraphs:
+      - "Wir spielen noch ein Spiel. Dieses Mal gewinnt @Emre, und er ist sehr stolz. „Noch mal! Noch mal!“ Aber die Mutter sagt: „Nein, @Emre. Es ist schon spät.“"
+    next: welt
+
+  - id: buch
+    paragraphs:
+      - "@Elif holt das Buch von Frau @Fischer. Wir lesen zusammen eine Seite. Bei einem Wort fragt sie: „Was ist das?“ Ich erkläre es mit einem Bild. „Jetzt ist es klar!“, sagt sie."
+    next: welt
+
+  - id: welt
+    image: ch27/welt.webp
+    paragraphs:
+      - "Es ist schon zehn Uhr. Die Kinder gehen schlafen. @Murat macht Tee, und wir sitzen noch ein bisschen zusammen auf dem Sofa."
+      - "„Seit wann leben Sie in @Leipzig?“, fragt @Murat. „Seit fast einem Jahr. Am Anfang war alles anders: andere Sprache, anderes Essen, anderes Wetter. Und @Recife ist so weit weg. Aber jetzt geht es gut.“"
+      - "„Warum sind Sie nach @Deutschland gekommen?“, frage ich. @Murat denkt einen Moment nach. „Im Krankenhaus in @Izmir hatte ich viel Arbeit und wenig Zeit. Hier habe ich eine gute Stelle gefunden. Und für die Kinder ist die Schule hier gut.“"
+      - "„Aber das Leben in einem anderen Land ist nicht immer leicht“, sagt Frau @Yilmaz. „Die Sprache, die Menschen, die Regeln. Alles ist neu. Manchmal vermisse ich meine Schwester sehr.“"
+      - "„Das ist bei mir genau so“, sage ich. „Aber ich glaube, dass die Welt heute klein ist. Ich spreche jede Woche mit meiner Familie, mit Video. Und hier habe ich jetzt auch eine Familie: meine Freunde und meine Nachbarn.“"
+      - "@Murat sagt: „Das ist eine schöne Sache. Menschen aus der ganzen Welt in einem Haus: aus der @Türkei, aus @Brasilien, aus @Deutschland. Und alle leben zusammen.“"
+      - "„Und alle machen den Müll richtig!“, sage ich. Frau @Yilmaz lacht laut: „Ja! Jetzt tun wir das alle. Das war Ihre Idee!“"
+      - "Dann sagt @Murat: „Wir sind nicht weit von Ihnen: nur ein Stock. Wenn Sie etwas brauchen, klingeln Sie. Was wir für Sie tun können, tun wir gern. Sie sind hier immer willkommen.“"
+    next: ende
+
+  - id: ende
+    image: ch27/ende.webp
+    paragraphs:
+      - "Um 23 Uhr gehe ich nach Hause. Frau @Yilmaz gibt mir noch zwei Teller mit Essen. „Für morgen!“ – „Danke! Das war ein echt schöner Abend.“"
+      - "In der Wohnung denke ich an diesen Abend. Eine Tochter, ein Sohn, ein Arzt, ein Spiel mit Zahlen und viele Sachen aus der @Türkei. Ich habe viel gelernt."
+      - "Am Sonntag rufe ich meine Mutter an. „@Mama, ich war gestern bei der neuen Familie im Haus. Der Vater ist Arzt, und die Tochter ist so alt wie @Luiza fast.“"
+      - "„Wie schön! Sind die Menschen nett?“ – „Sehr nett. Die Mutter kocht echt gut. Und der Sohn ist erst fünf, aber er kennt alle Zahlen bis zehn!“"
+      - "Meine Mutter lacht: „Das hast du mit fünf Jahren auch gemacht. Du hast jeden Tag die Zahlen gesagt: zwei, drei, vier, fünf, sechs … Dein Bruder fand das nicht so toll!“"
+      - "Ich lache auch. Mein Leben ist jetzt hier, in @Leipzig. Aber ein bisschen von @Recife ist immer bei mir."
+      - "Am Abend sehe ich einen Zettel unter meiner Tür. Wieder ein Bild von @Elif: ein Haus, sechs Menschen und eine Sonne. Unter dem Bild steht: „Für @Ana. Danke für den Abend! Kommen Sie bald wieder. @Elif, @Emre, @Murat und @Mama.“ Ich lache. Ich lege das Bild auf meinen Tisch, neben das Bild von meiner Familie in @Recife. Dieses Bild mag ich sehr."
+
+voice_mission:
+  npc: frau_yilmaz
+  goal_pt: "Converse com a Frau Yilmaz sobre a sua família: diga quantos irmãos você tem, onde eles moram e quantos anos têm, e pergunte sobre os filhos dela."
+  success_criteria:
+    - any_lemma: [Schwester, Bruder, Tochter, Sohn, Familie, Mutter, Vater, Kind]
+    - any_lemma: [zwei, drei, vier, fünf, sieben, acht, zehn, alt]
+    - any_lemma: [leben, wohnen]
+  max_turns: 10
+  offline_dialogue: ch27_yilmaz

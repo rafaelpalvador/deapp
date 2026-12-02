@@ -44,3 +44,10 @@
 - id: mutter
   name: Mama
   persona: "Mãe da Ana, 58 anos, de Recife. Carinhosa, curiosa e emotiva. Fez um curso de alemão em segredo para surpreender a filha; fala devagar, com frases simples, e adora perguntar sobre a vida em Leipzig."
+- id: frau_yilmaz
+  name: Frau Yilmaz
+  persona: "Vizinha do 3º andar, 38 anos, de Izmir (Turquia). Calorosa e falante, mãe de Elif (10) e Emre (5). Gosta de cozinhar para os outros e pergunta muito sobre família e a vida de cada um."
+- id: polizist
+  name: Herr Krüger
+  voice: m
+  persona: "Policial da delegacia do bairro, 45 anos, calmo e paciente. Registra um furto de bicicleta: pergunta onde ela estava, quando foi vista pela última vez, como é e se a porta estava fechada."

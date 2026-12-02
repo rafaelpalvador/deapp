@@ -8,6 +8,7 @@ import { knownAfter } from '../engine';
 import { Micro, MICRO_COOLDOWN, MICRO_MIN_QUEUE, microQueue } from './Micro';
 import { Mission } from './Mission';
 import { Reader } from './Reader';
+import { Review } from './Review';
 import { Settings } from './Settings';
 import { Stats } from './Stats';
 
@@ -16,7 +17,7 @@ type Screen =
   | { name: 'reader'; chapterId: string }
   | { name: 'mission'; chapterId: string }
   | { name: 'micro'; chapterId: string }
-  | { name: 'stats' } | { name: 'settings' };
+  | { name: 'stats' } | { name: 'settings' } | { name: 'review' };
 
 export function App() {
   return (
@@ -68,6 +69,8 @@ function Router() {
       return <Stats onBack={home} />;
     case 'settings':
       return <Settings onBack={home} />;
+    case 'review':
+      return <Review onBack={home} />;
     default:
       return (
         <Home
@@ -81,6 +84,7 @@ function Router() {
           onMission={(ch) => setScreen({ name: 'mission', chapterId: ch.id })}
           onStats={() => setScreen({ name: 'stats' })}
           onSettings={() => setScreen({ name: 'settings' })}
+          onReview={() => setScreen({ name: 'review' })}
         />
       );
   }

@@ -11,7 +11,11 @@ export type MemoryEvent =
   | { type: 'pass'; ctx: string }
   | { type: 'hint'; level: HintLevel; ctx: string }
   | { type: 'spoken_ok'; ctx: string }
-  | { type: 'spoken_fail'; ctx: string };
+  | { type: 'spoken_fail'; ctx: string }
+  /** Flashcard (SPEC §10.1): 0 = esqueci, 1 = difícil, 2 = lembrei, 3 = fácil. */
+  | { type: 'review'; grade: ReviewGrade; ctx: string };
+
+export type ReviewGrade = 0 | 1 | 2 | 3;
 
 export interface ItemMemory {
   id: string;
@@ -45,6 +49,9 @@ export interface MemoryParams {
   spokenFailFactor: number;
   frictionDecay: number;
   frictionWeight: { pass: number; spoken_ok: number; spoken_fail: number } & Record<HintLevel, number>;
+  /** Flashcard: multiplicador da estabilidade por nota (0 encolhe; 1–3 crescem conforme o esquecimento). */
+  reviewFactor: Record<ReviewGrade, number>;
+  reviewFriction: Record<ReviewGrade, number>;
 }
 
 export const DEFAULT_PARAMS: MemoryParams = {
@@ -58,6 +65,8 @@ export const DEFAULT_PARAMS: MemoryParams = {
   spokenFailFactor: 0.6,
   frictionDecay: 0.7,
   frictionWeight: { pass: 0, 1: 1, 2: 2, 3: 4, spoken_ok: 0, spoken_fail: 4 },
+  reviewFactor: { 0: 0.5, 1: 1.3, 2: 2.2, 3: 3.2 },
+  reviewFriction: { 0: 4, 1: 1, 2: 0, 3: 0 },
 };
 
 const MAX_CONTEXTS = 20;
@@ -100,7 +109,9 @@ export function applyEvent(
   const r = retention(prev, now);
   if (first) m.stability = p.initialStability;
 
-  const weight = ev.type === 'hint' ? p.frictionWeight[ev.level] : p.frictionWeight[ev.type];
+  const weight = ev.type === 'hint' ? p.frictionWeight[ev.level]
+    : ev.type === 'review' ? p.reviewFriction[ev.grade]
+    : p.frictionWeight[ev.type];
   // Fricção só "esfria" com exposições limpas espaçadas: reencontrar a palavra
   // no parágrafo seguinte, minutos depois de traduzi-la, não prova que ela foi aprendida.
   const clean = weight === 0;
@@ -135,6 +146,16 @@ export function applyEvent(
     }
     case 'spoken_fail': {
       m.stability = clamp(m.stability * p.spokenFailFactor, p);
+      break;
+    }
+    case 'review': {
+      // Lembrar quando a memória já estava fraca vale mais que lembrar logo depois de ver
+      // (efeito do espaçamento): o ganho cresce com o quanto já tinha sido esquecido.
+      if (ev.grade === 0) m.stability = clamp(m.stability * p.reviewFactor[0], p);
+      else if (!first) {
+        const gain = 1 + (p.reviewFactor[ev.grade] - 1) * Math.max(0.2, 1 - r);
+        m.stability = clamp(m.stability * gain, p);
+      }
       break;
     }
   }

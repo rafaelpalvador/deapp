@@ -123,7 +123,7 @@
 - lemma: haben
   pos: verb
   grammar: [sein_haben]
-  forms: [habe, hast, hat, habt, { f: gehabt, g: [perfekt_haben] }, { f: hatte, g: [praeteritum_sein_haben] }, { f: hattest, g: [praeteritum_sein_haben] }, { f: hatten, g: [praeteritum_sein_haben] }, { f: hattet, g: [praeteritum_sein_haben] }, { f: hätte, g: [konjunktiv2] }, { f: hättest, g: [konjunktiv2] }, { f: hätten, g: [konjunktiv2] }]
+  forms: [habe, hast, hat, habt, { f: gehabt, g: [perfekt_haben] }, { f: hatte, g: [praeteritum_sein_haben] }, { f: hattest, g: [praeteritum_sein_haben] }, { f: hatten, g: [praeteritum_sein_haben] }, { f: hattet, g: [praeteritum_sein_haben] }, { f: hätte, g: [konjunktiv2] }, { f: hättest, g: [konjunktiv2] }, { f: hätten, g: [konjunktiv2] }, hab]
   hints: { visual: "🤲🔑", mono: "🤲🔑 Ich habe einen Schlüssel.", native: "ter" }
 - { lemma: es gibt, pos: chunk, pattern: [es, gibt], variants: [[gibt, es]], hints: { visual: "👉📦", mono: "🏪 Es gibt hier Brot und Käse.", native: "há, tem (existe)" } }
 - { lemma: Herr, pos: noun, gender: m, plural: Herren, forms: [Herrn], auto: false, hints: { visual: "👨‍🦱", mono: "👩 Frau @Weber, 👨‍🦱 Herr @Kaya", native: "senhor (Sr.)" } }
@@ -140,7 +140,7 @@
 - lemma: kaufen
   pos: verb
   grammar: [praesens_regular]
-  forms: [kaufe, kaufst, kauft, { f: gekauft, g: [perfekt_haben] }, { f: kaufte, g: [praeteritum] }]
+  forms: [kaufe, kaufst, kauft, { f: gekauft, g: [perfekt_haben] }, { f: kaufte, g: [praeteritum] }, { f: kauf, g: [imperativ] }]
   hints: { visual: "🛒💶", mono: "🛒💶 Ich kaufe Brot und zahle 2 Euro.", native: "comprar" }
 - { lemma: viel, pos: adj, hints: { visual: "🍎🍎🍎🍎", mono: "🍎 ↔ 🍎🍎🍎🍎🍎 viele Äpfel", native: "muito(s)" } }
 - { lemma: wir, pos: pron, forms: [uns], hints: { visual: "🙋🙋‍♂️", mono: "🙋 ich + 🙋‍♂️ du = wir", native: "nós" } }
@@ -168,7 +168,7 @@
 - lemma: stehen
   pos: verb
   grammar: [praesens_regular]
-  forms: [stehe, stehst, steht, { f: stand, g: [praeteritum] }]
+  forms: [stehe, stehst, steht, { f: stand, g: [praeteritum] }, { f: steh, g: [imperativ] }]
   hints: { visual: "🧍", mono: "🧍 Das Fahrrad steht vor dem Haus. Der Helm liegt auf dem Tisch.", native: "estar de pé; estar (em pé)" }
 - lemma: aufstehen
   pos: verb
@@ -217,15 +217,15 @@
 - lemma: machen
   pos: verb
   grammar: [praesens_regular]
-  forms: [mache, machst, macht, { f: gemacht, g: [perfekt_haben] }, { f: machte, g: [praeteritum] }, { f: machten, g: [praeteritum] }]
+  forms: [mache, machst, macht, { f: gemacht, g: [perfekt_haben] }, { f: machte, g: [praeteritum] }, { f: machten, g: [praeteritum] }, { f: mach, g: [imperativ] }]
   hints: { visual: "🛠️", mono: "🛠️ Was machst du heute? Ich lerne Deutsch.", native: "fazer" }
 - { lemma: aber, pos: conj, hints: { visual: "↔️", mono: "Das Zimmer ist klein, aber gut.", native: "mas" } }
 - { lemma: sehr, pos: adv, hints: { visual: "➕➕", mono: "🥶 kalt → 🥶🥶 sehr kalt", native: "muito (intensidade)" } }
 
 # --- Capítulo 6: Das Wochenende (A2) ---
-- { lemma: hören, pos: verb, grammar: [praesens_regular], forms: [höre, hörst, hört, { f: gehört, g: [perfekt_haben] }, { f: hörte, g: [praeteritum] }], cognate_en: true, hints: { visual: "👂🎵", mono: "👂🎵", native: "ouvir" } }
+- { lemma: hören, pos: verb, grammar: [praesens_regular], forms: [höre, hörst, hört, { f: gehört, g: [perfekt_haben] }, { f: hörte, g: [praeteritum] }, { f: hör, g: [imperativ] }], cognate_en: true, hints: { visual: "👂🎵", mono: "👂🎵", native: "ouvir" } }
 - { lemma: kochen, pos: verb, grammar: [praesens_regular], forms: [koche, kochst, kocht, { f: gekocht, g: [perfekt_haben] }, { f: kochte, g: [praeteritum] }, { f: kochten, g: [praeteritum] }], cognate_en: true, hints: { visual: "👩‍🍳", mono: "👩‍🍳🍲", native: "cozinhar" } }
-- { lemma: sehen, pos: verb, grammar: [praesens_regular], forms: [sehe, { f: siehst, g: [praesens_vokalwechsel] }, { f: sieht, g: [praesens_vokalwechsel] }, { f: gesehen, g: [perfekt_haben] }, { f: sah, g: [praeteritum] }, { f: sahen, g: [praeteritum] }], cognate_en: true, hints: { visual: "👀", mono: "👀", native: "ver" } }
+- { lemma: sehen, pos: verb, grammar: [praesens_regular], forms: [sehe, { f: siehst, g: [praesens_vokalwechsel] }, { f: sieht, g: [praesens_vokalwechsel] }, { f: gesehen, g: [perfekt_haben] }, { f: sah, g: [praeteritum] }, { f: sahen, g: [praeteritum] }, { f: sieh, g: [imperativ] }], cognate_en: true, hints: { visual: "👀", mono: "👀", native: "ver" } }
 - { lemma: regnen, pos: verb, grammar: [praesens_regular], forms: [regnet, { f: geregnet, g: [perfekt_haben] }, { f: regnete, g: [praeteritum] }], cognate_en: true, hints: { visual: "🌧️", mono: "🌧️", native: "chover" } }
 - { lemma: Film, pos: noun, gender: m, plural: Filme, cognate_en: true, hints: { visual: "🎬", mono: "🎬", native: "filme" } }
 - { lemma: Fußball, pos: noun, gender: m, cognate_en: true, hints: { visual: "⚽", mono: "⚽", native: "futebol" } }
@@ -289,12 +289,12 @@
 - lemma: fahren
   pos: verb
   grammar: [praesens_regular]
-  forms: [fahre, { f: fährst, g: [praesens_vokalwechsel] }, { f: fährt, g: [praesens_vokalwechsel] }, { f: gefahren, g: [perfekt_sein] }, { f: fuhr, g: [praeteritum] }, { f: fuhren, g: [praeteritum] }]
+  forms: [fahre, { f: fährst, g: [praesens_vokalwechsel] }, { f: fährt, g: [praesens_vokalwechsel] }, { f: gefahren, g: [perfekt_sein] }, { f: fuhr, g: [praeteritum] }, { f: fuhren, g: [praeteritum] }, { f: fahr, g: [imperativ] }]
   hints: { visual: "🚆➡️", mono: "🚆➡️ Ich fahre nach @Berlin. Der Zug fährt.", native: "ir (de veículo), viajar" }
 - lemma: gehen
   pos: verb
   grammar: [praesens_regular]
-  forms: [gehe, gehst, geht, { f: gegangen, g: [perfekt_sein] }, { f: ging, g: [praeteritum] }, { f: gingen, g: [praeteritum] }]
+  forms: [gehe, gehst, geht, { f: gegangen, g: [perfekt_sein] }, { f: ging, g: [praeteritum] }, { f: gingen, g: [praeteritum] }, { f: geh, g: [imperativ] }]
   hints: { visual: "🚶", mono: "🚶 Ich nehme kein Taxi. Ich gehe.", native: "ir (a pé), andar" }
 - lemma: nehmen
   pos: verb
@@ -341,7 +341,7 @@
   hints: { visual: "🤝", mono: "🤝", native: "ajudar" }
 
 # --- Capítulo 9: Die Wohnungssuche (A2) ---
-- { lemma: in, pos: prep, grammar: [dativ_praepositionen], forms: [im], hints: { visual: "📦⬇️", mono: "📦⬇️ Der Tee ist im Glas.", native: "em, dentro de" } }
+- { lemma: in, pos: prep, grammar: [dativ_praepositionen], forms: [im, ins], hints: { visual: "📦⬇️", mono: "📦⬇️ Der Tee ist im Glas.", native: "em, dentro de" } }
 - { lemma: mit, pos: prep, grammar: [dativ_praepositionen], hints: { visual: "👫", mono: "👫 Ich fahre mit @Lena nach @Berlin: Wir fahren zusammen.", native: "com" } }
 - { lemma: bei, pos: prep, grammar: [dativ_praepositionen], forms: [beim], hints: { visual: "📍🏠", mono: "🏠 Frau @Weber hat ein Haus. Ich wohne bei Frau @Weber.", native: "na casa de, junto a" } }
 - { lemma: als, pos: conj, grammar: [komparativ], hints: { visual: "⚖️", mono: "🐘 ist größer als 🐭.", native: "do que (comparação); quando (no passado)" } }
@@ -372,7 +372,7 @@
 - lemma: zeigen
   pos: verb
   grammar: [praesens_regular]
-  forms: [zeige, zeigst, zeigt, { f: gezeigt, g: [perfekt_haben] }, { f: zeigte, g: [praeteritum] }]
+  forms: [zeige, zeigst, zeigt, { f: gezeigt, g: [perfekt_haben] }, { f: zeigte, g: [praeteritum] }, { f: zeig, g: [imperativ] }]
   hints: { visual: "👉👀", mono: "👉 Herr @Hoffmann zeigt die Küche: „Hier ist die Küche.“", native: "mostrar" }
 - lemma: sagen
   pos: verb
@@ -412,7 +412,7 @@
   cognate_en: true
   hints: { visual: "🎤", mono: "🎤", native: "cantar" }
 - { lemma: warum, pos: adv, hints: { visual: "❓💡", mono: "„Warum bleiben Sie zu Hause?“ – „Weil ich krank bin.“", native: "por quê" } }
-- { lemma: gern, pos: adv, forms: [{ f: lieber, g: [komparativ] }], hints: { visual: "😊👍", mono: "😊 Ich lese gern: Lesen ist toll!", native: "com prazer, de bom grado" } }
+- { lemma: gern, pos: adv, forms: [{ f: lieber, g: [komparativ] }, gerne], hints: { visual: "😊👍", mono: "😊 Ich lese gern: Lesen ist toll!", native: "com prazer, de bom grado" } }
 - { lemma: schade, pos: adj, auto: false, hints: { visual: "😕", mono: "😕 Sie kommen nicht? Schade!", native: "que pena" } }
 - { lemma: alles Gute, pos: chunk, pattern: [alles, Gute], hints: { visual: "🎂🥂", mono: "🎂 Alles Gute! Heute haben Sie Geburtstag!", native: "felicidades, tudo de bom" } }
 - lemma: wissen
@@ -528,7 +528,7 @@
 - lemma: denken
   pos: verb
   grammar: [praesens_regular]
-  forms: [denke, denkst, denkt, { f: dachte, g: [praeteritum] }, { f: gedacht, g: [perfekt_haben] }]
+  forms: [denke, denkst, denkt, { f: dachte, g: [praeteritum] }, { f: gedacht, g: [perfekt_haben] }, { f: denk, g: [imperativ] }]
   cognate_en: true
   hints: { visual: "🤔", mono: "🤔", native: "pensar" }
 - { lemma: so, pos: adv, hints: { visual: "👉✨", mono: "👉 Ich schreibe jeden Abend: So lerne ich viel.", native: "assim; tão" } }
@@ -567,7 +567,7 @@
 - lemma: fragen
   pos: verb
   grammar: [praesens_regular]
-  forms: [frage, fragst, fragt, { f: fragte, g: [praeteritum] }, { f: gefragt, g: [perfekt_haben] }]
+  forms: [frage, fragst, fragt, { f: fragte, g: [praeteritum] }, { f: gefragt, g: [perfekt_haben] }, { f: frag, g: [imperativ] }]
   hints: { visual: "❓🗣️", mono: "❓ „Wie heißt du?“, fragt @Jonas.", native: "perguntar" }
 - lemma: antworten
   pos: verb
@@ -592,7 +592,7 @@
   hints: { visual: "🤝👤", mono: "🤝 Ich kenne @Jonas: @Jonas ist mein Kollege.", native: "conhecer" }
 
 # --- Capítulo 15: Das Amt (B1) ---
-- { lemma: zu, pos: part, grammar: [zu_infinitiv], hints: { visual: "➡️📝", mono: "Ich habe keine Zeit, Deutsch zu lernen.", native: "(partícula do infinitivo) de, para" } }
+- { lemma: zu, pos: part, forms: [zum, zur], grammar: [zu_infinitiv], hints: { visual: "➡️📝", mono: "Ich habe keine Zeit, Deutsch zu lernen.", native: "(partícula do infinitivo) de, para" } }
 - { lemma: von, pos: prep, grammar: [dativ_praepositionen], forms: [vom], hints: { visual: "⬅️📍", mono: "📍 Ich komme vom Café. Das ist ein Zettel von @Jonas.", native: "de (origem, autor)" } }
 - { lemma: Amt, pos: noun, gender: n, plural: Ämter, hints: { visual: "🏛️📄", mono: "🏛️ Formulare, Nummern, warten: das Amt.", native: "repartição pública" } }
 - { lemma: Anmeldung, pos: noun, gender: f, plural: Anmeldungen, hints: { visual: "🏠📝🏛️", mono: "🏠 Neue Wohnung? Dann braucht man im Amt eine Anmeldung.", native: "registro de endereço" } }
@@ -676,17 +676,17 @@
 - lemma: legen
   pos: verb
   grammar: [praesens_regular]
-  forms: [lege, legst, legt, { f: legte, g: [praeteritum] }, { f: gelegt, g: [perfekt_haben] }]
+  forms: [lege, legst, legt, { f: legte, g: [praeteritum] }, { f: gelegt, g: [perfekt_haben] }, { f: leg, g: [imperativ] }]
   hints: { visual: "🤲📕➖", mono: "📕 Ich lege das Buch auf den Tisch. Jetzt liegt das Buch auf dem Tisch.", native: "pôr (deitado)" }
 - lemma: stellen
   pos: verb
   grammar: [praesens_regular]
-  forms: [stelle, stellst, stellt, { f: stellte, g: [praeteritum] }, { f: gestellt, g: [perfekt_haben] }]
+  forms: [stelle, stellst, stellt, { f: stellte, g: [praeteritum] }, { f: gestellt, g: [perfekt_haben] }, { f: stell, g: [imperativ] }]
   hints: { visual: "🤲🚲⬆️", mono: "🚲 Ich stelle das Fahrrad vor das Haus. Jetzt steht das Fahrrad vor dem Haus.", native: "pôr (em pé)" }
 - lemma: suchen
   pos: verb
   grammar: [praesens_regular]
-  forms: [suche, suchst, sucht, { f: suchte, g: [praeteritum] }, { f: gesucht, g: [perfekt_haben] }]
+  forms: [suche, suchst, sucht, { f: suchte, g: [praeteritum] }, { f: gesucht, g: [perfekt_haben] }, { f: such, g: [imperativ] }]
   cognate_en: true
   hints: { visual: "🔍", mono: "🔍 Wo ist der Schlüssel? Ich suche den Schlüssel.", native: "procurar" }
 - lemma: reparieren
@@ -893,7 +893,7 @@
 - lemma: schicken
   pos: verb
   grammar: [praesens_regular]
-  forms: [schicke, schickst, schickt, { f: geschickt, g: [perfekt_haben] }, { f: schickte, g: [praeteritum] }]
+  forms: [schicke, schickst, schickt, { f: geschickt, g: [perfekt_haben] }, { f: schickte, g: [praeteritum] }, { f: schick, g: [imperativ] }]
   hints: { visual: "📤✉️", mono: "📤 Ich schreibe einen Brief und schicke den Brief nach @Brasilien.", native: "enviar, mandar" }
 - lemma: erklären
   pos: verb
@@ -1100,8 +1100,98 @@
 - lemma: glauben
   pos: verb
   grammar: [praesens_regular]
-  forms: [glaube, glaubst, glaubt, { f: geglaubt, g: [perfekt_haben] }, { f: glaubte, g: [praeteritum] }]
+  forms: [glaube, glaubst, glaubt, { f: geglaubt, g: [perfekt_haben] }, { f: glaubte, g: [praeteritum] }, glaub]
   hints: { visual: "🤔💭", mono: "🤔 Ich weiß es nicht genau, aber ich glaube, @Jonas kommt.", native: "acreditar, achar" }
 - { lemma: Stock, pos: noun, gender: m, auto: false, forms: [Stock], hints: { visual: "🏢3️⃣", mono: "🏢 Unten wohnt Frau @Weber. Ich wohne im 1. Stock, @Jonas im 2. Stock.", native: "andar (de prédio)" } }
 - { lemma: Papier, pos: noun, gender: n, cognate_en: true, hints: { visual: "📄", mono: "📄", native: "papel" } }
 - { lemma: Plastik, pos: noun, gender: n, cognate_en: true, hints: { visual: "🧴", mono: "🧴", native: "plástico" } }
+# --- capítulo 27: família, números, escola (alta frequência na fala) ---
+- { lemma: Tochter, pos: noun, gender: f, plural: Töchter, hints: { visual: "👨‍👩‍👧", mono: "👨‍👩‍👧 Ich bin ein Kind von meiner Mutter und meinem Vater: Ich bin die Tochter.", native: "filha" } }
+- { lemma: Sohn, pos: noun, gender: m, plural: Söhne, hints: { visual: "👨‍👩‍👦", mono: "👨‍👩‍👦 @Emre ist ein Kind von Frau @Yilmaz: Er ist der Sohn.", native: "filho" } }
+- { lemma: Schwester, pos: noun, gender: f, plural: Schwestern, hints: { visual: "👭", mono: "👭 @Pedro ist mein Bruder. @Carla ist meine Schwester.", native: "irmã" } }
+- { lemma: Mädchen, pos: noun, gender: n, auto: false, forms: [Mädchen], hints: { visual: "👧", mono: "👧 Das Kind ist klein, und später ist es eine Frau.", native: "menina" } }
+- { lemma: Junge, pos: noun, gender: m, auto: false, forms: [Junge, Jungen, Jungs], hints: { visual: "👦", mono: "👦 Das Kind ist klein, und später ist es ein Mann.", native: "menino, garoto" } }
+- { lemma: Mensch, pos: noun, gender: m, auto: false, forms: [Mensch, Menschen], hints: { visual: "🧍", mono: "🧍 Ein Mann, eine Frau, ein Kind: Das sind Menschen.", native: "ser humano, pessoa; (col.) cara!" } }
+- { lemma: Leben, pos: noun, gender: n, auto: false, forms: [Leben, Lebens], hints: { visual: "🌱❤️", mono: "🌱 Von dem Anfang bis zu dem Ende: das Leben.", native: "vida" } }
+- lemma: leben
+  pos: verb
+  forms: [lebe, lebst, lebt, { f: gelebt, g: [perfekt_haben] }, { f: lebte, g: [praeteritum] }, { f: lebten, g: [praeteritum] }]
+  hints: { visual: "🏠🌍", mono: "🏠 Ich lebe in @Leipzig: Ich wohne und arbeite hier.", native: "viver, morar" }
+- { lemma: Schule, pos: noun, gender: f, plural: Schulen, hints: { visual: "🏫", mono: "🏫 Kinder lernen hier jeden Tag, von 8 bis 13 Uhr.", native: "escola" } }
+- { lemma: Lehrerin, pos: noun, gender: f, plural: Lehrerinnen, hints: { visual: "👩‍🏫", mono: "👩‍🏫 In der Schule erklärt die Lehrerin den Kindern alles.", native: "professora" } }
+- { lemma: Klasse, pos: noun, gender: f, plural: Klassen, hints: { visual: "🏫👧👦", mono: "🏫 Die Kinder sind 10 Jahre alt und lernen zusammen: eine Klasse. Und: Klasse! = Toll!", native: "turma, série; (col.) que legal!" } }
+- { lemma: Arzt, pos: noun, gender: m, plural: Ärzte, hints: { visual: "👨‍⚕️", mono: "👨‍⚕️ Frau @Neumann ist Ärztin. Ein Mann ist Arzt.", native: "médico" } }
+- { lemma: Krankenhaus, pos: noun, gender: n, plural: Krankenhäuser, hints: { visual: "🏥🚑", mono: "🏥 Hier helfen Ärztinnen und Ärzte, Tag und Nacht.", native: "hospital" } }
+- { lemma: Welt, pos: noun, gender: f, plural: Welten, hints: { visual: "🌍", mono: "🌍 Alle Länder zusammen: die Welt.", native: "mundo" } }
+- { lemma: zwei, pos: num, auto: false, forms: [zwei], hints: { visual: "2️⃣", mono: "2️⃣ 2", native: "dois" } }
+- { lemma: drei, pos: num, auto: false, forms: [drei], hints: { visual: "3️⃣", mono: "3️⃣ 3", native: "três" } }
+- { lemma: vier, pos: num, auto: false, forms: [vier], hints: { visual: "4️⃣", mono: "4️⃣ 4", native: "quatro" } }
+- { lemma: fünf, pos: num, auto: false, forms: [fünf], hints: { visual: "5️⃣", mono: "5️⃣ 5", native: "cinco" } }
+- { lemma: sieben, pos: num, auto: false, forms: [sieben], hints: { visual: "7️⃣", mono: "7️⃣ 7", native: "sete" } }
+- { lemma: acht, pos: num, auto: false, forms: [acht], hints: { visual: "8️⃣", mono: "8️⃣ 8", native: "oito" } }
+- { lemma: zehn, pos: num, auto: false, forms: [zehn], hints: { visual: "🔟", mono: "🔟 10", native: "dez" } }
+- lemma: geben
+  pos: verb
+  forms: [gebe, gibst, gibt, gebt, { f: gegeben, g: [perfekt_haben] }, { f: gab, g: [praeteritum] }, { f: gaben, g: [praeteritum] }, { f: gib, g: [imperativ] }]
+  hints: { visual: "🤲🎁", mono: "🤲 Ich habe ein Buch. Ich gebe @Jonas das Buch: Jetzt hat @Jonas das Buch.", native: "dar" }
+- { lemma: mögen, pos: verb, auto: false, forms: [mögen, mag, magst, mögt, { f: mochte, g: [praeteritum] }, { f: mochten, g: [praeteritum] }, { f: gemocht, g: [perfekt_haben] }], hints: { visual: "😊❤️", mono: "😊 Ich mag Kaffee: Kaffee finde ich gut.", native: "gostar de" } }
+- { lemma: tun, pos: verb, auto: false, forms: [tun, tue, tust, tut, { f: getan, g: [perfekt_haben] }, { f: tat, g: [praeteritum] }, { f: taten, g: [praeteritum] }], hints: { visual: "🛠️", mono: "🛠️ Was tust du? = Was machst du?", native: "fazer" } }
+- { lemma: dieser, pos: pron, auto: false, forms: [dieser, diese, dieses, diesen, diesem], hints: { visual: "👉", mono: "👉 Dieser Tisch hier, nicht der Tisch dort.", native: "este, esta, esse" } }
+- { lemma: erst, pos: adv, hints: { visual: "⏳", mono: "⏳ Es ist erst 7 Uhr: Es ist noch früh.", native: "só, apenas (ainda); primeiro" } }
+- { lemma: Moment, pos: noun, gender: m, plural: Momente, cognate_en: true, hints: { visual: "⏱️", mono: "⏱️", native: "momento" } }
+- { lemma: echt, pos: adj, hints: { visual: "✅😮", mono: "✅ Das ist echt toll! = Das ist wirklich toll!", native: "de verdade, muito; verdadeiro" } }
+- { lemma: Sache, pos: noun, gender: f, plural: Sachen, hints: { visual: "📦", mono: "📦 Meine Sachen sind im Koffer: Bücher, Geschenke, alles.", native: "coisa" } }
+- { lemma: Spiel, pos: noun, gender: n, plural: Spiele, auto: false, forms: [Spiel, Spiele, Spiels], hints: { visual: "🎲⚽", mono: "🎲 Kinder spielen ein Spiel. Fußball ist auch ein Spiel.", native: "jogo" } }
+- { lemma: aus, pos: prep, grammar: [dativ_praepositionen], hints: { visual: "📦➡️", mono: "📦➡️ @Ana kommt aus @Brasilien. @Murat kommt aus der @Türkei.", native: "de (origem), para fora de" } }
+- { lemma: anders, pos: adv, hints: { visual: "🔀", mono: "🔀 Nicht so wie vorher: Jetzt ist alles anders.", native: "diferente, de outro jeito" } }
+- { lemma: seit, pos: prep, grammar: [dativ_praepositionen], hints: { visual: "⏮️📅", mono: "⏮️ Ich wohne seit zwei Jahren in @Leipzig: Ich bin vor zwei Jahren gekommen, und ich bin noch hier.", native: "desde, há (tempo)" } }
+- { lemma: nett, pos: adj, hints: { visual: "😊🤝", mono: "😊 @Jonas ist freundlich und hilft gern: Er ist nett.", native: "simpático, gentil" } }
+- { lemma: weit, pos: adj, hints: { visual: "🗺️↔️", mono: "🗺️ @Recife ist weit weg: viele Stunden mit dem Flugzeug.", native: "longe, distante; largo" } }
+- { lemma: Zahl, pos: noun, gender: f, plural: Zahlen, hints: { visual: "🔢", mono: "🔢 1, 2, 3 sind Zahlen.", native: "número (algarismo)" } }
+- lemma: sitzen
+  pos: verb
+  forms: [sitze, sitzt, { f: gesessen, g: [perfekt_haben] }, { f: saß, g: [praeteritum] }, { f: saßen, g: [praeteritum] }]
+  hints: { visual: "🪑", mono: "🪑 Ich stehe nicht: Ich sitze auf dem Sofa.", native: "estar sentado" }
+- { lemma: sechs, pos: num, auto: false, forms: [sechs], hints: { visual: "6️⃣", mono: "6️⃣ 6", native: "seis" } }
+- lemma: gewinnen
+  pos: verb
+  forms: [gewinne, gewinnst, gewinnt, { f: gewonnen, g: [perfekt_haben] }, { f: gewann, g: [praeteritum] }]
+  hints: { visual: "🏆", mono: "🏆 Wir spielen. Ich habe am Ende mehr: Ich gewinne!", native: "ganhar, vencer" }
+- { lemma: willkommen, pos: adj, auto: false, forms: [willkommen, Willkommen], hints: { visual: "🤗🚪", mono: "🤗 Kommen Sie! Sie sind hier immer gern gesehen: Willkommen!", native: "bem-vindo" } }
+- { lemma: lassen, pos: verb, forms: [lasse, lässt, lasst, lass, { f: gelassen, g: [perfekt_haben] }, { f: ließ, g: [praeteritum] }], hints: { visual: "🫳🔓", mono: "🫳 Ich nehme den Schlüssel nicht mit. Ich lasse ihn zu Hause.", native: "deixar" } }
+- { lemma: zurück, pos: adv, hints: { visual: "↩️", mono: "↩️ Ich gehe nach Hause und komme um 18 Uhr wieder: Ich bin um 18 Uhr zurück.", native: "de volta" } }
+- { lemma: jemand, pos: pron, auto: false, forms: [jemand, jemanden, jemandem], hints: { visual: "👤❓", mono: "👤❓ Es klingelt. Wer ist das? Jemand ist an der Tür.", native: "alguém" } }
+- { lemma: durch, pos: prep, hints: { visual: "➡️🚪➡️", mono: "➡️🚪 Ich gehe durch die Tür in den Hof.", native: "através de, por" } }
+- { lemma: gegen, pos: prep, hints: { visual: "🕗≈ / ↔️❌", mono: "🕗 Ich komme gegen 8 Uhr: nicht genau um 8, vielleicht 7:55.", native: "por volta de; contra" } }
+- { lemma: zwischen, pos: prep, hints: { visual: "🏠↔️🏠", mono: "🏠🌳🏠 Der Baum steht zwischen den Häusern.", native: "entre" } }
+- { lemma: beide, pos: pron, auto: false, forms: [beide, beiden], hints: { visual: "👫", mono: "👫 @Jonas und @Ana, beide: der eine und die andere.", native: "ambos, os dois" } }
+- { lemma: selbst, pos: adv, hints: { visual: "🙋", mono: "🙋 Niemand hilft mir. Ich mache es selbst.", native: "mesmo, por si (só)" } }
+- { lemma: damit, pos: conj, hints: { visual: "🎯", mono: "🎯 Ich lerne Deutsch, damit ich hier gut leben kann.", native: "para que" } }
+- { lemma: wahr, pos: adj, hints: { visual: "✅", mono: "✅ Das ist nicht falsch, das ist richtig: Das ist wahr.", native: "verdadeiro" } }
+- { lemma: erste, pos: adj, auto: false, forms: [erste, ersten, erster, erstes, erstem], hints: { visual: "1️⃣🥇", mono: "1️⃣ Montag ist der erste Tag der Woche.", native: "primeiro" } }
+- { lemma: letzte, pos: adj, auto: false, forms: [letzte, letzten, letzter, letztes, letztem], hints: { visual: "🔚", mono: "🔚 Sonntag ist der letzte Tag der Woche.", native: "último" } }
+- { lemma: kurz, pos: adj, hints: { visual: "📏⬇️", mono: "📏 Nicht lang: kurz. Fünf Minuten sind eine kurze Zeit.", native: "curto, rápido" } }
+- { lemma: schlecht, pos: adj, hints: { visual: "👎", mono: "👎 Nicht gut: schlecht.", native: "ruim, mal" } }
+- { lemma: hoch, pos: adj, auto: false, forms: [hoch, hohe, hohen, hoher, hohes, hohem], hints: { visual: "⬆️🏢", mono: "⬆️ Das Haus hat zehn Stock: Es ist sehr hoch.", native: "alto" } }
+- { lemma: ernst, pos: adj, hints: { visual: "😐", mono: "😐 Das ist kein Spaß. Das ist ernst.", native: "sério" } }
+- { lemma: ziemlich, pos: adv, hints: { visual: "📈", mono: "📈 Nicht sehr, aber auch nicht wenig: Es ist ziemlich kalt.", native: "bastante, bem" } }
+- { lemma: sogar, pos: adv, hints: { visual: "‼️", mono: "‼️ Alle sind gekommen, sogar @Jonas! Das war nicht normal für ihn.", native: "até, inclusive" } }
+- { lemma: sonst, pos: adv, hints: { visual: "🔀❗", mono: "❗ Komm jetzt, sonst ist der Bus weg!", native: "senão; normalmente" } }
+- { lemma: bevor, pos: conj, hints: { visual: "⏪", mono: "⏪ Ich trinke Kaffee, bevor ich zur Arbeit gehe.", native: "antes de (que)" } }
+- { lemma: während, pos: conj, hints: { visual: "⏸️↔️", mono: "⏸️ Ich höre Musik, während ich koche.", native: "enquanto, durante" } }
+- { lemma: Polizei, pos: noun, gender: f, cognate_en: true, hints: { visual: "🚓", mono: "🚓", native: "polícia" } }
+- { lemma: Polizist, pos: noun, gender: m, auto: false, forms: [Polizist, Polizisten], hints: { visual: "👮", mono: "👮 Er arbeitet bei der Polizei.", native: "policial" } }
+- { lemma: Geschichte, pos: noun, gender: f, plural: Geschichten, hints: { visual: "📖", mono: "📖 Ich erzähle dir, was passiert ist: Das ist eine lange Geschichte.", native: "história" } }
+- { lemma: Grund, pos: noun, gender: m, plural: Gründe, hints: { visual: "❓➡️💡", mono: "❓ Warum? Was ist der Grund?", native: "motivo, razão" } }
+- { lemma: Sorge, pos: noun, gender: f, plural: Sorgen, hints: { visual: "😟", mono: "😟 Ich denke immer an das Problem: Ich mache mir Sorgen.", native: "preocupação" } }
+- { lemma: Auge, pos: noun, gender: n, plural: Augen, hints: { visual: "👁️", mono: "👁️ Mit den Augen sieht man.", native: "olho" } }
+- { lemma: Gesicht, pos: noun, gender: n, plural: Gesichter, hints: { visual: "🙂", mono: "🙂 Du lachst: Ich sehe es in deinem Gesicht.", native: "rosto" } }
+- { lemma: stehlen, pos: verb, forms: [stehle, stiehlst, stiehlt, { f: gestohlen, g: [perfekt_haben] }, { f: stahl, g: [praeteritum] }], hints: { visual: "🦹💰", mono: "🦹 Er nimmt das Fahrrad, aber es ist nicht sein Fahrrad.", native: "roubar" } }
+- { lemma: Dieb, pos: noun, gender: m, plural: Diebe, hints: { visual: "🦹", mono: "🦹 Er stiehlt Sachen: Er ist ein Dieb.", native: "ladrão" } }
+- { lemma: schließen, pos: verb, forms: [schließe, schließt, { f: geschlossen, g: [perfekt_haben] }, { f: schloss, g: [praeteritum] }], hints: { visual: "🚪🔒", mono: "🚪 Die Tür ist nicht mehr offen. Ich schließe die Tür.", native: "fechar" } }
+- { lemma: los, pos: adv, hints: { visual: "❓😟", mono: "😟 Was ist los? = Was ist passiert? Was ist das Problem?", native: "(Was ist los?) o que houve?" } }
+- { lemma: eins, pos: num, auto: false, forms: [eins], hints: { visual: "1️⃣", mono: "1️⃣ 1", native: "um (número)" } }
+- { lemma: wahrscheinlich, pos: adv, hints: { visual: "🤔👍", mono: "🤔 Ich weiß es nicht genau, aber ich glaube es: Er kommt wahrscheinlich.", native: "provavelmente" } }
+- { lemma: Platz, pos: noun, gender: m, plural: Plätze, hints: { visual: "📍", mono: "📍 Hier ist noch Platz: Hier kannst du sitzen.", native: "lugar, espaço; praça" } }
+- { lemma: leer, pos: adj, hints: { visual: "🫙", mono: "🫙 Im Glas ist nichts: Das Glas ist leer.", native: "vazio" } }
+- { lemma: offen, pos: adj, hints: { visual: "🚪↔️", mono: "🚪 Die Tür ist nicht geschlossen: Die Tür ist offen.", native: "aberto" } }

@@ -42,6 +42,24 @@ export function Micro({ next, onDone }: Props) {
   const occ = useRef(new Map<string, 1 | 2>());
   const abort = useRef<AbortController | null>(null);
   const rate = CEFR[next.cefr].ttsRate * (game.settings.slow ? 0.75 : 1);
+  const [playingAll, setPlayingAll] = useState(false);
+  const playToken = useRef(0);
+
+  async function playAll() {
+    const token = ++playToken.current;
+    setPlayingAll(true);
+    for (const p of paragraphs) {
+      if (playToken.current !== token) return;
+      await tts().speak(renderText(p.sentences), { rate });
+    }
+    if (playToken.current === token) setPlayingAll(false);
+  }
+
+  function stopAll() {
+    playToken.current++;
+    setPlayingAll(false);
+    void tts().stop();
+  }
   const queueSet = new Set(queue.map((q) => q.id));
 
   useEffect(() => () => { abort.current?.abort(); void tts().stop(); }, []);
@@ -162,6 +180,16 @@ export function Micro({ next, onDone }: Props) {
           Seguir para o capítulo {next.index + 1} <IconNext size={18} />
         </button>
       </main>
+      {!selected && (
+        <div className="pointer-events-none sticky z-10 flex justify-center" style={{ bottom: 'calc(var(--sab) + 1rem)' }}>
+          <button
+            className={`pointer-events-auto btn shadow-lg ${playingAll ? 'bg-ink text-white' : 'bg-brand text-white shadow-brand/25'}`}
+            onClick={() => (playingAll ? stopAll() : void playAll())}
+          >
+            {playingAll ? <><span className="h-2.5 w-2.5 rounded-[2px] bg-white" /> Parar</> : <><IconPlay size={14} /> Ouvir tudo</>}
+          </button>
+        </div>
+      )}
       {selected && <HintPanel selection={selected} onClose={() => setSelected(null)} onSpeak={(t) => void tts().speak(t, { rate })} />}
       {holding && (
         <div
