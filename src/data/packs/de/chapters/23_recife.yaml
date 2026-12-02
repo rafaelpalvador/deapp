@@ -1,0 +1,81 @@
+id: de_b2_ch23
+cefr: B2
+title: Zu Hause in Recife
+new_lemmas: [Flugzeug, Flughafen, Meer, Oma, Hochzeit, Überraschung, Koffer, heiß, heimlich, vorher, nachdem, heiraten, verändern]
+new_grammar: [plusquamperfekt]
+scenes:
+  - id: flug
+    image: ch23/flug.webp
+    paragraphs:
+      - "Es ist Sommer. Endlich fliege ich nach @Brasilien! Vor einem Jahr hatte ich meiner Familie gesagt: „Im Sommer komme ich.“ Und jetzt komme ich!"
+      - "Vorher hatte ich viel gemacht: Ich hatte den Koffer schon am Montag gepackt, und ich hatte Geschenke gekauft. Für meine Oma hatte ich einen Kuchen gekauft."
+      - "Am Flughafen in @Leipzig sagt @Jonas: „Gute Reise, @Ana! Aber du kommst wieder nach @Leipzig, oder?“ Ich lache. „Ja, sicher.“"
+      - "Das Flugzeug fliegt zuerst nach @Frankfurt und dann nach @Recife. Nachdem ich 14 Stunden im Flugzeug gewesen war, war ich sehr müde."
+      - "Dann landet das Flugzeug. Ich sehe das Meer, die Sonne und den Strand. Es ist heiß, sehr heiß: 32 Grad! Ich hatte vergessen, wie heiß @Recife ist."
+    next: flughafen
+
+  - id: flughafen
+    image: ch23/flughafen.webp
+    paragraphs:
+      - "Am Flughafen wartet meine Familie: meine Mutter, mein Vater, mein Bruder @Pedro und eine Frau mit einem Baby. Ist das eine Freundin von @Pedro?"
+      - "Meine Mutter kommt zu mir und sagt auf Deutsch: „Hallo, mein Herz! Wie war die Reise?“"
+      - "Ich kann nicht sprechen. „@Mama! Du sprichst Deutsch?“ – „Ja! Ich hatte heimlich einen Kurs gemacht. Jeden Dienstag, ein Jahr. Das ist meine Überraschung für dich!“"
+      - "Die Überraschung ist perfekt. Ich weine ein bisschen, und meine Mutter weint auch. Mein Vater lacht: „Deine Mutter hatte mir das auch nicht gesagt!“"
+      - "Dann sagt mein Bruder: „Und das ist meine Überraschung: Das ist @Carla, meine Frau. Und das ist @Luiza, das Baby von @Carla und mir.“"
+    next: veraendert
+
+  - id: veraendert
+    image: ch23/veraendert.webp
+    paragraphs:
+      - "Zu Hause erzählt @Pedro alles. Im Winter hatte er @Carla im Supermarkt getroffen, und 3 Monate später hatten @Pedro und @Carla geheiratet. Die Hochzeit war klein, nur mit der Familie."
+      - "„Warum hattest du mir das nicht gesagt?“, frage ich. – „Ich wollte es dir hier sagen, nicht am Telefon. Und du hattest so viel Arbeit in @Leipzig.“"
+      - "Ich bin ein bisschen traurig, weil ich nicht bei der Hochzeit war. Aber ich bin auch glücklich. Mein Bruder hat geheiratet, und das Baby @Luiza ist so schön!"
+      - "In einem Jahr hat sich viel verändert. Die Straße hat sich verändert: Wo vorher ein Park war, ist jetzt ein Supermarkt. Mein Vater hat sich verändert: Er arbeitet jetzt nur 4 Tage."
+      - "Am Abend essen wir zusammen. Meine Mutter spricht mit mir nur Deutsch, und mein Vater versteht kein Wort. Er sagt: „Dann lerne ich nächstes Jahr auch Deutsch!“"
+      - "Und ich? Habe ich mich auch verändert? Meine Mutter sagt: „Ja, @Ana. Du bist ruhiger. Und du sprichst so schön Deutsch!“"
+    next: oma
+
+  - id: oma
+    image: ch23/oma.webp
+    paragraphs:
+      - "Am Sonntag besuche ich meine Oma. Meine Oma ist 85 Jahre alt, und sie wohnt in einem kleinen Haus am Meer."
+      - "Oma zeigt mir einen Koffer. Im Koffer sind Briefe und Bilder. „Das sind deine Briefe, @Ana. Ich hatte die Briefe in den Koffer gelegt, nachdem du nach @Leipzig gefahren warst.“"
+      - "Ich lese einen Brief. Ich hatte den Brief vor einem Jahr geschrieben, nachdem ich in @Leipzig angekommen war. Ich hatte in der Zeit Heimweh, und ich hatte nur ein bisschen Deutsch gesprochen."
+      - "Oma fragt: „Und du, @Ana? Willst du auch heiraten?“ Ich lache: „Nein, Oma! Vorher muss ich die Prüfung machen.“ Oma lacht auch: „Dein Bruder hat heimlich geheiratet, und du lernst heimlich Deutsch?“ – „Nein, Oma, das war @Mama!“"
+      - "Oma sagt: „Du warst ein kleines Kind, und jetzt bist du eine Frau, die in @Deutschland wohnt. Ich bin stolz auf dich.“"
+    choices:
+      - text: "Ich gehe mit @Pedro an den Strand."
+        goto: strand
+      - text: "Ich koche mit meiner Oma."
+        goto: kochen
+
+  - id: strand
+    paragraphs:
+      - "Ich gehe mit @Pedro an den Strand. Das Meer ist warm, und die Sonne ist heiß. In @Leipzig gibt es kein Meer."
+      - "@Pedro fragt: „Ist es in @Leipzig im Winter so kalt?“ Ich erzähle vom Schnee und vom Unwetter. @Pedro lacht: „Nein danke, ich bleibe hier am Meer!“"
+    next: abschied
+
+  - id: kochen
+    paragraphs:
+      - "Ich koche mit meiner Oma. Oma kocht Fisch, wie früher. Nachdem wir gekocht hatten, kam die Familie, und wir haben zusammen gegessen."
+      - "Beim Essen erzähle ich von @Leipzig: vom Café, von Frau @Weber und von der Arbeit bei @Lingua. Oma hört gut zu und fragt viel."
+      - "Die Küche ist heiß, aber der Fisch ist sehr gut. Oma sagt: „In @Leipzig gibt es so einen Fisch nicht, oder?“ – „Nein, Oma. Nur bei dir.“"
+    next: abschied
+
+  - id: abschied
+    image: ch23/abschied.webp
+    paragraphs:
+      - "Nach 3 Wochen ist die Reise zu Ende. Am Flughafen sage ich meiner Familie Tschüss. Meine Mutter sagt auf Deutsch: „Bis bald, mein Herz. Nächstes Jahr komme ich nach @Leipzig!“"
+      - "Mein Vater sagt: „Wir kommen zusammen nach @Leipzig, @Ana. Dann zeigst du uns die Stadt, das Café und die Sprachschule.“ Ich freue mich sehr."
+      - "Im Flugzeug denke ich an die Reise. Vorher hatte ich Angst: Hatte sich alles verändert? Hatte meine Familie mich vergessen? Aber nein."
+      - "Viel hatte sich verändert: eine Hochzeit, ein Baby, ein Supermarkt. Aber meine Familie war wie immer. Und meine Mutter hatte heimlich Deutsch gelernt!"
+      - "Nachdem das Flugzeug in @Leipzig gelandet war, schrieb ich @Jonas eine Nachricht: „Ich bin wieder in @Leipzig!“ Jetzt bin ich am Meer zu Hause und in @Leipzig zu Hause."
+
+voice_mission:
+  npc: mutter
+  goal_pt: "Sua mãe aprendeu alemão em segredo! Conte a ela, em alemão, o que você tinha feito em Leipzig antes da viagem; use o mais-que-perfeito (ich hatte gearbeitet, ich war gefahren, nachdem …)."
+  success_criteria:
+    - any_lemma: [nachdem, vorher, schon]
+    - any_lemma: [Arbeit, Auftrag, Unwetter, Freund, Kollegin, Wohnung, Koffer, Geschenk]
+  max_turns: 10
+  offline_dialogue: ch23_mutter

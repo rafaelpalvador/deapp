@@ -311,7 +311,7 @@
   pos: verb
   separable: { prefix: an, base: kommen }
   grammar: [trennbare_verben]
-  forms: [{ f: angekommen, g: [perfekt_sein] }]
+  forms: [{ f: angekommen, g: [perfekt_sein] }, { f: ankam, g: [praeteritum] }, { f: ankamen, g: [praeteritum] }]
   hints: { visual: "🚆📍", mono: "🚆📍 @Berlin! Wir sind angekommen.", native: "chegar" }
 
 # --- Capítulo 8: Beim Arzt (A2) ---
@@ -344,7 +344,7 @@
 - { lemma: in, pos: prep, grammar: [dativ_praepositionen], forms: [im], hints: { visual: "📦⬇️", mono: "📦⬇️ Der Tee ist im Glas.", native: "em, dentro de" } }
 - { lemma: mit, pos: prep, grammar: [dativ_praepositionen], hints: { visual: "👫", mono: "👫 Ich fahre mit @Lena nach @Berlin: Wir fahren zusammen.", native: "com" } }
 - { lemma: bei, pos: prep, grammar: [dativ_praepositionen], forms: [beim], hints: { visual: "📍🏠", mono: "🏠 Frau @Weber hat ein Haus. Ich wohne bei Frau @Weber.", native: "na casa de, junto a" } }
-- { lemma: als, pos: conj, grammar: [komparativ], hints: { visual: "⚖️", mono: "🐘 ist größer als 🐭.", native: "do que (comparação)" } }
+- { lemma: als, pos: conj, grammar: [komparativ], hints: { visual: "⚖️", mono: "🐘 ist größer als 🐭.", native: "do que (comparação); quando (no passado)" } }
 - { lemma: Wohnung, pos: noun, gender: f, plural: Wohnungen, hints: { visual: "🏢🔑", mono: "🏢 Küche, Bad, Zimmer: eine Wohnung.", native: "apartamento" } }
 - { lemma: Küche, pos: noun, gender: f, plural: Küchen, cognate_en: true, hints: { visual: "🍳", mono: "🍳 Hier koche ich: die Küche.", native: "cozinha" } }
 - { lemma: Bad, pos: noun, gender: n, plural: Bäder, cognate_en: true, hints: { visual: "🛁", mono: "🛁", native: "banheiro" } }
@@ -964,3 +964,47 @@
   grammar: [praesens_regular]
   forms: [öffne, öffnest, öffnet, { f: geöffnet, g: [perfekt_haben] }, { f: öffnete, g: [praeteritum] }]
   hints: { visual: "🚪➡️", mono: "🚪 Ich öffne die Tür, und @Jonas kommt in die Wohnung.", native: "abrir" }
+# --- Capítulo 23: Zu Hause in Recife (B2) ---
+- { lemma: Flugzeug, pos: noun, gender: n, plural: Flugzeuge, hints: { visual: "✈️", mono: "✈️ Mit dem Flugzeug fliege ich nach @Brasilien.", native: "avião" } }
+- { lemma: Flughafen, pos: noun, gender: m, plural: Flughäfen, hints: { visual: "🛫🏢", mono: "🛫 Das Flugzeug ist am Flughafen.", native: "aeroporto" } }
+- { lemma: Strand, pos: noun, gender: m, plural: Strände, cognate_en: true, hints: { visual: "🏖️", mono: "🏖️", native: "praia" } }
+- { lemma: Meer, pos: noun, gender: n, plural: Meere, hints: { visual: "🌊", mono: "🌊 Am Strand ist das Meer.", native: "mar" } }
+- { lemma: Oma, pos: noun, gender: f, plural: Omas, hints: { visual: "👵", mono: "👵 Die Mutter von meiner Mutter ist meine Oma.", native: "vó, avó" } }
+- { lemma: Hochzeit, pos: noun, gender: f, plural: Hochzeiten, hints: { visual: "💍👰", mono: "💍 Mein Bruder heiratet: Das ist eine Hochzeit.", native: "casamento" } }
+- { lemma: Überraschung, pos: noun, gender: f, plural: Überraschungen, hints: { visual: "🎁😮", mono: "😮 Ich habe das nicht gewusst! Das ist eine Überraschung.", native: "surpresa" } }
+- { lemma: Koffer, pos: noun, gender: m, plural: Koffer, hints: { visual: "🧳", mono: "🧳 Für die Reise brauche ich einen Koffer.", native: "mala" } }
+- { lemma: Fisch, pos: noun, gender: m, plural: Fische, cognate_en: true, hints: { visual: "🐟", mono: "🐟", native: "peixe" } }
+- { lemma: Baby, pos: noun, gender: n, plural: Babys, cognate_en: true, hints: { visual: "👶", mono: "👶", native: "bebê" } }
+- { lemma: Hund, pos: noun, gender: m, plural: Hunde, cognate_en: true, hints: { visual: "🐕", mono: "🐕", native: "cachorro" } }
+- { lemma: heiß, pos: adj, auto: false, forms: [heiß], hints: { visual: "🥵☀️", mono: "🥵 sehr, sehr warm", native: "quente (muito)" } }
+- { lemma: heimlich, pos: adj, hints: { visual: "🤫", mono: "🤫 Keiner weiß es: Ich mache es heimlich.", native: "em segredo, escondido" } }
+- { lemma: vorher, pos: adv, hints: { visual: "⬅️🕐", mono: "⬅️ Zuerst 1, dann 2: 1 ist vorher.", native: "antes" } }
+- { lemma: nachdem, pos: conj, grammar: [plusquamperfekt], hints: { visual: "1️⃣➡️2️⃣", mono: "1️⃣➡️2️⃣ Nachdem ich gegessen hatte, bin ich geschlafen.", native: "depois que" } }
+- lemma: fliegen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [fliege, fliegst, fliegt, { f: geflogen, g: [perfekt_sein] }, { f: flog, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "✈️", mono: "✈️", native: "voar" }
+- lemma: landen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [lande, landest, landet, { f: gelandet, g: [perfekt_sein] }, { f: landete, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "🛬", mono: "🛬", native: "aterrissar, pousar" }
+- lemma: heiraten
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [heirate, heiratest, heiratet, { f: geheiratet, g: [perfekt_haben] }, { f: heiratete, g: [praeteritum] }]
+  hints: { visual: "💍", mono: "💍 Mein Bruder und @Carla heiraten: Sie machen eine Hochzeit.", native: "casar-se" }
+- lemma: verändern
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [verändere, veränderst, verändert, { f: verändert, g: [perfekt_haben] }, { f: veränderte, g: [praeteritum] }]
+  hints: { visual: "🔄", mono: "🔄 Vorher war es so, jetzt ist es nicht so: Es hat sich verändert.", native: "mudar, transformar" }
+- lemma: packen
+  pos: verb
+  grammar: [praesens_regular]
+  forms: [packe, packst, packt, { f: gepackt, g: [perfekt_haben] }, { f: packte, g: [praeteritum] }]
+  cognate_en: true
+  hints: { visual: "🧳", mono: "🧳", native: "fazer a mala, empacotar" }
