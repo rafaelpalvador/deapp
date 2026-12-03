@@ -83,8 +83,8 @@
 - { lemma: Frau, pos: noun, gender: f, plural: Frauen, hints: { visual: "👩", mono: "👩 Frau @Weber ist eine Frau.", native: "mulher; senhora (Sra.)" } }
 - { lemma: Zimmer, pos: noun, gender: n, plural: Zimmer, hints: { visual: "🚪🛏️", mono: "🛏️ + 🛋️ + 💡 = ein Zimmer", native: "quarto, cômodo" } }
 - { lemma: Schlüssel, pos: noun, gender: m, plural: Schlüssel, hints: { visual: "🔑", mono: "🔑 der Schlüssel", native: "chave" } }
-- { lemma: groß, pos: adj, forms: [{ f: größer, g: [komparativ] }], hints: { visual: "🐘", mono: "🐘 groß ↔ klein 🐭", native: "grande" } }
-- { lemma: klein, pos: adj, forms: [{ f: kleiner, g: [komparativ] }], hints: { visual: "🐭", mono: "🐭 klein ↔ groß 🐘", native: "pequeno" } }
+- { lemma: groß, pos: adj, forms: [{ f: größer, g: [komparativ] }, { f: größere, g: [komparativ] }, { f: größeren, g: [komparativ] }, { f: größte, g: [komparativ] }, { f: größten, g: [komparativ] }], hints: { visual: "🐘", mono: "🐘 groß ↔ klein 🐭", native: "grande" } }
+- { lemma: klein, pos: adj, forms: [{ f: kleiner, g: [komparativ] }, { f: kleinere, g: [komparativ] }, { f: kleineren, g: [komparativ] }, { f: kleinste, g: [komparativ] }, { f: kleinsten, g: [komparativ] }], hints: { visual: "🐭", mono: "🐭 klein ↔ groß 🐘", native: "pequeno" } }
 
 # --- Capítulo 2: Das Café ---
 - { lemma: du, pos: pron, forms: [{ f: dir, g: [dativ] }, { f: dich, g: [akkusativ_artikel] }], hints: { visual: "🫵😀", mono: "🙋 ich, 🫵😀 du: Wie heißt du?", native: "você (informal)" } }
@@ -1056,7 +1056,7 @@
 - { lemma: wirklich, pos: adv, hints: { visual: "😮❓", mono: "😮 Ist das so? Wirklich?", native: "de verdade, realmente" } }
 - { lemma: doch, pos: adv, hints: { visual: "↩️👍", mono: "↩️ Kommst du nicht? Doch, ich komme!", native: "sim (contra um 'não'); mas, afinal" } }
 - { lemma: mal, pos: adv, hints: { visual: "👉🙂", mono: "🙂 Komm mal! Sag mal, wie geht es dir?", native: "(suaviza o pedido); uma vez" } }
-- { lemma: gleich, pos: adv, hints: { visual: "⏱️", mono: "⏱️ nicht jetzt, aber in 1 Minute: Ich komme gleich.", native: "já, logo; igual" } }
+- { lemma: gleich, pos: adv, forms: [gleiche, gleichen, gleicher, gleiches], hints: { visual: "⏱️", mono: "⏱️ nicht jetzt, aber in 1 Minute: Ich komme gleich.", native: "já, logo; igual" } }
 - lemma: unser
   pos: art
   forms: [unsere, { f: unseren, g: [akkusativ_artikel] }, { f: unserem, g: [dativ] }, unserer, unseres]
@@ -1079,7 +1079,7 @@
 # --- Capítulo 26: Unter Nachbarn (B2, vocabulário do dia a dia) ---
 - { lemma: dass, pos: conj, grammar: [nebensatz_dass], hints: { visual: "💬➡️", mono: "💬 Ich glaube, dass es heute regnet.", native: "que (ich glaube, dass … = acho que …)" } }
 - { lemma: sie, pos: pron, auto: false, forms: [sie], hints: { visual: "👩👉 / 👥👉", mono: "👩 Frau @Weber? Sie wohnt unten. 👥 @Jonas und @Lena? Sie sind meine Freunde.", native: "ela; eles, elas" } }
-- { lemma: lang, pos: adj, auto: false, forms: [lang, langen, langer, langes, { f: länger, g: [komparativ] }], hints: { visual: "📏↔️", mono: "📏 🐍 ist lang, 🐭 ist klein.", native: "longo, comprido" } }
+- { lemma: lang, pos: adj, auto: false, forms: [lang, langen, langer, langes, { f: länger, g: [komparativ] }, { f: längere, g: [komparativ] }, { f: längeren, g: [komparativ] }, { f: längste, g: [komparativ] }, { f: längsten, g: [komparativ] }], hints: { visual: "📏↔️", mono: "📏 🐍 ist lang, 🐭 ist klein.", native: "longo, comprido" } }
 - { lemma: Leute, pos: noun, gender: n, auto: false, forms: [Leute, Leuten], hints: { visual: "👥👥", mono: "👥 Im Haus wohnen 15 Leute.", native: "pessoas, gente" } }
 - { lemma: da, pos: adv, hints: { visual: "👉📍", mono: "📍 Wo ist @Jonas? Er ist da, im Café.", native: "aí, lá, ali; (estar) presente" } }
 - { lemma: also, pos: adv, hints: { visual: "👉💡", mono: "💡 Es regnet. Also nehme ich den Schirm.", native: "então, portanto" } }
@@ -1264,7 +1264,7 @@
   conj: strong
   forms: [trägst, trägt, { f: getragen, g: [perfekt_haben] }, { f: trug, g: [praeteritum] }]
   hints: { visual: "⛑️👕", mono: "⛑️👕", native: "usar (roupa); carregar" }
-- { lemma: schlimm, pos: adj, hints: { visual: "😣", mono: "😣 Sehr schlecht: schlimm.", native: "grave, ruim" } }
+- { lemma: schlimm, pos: adj, forms: [{ f: schlimmer, g: [komparativ] }, { f: schlimmere, g: [komparativ] }, { f: schlimmste, g: [komparativ] }, { f: schlimmsten, g: [komparativ] }], hints: { visual: "😣", mono: "😣 Sehr schlecht: schlimm.", native: "grave, ruim" } }
 - { lemma: tief, pos: adj, hints: { visual: "⬇️🌊", mono: "⬇️🌊", native: "profundo, fundo" } }
 - { lemma: langsam, pos: adj, hints: { visual: "🐢", mono: "🐢 Nicht schnell: langsam.", native: "devagar, lento" } }
 - { lemma: vorsichtig, pos: adj, hints: { visual: "⚠️👀", mono: "⚠️👀", native: "cuidadoso" } }
@@ -1869,7 +1869,7 @@
 - { lemma: Regierung, pos: noun, gender: f, plural: Regierungen, hints: { visual: "🏛️👔", mono: "🏛️👔", native: "governo" } }
 - { lemma: Gesetz, pos: noun, gender: n, plural: Gesetze, hints: { visual: "📜⚖️", mono: "📜⚖️", native: "lei" } }
 - { lemma: Gericht, pos: noun, gender: n, plural: Gerichte, hints: { visual: "⚖️🏛️", mono: "⚖️🏛️", native: "tribunal" } }
-- { lemma: Richter, pos: noun, gender: m, plural: Richter, hints: { visual: "👨‍⚖️", mono: "👨‍⚖️", native: "juiz" } }
+- { lemma: Richter, pos: noun, gender: m, plural: Richter, forms: [Richterin, Richterinnen], hints: { visual: "👨‍⚖️", mono: "👨‍⚖️", native: "juiz" } }
 - { lemma: Anwalt, pos: noun, gender: m, plural: Anwälte, hints: { visual: "👔⚖️", mono: "👔⚖️", native: "advogado" } }
 - { lemma: Präsident, pos: noun, gender: m, plural: Präsidenten, cognate_en: true, hints: { visual: "🎖️👔", mono: "🎖️👔", native: "presidente" } }
 - { lemma: Gesellschaft, pos: noun, gender: f, plural: Gesellschaften, hints: { visual: "👥👥👥", mono: "👥👥👥", native: "sociedade" } }
@@ -1910,7 +1910,7 @@
 - { lemma: Ausweis, pos: noun, gender: m, plural: Ausweise, hints: { visual: "🪪", mono: "🪪", native: "documento de identidade" } }
 - { lemma: Behörde, pos: noun, gender: f, plural: Behörden, hints: { visual: "🏢📋", mono: "🏢📋 = Amt", native: "órgão público, repartição" } }
 - { lemma: Erlaubnis, pos: noun, gender: f, plural: Erlaubnisse, hints: { visual: "✅📄", mono: "✅📄", native: "permissão, autorização" } }
-- { lemma: Zeuge, pos: noun, gender: m, plural: Zeugen, hints: { visual: "👀🗣️", mono: "👀🗣️", native: "testemunha" } }
+- { lemma: Zeuge, pos: noun, gender: m, plural: Zeugen, forms: [Zeugin, Zeuginnen], hints: { visual: "👀🗣️", mono: "👀🗣️", native: "testemunha" } }
 - { lemma: Erlebnis, pos: noun, gender: n, plural: Erlebnisse, hints: { visual: "🎢", mono: "🎢", native: "experiência, vivência" } }
 - { lemma: Gebäude, pos: noun, gender: n, plural: Gebäude, hints: { visual: "🏢", mono: "🏢", native: "prédio, edifício" } }
 - { lemma: Oktober, pos: noun, gender: m, cognate_en: true, hints: { visual: "📅🔟", mono: "📅 September, Oktober, November", native: "outubro" } }
@@ -2695,3 +2695,89 @@
 - { lemma: Ewigkeit, pos: noun, gender: f, hints: { visual: "♾️⏳", mono: "♾️⏳", native: "eternidade" } }
 - { lemma: blass, pos: adj, forms: [blasser], hints: { visual: "😶‍🌫️", mono: "😶‍🌫️", native: "pálido" } }
 - { lemma: stur, pos: adj, hints: { visual: "🐂", mono: "🐂", native: "teimoso" } }
+# --- Kapitel 43 (Der Prozess)
+- { lemma: Prozess, pos: noun, gender: m, plural: Prozesse, hints: { visual: "⚖️🏛️", mono: "⚖️🏛️", native: "processo, julgamento" } }
+- { lemma: Verhandlung, pos: noun, gender: f, plural: Verhandlungen, hints: { visual: "⚖️🗣️", mono: "⚖️🗣️", native: "audiência; negociação" } }
+- { lemma: verhandeln, pos: verb, conj: weak, hints: { visual: "🗣️🤝", mono: "🗣️🤝", native: "negociar; julgar (um caso)" } }
+- { lemma: Staatsanwalt, pos: noun, gender: m, plural: Staatsanwälte, forms: [Staatsanwältin], hints: { visual: "🧑‍⚖️👉", mono: "🧑‍⚖️👉", native: "promotor" } }
+- { lemma: Rechtsanwalt, pos: noun, gender: m, plural: Rechtsanwälte, forms: [Rechtsanwältin], hints: { visual: "🧑‍💼⚖️", mono: "🧑‍💼⚖️", native: "advogado" } }
+- { lemma: Verteidiger, pos: noun, gender: m, plural: Verteidiger, forms: [Verteidigerin], hints: { visual: "🧑‍💼🛡️", mono: "🧑‍💼🛡️", native: "advogado de defesa" } }
+- { lemma: Verteidigung, pos: noun, gender: f, hints: { visual: "🛡️", mono: "🛡️", native: "defesa" } }
+- { lemma: verteidigen, pos: verb, conj: weak, hints: { visual: "🛡️", mono: "🛡️", native: "defender" } }
+- { lemma: Angeklagte, pos: noun, gender: m, auto: false, forms: [Angeklagte, Angeklagten, Angeklagter], hints: { visual: "🧍⚖️", mono: "🧍⚖️", native: "réu, acusado" } }
+- { lemma: Anklage, pos: noun, gender: f, plural: Anklagen, hints: { visual: "👉⚖️", mono: "👉⚖️", native: "acusação" } }
+- { lemma: anklagen, pos: verb, auto: false, separable: { prefix: an, base: klagen }, forms: [anklagen, angeklagt, anzuklagen, anklagt], hints: { visual: "👉⚖️", mono: "👉⚖️", native: "acusar, processar" } }
+- { lemma: klagen, pos: verb, conj: weak, hints: { visual: "😩🗣️", mono: "😩🗣️", native: "queixar-se; processar" } }
+- { lemma: Urteil, pos: noun, gender: n, plural: Urteile, hints: { visual: "🔨⚖️", mono: "🔨⚖️", native: "sentença; julgamento" } }
+- { lemma: verurteilen, pos: verb, conj: weak, hints: { visual: "🔨⚖️", mono: "🔨⚖️", native: "condenar" } }
+- { lemma: Haft, pos: noun, gender: f, hints: { visual: "⛓️🏢", mono: "⛓️🏢", native: "prisão (pena)" } }
+- { lemma: Untersuchungshaft, pos: noun, gender: f, hints: { visual: "⛓️🔍", mono: "⛓️🔍", native: "prisão preventiva" } }
+- { lemma: Haftbefehl, pos: noun, gender: m, hints: { visual: "📄⛓️", mono: "📄⛓️", native: "mandado de prisão" } }
+- { lemma: Bewährung, pos: noun, gender: f, hints: { visual: "⛓️❌👀", mono: "⛓️❌👀", native: "liberdade condicional, sursis" } }
+- { lemma: Freispruch, pos: noun, gender: m, hints: { visual: "⚖️🕊️", mono: "⚖️🕊️", native: "absolvição" } }
+- { lemma: freisprechen, pos: verb, auto: false, separable: { prefix: frei, base: sprechen }, forms: [freisprechen, freigesprochen, freizusprechen, freispricht], hints: { visual: "⚖️🕊️", mono: "⚖️🕊️", native: "absolver" } }
+- { lemma: Berufung, pos: noun, gender: f, hints: { visual: "⚖️🔁", mono: "⚖️🔁", native: "recurso, apelação; vocação" } }
+- { lemma: Einspruch, pos: noun, gender: m, hints: { visual: "✋⚖️", mono: "✋⚖️", native: "objeção" } }
+- { lemma: Unschuld, pos: noun, gender: f, hints: { visual: "😇⚖️", mono: "😇⚖️", native: "inocência" } }
+- { lemma: Gerechtigkeit, pos: noun, gender: f, hints: { visual: "⚖️✅", mono: "⚖️✅", native: "justiça" } }
+- { lemma: Justiz, pos: noun, gender: f, hints: { visual: "🏛️⚖️", mono: "🏛️⚖️", native: "justiça (sistema)" } }
+- { lemma: Paragraf, pos: noun, gender: m, plural: Paragrafen, hints: { visual: "§", mono: "§", native: "parágrafo, artigo de lei" } }
+- { lemma: Robe, pos: noun, gender: f, plural: Roben, hints: { visual: "🧑‍⚖️⬛", mono: "🧑‍⚖️⬛", native: "toga" } }
+- { lemma: Protokoll, pos: noun, gender: n, plural: Protokolle, hints: { visual: "📝🏛️", mono: "📝🏛️", native: "ata, registro" } }
+- { lemma: Dolmetscher, pos: noun, gender: m, plural: Dolmetscher, forms: [Dolmetscherin], hints: { visual: "🗣️🔁🗣️", mono: "🗣️🔁🗣️", native: "intérprete" } }
+- { lemma: Handschellen, pos: noun, gender: f, hints: { visual: "⛓️🤲", mono: "⛓️🤲", native: "algemas" } }
+- { lemma: Reporter, pos: noun, gender: m, plural: Reporter, forms: [Reporterin], hints: { visual: "🎤📰", mono: "🎤📰", native: "repórter" } }
+- { lemma: aussagen, pos: verb, auto: false, separable: { prefix: aus, base: sagen }, forms: [aussagen, ausgesagt, auszusagen, aussagt], hints: { visual: "🗣️⚖️", mono: "🗣️⚖️", native: "depor, testemunhar" } }
+- { lemma: Lügner, pos: noun, gender: m, plural: Lügner, forms: [Lügnerin], hints: { visual: "🤥", mono: "🤥", native: "mentiroso" } }
+- { lemma: Verbrecher, pos: noun, gender: m, plural: Verbrecher, forms: [Verbrecherin], hints: { visual: "🦹", mono: "🦹", native: "criminoso" } }
+- { lemma: kriminell, pos: adj, hints: { visual: "🦹", mono: "🦹", native: "criminoso" } }
+- { lemma: Kriminalität, pos: noun, gender: f, hints: { visual: "🦹📈", mono: "🦹📈", native: "criminalidade" } }
+- { lemma: Komplize, pos: noun, gender: m, plural: Komplizen, forms: [Komplizin], hints: { visual: "🦹🤝🦹", mono: "🦹🤝🦹", native: "cúmplice" } }
+- { lemma: Hintermann, pos: noun, gender: m, plural: Hintermänner, hints: { visual: "🕴️🌑", mono: "🕴️🌑", native: "mandante (por trás)" } }
+- { lemma: Geständnis, pos: noun, gender: n, plural: Geständnisse, hints: { visual: "🙇🗣️", mono: "🙇🗣️", native: "confissão" } }
+- { lemma: leugnen, pos: verb, conj: weak, hints: { visual: "🙅🗣️", mono: "🙅🗣️", native: "negar" } }
+- { lemma: Reue, pos: noun, gender: f, hints: { visual: "😔🙏", mono: "😔🙏", native: "arrependimento" } }
+- { lemma: absichtlich, pos: adj, hints: { visual: "🎯", mono: "🎯", native: "de propósito" } }
+- { lemma: Organisation, pos: noun, gender: f, plural: Organisationen, hints: { visual: "🏢🕸️", mono: "🏢🕸️", native: "organização" } }
+- { lemma: organisieren, pos: verb, conj: weak, hints: { visual: "📋🧩", mono: "📋🧩", native: "organizar" } }
+- { lemma: Netzwerk, pos: noun, gender: n, plural: Netzwerke, hints: { visual: "🕸️", mono: "🕸️", native: "rede" } }
+- { lemma: Struktur, pos: noun, gender: f, plural: Strukturen, hints: { visual: "🏗️🧩", mono: "🏗️🧩", native: "estrutura" } }
+- { lemma: Callcenter, pos: noun, gender: n, plural: Callcenter, hints: { visual: "🎧☎️", mono: "🎧☎️", native: "call center" } }
+- { lemma: durchsuchen, pos: verb, conj: weak, hints: { visual: "🔍🏠", mono: "🔍🏠", native: "revistar, vasculhar" } }
+- { lemma: Durchsuchung, pos: noun, gender: f, plural: Durchsuchungen, hints: { visual: "🔍🏠", mono: "🔍🏠", native: "busca e apreensão" } }
+- { lemma: festnehmen, pos: verb, auto: false, separable: { prefix: fest, base: nehmen }, forms: [festnehmen, festgenommen, festzunehmen, festnimmt, festnahm], hints: { visual: "👮✋", mono: "👮✋", native: "prender, deter" } }
+- { lemma: Festnahme, pos: noun, gender: f, plural: Festnahmen, hints: { visual: "👮✋", mono: "👮✋", native: "detenção" } }
+- { lemma: Verhör, pos: noun, gender: n, hints: { visual: "👮❓", mono: "👮❓", native: "interrogatório" } }
+- { lemma: unterbrechen, pos: verb, conj: strong, forms: [unterbricht, { f: unterbrach, g: [praeteritum] }, { f: unterbrochen, g: [perfekt_haben] }], hints: { visual: "✋🗣️", mono: "✋🗣️", native: "interromper" } }
+- { lemma: widersprechen, pos: verb, conj: strong, forms: [widerspricht, { f: widersprach, g: [praeteritum] }, { f: widersprochen, g: [perfekt_haben] }], hints: { visual: "🙅🗣️", mono: "🙅🗣️", native: "contradizer" } }
+- { lemma: Widerspruch, pos: noun, gender: m, plural: Widersprüche, hints: { visual: "↔️❗", mono: "↔️❗", native: "contradição" } }
+- { lemma: Detail, pos: noun, gender: n, plural: Details, hints: { visual: "🔍", mono: "🔍", native: "detalhe" } }
+- { lemma: Fakt, pos: noun, gender: m, plural: Fakten, hints: { visual: "📌✅", mono: "📌✅", native: "fato" } }
+- { lemma: Umstand, pos: noun, gender: m, plural: Umstände, hints: { visual: "🌐❗", mono: "🌐❗", native: "circunstância" } }
+- { lemma: mild, pos: adj, forms: [milder, milderes], hints: { visual: "🌤️", mono: "🌤️", native: "brando, ameno" } }
+- { lemma: Härte, pos: noun, gender: f, hints: { visual: "🪨", mono: "🪨", native: "dureza, rigor" } }
+- { lemma: Entschädigung, pos: noun, gender: f, hints: { visual: "💶🩹", mono: "💶🩹", native: "indenização" } }
+- { lemma: Geldstrafe, pos: noun, gender: f, plural: Geldstrafen, hints: { visual: "💶⚖️", mono: "💶⚖️", native: "multa" } }
+- { lemma: vorbestraft, pos: adj, hints: { visual: "📄⛓️", mono: "📄⛓️", native: "com antecedentes criminais" } }
+- { lemma: Ausrede, pos: noun, gender: f, plural: Ausreden, hints: { visual: "🙄🗣️", mono: "🙄🗣️", native: "desculpa (pretexto)" } }
+- { lemma: Gnade, pos: noun, gender: f, hints: { visual: "🙏🕊️", mono: "🙏🕊️", native: "clemência, graça" } }
+- { lemma: bestätigen, pos: verb, conj: weak, hints: { visual: "✅👍", mono: "✅👍", native: "confirmar" } }
+- { lemma: beschreiben, pos: verb, conj: strong, forms: [beschreibst, beschreibt, { f: beschrieb, g: [praeteritum] }, { f: beschrieben, g: [perfekt_haben] }], hints: { visual: "🗣️🖼️", mono: "🗣️🖼️", native: "descrever" } }
+- { lemma: reagieren, pos: verb, conj: weak, hints: { visual: "⚡↩️", mono: "⚡↩️", native: "reagir" } }
+- { lemma: Reaktion, pos: noun, gender: f, plural: Reaktionen, hints: { visual: "⚡↩️", mono: "⚡↩️", native: "reação" } }
+- { lemma: ignorieren, pos: verb, conj: weak, hints: { visual: "🙈", mono: "🙈", native: "ignorar" } }
+- { lemma: aufgrund, pos: prep, hints: { visual: "➡️❓", mono: "➡️❓ = wegen", native: "devido a" } }
+- { lemma: anstatt, pos: prep, hints: { visual: "🔄", mono: "🔄 = statt", native: "em vez de" } }
+- { lemma: beinahe, pos: adv, hints: { visual: "🤏", mono: "🤏 = fast", native: "quase" } }
+- { lemma: erneut, pos: adv, hints: { visual: "🔁", mono: "🔁 = noch einmal", native: "novamente" } }
+- { lemma: womöglich, pos: adv, hints: { visual: "🤔", mono: "🤔 = vielleicht", native: "possivelmente" } }
+- { lemma: korrekt, pos: adj, hints: { visual: "✅", mono: "✅ = richtig", native: "correto" } }
+- { lemma: täglich, pos: adj, hints: { visual: "📅🔁", mono: "📅🔁 = jeden Tag", native: "diário" } }
+- { lemma: Zweck, pos: noun, gender: m, hints: { visual: "🎯", mono: "🎯", native: "finalidade" } }
+- { lemma: Einfluss, pos: noun, gender: m, plural: Einflüsse, hints: { visual: "🧲", mono: "🧲", native: "influência" } }
+- { lemma: Straftat, pos: noun, gender: f, plural: Straftaten, hints: { visual: "🦹⚖️", mono: "🦹⚖️", native: "crime, delito" } }
+- { lemma: Diskussion, pos: noun, gender: f, plural: Diskussionen, hints: { visual: "🗣️↔️🗣️", mono: "🗣️↔️🗣️", native: "discussão, debate" } }
+- { lemma: diskutieren, pos: verb, conj: weak, hints: { visual: "🗣️↔️🗣️", mono: "🗣️↔️🗣️", native: "discutir, debater" } }
+- { lemma: Mandant, pos: noun, gender: m, plural: Mandanten, forms: [Mandantin], hints: { visual: "🧍🧑‍💼", mono: "🧍🧑‍💼", native: "cliente (de advogado)" } }
+- { lemma: Aktion, pos: noun, gender: f, plural: Aktionen, hints: { visual: "🚨🏃", mono: "🚨🏃", native: "ação, operação" } }
+- { lemma: aufwachsen, pos: verb, auto: false, separable: { prefix: auf, base: wachsen }, forms: [aufwachsen, aufgewachsen, aufzuwachsen, aufwächst, aufwuchs], hints: { visual: "🧒➡️🧑", mono: "🧒➡️🧑", native: "crescer (ser criado)" } }

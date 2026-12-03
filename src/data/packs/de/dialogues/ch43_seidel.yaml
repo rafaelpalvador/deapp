@@ -1,0 +1,27 @@
+id: ch43_seidel
+start: hallo
+fallback: "Entschuldigung, hier im Flur ist es so laut. Was haben Sie gesagt?"
+nodes:
+  hallo:
+    npc: "Frau @Ana! Sie haben heute als Zeugin ausgesagt. Wie war es für Sie?"
+    options:
+      - { say: "Ich war sehr nervös. Der Verteidiger hat viele Fragen gestellt.", next: verteidiger }
+      - { say: "Schwer. Aber ich habe nur gesagt, was ich gesehen habe.", next: verteidiger }
+  verteidiger:
+    npc: "Sie waren ehrlich und korrekt. Das ist das Wichtigste vor Gericht. Kennen Sie das Urteil schon?"
+    options:
+      - { say: "Ja. Der Hintermann bekommt acht Jahre Haft. Und der Bote bekommt Bewährung.", next: meinung }
+      - { say: "Ja. Aber was bedeutet Bewährung genau?", next: bewaehrung }
+  bewaehrung:
+    npc: "Bewährung bedeutet: Der Bote muss nicht ins Gefängnis, wenn er keine neue Straftat macht."
+    options:
+      - { say: "Und der Hintermann geht in Berufung, oder?", next: meinung }
+      - { say: "Verstehe. Und der Chef muss ins Gefängnis.", next: meinung }
+  meinung:
+    npc: "Genau. Und was denken Sie? Ist das Urteil gerecht?"
+    options:
+      - { say: "Ich finde es gerecht. Der Bote hat Reue gezeigt und verdient eine Chance.", next: ende }
+      - { say: "Für den Chef ja. Aber die Opfer bekommen ihr Geld nicht zurück. Das ist keine Gerechtigkeit.", next: ende }
+  ende:
+    npc: "Sie haben recht. Gerechtigkeit ist nie perfekt. Aber ohne Zeugen wie Sie gibt es gar keine."
+    end: true
