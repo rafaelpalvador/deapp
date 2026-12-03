@@ -435,8 +435,8 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 
 - `npm run vocab-audit -- <lista>` mede a cobertura do pacote contra uma lista de frequência do alemão falado (ex.: FrequencyWords `de_50k`, CC-BY-SA, fora do repositório) e lista as palavras frequentes que faltam.
 - Situação na v0.15 (662 lemas): 76 % dos tokens falados; 84 % das 500 formas mais comuns, 68 % das 1000, 48 % das 2000.
-- Situação na v0.16 (1.295 lemas, 4.413 formas): 83 % dos tokens falados; 94 % das 500 formas mais comuns, 89 % das 1000, 75 % das 2000, 46 % das 5000.
-- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~18 capítulos assim para chegar a ~3.500 lemas.
+- Situação na v0.17 (1.604 lemas, 5.557 formas): 85 % dos tokens falados; 95 % das 500 formas mais comuns, 91 % das 1000, 82 % das 2000, 53 % das 5000.
+- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~19 capítulos de ~100 lemas para chegar a ~3.500 lemas.
 - Por isso o vocabulário cresce em três frentes: (1) capítulos B2 escolhidos pelas lacunas do `vocab-audit` (30–40 lemas cada, priorizando as palavras mais frequentes que faltam); (2) formas novas de lemas já conhecidos (contrações, imperativos, flexões), que não custam cobertura; (3) leitura extra gerada pela IA (`lintGenerated`) para reciclar.
 
 ---
@@ -571,6 +571,11 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Capítulos 29 (*Der Unfall*: corpo, saúde, conectores), 30 (*Jonas zieht um*: casa, móveis, mudança), 31 (*Das Projekt*: trabalho, decisões, *trotz/statt/wegen, entweder…oder, weder…noch*), 32 (*Das Geheimnis im Haus*: partículas e verbos de altíssima frequência — *nun, gar, überhaupt, bloß, euch, lieben, laufen, bitten*) e 33 (*Die Hochzeit*: relações, sentimentos, *worüber/wofür/wozu*), cada um com NPC, diálogo offline e microcena.
 - Conjugação automática dos verbos fracos (`conj`), formas juntas dos separáveis e `lemmaForm: false` (§4.1); formas que faltavam em verbos básicos (*solltest, vergiss, hilf, sei, wüsste…*).
 - Resultado: 662 → 1.295 lemas; 76 % → 83 % dos tokens do alemão falado (§10.2).
+
+### Fase 17: B2 — sociedade, crime e economia
+
+- Capítulos 34 (*Wir sind das Volk*: política, Estado, história de 1989 — *Regierung, Gesetz, Freiheit, Wahl, Grenze, deren/dessen*), 35 (*Der alte Fall*: um crime de 1978 investigado com o avô do Jonas — *Mord, Täter, Akte, herausfinden, normalerweise, längst*) e 36 (*Das Café in Gefahr*: crise no café — *Umsatz, Kredit, Konkurrenz, investieren, jedoch, dennoch, immerhin*), cada um com ~100 lemas, NPC (`grossvater`, `beraterin`), diálogo offline e microcena.
+- Resultado: 1.295 → 1.604 lemas; 83 % → 85 % dos tokens do alemão falado (§10.2).
 
 ---
 
