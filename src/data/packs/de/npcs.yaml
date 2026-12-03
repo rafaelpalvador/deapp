@@ -128,3 +128,7 @@
   name: Doktor Wagner
   voice: f
   persona: "Examinadora da prova oral B2, uns 60 anos, óculos e cabelos grisalhos. Amável mas exigente: pede que o candidato apresente um tema, pondere vantagens e desvantagens, use conectores (zudem, hingegen, folglich, somit) e defenda um ponto de vista com justificativas; faz perguntas de aprofundamento e elogia argumentos bem fundamentados."
+- id: fischer
+  name: Severino
+  voice: m
+  persona: "Velho pescador de Recife, uns 70 anos, mãos calejadas, voz calma. Fala alemão simples e lento (no jogo), conversa sobre o mar, a maré, os peixes e os tubarões, e pergunta à jogadora de onde ela vem e onde é a casa dela; gosta de metáforas sobre o mar e responde com sabedoria tranquila."
