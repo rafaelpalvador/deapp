@@ -3070,3 +3070,102 @@
 - { lemma: bergauf, pos: adv, hints: { visual: "↗️⛰️", mono: "↗️⛰️", native: "morro acima" } }
 - { lemma: bergab, pos: adv, hints: { visual: "↘️⛰️", mono: "↘️⛰️", native: "morro abaixo" } }
 - { lemma: nirgends, pos: adv, hints: { visual: "❌📍", mono: "❌📍", native: "em lugar nenhum" } }
+# --- Kapitel 47: Die Trennung
+- { lemma: Trennung, pos: noun, gender: f, plural: Trennungen, hints: { visual: "💔↔️", mono: "💔↔️", native: "separação" } }
+- { lemma: trennen, pos: verb, conj: weak, hints: { visual: "✂️↔️", mono: "✂️↔️", native: "separar (sich trennen: separar-se)" } }
+- { lemma: Scheidung, pos: noun, gender: f, plural: Scheidungen, hints: { visual: "💍✂️", mono: "💍✂️", native: "divórcio" } }
+- { lemma: scheiden, pos: verb, conj: strong, forms: [{ f: schied, g: [praeteritum] }, { f: geschieden, g: [perfekt_haben] }], hints: { visual: "💍✂️", mono: "💍✂️", native: "divorciar (sich scheiden lassen)" } }
+- { lemma: Affäre, pos: noun, gender: f, plural: Affären, hints: { visual: "🤫💋", mono: "🤫💋", native: "caso (amoroso)" } }
+- { lemma: verlobt, pos: adj, hints: { visual: "💍🙂", mono: "💍🙂", native: "noivo(a)" } }
+- { lemma: Verlobung, pos: noun, gender: f, hints: { visual: "💍🥂", mono: "💍🥂", native: "noivado" } }
+- { lemma: Verabredung, pos: noun, gender: f, plural: Verabredungen, hints: { visual: "📅☕👫", mono: "📅☕👫", native: "encontro, compromisso" } }
+- { lemma: Leidenschaft, pos: noun, gender: f, hints: { visual: "🔥❤️", mono: "🔥❤️", native: "paixão" } }
+- { lemma: Exfreund, pos: noun, gender: m, plural: Exfreunde, forms: [Exfreundin], hints: { visual: "💔👤", mono: "💔👤", native: "ex-namorado(a)" } }
+- { lemma: Single, pos: noun, gender: m, plural: Singles, cognate_en: true, hints: { visual: "🙋1️⃣", mono: "🙋1️⃣", native: "solteiro(a)" } }
+- { lemma: Liebeskummer, pos: noun, gender: m, hints: { visual: "💔😢", mono: "💔😢", native: "dor de amor" } }
+- { lemma: Unterhalt, pos: noun, gender: m, hints: { visual: "💶👧", mono: "💶👧", native: "pensão (alimentícia)" } }
+- { lemma: Sorgerecht, pos: noun, gender: n, hints: { visual: "⚖️👧", mono: "⚖️👧", native: "guarda (dos filhos)" } }
+- { lemma: Sehnsucht, pos: noun, gender: f, hints: { visual: "🥺💭", mono: "🥺💭", native: "saudade, anseio" } }
+- { lemma: Einsamkeit, pos: noun, gender: f, hints: { visual: "🧍🌧️", mono: "🧍🌧️", native: "solidão" } }
+- { lemma: Therapeut, pos: noun, gender: m, plural: Therapeuten, forms: [Therapeutin], hints: { visual: "🛋️🧠", mono: "🛋️🧠", native: "terapeuta" } }
+- { lemma: Kompromiss, pos: noun, gender: m, plural: Kompromisse, hints: { visual: "🤝⚖️", mono: "🤝⚖️", native: "meio-termo, acordo" } }
+- { lemma: Rücksicht, pos: noun, gender: f, hints: { visual: "🤲👀", mono: "🤲👀", native: "consideração" } }
+- { lemma: Ehrlichkeit, pos: noun, gender: f, hints: { visual: "🗣️✅", mono: "🗣️✅", native: "honestidade" } }
+- { lemma: Gewohnheit, pos: noun, gender: f, plural: Gewohnheiten, hints: { visual: "🔁☕", mono: "🔁☕", native: "hábito, costume" } }
+- { lemma: Routine, pos: noun, gender: f, cognate_en: true, hints: { visual: "🔁📅", mono: "🔁📅", native: "rotina" } }
+- { lemma: Vorwurf, pos: noun, gender: m, plural: Vorwürfe, hints: { visual: "👉😠", mono: "👉😠", native: "acusação, recriminação" } }
+- { lemma: vorwerfen, pos: verb, auto: false, separable: { prefix: vor, base: werfen }, forms: [vorwerfen, vorwerfe, vorgeworfen, vorzuwerfen, vorwirft, vorwarf], hints: { visual: "👉😠", mono: "👉😠", native: "acusar, recriminar" } }
+- { lemma: beleidigen, pos: verb, conj: weak, hints: { visual: "🗯️😤", mono: "🗯️😤", native: "ofender (beleidigt: ofendido)" } }
+- { lemma: kränken, pos: verb, conj: weak, hints: { visual: "💬💔", mono: "💬💔", native: "magoar" } }
+- { lemma: trösten, pos: verb, conj: weak, hints: { visual: "🤗😢", mono: "🤗😢", native: "consolar" } }
+- { lemma: Trost, pos: noun, gender: m, hints: { visual: "🤗", mono: "🤗", native: "consolo" } }
+- { lemma: streiten, pos: verb, conj: strong, forms: [streitest, { f: stritt, g: [praeteritum] }, { f: stritten, g: [praeteritum] }, { f: gestritten, g: [perfekt_haben] }], hints: { visual: "🗯️🗯️", mono: "🗯️🗯️", native: "brigar, discutir" } }
+- { lemma: versöhnen, pos: verb, conj: weak, hints: { visual: "🤝❤️", mono: "🤝❤️", native: "reconciliar(-se)" } }
+- { lemma: Missverständnis, pos: noun, gender: n, plural: Missverständnisse, hints: { visual: "❓🔀", mono: "❓🔀", native: "mal-entendido" } }
+- { lemma: Jahrestag, pos: noun, gender: m, hints: { visual: "📅❤️", mono: "📅❤️", native: "aniversário (de namoro etc.)" } }
+- { lemma: Rose, pos: noun, gender: f, plural: Rosen, hints: { visual: "🌹", mono: "🌹", native: "rosa (flor)" } }
+- { lemma: romantisch, pos: adj, cognate_en: true, hints: { visual: "🕯️🌹", mono: "🕯️🌹", native: "romântico" } }
+- { lemma: blockieren, pos: verb, conj: weak, hints: { visual: "📵🚫", mono: "📵🚫", native: "bloquear" } }
+- { lemma: teilen, pos: verb, auto: false, forms: [teilen, teilt, teilst, geteilt, teilte, teilten], hints: { visual: "🍕➗", mono: "🍕➗", native: "dividir, compartilhar" } }
+- { lemma: geduldig, pos: adj, hints: { visual: "⏳🙂", mono: "⏳🙂", native: "paciente" } }
+- { lemma: Kumpel, pos: noun, gender: m, plural: Kumpel, hints: { visual: "🤜🤛", mono: "🤜🤛", native: "camarada, parceiro" } }
+- { lemma: Umarmung, pos: noun, gender: f, plural: Umarmungen, hints: { visual: "🤗", mono: "🤗", native: "abraço" } }
+- { lemma: zärtlich, pos: adj, hints: { visual: "🫶", mono: "🫶", native: "carinhoso" } }
+- { lemma: flirten, pos: verb, conj: weak, cognate_en: true, hints: { visual: "😉💬", mono: "😉💬", native: "flertar" } }
+- { lemma: Begegnung, pos: noun, gender: f, plural: Begegnungen, hints: { visual: "👋👤", mono: "👋👤", native: "encontro" } }
+- { lemma: begegnen, pos: verb, conj: weak, hints: { visual: "🚶👋🚶", mono: "🚶👋🚶", native: "encontrar (por acaso)" } }
+- { lemma: Ehepaar, pos: noun, gender: n, plural: Ehepaare, hints: { visual: "💑💍", mono: "💑💍", native: "casal (casado)" } }
+- { lemma: Schwiegermutter, pos: noun, gender: f, hints: { visual: "👵💍", mono: "👵💍", native: "sogra" } }
+- { lemma: Stiefvater, pos: noun, gender: m, hints: { visual: "👨➕", mono: "👨➕", native: "padrasto" } }
+- { lemma: Pubertät, pos: noun, gender: f, hints: { visual: "🧒➡️🧑", mono: "🧒➡️🧑", native: "puberdade" } }
+- { lemma: Teenager, pos: noun, gender: m, plural: Teenager, cognate_en: true, hints: { visual: "🧑‍🎤📱", mono: "🧑‍🎤📱", native: "adolescente" } }
+- { lemma: erziehen, pos: verb, conj: strong, forms: [{ f: erzog, g: [praeteritum] }, { f: erzogen, g: [perfekt_haben] }], hints: { visual: "👨‍👧📚", mono: "👨‍👧📚", native: "educar, criar" } }
+- { lemma: Erziehung, pos: noun, gender: f, hints: { visual: "👨‍👧📚", mono: "👨‍👧📚", native: "educação, criação" } }
+- { lemma: verwöhnen, pos: verb, conj: weak, hints: { visual: "🎁🍰", mono: "🎁🍰", native: "mimar" } }
+- { lemma: Taschengeld, pos: noun, gender: n, hints: { visual: "👧💶", mono: "👧💶", native: "mesada" } }
+- { lemma: Mitbewohner, pos: noun, gender: m, plural: Mitbewohner, forms: [Mitbewohnerin], hints: { visual: "🏠👥", mono: "🏠👥", native: "colega de casa" } }
+- { lemma: Veränderung, pos: noun, gender: f, plural: Veränderungen, hints: { visual: "🔄", mono: "🔄", native: "mudança" } }
+- { lemma: Abstand, pos: noun, gender: m, hints: { visual: "↔️📏", mono: "↔️📏", native: "distância" } }
+- { lemma: Langeweile, pos: noun, gender: f, hints: { visual: "🥱", mono: "🥱", native: "tédio" } }
+- { lemma: unterschiedlich, pos: adj, hints: { visual: "🍎🍐", mono: "🍎🍐", native: "diferente(s)" } }
+- { lemma: Charakter, pos: noun, gender: m, plural: Charaktere, cognate_en: true, hints: { visual: "🧠❤️", mono: "🧠❤️", native: "caráter, personalidade" } }
+- { lemma: Eigenschaft, pos: noun, gender: f, plural: Eigenschaften, hints: { visual: "🏷️🙂", mono: "🏷️🙂", native: "qualidade, característica" } }
+- { lemma: Zuhause, pos: noun, gender: n, hints: { visual: "🏠❤️", mono: "🏠❤️", native: "lar" } }
+- { lemma: Größe, pos: noun, gender: f, hints: { visual: "📏", mono: "📏", native: "tamanho; altura" } }
+- { lemma: Schönheit, pos: noun, gender: f, hints: { visual: "🌸✨", mono: "🌸✨", native: "beleza" } }
+- { lemma: Chaos, pos: noun, gender: n, cognate_en: true, hints: { visual: "🌪️", mono: "🌪️", native: "caos" } }
+- { lemma: Alarm, pos: noun, gender: m, cognate_en: true, hints: { visual: "🚨", mono: "🚨", native: "alarme" } }
+- { lemma: Blödsinn, pos: noun, gender: m, hints: { visual: "🤪", mono: "🤪", native: "bobagem" } }
+- { lemma: gesamt, pos: adj, hints: { visual: "🔵🔵🔵", mono: "🔵🔵🔵", native: "inteiro, total" } }
+- { lemma: erwachsen, pos: adj, hints: { visual: "🧑", mono: "🧑", native: "adulto" } }
+- { lemma: blind, pos: adj, cognate_en: true, hints: { visual: "🦯", mono: "🦯", native: "cego" } }
+- { lemma: prima, pos: adj, auto: false, forms: [prima], hints: { visual: "👍", mono: "👍 = super", native: "ótimo" } }
+- { lemma: übel, pos: adj, auto: false, forms: [übel, üble, üblen, übles], hints: { visual: "🤢", mono: "🤢", native: "mal, ruim (mir ist übel)" } }
+- { lemma: hin, pos: adv, hints: { visual: "➡️📍", mono: "➡️📍", native: "para lá" } }
+- { lemma: her, pos: adv, hints: { visual: "📍⬅️", mono: "📍⬅️", native: "para cá; (lange her) faz tempo" } }
+- { lemma: ab, pos: adv, hints: { visual: "📅➡️", mono: "📅➡️", native: "a partir de; (ab und zu) de vez em quando" } }
+- { lemma: fort, pos: adv, hints: { visual: "👋➡️", mono: "👋➡️ = weg", native: "embora, fora" } }
+- { lemma: heraus, pos: adv, hints: { visual: "📦➡️", mono: "📦➡️", native: "para fora" } }
+- { lemma: hinaus, pos: adv, hints: { visual: "🚪➡️", mono: "🚪➡️", native: "para fora (de lá)" } }
+- { lemma: dahin, pos: adv, hints: { visual: "➡️📍", mono: "➡️📍", native: "para lá; até lá" } }
+- { lemma: vorn, pos: adv, hints: { visual: "⬆️🧍", mono: "⬆️🧍 = vorne", native: "na frente" } }
+- { lemma: voraus, pos: adv, hints: { visual: "➡️⏩", mono: "➡️⏩", native: "adiante; (im Voraus) antecipadamente" } }
+- { lemma: durcheinander, pos: adv, hints: { visual: "🌀", mono: "🌀", native: "bagunçado, confuso" } }
+- { lemma: irgendetwas, pos: pron, hints: { visual: "❓📦", mono: "❓📦", native: "alguma coisa" } }
+- { lemma: trauen, pos: verb, conj: weak, hints: { visual: "🤝❓", mono: "🤝❓", native: "confiar; ousar (sich trauen)" } }
+- { lemma: antun, pos: verb, auto: false, separable: { prefix: an, base: tun }, forms: [antun, angetan, anzutun, antut, antat], hints: { visual: "👉💥", mono: "👉💥", native: "fazer (algo de mal) a alguém" } }
+- { lemma: stoppen, pos: verb, conj: weak, cognate_en: true, hints: { visual: "✋🛑", mono: "✋🛑", native: "parar, deter" } }
+- { lemma: anhalten, pos: verb, auto: false, separable: { prefix: an, base: halten }, forms: [anhalten, anhalte, angehalten, anzuhalten, anhält, anhielt], hints: { visual: "🛑🚗", mono: "🛑🚗", native: "parar; segurar (a respiração)" } }
+- { lemma: umgehen, pos: verb, auto: false, separable: { prefix: um, base: gehen }, forms: [umgehen, umgegangen, umzugehen, umgeht, umging], hints: { visual: "🤲🧩", mono: "🤲🧩", native: "lidar com (umgehen mit)" } }
+- { lemma: zulassen, pos: verb, auto: false, separable: { prefix: zu, base: lassen }, forms: [zulassen, zugelassen, zuzulassen, zulässt, zuließ], hints: { visual: "✅🚪", mono: "✅🚪", native: "permitir, deixar acontecer" } }
+- { lemma: herkommen, pos: verb, auto: false, separable: { prefix: her, base: kommen }, forms: [herkommen, hergekommen, herzukommen, herkommt, herkam], hints: { visual: "🚶📍", mono: "🚶📍", native: "vir (para cá)" } }
+- { lemma: existieren, pos: verb, conj: weak, cognate_en: true, hints: { visual: "✨🌍", mono: "✨🌍", native: "existir" } }
+- { lemma: klappen, pos: verb, conj: weak, hints: { visual: "👌✅", mono: "👌✅", native: "dar certo" } }
+- { lemma: ergeben, pos: verb, conj: strong, forms: [ergibt, { f: ergab, g: [praeteritum] }], hints: { visual: "➡️🧮", mono: "➡️🧮", native: "resultar; (Sinn ergeben) fazer sentido" } }
+- { lemma: abschließen, pos: verb, auto: false, separable: { prefix: ab, base: schließen }, forms: [abschließen, abgeschlossen, abzuschließen, abschließt, abschloss], hints: { visual: "🔐🚪", mono: "🔐🚪", native: "trancar; concluir" } }
+- { lemma: fröhlich, pos: adj, hints: { visual: "😄", mono: "😄", native: "alegre" } }
+- { lemma: zueinander, pos: adv, hints: { visual: "👤↔️👤", mono: "👤↔️👤", native: "um com o outro" } }
+- { lemma: rückgängig, pos: adj, auto: false, forms: [rückgängig], hints: { visual: "↩️❌", mono: "↩️❌", native: "(rückgängig machen) desfazer" } }
+- { lemma: Mama, pos: noun, gender: f, plural: Mamas, hints: { visual: "👩‍👧", mono: "👩‍👧 = Mutter", native: "mamãe" } }
+- { lemma: Papa, pos: noun, gender: m, plural: Papas, hints: { visual: "👨‍👧", mono: "👨‍👧 = Vater", native: "papai" } }
+- { lemma: Feigling, pos: noun, gender: m, plural: Feiglinge, hints: { visual: "🐔😨", mono: "🐔😨", native: "covarde" } }
