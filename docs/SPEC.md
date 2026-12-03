@@ -419,6 +419,7 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 - A oferta aparece ao abrir um capítulo novo, no máximo uma vez a cada 12 h (lida ou pulada).
 - Chunks podem ter variantes de ordem (`variants: [[gibt, es]]`), para a inversão V2 (*Wo gibt es…?*).
 - Os lemas da fila também ganham prioridade como `starter_hints` e como palavras a reciclar no prompt das próximas missões.
+- Um capítulo pode ter várias microcenas pré-escritas (`NN_nome.yaml`, `NN_nome_b.yaml`…). `npm run lemma-usage -- [--max N] [--from C]` lista, por capítulo, os lemas que aparecem no máximo N vezes depois do capítulo em que entram (capítulos seguintes + microcenas); é o guia para escrever microcenas de reciclagem, priorizando as palavras mais frequentes.
 
 ### 10.1 Flashcards (revisão espaçada)
 
@@ -616,6 +617,13 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Entraram também palavras frequentes que o `vocab-audit` apontava: *erstens/zweitens/drittens, innen, außen, daheim, einst, umso, soweit, keinerlei, empfangen, beschließen, verbergen, übersehen, betreten, liefern, bewahren, Bereich, Position, Öffentlichkeit, Einstellung, Bedingung, Angelegenheit, Vergleich, Lektion, Belohnung*.
 - Novas colisões evitadas: *Waren* (plural de *Ware*) × *waren* (sein); *Daten* (plural de *Datum*) × *Daten*; *einzig* × *einzige*; *entspannt/entfernt* (adjetivos já existentes) × *entspannen/entfernen*, que ficaram com formas listadas à mão (`auto: false`). *Vogel* no singular continua fora do léxico.
 - Resultado: 3.090 → 3.515 lemas; 88,2 % → 88,6 % dos tokens do alemão falado e 69 % → 72 % das 5000 formas mais comuns (§10.2).
+
+### Fase 23: Reciclagem dos lemas B2
+
+- Com a meta de ~3.500 lemas alcançada, o foco passou a ser fazer as palavras voltarem. O script `lemma-usage` (§10) mostrou que 1.442 lemas nunca reapareciam depois do capítulo em que eram ensinados — quase todos dos capítulos 34–56, cujos textos são longos e muito temáticos.
+- 68 microcenas novas (de 56 para 124), em três rodadas, para os capítulos 29–56: cada uma retoma 7–13 lemas ainda não reciclados, escolhidos pela frequência no alemão falado, numa cena curta com os personagens daquele momento da história (Frau Lorenz depois do golpe, Werner na terapia, Marek no emprego novo, Ahmed antes da primeira aula…). Todas têm `after` no próprio capítulo, então só usam palavras já conhecidas ali.
+- O capítulo 55 passou a se chamar *Unsere Hochzeit*, para não repetir o título do capítulo 33.
+- Resultado: 1.442 → 755 lemas sem nenhuma ocorrência depois do capítulo de origem.
 
 ---
 
