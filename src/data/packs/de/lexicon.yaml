@@ -1918,7 +1918,7 @@
 - { lemma: Ereignis, pos: noun, gender: n, plural: Ereignisse, hints: { visual: "📅❗", mono: "📅❗", native: "acontecimento" } }
 - { lemma: Diktatur, pos: noun, gender: f, plural: Diktaturen, cognate_en: true, hints: { visual: "⛓️🏛️", mono: "⛓️🏛️", native: "ditadura" } }
 - { lemma: Opfer, pos: noun, gender: n, plural: Opfer, hints: { visual: "🕯️", mono: "🕯️", native: "vítima; sacrifício" } }
-- { lemma: Held, pos: noun, gender: m, plural: Helden, hints: { visual: "🦸", mono: "🦸", native: "herói" } }
+- { lemma: Held, pos: noun, gender: m, plural: Helden, forms: [Heldin, Heldinnen], hints: { visual: "🦸", mono: "🦸", native: "herói" } }
 - { lemma: Schild, pos: noun, gender: n, plural: Schilder, hints: { visual: "🪧", mono: "🪧", native: "placa, cartaz" } }
 - { lemma: Satz, pos: noun, gender: m, plural: Sätze, hints: { visual: "✍️📝", mono: "✍️📝", native: "frase" } }
 - { lemma: Sieg, pos: noun, gender: m, plural: Siege, hints: { visual: "🏆", mono: "🏆", native: "vitória" } }
@@ -2435,3 +2435,94 @@
 - { lemma: Gerät, pos: noun, gender: n, plural: Geräte, hints: { visual: "📱💻", mono: "📱💻", native: "aparelho" } }
 - { lemma: schenken, pos: verb, conj: weak, hints: { visual: "🎁", mono: "🎁", native: "dar de presente" } }
 - { lemma: erkältet, pos: adj, hints: { visual: "🤧", mono: "🤧", native: "resfriado" } }
+# --- Kapitel 40 (Die Burg)
+- { lemma: Burg, pos: noun, gender: f, plural: Burgen, hints: { visual: "🏰", mono: "🏰", native: "castelo, fortaleza" } }
+- { lemma: Schloss, pos: noun, gender: n, plural: Schlösser, hints: { visual: "🏯👑", mono: "🏯👑", native: "palácio; fechadura" } }
+- { lemma: König, pos: noun, gender: m, plural: Könige, forms: [Königs], hints: { visual: "🤴👑", mono: "🤴👑", native: "rei" } }
+- { lemma: Königin, pos: noun, gender: f, plural: Königinnen, hints: { visual: "👸👑", mono: "👸👑", native: "rainha" } }
+- { lemma: Prinz, pos: noun, gender: m, plural: Prinzen, hints: { visual: "🤴", mono: "🤴", native: "príncipe" } }
+- { lemma: Prinzessin, pos: noun, gender: f, plural: Prinzessinnen, hints: { visual: "👸", mono: "👸", native: "princesa" } }
+- { lemma: Kurfürst, pos: noun, gender: m, plural: Kurfürsten, hints: { visual: "🤴🗳️", mono: "🤴🗳️", native: "príncipe-eleitor" } }
+- { lemma: Gräfin, pos: noun, gender: f, plural: Gräfinnen, hints: { visual: "👸🏰", mono: "👸🏰", native: "condessa" } }
+- { lemma: Graf, pos: noun, gender: m, plural: Grafen, hints: { visual: "🤴🏰", mono: "🤴🏰", native: "conde" } }
+- { lemma: Adel, pos: noun, gender: m, hints: { visual: "👑🏰", mono: "👑🏰", native: "nobreza" } }
+- { lemma: Herrscher, pos: noun, gender: m, plural: Herrscher, hints: { visual: "👑🫅", mono: "👑🫅", native: "soberano, governante" } }
+- { lemma: Majestät, pos: noun, gender: f, hints: { visual: "👑🙇", mono: "👑🙇", native: "majestade" } }
+- { lemma: Macht, pos: noun, gender: f, auto: false, forms: [Macht, Mächte], hints: { visual: "💪👑", mono: "💪👑", native: "poder" } }
+- { lemma: Krone, pos: noun, gender: f, plural: Kronen, hints: { visual: "👑", mono: "👑", native: "coroa" } }
+- { lemma: Thron, pos: noun, gender: m, hints: { visual: "🪑👑", mono: "🪑👑", native: "trono" } }
+- { lemma: Silber, pos: noun, gender: n, hints: { visual: "🥈", mono: "🥈", native: "prata" } }
+- { lemma: Diener, pos: noun, gender: m, plural: Diener, hints: { visual: "🤵🍽️", mono: "🤵🍽️", native: "criado, servo" } }
+- { lemma: Wache, pos: noun, gender: f, plural: Wachen, hints: { visual: "💂", mono: "💂", native: "guarda" } }
+- { lemma: Ritter, pos: noun, gender: m, plural: Ritter, hints: { visual: "🛡️⚔️", mono: "🛡️⚔️", native: "cavaleiro" } }
+- { lemma: Rüstung, pos: noun, gender: f, plural: Rüstungen, hints: { visual: "🛡️🦾", mono: "🛡️🦾", native: "armadura" } }
+- { lemma: Schwert, pos: noun, gender: n, plural: Schwerter, hints: { visual: "🗡️", mono: "🗡️", native: "espada" } }
+- { lemma: Bogen, pos: noun, gender: m, plural: Bögen, hints: { visual: "🏹", mono: "🏹", native: "arco" } }
+- { lemma: Pfeil, pos: noun, gender: m, plural: Pfeile, hints: { visual: "➶🎯", mono: "🏹🎯", native: "flecha" } }
+- { lemma: Angriff, pos: noun, gender: m, plural: Angriffe, hints: { visual: "⚔️💥", mono: "⚔️💥", native: "ataque" } }
+- { lemma: angreifen, pos: verb, auto: false, separable: { prefix: an, base: greifen }, forms: [angreifen, angegriffen, anzugreifen, angreift], hints: { visual: "⚔️➡️", mono: "⚔️➡️", native: "atacar" } }
+- { lemma: Mittelalter, pos: noun, gender: n, hints: { visual: "🏰⚔️📜", mono: "🏰⚔️📜", native: "Idade Média" } }
+- { lemma: mittelalterlich, pos: adj, hints: { visual: "🏰⚔️", mono: "🏰⚔️", native: "medieval" } }
+- { lemma: Jahrhundert, pos: noun, gender: n, plural: Jahrhunderte, forms: [Jahrhunderts], hints: { visual: "💯📅", mono: "💯📅 = hundert Jahre", native: "século" } }
+- { lemma: Kapelle, pos: noun, gender: f, plural: Kapellen, hints: { visual: "⛪", mono: "⛪", native: "capela" } }
+- { lemma: Grab, pos: noun, gender: n, plural: Gräber, hints: { visual: "🪦", mono: "🪦", native: "túmulo" } }
+- { lemma: Brunnen, pos: noun, gender: m, plural: Brunnen, hints: { visual: "⛲🪣", mono: "⛲🪣", native: "poço; fonte" } }
+- { lemma: Kerker, pos: noun, gender: m, plural: Kerker, hints: { visual: "⛓️🕳️", mono: "⛓️🕳️", native: "masmorra" } }
+- { lemma: Fackel, pos: noun, gender: f, plural: Fackeln, hints: { visual: "🔥🪵", mono: "🔥🪵", native: "tocha" } }
+- { lemma: Gefangene, pos: noun, gender: f, auto: false, forms: [Gefangene, Gefangenen, Gefangener], hints: { visual: "⛓️🧍", mono: "⛓️🧍", native: "prisioneiro(a)" } }
+- { lemma: Geliebte, pos: noun, gender: f, auto: false, forms: [Geliebte, Geliebten], hints: { visual: "❤️👸", mono: "❤️👸", native: "amante" } }
+- { lemma: Erwachsene, pos: noun, gender: m, auto: false, forms: [Erwachsene, Erwachsenen, Erwachsener], hints: { visual: "🧑‍🦳🧍", mono: "🧑‍🦳 ≠ 👶", native: "adulto" } }
+- { lemma: geboren, pos: adj, hints: { visual: "👶📅", mono: "👶📅", native: "nascido" } }
+- { lemma: Legende, pos: noun, gender: f, plural: Legenden, hints: { visual: "📜✨", mono: "📜✨", native: "lenda" } }
+- { lemma: Geist, pos: noun, gender: m, plural: Geister, hints: { visual: "👻", mono: "👻", native: "fantasma; espírito" } }
+- { lemma: Hexe, pos: noun, gender: f, plural: Hexen, hints: { visual: "🧙‍♀️", mono: "🧙‍♀️", native: "bruxa" } }
+- { lemma: Engel, pos: noun, gender: m, plural: Engel, hints: { visual: "👼", mono: "👼", native: "anjo" } }
+- { lemma: Teufel, pos: noun, gender: m, plural: Teufel, hints: { visual: "😈", mono: "😈", native: "diabo" } }
+- { lemma: Hölle, pos: noun, gender: f, hints: { visual: "🔥😈", mono: "🔥😈", native: "inferno" } }
+- { lemma: heilig, pos: adj, hints: { visual: "😇✝️", mono: "😇", native: "sagrado, santo" } }
+- { lemma: Fluch, pos: noun, gender: m, hints: { visual: "🧙‍♀️⚡", mono: "🧙‍♀️⚡", native: "maldição" } }
+- { lemma: verfluchen, pos: verb, conj: weak, hints: { visual: "🧙‍♀️⚡👉", mono: "🧙‍♀️⚡👉", native: "amaldiçoar" } }
+- { lemma: Rache, pos: noun, gender: f, hints: { visual: "😠⚔️", mono: "😠⚔️", native: "vingança" } }
+- { lemma: Verrat, pos: noun, gender: m, hints: { visual: "🗡️🫂", mono: "🗡️🫂", native: "traição" } }
+- { lemma: Eid, pos: noun, gender: m, hints: { visual: "✋📜", mono: "✋📜", native: "juramento" } }
+- { lemma: treu, pos: adj, hints: { visual: "🐕❤️", mono: "🐕❤️", native: "fiel" } }
+- { lemma: Gewissen, pos: noun, gender: n, hints: { visual: "🫀⚖️", mono: "🫀⚖️", native: "consciência" } }
+- { lemma: Schande, pos: noun, gender: f, hints: { visual: "😳👎", mono: "😳👎", native: "vergonha, desonra" } }
+- { lemma: vergeben, pos: verb, conj: strong, forms: [vergibt, vergibst, { f: vergab, g: [praeteritum] }], hints: { visual: "🤝❤️", mono: "🤝❤️", native: "perdoar" } }
+- { lemma: Botschaft, pos: noun, gender: f, plural: Botschaften, hints: { visual: "✉️💡", mono: "✉️💡", native: "mensagem; embaixada" } }
+- { lemma: ermorden, pos: verb, conj: weak, hints: { visual: "🔪☠️", mono: "🔪☠️", native: "assassinar" } }
+- { lemma: entführen, pos: verb, conj: weak, hints: { visual: "🚐🧍", mono: "🚐🧍", native: "sequestrar" } }
+- { lemma: beschützen, pos: verb, conj: weak, hints: { visual: "🛡️🧒", mono: "🛡️🧒", native: "proteger" } }
+- { lemma: fliehen, pos: verb, conj: strong, forms: [fliehst, { f: floh, g: [praeteritum] }, { f: flohen, g: [praeteritum] }, { f: geflohen, g: [perfekt_sein] }], hints: { visual: "🏃💨", mono: "🏃💨", native: "fugir" } }
+- { lemma: Flucht, pos: noun, gender: f, hints: { visual: "🏃💨", mono: "🏃💨", native: "fuga" } }
+- { lemma: treten, pos: verb, conj: strong, forms: [tritt, trittst, { f: trat, g: [praeteritum] }, { f: traten, g: [praeteritum] }, { f: getreten, g: [perfekt_haben] }], hints: { visual: "🦶💥", mono: "🦶💥", native: "pisar, chutar; entrar" } }
+- { lemma: aufhalten, pos: verb, auto: false, separable: { prefix: auf, base: halten }, forms: [aufhalten, aufgehalten, aufzuhalten, aufhält, aufhielt], hints: { visual: "✋🛑", mono: "✋🛑", native: "deter, segurar" } }
+- { lemma: behandeln, pos: verb, conj: weak, hints: { visual: "🤝🩺", mono: "🤝🩺", native: "tratar" } }
+- { lemma: brennen, pos: verb, auto: false, forms: [brennen, brenne, brennt, brannte, brannten, gebrannt], hints: { visual: "🔥", mono: "🔥", native: "queimar, arder" } }
+- { lemma: Händler, pos: noun, gender: m, plural: Händler, hints: { visual: "🧑‍🌾🛒", mono: "🧑‍🌾🛒", native: "comerciante" } }
+- { lemma: Gaukler, pos: noun, gender: m, plural: Gaukler, hints: { visual: "🤹", mono: "🤹", native: "malabarista, saltimbanco" } }
+- { lemma: Trommel, pos: noun, gender: f, plural: Trommeln, hints: { visual: "🥁", mono: "🥁", native: "tambor" } }
+- { lemma: Met, pos: noun, gender: m, hints: { visual: "🍯🍺", mono: "🍯🍺", native: "hidromel" } }
+- { lemma: Honig, pos: noun, gender: m, hints: { visual: "🍯🐝", mono: "🍯🐝", native: "mel" } }
+- { lemma: Becher, pos: noun, gender: m, plural: Becher, hints: { visual: "🥤", mono: "🥤", native: "copo, caneca" } }
+- { lemma: Braten, pos: noun, gender: m, hints: { visual: "🍖🔥", mono: "🍖🔥", native: "assado" } }
+- { lemma: Fleisch, pos: noun, gender: n, hints: { visual: "🥩", mono: "🥩", native: "carne" } }
+- { lemma: satt, pos: adj, hints: { visual: "😌🍽️", mono: "😌🍽️", native: "satisfeito, cheio; farto" } }
+- { lemma: Alkohol, pos: noun, gender: m, hints: { visual: "🍷🍺", mono: "🍷🍺", native: "álcool" } }
+- { lemma: Lager, pos: noun, gender: n, plural: Lager, hints: { visual: "⛺🔥", mono: "⛺🔥", native: "acampamento; depósito" } }
+- { lemma: Schwierigkeit, pos: noun, gender: f, plural: Schwierigkeiten, hints: { visual: "😓🧗", mono: "😓🧗", native: "dificuldade" } }
+- { lemma: Energie, pos: noun, gender: f, hints: { visual: "⚡🔋", mono: "⚡🔋", native: "energia" } }
+- { lemma: Bewegung, pos: noun, gender: f, plural: Bewegungen, hints: { visual: "🏃↔️", mono: "🏃↔️", native: "movimento" } }
+- { lemma: einander, pos: adv, hints: { visual: "🧍↔️🧍", mono: "🧍↔️🧍", native: "um ao outro" } }
+- { lemma: Besucher, pos: noun, gender: m, plural: Besucher, forms: [Besucherin, Besucherinnen], hints: { visual: "🚶🎟️", mono: "🚶🎟️", native: "visitante" } }
+- { lemma: Tor, pos: noun, gender: n, plural: Tore, hints: { visual: "🚪🏰", mono: "🚪🏰", native: "portão; gol" } }
+- { lemma: Führung, pos: noun, gender: f, plural: Führungen, hints: { visual: "🧑‍🏫🚶🚶", mono: "🧑‍🏫🚶🚶", native: "visita guiada; liderança" } }
+- { lemma: Turnier, pos: noun, gender: n, plural: Turniere, hints: { visual: "🏆⚔️", mono: "🏆⚔️", native: "torneio" } }
+- { lemma: Religion, pos: noun, gender: f, plural: Religionen, hints: { visual: "⛪🕌🕍", mono: "⛪🕌🕍", native: "religião" } }
+- { lemma: Märchen, pos: noun, gender: n, plural: Märchen, hints: { visual: "🧚📖", mono: "🧚📖", native: "conto de fadas" } }
+- { lemma: Mehl, pos: noun, gender: n, hints: { visual: "🌾⚪", mono: "🌾⚪", native: "farinha" } }
+- { lemma: fremd, pos: adj, hints: { visual: "❓🧍", mono: "❓🧍", native: "estranho, desconhecido, estrangeiro" } }
+- { lemma: dick, pos: adj, hints: { visual: "🐘", mono: "🐘 ≠ dünn", native: "grosso, gordo" } }
+- { lemma: weiß, pos: adj, auto: false, lemmaForm: false, forms: [weiße, weißen, weißer, weißes, weißem], hints: { visual: "⚪", mono: "⚪", native: "branco" } }
+- { lemma: greifen, pos: verb, conj: strong, forms: [greifst, greift, { f: griff, g: [praeteritum] }, { f: gegriffen, g: [perfekt_haben] }], hints: { visual: "✊", mono: "✊", native: "agarrar, pegar" } }
+- { lemma: zurückgeben, pos: verb, auto: false, separable: { prefix: zurück, base: geben }, forms: [zurückgeben, zurückgegeben, zurückzugeben, zurückgibt, zurückgab], hints: { visual: "🔙🤲", mono: "🔙🤲", native: "devolver" } }

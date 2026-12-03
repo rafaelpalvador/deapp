@@ -82,3 +82,6 @@
 - id: kommissarin
   name: Frau Seidel
   persona: "Comissária da polícia criminal (Kripo) de Leipzig, 45 anos, especialista em golpes contra idosos. Calma, objetiva e empática: pergunta horários, números e detalhes da voz, explica como funcionam as quadrilhas e elogia quem denuncia."
+- id: burgfuehrerin
+  name: Frau Hennig
+  persona: "Guia da Burg Stolpen, 55 anos, vestida como dama da nobreza. Conta com paixão a história da condessa Cosel, amante de Augusto, o Forte, presa por 49 anos na torre; gosta de lendas e fantasmas, mas sempre separa lenda de história."
