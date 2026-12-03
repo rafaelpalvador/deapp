@@ -436,7 +436,8 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 - `npm run vocab-audit -- <lista>` mede a cobertura do pacote contra uma lista de frequência do alemão falado (ex.: FrequencyWords `de_50k`, CC-BY-SA, fora do repositório) e lista as palavras frequentes que faltam.
 - Situação na v0.15 (662 lemas): 76 % dos tokens falados; 84 % das 500 formas mais comuns, 68 % das 1000, 48 % das 2000.
 - Situação na v0.17 (1.604 lemas, 5.557 formas): 85 % dos tokens falados; 95 % das 500 formas mais comuns, 91 % das 1000, 82 % das 2000, 53 % das 5000.
-- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~19 capítulos de ~100 lemas para chegar a ~3.500 lemas.
+- Situação na v0.18 (1.944 lemas, 6.653 formas): 86 % dos tokens falados; 95 % das 500 formas mais comuns, 92 % das 1000, 85 % das 2000, 57 % das 5000.
+- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~15 capítulos de ~100 lemas para chegar a ~3.500 lemas.
 - Por isso o vocabulário cresce em três frentes: (1) capítulos B2 escolhidos pelas lacunas do `vocab-audit` (30–40 lemas cada, priorizando as palavras mais frequentes que faltam); (2) formas novas de lemas já conhecidos (contrações, imperativos, flexões), que não custam cobertura; (3) leitura extra gerada pela IA (`lintGenerated`) para reciclar.
 
 ---
@@ -576,6 +577,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 
 - Capítulos 34 (*Wir sind das Volk*: política, Estado, história de 1989 — *Regierung, Gesetz, Freiheit, Wahl, Grenze, deren/dessen*), 35 (*Der alte Fall*: um crime de 1978 investigado com o avô do Jonas — *Mord, Täter, Akte, herausfinden, normalerweise, längst*) e 36 (*Das Café in Gefahr*: crise no café — *Umsatz, Kredit, Konkurrenz, investieren, jedoch, dennoch, immerhin*), cada um com ~100 lemas, NPC (`grossvater`, `beraterin`), diálogo offline e microcena.
 - Resultado: 1.295 → 1.604 lemas; 83 % → 85 % dos tokens do alemão falado (§10.2).
+
+### Fase 18: B2 — natureza, mídia, segurança digital e história
+
+- Capítulos 37 (*Das Gewitter*: trilha na Suíça Saxônica, tempestade e resgate — *Blitz, Donner, Hütte, Stall, Ofen, Kälte, riechen, wachsen*), 38 (*Der Drehtag*: filmagem de um *Tatort* no café — *Szene, Regisseur, Publikum, Bühne, aufnehmen, wiederholen, flüstern*), 39 (*Der Anruf*: o golpe do falso neto e um curso de segurança digital — *Betrug, Überweisung, Passwort, löschen, speichern, behaupten, angeblich*) e 40 (*Die Burg*: a condessa Cosel na Burg Stolpen e uma festa medieval — *König, Macht, Verrat, Flucht, Gefangene, vergeben, beschützen, Mittelalter*), cada um com NPC (`bauer`, `schauspielerin`, `kommissarin`, `burgfuehrerin`), diálogo offline e microcena.
+- O particípio dos verbos fracos com trema no radical sai certo (*geschämt*, não *geschämet*).
+- Resultado: 1.604 → 1.944 lemas; 85 % → 86 % dos tokens do alemão falado e 82 % → 85 % das 2000 formas mais comuns (§10.2).
 
 ---
 
