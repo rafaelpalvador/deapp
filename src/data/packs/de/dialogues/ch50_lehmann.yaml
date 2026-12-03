@@ -1,0 +1,27 @@
+id: ch50_lehmann
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht ganz verstanden. Können Sie das noch einmal sagen?"
+nodes:
+  hallo:
+    npc: "Guten Tag. Mein Beileid. Ich habe das Testament von Herrn @Kühn hier."
+    options:
+      - { say: "Danke. Was steht im Testament?", next: hof }
+      - { say: "Wer erbt den Bauernhof?", next: hof }
+  hof:
+    npc: "Den Hof mit dem ganzen Grundstück vererbt er seinen Enkeln. Die Hälfte vom Geld geht an das Krankenhaus."
+    options:
+      - { say: "Und seine Kinder? Bekommen sie nichts?", next: pflichtteil }
+      - { say: "Was bekommen @Bernd und @Gisela?", next: pflichtteil }
+  pflichtteil:
+    npc: "Sie bekommen ihren Pflichtteil. Kinder bekommen immer einen Teil vom Erbe."
+    options:
+      - { say: "Was können die Enkel jetzt machen?", next: wahl }
+      - { say: "Müssen sie den Hof behalten?", next: wahl }
+  wahl:
+    npc: "Nein. Sie können das Erbe annehmen oder verzichten. Sie können den Hof verkaufen oder behalten."
+    options:
+      - { say: "Ich glaube, sie wollen den Hof behalten und den Anteil bezahlen.", next: ende }
+      - { say: "Vielleicht verkaufen sie ihn und teilen das Geld.", next: ende }
+  ende:
+    npc: "Sie müssen nicht heute entscheiden. Nehmen Sie sich Zeit. Ein Erbe ist für jede Familie schwer."
+    end: true

@@ -1,0 +1,8 @@
+id: m50_erbe
+after: de_b2_ch50
+lemmas: [Bauernhof, Kirsche, Marmelade, Erbe, Renovierung, Teich]
+paragraphs:
+  - "@Gisela schreibt @Jonas: „Die Marmelade ist fertig. Zwölf Gläser! Eins schicke ich dir nach @Leipzig.“"
+  - "„Danke, Tante @Gisela“, schreibt @Jonas. „Die Renovierung ist fast fertig. Nur der Teich braucht noch Arbeit.“"
+  - "„Opa wäre stolz“, schreibt sie. „Sein Bauernhof lebt wieder.“"
+  - "„Das ist sein Erbe“, schreibt @Jonas. „Nicht das Haus. Die Familie. Und die Kirschen.“"
