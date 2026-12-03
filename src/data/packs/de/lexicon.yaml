@@ -2968,3 +2968,105 @@
 - { lemma: dadurch, pos: adv, hints: { visual: "➡️💡", mono: "➡️💡", native: "por isso, assim" } }
 - { lemma: daraus, pos: adv, hints: { visual: "📦➡️", mono: "📦➡️", native: "disso, a partir disso" } }
 - { lemma: Zeile, pos: noun, gender: f, plural: Zeilen, hints: { visual: "📄〰️", mono: "📄〰️", native: "linha, verso" } }
+# --- Kapitel 46: Der Marathon
+- { lemma: Marathon, pos: noun, gender: m, plural: Marathons, cognate_en: true, hints: { visual: "🏃‍♂️42km", mono: "🏃‍♂️🏁", native: "maratona" } }
+- { lemma: Halbmarathon, pos: noun, gender: m, hints: { visual: "🏃‍♀️21km", mono: "🏃‍♀️½🏁", native: "meia maratona" } }
+- { lemma: Training, pos: noun, gender: n, cognate_en: true, hints: { visual: "🏋️🏃", mono: "🏋️🏃", native: "treino" } }
+- { lemma: Trainer, pos: noun, gender: m, plural: Trainer, forms: [Trainerin], cognate_en: true, hints: { visual: "🧢📣", mono: "🧢📣", native: "treinador(a)" } }
+- { lemma: Sportler, pos: noun, gender: m, plural: Sportler, forms: [Sportlerin], hints: { visual: "🏅🧑", mono: "🏅🧑", native: "atleta, esportista" } }
+- { lemma: Läufer, pos: noun, gender: m, plural: Läufer, forms: [Läuferin], hints: { visual: "🏃", mono: "🏃", native: "corredor(a)" } }
+- { lemma: Lauf, pos: noun, gender: m, plural: Läufe, hints: { visual: "🏃🏁", mono: "🏃🏁", native: "corrida" } }
+- { lemma: Strecke, pos: noun, gender: f, plural: Strecken, hints: { visual: "🛣️📏", mono: "🛣️📏", native: "percurso, trecho" } }
+- { lemma: Medaille, pos: noun, gender: f, plural: Medaillen, hints: { visual: "🏅", mono: "🏅", native: "medalha" } }
+- { lemma: Sieger, pos: noun, gender: m, plural: Sieger, forms: [Siegerin], hints: { visual: "🥇🙌", mono: "🥇🙌", native: "vencedor(a)" } }
+- { lemma: Gewinner, pos: noun, gender: m, plural: Gewinner, forms: [Gewinnerin], hints: { visual: "🏆🙌", mono: "🏆🙌", native: "ganhador(a)" } }
+- { lemma: Niederlage, pos: noun, gender: f, plural: Niederlagen, hints: { visual: "👎🏆", mono: "👎🏆", native: "derrota" } }
+- { lemma: Wettkampf, pos: noun, gender: m, plural: Wettkämpfe, hints: { visual: "🏃🆚🏃", mono: "🏃🆚🏃", native: "competição" } }
+- { lemma: Rekord, pos: noun, gender: m, plural: Rekorde, cognate_en: true, hints: { visual: "📈🥇", mono: "📈🥇", native: "recorde" } }
+- { lemma: Wade, pos: noun, gender: f, plural: Waden, hints: { visual: "🦵⬇️", mono: "🦵⬇️", native: "panturrilha" } }
+- { lemma: Hüfte, pos: noun, gender: f, plural: Hüften, hints: { visual: "🕺", mono: "🕺", native: "quadril" } }
+- { lemma: Zeh, pos: noun, gender: m, plural: Zehen, hints: { visual: "🦶", mono: "🦶", native: "dedo do pé" } }
+- { lemma: Schweiß, pos: noun, gender: m, hints: { visual: "💦😓", mono: "💦😓", native: "suor" } }
+- { lemma: Ausdauer, pos: noun, gender: f, hints: { visual: "🔋🏃", mono: "🔋🏃", native: "resistência, fôlego" } }
+- { lemma: Fitnessstudio, pos: noun, gender: n, hints: { visual: "🏋️🏢", mono: "🏋️🏢", native: "academia" } }
+- { lemma: Diät, pos: noun, gender: f, hints: { visual: "🥗⚖️", mono: "🥗⚖️", native: "dieta" } }
+- { lemma: Kalorie, pos: noun, gender: f, plural: Kalorien, hints: { visual: "🍔🔥", mono: "🍔🔥", native: "caloria" } }
+- { lemma: Zucker, pos: noun, gender: m, hints: { visual: "🍬", mono: "🍬", native: "açúcar" } }
+- { lemma: Nudel, pos: noun, gender: f, plural: Nudeln, hints: { visual: "🍝", mono: "🍝", native: "macarrão" } }
+- { lemma: Krampf, pos: noun, gender: m, plural: Krämpfe, hints: { visual: "🦵⚡", mono: "🦵⚡", native: "cãibra" } }
+- { lemma: Verletzung, pos: noun, gender: f, plural: Verletzungen, hints: { visual: "🤕", mono: "🤕", native: "lesão, ferimento" } }
+- { lemma: Blase, pos: noun, gender: f, plural: Blasen, hints: { visual: "🦶💧", mono: "🦶💧", native: "bolha" } }
+- { lemma: Massage, pos: noun, gender: f, hints: { visual: "💆", mono: "💆", native: "massagem" } }
+- { lemma: Startnummer, pos: noun, gender: f, plural: Startnummern, hints: { visual: "🏃🔢", mono: "🏃🔢", native: "número de peito" } }
+- { lemma: Ziellinie, pos: noun, gender: f, hints: { visual: "🏁", mono: "🏁", native: "linha de chegada" } }
+- { lemma: Tempo, pos: noun, gender: n, cognate_en: true, hints: { visual: "⏩", mono: "⏩", native: "ritmo, velocidade" } }
+- { lemma: Verein, pos: noun, gender: m, plural: Vereine, hints: { visual: "👥⚽", mono: "👥⚽", native: "clube, associação" } }
+- { lemma: Ehrgeiz, pos: noun, gender: m, hints: { visual: "🔥🎯", mono: "🔥🎯", native: "ambição" } }
+- { lemma: Disziplin, pos: noun, gender: f, cognate_en: true, hints: { visual: "📅💪", mono: "📅💪", native: "disciplina" } }
+- { lemma: Spende, pos: noun, gender: f, plural: Spenden, hints: { visual: "💶🤲", mono: "💶🤲", native: "doação" } }
+- { lemma: Socke, pos: noun, gender: f, plural: Socken, hints: { visual: "🧦", mono: "🧦", native: "meia" } }
+- { lemma: Laufschuh, pos: noun, gender: m, plural: Laufschuhe, hints: { visual: "👟", mono: "👟", native: "tênis de corrida" } }
+- { lemma: Wasserflasche, pos: noun, gender: f, hints: { visual: "🧴💧", mono: "🧴💧", native: "garrafa de água" } }
+- { lemma: Hitze, pos: noun, gender: f, hints: { visual: "🥵☀️", mono: "🥵☀️", native: "calor intenso" } }
+- { lemma: Kurve, pos: noun, gender: f, plural: Kurven, hints: { visual: "↪️", mono: "↪️", native: "curva" } }
+- { lemma: Hügel, pos: noun, gender: m, plural: Hügel, hints: { visual: "⛰️", mono: "⛰️", native: "colina" } }
+- { lemma: Mannschaft, pos: noun, gender: f, plural: Mannschaften, hints: { visual: "⚽👥", mono: "⚽👥", native: "time, equipe" } }
+- { lemma: Spieler, pos: noun, gender: m, plural: Spieler, forms: [Spielerin], hints: { visual: "⚽🧑", mono: "⚽🧑", native: "jogador(a)" } }
+- { lemma: Gegner, pos: noun, gender: m, plural: Gegner, forms: [Gegnerin], hints: { visual: "🆚", mono: "🆚", native: "adversário" } }
+- { lemma: Stadion, pos: noun, gender: n, hints: { visual: "🏟️", mono: "🏟️", native: "estádio" } }
+- { lemma: Pokal, pos: noun, gender: m, hints: { visual: "🏆", mono: "🏆", native: "taça" } }
+- { lemma: Weltmeister, pos: noun, gender: m, plural: Weltmeister, forms: [Weltmeisterin], hints: { visual: "🌍🥇", mono: "🌍🥇", native: "campeão mundial" } }
+- { lemma: Profi, pos: noun, gender: m, plural: Profis, hints: { visual: "🏅💼", mono: "🏅💼", native: "profissional" } }
+- { lemma: Amateur, pos: noun, gender: m, plural: Amateure, cognate_en: true, hints: { visual: "🙂⚽", mono: "🙂⚽", native: "amador" } }
+- { lemma: Rad, pos: noun, gender: n, hints: { visual: "🚲", mono: "🚲", native: "bicicleta; roda" } }
+- { lemma: Schwimmbad, pos: noun, gender: n, hints: { visual: "🏊🏢", mono: "🏊🏢", native: "piscina (pública)" } }
+- { lemma: Viertel, pos: noun, gender: n, plural: Viertel, hints: { visual: "🍕¼", mono: "¼", native: "quarto; bairro" } }
+- { lemma: trainieren, pos: verb, conj: weak, hints: { visual: "🏋️", mono: "🏋️", native: "treinar" } }
+- { lemma: joggen, pos: verb, conj: weak, hints: { visual: "🏃🌳", mono: "🏃🌳", native: "correr (por esporte)" } }
+- { lemma: dehnen, pos: verb, conj: weak, hints: { visual: "🧘", mono: "🧘", native: "alongar" } }
+- { lemma: jubeln, pos: verb, auto: false, forms: [jubeln, jubelt, jubele, jubelte, jubelten, gejubelt], hints: { visual: "🙌🎉", mono: "🙌🎉", native: "comemorar, vibrar" } }
+- { lemma: anfeuern, pos: verb, auto: false, separable: { prefix: an, base: feuern }, forms: [anfeuern, angefeuert, anzufeuern, anfeuert], hints: { visual: "📣💪", mono: "📣💪", native: "torcer, incentivar" } }
+- { lemma: durchhalten, pos: verb, auto: false, separable: { prefix: durch, base: halten }, forms: [durchhalten, durchhalte, durchgehalten, durchzuhalten, durchhält, durchhielt], hints: { visual: "💪⏳", mono: "💪⏳", native: "aguentar até o fim" } }
+- { lemma: festhalten, pos: verb, auto: false, separable: { prefix: fest, base: halten }, forms: [festhalten, festgehalten, festzuhalten, festhält, festhielt], hints: { visual: "✊", mono: "✊", native: "segurar firme" } }
+- { lemma: loswerden, pos: verb, auto: false, separable: { prefix: los, base: werden }, forms: [loswerden, losgeworden, loszuwerden, loswird, loswurde], hints: { visual: "🗑️👋", mono: "🗑️👋", native: "livrar-se de" } }
+- { lemma: teilnehmen, pos: verb, auto: false, separable: { prefix: teil, base: nehmen }, forms: [teilnehmen, teilgenommen, teilzunehmen, teilnimmt, teilnahm], hints: { visual: "🙋👥", mono: "🙋👥", native: "participar" } }
+- { lemma: zunehmen, pos: verb, auto: false, separable: { prefix: zu, base: nehmen }, forms: [zunehmen, zugenommen, zuzunehmen, zunimmt, zunahm], hints: { visual: "⚖️⬆️", mono: "⚖️⬆️", native: "engordar; aumentar" } }
+- { lemma: anmelden, pos: verb, auto: false, separable: { prefix: an, base: melden }, forms: [anmelden, angemeldet, anzumelden, anmeldet], hints: { visual: "📝✅", mono: "📝✅", native: "inscrever(-se)" } }
+- { lemma: besiegen, pos: verb, conj: weak, hints: { visual: "🥇🆚", mono: "🥇🆚", native: "vencer, derrotar" } }
+- { lemma: bekämpfen, pos: verb, conj: weak, hints: { visual: "⚔️", mono: "⚔️", native: "combater" } }
+- { lemma: vermeiden, pos: verb, conj: strong, forms: [{ f: vermied, g: [praeteritum] }, { f: vermieden, g: [perfekt_haben] }], hints: { visual: "🚫↪️", mono: "🚫↪️", native: "evitar" } }
+- { lemma: ertragen, pos: verb, conj: strong, forms: [erträgt, { f: ertrug, g: [praeteritum] }], hints: { visual: "😣💪", mono: "😣💪", native: "suportar, aguentar" } }
+- { lemma: zwingen, pos: verb, conj: strong, forms: [{ f: zwang, g: [praeteritum] }, { f: gezwungen, g: [perfekt_haben] }], hints: { visual: "👉😣", mono: "👉😣", native: "obrigar, forçar" } }
+- { lemma: befreien, pos: verb, conj: weak, hints: { visual: "⛓️➡️🕊️", mono: "⛓️➡️🕊️", native: "libertar" } }
+- { lemma: überholen, pos: verb, conj: weak, hints: { visual: "🏃💨🏃", mono: "🏃💨🏃", native: "ultrapassar" } }
+- { lemma: spenden, pos: verb, auto: false, forms: [spenden, spendet, gespendet, spendete, spendeten], hints: { visual: "💶🤲", mono: "💶🤲", native: "doar" } }
+- { lemma: keuchen, pos: verb, conj: weak, hints: { visual: "😮‍💨", mono: "😮‍💨", native: "ofegar" } }
+- { lemma: verschwenden, pos: verb, conj: weak, hints: { visual: "🗑️💶", mono: "🗑️💶", native: "desperdiçar" } }
+- { lemma: testen, pos: verb, conj: weak, hints: { visual: "🧪✅", mono: "🧪✅", native: "testar" } }
+- { lemma: informieren, pos: verb, conj: weak, cognate_en: true, hints: { visual: "ℹ️📢", mono: "📢👂", native: "informar" } }
+- { lemma: betrachten, pos: verb, conj: weak, hints: { visual: "👀🖼️", mono: "👀🖼️", native: "observar, contemplar" } }
+- { lemma: erfüllen, pos: verb, conj: weak, hints: { visual: "✅🌠", mono: "✅🌠", native: "cumprir, realizar" } }
+- { lemma: verursachen, pos: verb, conj: weak, hints: { visual: "➡️💥", mono: "➡️💥", native: "causar" } }
+- { lemma: tauschen, pos: verb, conj: weak, hints: { visual: "🔄🤝", mono: "🔄🤝", native: "trocar" } }
+- { lemma: verbinden, pos: verb, conj: strong, forms: [{ f: verband, g: [praeteritum] }, { f: verbunden, g: [perfekt_haben] }], hints: { visual: "🔗", mono: "🔗", native: "ligar, unir; enfaixar" } }
+- { lemma: besitzen, pos: verb, conj: strong, forms: [{ f: besaß, g: [praeteritum] }, { f: besessen, g: [perfekt_haben] }], hints: { visual: "🏠🔑", mono: "🏠🔑 = haben", native: "possuir" } }
+- { lemma: benehmen, pos: verb, conj: strong, forms: [benimmt, { f: benahm, g: [praeteritum] }, { f: benommen, g: [perfekt_haben] }], hints: { visual: "🙇🎩", mono: "🙇🎩", native: "comportar-se (sich benehmen)" } }
+- { lemma: überlassen, pos: verb, conj: strong, forms: [überlässt, { f: überließ, g: [praeteritum] }], hints: { visual: "🤲➡️", mono: "🤲➡️", native: "deixar (a cargo de alguém)" } }
+- { lemma: fit, pos: adj, cognate_en: true, hints: { visual: "💪😃", mono: "💪😃", native: "em forma" } }
+- { lemma: sportlich, pos: adj, hints: { visual: "🏃‍♀️💪", mono: "🏃‍♀️💪", native: "esportivo, atlético" } }
+- { lemma: ehrgeizig, pos: adj, hints: { visual: "🔥🎯", mono: "🔥🎯", native: "ambicioso" } }
+- { lemma: großzügig, pos: adj, hints: { visual: "🤲💝", mono: "🤲💝", native: "generoso" } }
+- { lemma: hässlich, pos: adj, hints: { visual: "🙈", mono: "🙈", native: "feio" } }
+- { lemma: vernünftig, pos: adj, hints: { visual: "🧠👍", mono: "🧠👍", native: "sensato, razoável" } }
+- { lemma: schlau, pos: adj, hints: { visual: "🦊🧠", mono: "🦊🧠 = klug", native: "esperto" } }
+- { lemma: fähig, pos: adj, hints: { visual: "💪🧠", mono: "💪🧠", native: "capaz" } }
+- { lemma: nützlich, pos: adj, hints: { visual: "🛠️👍", mono: "🛠️👍", native: "útil" } }
+- { lemma: notwendig, pos: adj, hints: { visual: "❗✅", mono: "❗✅ = nötig", native: "necessário" } }
+- { lemma: sinnlos, pos: adj, hints: { visual: "🤷❌", mono: "🤷❌", native: "sem sentido, inútil" } }
+- { lemma: verwirrt, pos: adj, hints: { visual: "😵‍💫", mono: "😵‍💫", native: "confuso" } }
+- { lemma: einerseits, pos: adv, hints: { visual: "👈⚖️", mono: "👈⚖️", native: "por um lado" } }
+- { lemma: andererseits, pos: adv, hints: { visual: "⚖️👉", mono: "⚖️👉", native: "por outro lado" } }
+- { lemma: rückwärts, pos: adv, hints: { visual: "⬅️🚶", mono: "⬅️🚶", native: "para trás" } }
+- { lemma: bergauf, pos: adv, hints: { visual: "↗️⛰️", mono: "↗️⛰️", native: "morro acima" } }
+- { lemma: bergab, pos: adv, hints: { visual: "↘️⛰️", mono: "↘️⛰️", native: "morro abaixo" } }
+- { lemma: nirgends, pos: adv, hints: { visual: "❌📍", mono: "❌📍", native: "em lugar nenhum" } }

@@ -1,0 +1,27 @@
+id: ch46_pohl
+start: hallo
+fallback: "Was? Sprich lauter, hier in der Halle ist es laut."
+nodes:
+  hallo:
+    npc: "Na, wie läuft das Training? Wie viele Kilometer schaffst du jetzt?"
+    options:
+      - { say: "Ich laufe jetzt zehn Kilometer ohne Pause.", next: koerper }
+      - { say: "Ich jogge dreimal pro Woche, ungefähr acht Kilometer.", next: koerper }
+  koerper:
+    npc: "Nicht schlecht für den Anfang. Und der Körper? Tut etwas weh?"
+    options:
+      - { say: "Ich habe manchmal einen Krampf in der Wade.", next: rat }
+      - { say: "Ich habe Blasen an den Zehen. Die Laufschuhe sind neu.", next: rat }
+  rat:
+    npc: "Dehnen, dehnen, dehnen! Und gute Socken. Was willst du noch wissen?"
+    options:
+      - { say: "Welches Tempo ist richtig für den Halbmarathon?", next: jonas }
+      - { say: "Was soll ich vor dem Lauf essen?", next: jonas }
+  jonas:
+    npc: "Am Anfang langsam, und am Abend vorher Nudeln. Und dein Freund, der Marathon laufen will?"
+    options:
+      - { say: "@Jonas trainiert jeden Tag. Er sammelt Spenden für das Krankenhaus.", next: ende }
+      - { say: "Er hat schon acht Kilo verloren. Er ist sehr ehrgeizig.", next: ende }
+  ende:
+    npc: "Gut. Sag ihm: Der Marathon beginnt erst bei Kilometer 30. Und jetzt: noch eine Runde!"
+    end: true
