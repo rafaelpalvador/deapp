@@ -440,7 +440,8 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 - Situação na v0.19 (2.283 lemas, 7.798 formas): 86,7 % dos tokens falados; 95 % das 500 formas mais comuns, 92 % das 1000, 86 % das 2000.
 - Situação na v0.20 (2.688 lemas, 9.121 formas): 87,7 % dos tokens falados; 96 % das 500 formas mais comuns, 93 % das 1000, 87 % das 2000, 67 % das 5000.
 - Situação na v0.21 (3.090 lemas, 10.415 formas): 88,2 % dos tokens falados; 96 % das 500 formas mais comuns, 93 % das 1000, 88 % das 2000, 69 % das 5000.
-- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~4 capítulos de ~110 lemas para chegar a ~3.500 lemas.
+- Situação na v0.22 (3.515 lemas, 11.660 formas): 88,6 % dos tokens falados; 96 % das 500 formas mais comuns, 93 % das 1000, 88 % das 2000, 72 % das 5000. A meta de ~3.500 lemas (B2) foi alcançada.
+- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; a meta de ~3.500 lemas foi alcançada na v0.22; daqui em diante o foco é reciclar (leitura extra da IA, flashcards) e cobrir lacunas pontuais do `vocab-audit`.
 - Por isso o vocabulário cresce em três frentes: (1) capítulos B2 escolhidos pelas lacunas do `vocab-audit` (30–40 lemas cada, priorizando as palavras mais frequentes que faltam); (2) formas novas de lemas já conhecidos (contrações, imperativos, flexões), que não custam cobertura; (3) leitura extra gerada pela IA (`lintGenerated`) para reciclar.
 
 ---
@@ -608,6 +609,13 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Colisões de maiúscula/minúscula (substantivo × verbo: *Ruf/ruf, Glaube/glauben, Träume/träume, Erbe/erbe, Ernte/ernte*) foram resolvidas tirando o substantivo ou listando as formas do verbo à mão (`auto: false`).
 - Lemas planejados e adiados por limite de 120 por capítulo (*Sehenswürdigkeit, Kathedrale, Rezeption, Bundesland, Romantik, Jahrzehnt, Sinfonie…*) ficam para os próximos capítulos.
 - Resultado: 2.688 → 3.090 lemas; 87,7 % → 88,2 % dos tokens do alemão falado e 87 % → 88 % das 2000 formas mais comuns (§10.2).
+
+### Fase 22: B2 — prova, casamento e Recife
+
+- Capítulos 53 (*Der Pass*: a naturalização de Ana, o teste de cidadania, Ramadã, Stolpersteine e a cerimônia no Rathaus — *Einbürgerung, Staatsangehörigkeit, Ausländerbehörde, Konfession, deportieren*), 54 (*Die Prüfung*: o curso preparatório e a prova B2 com Herr Petersen; conectores, Konjunktiv, Passiv e argumentação — *hingegen, zudem, folglich, angesichts, Erörterung, Stellungnahme, abwägen*), 55 (*Die Hochzeit*: Polterabend, temporal e falta de luz na véspera, Standesamt, casamento ecumênico e festa na Scheune — *Trauung, Trauzeuge, Polterabend, Scherbe, Doppelname, Stromausfall, anstoßen*) e 56 (*Recife*: a lua de mel no Brasil, com Jonas no papel de estrangeiro; recife, tubarões, colônia, escravidão, ditadura militar, desigualdade e o sertão da avó Dalva — *Ebbe, Flut, Sklaverei, Ungleichheit, Trockenheit, feilschen*), com NPCs `sachbearbeiterin`, `pruefer` e `fischer` (Lena volta como NPC no capítulo 55).
+- Entraram também palavras frequentes que o `vocab-audit` apontava: *erstens/zweitens/drittens, innen, außen, daheim, einst, umso, soweit, keinerlei, empfangen, beschließen, verbergen, übersehen, betreten, liefern, bewahren, Bereich, Position, Öffentlichkeit, Einstellung, Bedingung, Angelegenheit, Vergleich, Lektion, Belohnung*.
+- Novas colisões evitadas: *Waren* (plural de *Ware*) × *waren* (sein); *Daten* (plural de *Datum*) × *Daten*; *einzig* × *einzige*; *entspannt/entfernt* (adjetivos já existentes) × *entspannen/entfernen*, que ficaram com formas listadas à mão (`auto: false`). *Vogel* no singular continua fora do léxico.
+- Resultado: 3.090 → 3.515 lemas; 88,2 % → 88,6 % dos tokens do alemão falado e 69 % → 72 % das 5000 formas mais comuns (§10.2).
 
 ---
 
