@@ -1030,7 +1030,7 @@
   pos: verb
   separable: { prefix: an, base: rufen }
   grammar: [trennbare_verben]
-  forms: [{ f: angerufen, g: [perfekt_haben] }]
+  forms: [{ f: angerufen, g: [perfekt_haben] }, anruft, anrufe, anrufst, anrief, anzurufen]
   hints: { visual: "📞", mono: "📞 Ich rufe @Jonas mit dem Telefon an.", native: "telefonar, ligar" }
 - lemma: reden
   pos: verb
@@ -2366,3 +2366,72 @@
 - { lemma: Rauch, pos: noun, gender: m, hints: { visual: "💨🔥", mono: "💨🔥", native: "fumaça" } }
 - { lemma: flüstern, pos: verb, conj: weak, hints: { visual: "🤫🗣️", mono: "🤫🗣️ = ganz leise sprechen", native: "sussurrar" } }
 - { lemma: fünfzig, pos: num, hints: { visual: "5️⃣0️⃣", mono: "50", native: "cinquenta" } }
+
+# --- Kapitel 39 (Der Anruf)
+- { lemma: Betrüger, pos: noun, gender: m, plural: Betrüger, forms: [Betrügerin], hints: { visual: "🦹📞", mono: "🦹📞", native: "golpista, fraudador" } }
+- { lemma: Betrug, pos: noun, gender: m, hints: { visual: "🦹💶", mono: "🦹💶", native: "fraude, golpe" } }
+- { lemma: betrügen, pos: verb, conj: strong, forms: [betrügst, betrügt, { f: betrogen, g: [perfekt_haben] }, { f: betrog, g: [praeteritum] }], hints: { visual: "🦹🤥", mono: "🦹🤥", native: "enganar, trapacear" } }
+- { lemma: Enkel, pos: noun, gender: m, plural: Enkel, forms: [Enkelin, Enkelkinder], hints: { visual: "👵👦", mono: "👵👦 der Sohn von meinem Sohn", native: "neto" } }
+- { lemma: Daten, pos: noun, gender: f, auto: false, forms: [Daten], hints: { visual: "💾🔢", mono: "💾🔢", native: "dados" } }
+- { lemma: Passwort, pos: noun, gender: n, plural: Passwörter, hints: { visual: "🔑💻", mono: "🔑💻", native: "senha" } }
+- { lemma: Virus, pos: noun, gender: n, plural: Viren, cognate_en: true, hints: { visual: "🦠💻", mono: "🦠💻", native: "vírus" } }
+- { lemma: Code, pos: noun, gender: m, plural: Codes, cognate_en: true, hints: { visual: "🔢🔐", mono: "🔢🔐", native: "código" } }
+- { lemma: Geheimzahl, pos: noun, gender: f, plural: Geheimzahlen, hints: { visual: "🔢🤫", mono: "🔢🤫", native: "senha (PIN)" } }
+- { lemma: Überweisung, pos: noun, gender: f, plural: Überweisungen, hints: { visual: "🏦➡️🏦", mono: "🏦➡️🏦", native: "transferência bancária" } }
+- { lemma: überweisen, pos: verb, conj: strong, forms: [überweist, { f: überwiesen, g: [perfekt_haben] }, { f: überwies, g: [praeteritum] }], hints: { visual: "🏦➡️🏦", mono: "🏦➡️🏦", native: "transferir (dinheiro)" } }
+- { lemma: Bargeld, pos: noun, gender: n, hints: { visual: "💶💵", mono: "💶💵", native: "dinheiro vivo" } }
+- { lemma: abheben, pos: verb, auto: false, separable: { prefix: ab, base: heben }, forms: [abheben, abgehoben, abzuheben, abhebt, abhob], hints: { visual: "🏧💶", mono: "🏧💶", native: "sacar (dinheiro)" } }
+- { lemma: enthalten, pos: verb, conj: strong, forms: [enthält, { f: enthielt, g: [praeteritum] }], hints: { visual: "📦⬇️", mono: "📦⬇️", native: "conter" } }
+- { lemma: betreffen, pos: verb, conj: strong, forms: [betrifft, { f: betroffen, g: [perfekt_haben] }, { f: betraf, g: [praeteritum] }], hints: { visual: "👉🎯", mono: "👉🎯", native: "afetar, dizer respeito a" } }
+- { lemma: behaupten, pos: verb, conj: weak, hints: { visual: "🗣️❗", mono: "🗣️❗", native: "afirmar, alegar" } }
+- { lemma: angeblich, pos: adv, hints: { visual: "🤨🗣️", mono: "🤨🗣️", native: "supostamente" } }
+- { lemma: zugeben, pos: verb, auto: false, separable: { prefix: zu, base: geben }, forms: [zugeben, zugegeben, zuzugeben, zugibt, zugab], hints: { visual: "🙇", mono: "🙇", native: "admitir" } }
+- { lemma: Aussage, pos: noun, gender: f, plural: Aussagen, hints: { visual: "🗣️📝", mono: "🗣️📝", native: "depoimento, declaração" } }
+- { lemma: naiv, pos: adj, cognate_en: true, hints: { visual: "😇", mono: "😇", native: "ingênuo" } }
+- { lemma: schämen, pos: verb, conj: weak, hints: { visual: "😳🙈", mono: "😳🙈", native: "envergonhar-se (sich schämen)" } }
+- { lemma: drücken, pos: verb, conj: weak, hints: { visual: "👆🔘", mono: "👆🔘", native: "apertar" } }
+- { lemma: Scham, pos: noun, gender: f, hints: { visual: "😳", mono: "😳", native: "vergonha" } }
+- { lemma: Neffe, pos: noun, gender: m, plural: Neffen, hints: { visual: "👦👨‍👩", mono: "👦👨‍👩", native: "sobrinho" } }
+- { lemma: Nichte, pos: noun, gender: f, plural: Nichten, hints: { visual: "👧👨‍👩", mono: "👧👨‍👩", native: "sobrinha" } }
+- { lemma: Cousin, pos: noun, gender: m, plural: Cousins, forms: [Cousine, Cousinen], hints: { visual: "👦👧", mono: "👦👧", native: "primo, prima" } }
+- { lemma: Verwandte, pos: noun, gender: m, auto: false, forms: [Verwandte, Verwandten, Verwandter], hints: { visual: "👨‍👩‍👧‍👦", mono: "👨‍👩‍👧‍👦 = Familie", native: "parente" } }
+- { lemma: Kaution, pos: noun, gender: f, plural: Kautionen, hints: { visual: "💶🔒", mono: "💶🔒", native: "fiança, caução" } }
+- { lemma: Summe, pos: noun, gender: f, plural: Summen, hints: { visual: "➕💶", mono: "➕💶", native: "soma, quantia" } }
+- { lemma: Betrag, pos: noun, gender: m, plural: Beträge, hints: { visual: "💶🔢", mono: "💶🔢", native: "valor, quantia" } }
+- { lemma: Tresor, pos: noun, gender: m, plural: Tresore, hints: { visual: "🔐🏦", mono: "🔐🏦", native: "cofre" } }
+- { lemma: Bote, pos: noun, gender: m, plural: Boten, hints: { visual: "🚶📦", mono: "🚶📦", native: "mensageiro, portador" } }
+- { lemma: Treffpunkt, pos: noun, gender: m, plural: Treffpunkte, hints: { visual: "📍🤝", mono: "📍🤝", native: "ponto de encontro" } }
+- { lemma: Klingel, pos: noun, gender: f, plural: Klingeln, hints: { visual: "🔔🚪", mono: "🔔🚪", native: "campainha" } }
+- { lemma: Trick, pos: noun, gender: m, plural: Tricks, cognate_en: true, hints: { visual: "🎩🃏", mono: "🎩🃏", native: "truque, golpe" } }
+- { lemma: Falle, pos: noun, gender: f, plural: Fallen, hints: { visual: "🪤", mono: "🪤", native: "armadilha" } }
+- { lemma: Bande, pos: noun, gender: f, plural: Banden, hints: { visual: "🦹🦹🦹", mono: "🦹🦹🦹", native: "quadrilha" } }
+- { lemma: Telefonnummer, pos: noun, gender: f, plural: Telefonnummern, hints: { visual: "📞🔢", mono: "📞🔢", native: "número de telefone" } }
+- { lemma: Display, pos: noun, gender: n, plural: Displays, cognate_en: true, hints: { visual: "📱", mono: "📱", native: "tela (de aparelho)" } }
+- { lemma: Taste, pos: noun, gender: f, plural: Tasten, hints: { visual: "⌨️", mono: "⌨️", native: "tecla, botão" } }
+- { lemma: Laptop, pos: noun, gender: m, plural: Laptops, cognate_en: true, hints: { visual: "💻", mono: "💻", native: "notebook" } }
+- { lemma: App, pos: noun, gender: f, plural: Apps, cognate_en: true, hints: { visual: "📱🔲", mono: "📱🔲", native: "aplicativo" } }
+- { lemma: Link, pos: noun, gender: m, auto: false, forms: [Link], cognate_en: true, hints: { visual: "🔗", mono: "🔗", native: "link" } }
+- { lemma: Update, pos: noun, gender: n, plural: Updates, cognate_en: true, hints: { visual: "🔄📱", mono: "🔄📱", native: "atualização" } }
+- { lemma: Kripo, pos: noun, gender: f, hints: { visual: "🕵️👮", mono: "🕵️👮", native: "polícia criminal (Kriminalpolizei)" } }
+- { lemma: Meldung, pos: noun, gender: f, plural: Meldungen, hints: { visual: "📢📰", mono: "📢📰", native: "notícia, aviso, comunicado" } }
+- { lemma: Notar, pos: noun, gender: m, plural: Notare, hints: { visual: "📜🖋️", mono: "📜🖋️", native: "tabelião" } }
+- { lemma: löschen, pos: verb, conj: weak, hints: { visual: "🗑️💻", mono: "🗑️💻", native: "apagar, excluir" } }
+- { lemma: speichern, pos: verb, conj: weak, hints: { visual: "💾", mono: "💾", native: "salvar, guardar" } }
+- { lemma: hacken, pos: verb, conj: weak, hints: { visual: "💻🦹", mono: "💻🦹", native: "hackear" } }
+- { lemma: zweifeln, pos: verb, conj: weak, hints: { visual: "🤔❓", mono: "🤔❓", native: "duvidar" } }
+- { lemma: klicken, pos: verb, conj: weak, hints: { visual: "🖱️", mono: "🖱️", native: "clicar" } }
+- { lemma: herunterladen, pos: verb, auto: false, separable: { prefix: herunter, base: laden }, forms: [herunterladen, heruntergeladen, herunterzuladen, herunterlädt, herunterlud], hints: { visual: "⬇️📱", mono: "⬇️📱", native: "baixar (arquivo)" } }
+- { lemma: installieren, pos: verb, conj: weak, cognate_en: true, hints: { visual: "📲⚙️", mono: "📲⚙️", native: "instalar" } }
+- { lemma: aktualisieren, pos: verb, conj: weak, hints: { visual: "🔄", mono: "🔄", native: "atualizar" } }
+- { lemma: hereinfallen, pos: verb, auto: false, separable: { prefix: herein, base: fallen }, forms: [hereinfallen, hereingefallen, hereinzufallen, hereinfällt, hereinfiel], hints: { visual: "🪤😵", mono: "🪤😵", native: "cair (num golpe)" } }
+- { lemma: unsicher, pos: adj, hints: { visual: "😟❓", mono: "😟❓ ≠ sicher", native: "inseguro" } }
+- { lemma: offline, pos: adv, cognate_en: true, hints: { visual: "📴", mono: "📴", native: "offline" } }
+- { lemma: unterdrückt, pos: adj, hints: { visual: "📞🚫", mono: "📞🚫", native: "oculto (número); reprimido" } }
+- { lemma: Umschlag, pos: noun, gender: m, plural: Umschläge, hints: { visual: "✉️", mono: "✉️", native: "envelope" } }
+- { lemma: Tablet, pos: noun, gender: n, plural: Tablets, cognate_en: true, hints: { visual: "📱⬜", mono: "📱⬜", native: "tablet" } }
+- { lemma: abholen, pos: verb, conj: weak, separable: { prefix: ab, base: holen }, hints: { visual: "🚗🙋", mono: "🚗🙋", native: "buscar (alguém/algo)" } }
+- { lemma: Beamte, pos: noun, gender: m, auto: false, forms: [Beamte, Beamten, Beamter], hints: { visual: "👮📋", mono: "👮📋", native: "funcionário público, agente" } }
+- { lemma: meistens, pos: adv, hints: { visual: "🔁🔁🔁", mono: "🔁🔁🔁 = fast immer", native: "na maioria das vezes" } }
+- { lemma: Gerät, pos: noun, gender: n, plural: Geräte, hints: { visual: "📱💻", mono: "📱💻", native: "aparelho" } }
+- { lemma: schenken, pos: verb, conj: weak, hints: { visual: "🎁", mono: "🎁", native: "dar de presente" } }
+- { lemma: erkältet, pos: adj, hints: { visual: "🤧", mono: "🤧", native: "resfriado" } }

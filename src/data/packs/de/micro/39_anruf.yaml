@@ -1,0 +1,8 @@
+id: m39_anruf
+after: de_b2_ch39
+lemmas: [Betrüger, Enkel, Trick, Falle, Passwort, Link]
+paragraphs:
+  - "@Emre fragt: „Ist es wahr, dass Frau @Lorenz fast ihr Geld verloren hat?“ – „Ja. Ein Betrüger hat behauptet, er ist ihr Enkel.“"
+  - "„Und wie habt ihr das gemerkt?“ – „Ich kannte den Trick aus der Zeitung. Ich habe den echten Enkel angerufen.“"
+  - "„Und dann?“ – „Die Polizei hat eine Falle gestellt und den Boten gefasst.“"
+  - "„Und jetzt?“ – „Jetzt mache ich im Café einen Kurs. Kein Link ohne Frage, und das Passwort gibt man niemandem!“"
