@@ -2611,3 +2611,87 @@
 - { lemma: Agentur, pos: noun, gender: f, plural: Agenturen, hints: { visual: "🏢📋", mono: "🏢📋", native: "agência" } }
 - { lemma: beibringen, pos: verb, auto: false, separable: { prefix: bei, base: bringen }, forms: [beibringen, beigebracht, beizubringen, beibringt, beibrachte], hints: { visual: "🧑‍🏫➡️🧒", mono: "🧑‍🏫➡️🧒", native: "ensinar" } }
 - { lemma: anerkennen, pos: verb, auto: false, separable: { prefix: an, base: kennen }, forms: [anerkennen, anerkannt, anzuerkennen, anerkennt], hints: { visual: "📄✅", mono: "📄✅", native: "reconhecer (oficialmente)" } }
+# --- Kapitel 42 (Die Diagnose)
+- { lemma: Diagnose, pos: noun, gender: f, plural: Diagnosen, hints: { visual: "🩺📋", mono: "🩺📋", native: "diagnóstico" } }
+- { lemma: Krebs, pos: noun, gender: m, hints: { visual: "🎗️🩺", mono: "🎗️🩺", native: "câncer; caranguejo" } }
+- { lemma: Tumor, pos: noun, gender: m, plural: Tumore, hints: { visual: "🔴🩻", mono: "🔴🩻", native: "tumor" } }
+- { lemma: Klinik, pos: noun, gender: f, plural: Kliniken, hints: { visual: "🏥", mono: "🏥", native: "clínica, hospital" } }
+- { lemma: Station, pos: noun, gender: f, plural: Stationen, hints: { visual: "🏥🛏️", mono: "🏥🛏️", native: "ala (hospital); estação" } }
+- { lemma: Behandlung, pos: noun, gender: f, plural: Behandlungen, hints: { visual: "🩺💊", mono: "🩺💊", native: "tratamento" } }
+- { lemma: Therapie, pos: noun, gender: f, plural: Therapien, hints: { visual: "💊🩺", mono: "💊🩺", native: "terapia" } }
+- { lemma: Chemotherapie, pos: noun, gender: f, hints: { visual: "💉🧪", mono: "💉🧪", native: "quimioterapia" } }
+- { lemma: Bestrahlung, pos: noun, gender: f, plural: Bestrahlungen, hints: { visual: "☢️🩺", mono: "☢️🩺", native: "radioterapia" } }
+- { lemma: Operation, pos: noun, gender: f, plural: Operationen, hints: { visual: "🔪🏥", mono: "🔪🏥", native: "operação, cirurgia" } }
+- { lemma: operieren, pos: verb, conj: weak, hints: { visual: "🔪🏥", mono: "🔪🏥", native: "operar" } }
+- { lemma: Chirurg, pos: noun, gender: m, plural: Chirurgen, forms: [Chirurgin], hints: { visual: "🧑‍⚕️🔪", mono: "🧑‍⚕️🔪", native: "cirurgião" } }
+- { lemma: Facharzt, pos: noun, gender: m, plural: Fachärzte, forms: [Fachärztin], hints: { visual: "🧑‍⚕️⭐", mono: "🧑‍⚕️⭐", native: "médico especialista" } }
+- { lemma: Hausarzt, pos: noun, gender: m, plural: Hausärzte, forms: [Hausärztin], hints: { visual: "🧑‍⚕️🏠", mono: "🧑‍⚕️🏠", native: "clínico geral, médico de família" } }
+- { lemma: Krankenschwester, pos: noun, gender: f, plural: Krankenschwestern, hints: { visual: "👩‍⚕️", mono: "👩‍⚕️", native: "enfermeira" } }
+- { lemma: heilen, pos: verb, conj: weak, hints: { visual: "🩹✨", mono: "🩹✨", native: "curar" } }
+- { lemma: Heilung, pos: noun, gender: f, hints: { visual: "🩹✨", mono: "🩹✨", native: "cura" } }
+- { lemma: Wunde, pos: noun, gender: f, plural: Wunden, hints: { visual: "🩸🩹", mono: "🩸🩹", native: "ferida" } }
+- { lemma: Lunge, pos: noun, gender: f, plural: Lungen, hints: { visual: "🫁", mono: "🫁", native: "pulmão" } }
+- { lemma: Magen, pos: noun, gender: m, hints: { visual: "🫃", mono: "🫃", native: "estômago" } }
+- { lemma: Brust, pos: noun, gender: f, hints: { visual: "🫁👕", mono: "🫁👕", native: "peito" } }
+- { lemma: Leber, pos: noun, gender: f, hints: { visual: "🫀🍷", mono: "🫀🍷", native: "fígado" } }
+- { lemma: Atem, pos: noun, gender: m, hints: { visual: "😮‍💨", mono: "😮‍💨", native: "fôlego, respiração" } }
+- { lemma: Husten, pos: noun, gender: m, auto: false, forms: [Husten], hints: { visual: "😷💨", mono: "😷💨", native: "tosse" } }
+- { lemma: husten, pos: verb, auto: false, forms: [hustet, huste, hustest, gehustet, hustete], hints: { visual: "😷💨", mono: "😷💨", native: "tossir" } }
+- { lemma: Ultraschall, pos: noun, gender: m, hints: { visual: "🩺〰️", mono: "🩺〰️", native: "ultrassom" } }
+- { lemma: Pille, pos: noun, gender: f, plural: Pillen, hints: { visual: "💊", mono: "💊", native: "pílula" } }
+- { lemma: Spritze, pos: noun, gender: f, plural: Spritzen, hints: { visual: "💉", mono: "💉", native: "injeção, seringa" } }
+- { lemma: Wirkung, pos: noun, gender: f, plural: Wirkungen, hints: { visual: "💊➡️✨", mono: "💊➡️✨", native: "efeito" } }
+- { lemma: Nebenwirkung, pos: noun, gender: f, plural: Nebenwirkungen, hints: { visual: "💊➡️🤢", mono: "💊➡️🤢", native: "efeito colateral" } }
+- { lemma: Symptom, pos: noun, gender: n, plural: Symptome, hints: { visual: "🤒❗", mono: "🤒❗", native: "sintoma" } }
+- { lemma: Gewicht, pos: noun, gender: n, hints: { visual: "⚖️", mono: "⚖️", native: "peso" } }
+- { lemma: abnehmen, pos: verb, auto: false, separable: { prefix: ab, base: nehmen }, forms: [abnehmen, abgenommen, abzunehmen, abnimmt], hints: { visual: "⚖️⬇️", mono: "⚖️⬇️", native: "emagrecer; tirar" } }
+- { lemma: Appetit, pos: noun, gender: m, hints: { visual: "😋🍽️", mono: "😋🍽️", native: "apetite" } }
+- { lemma: Ernährung, pos: noun, gender: f, hints: { visual: "🥗🍎", mono: "🥗🍎", native: "alimentação" } }
+- { lemma: Sport, pos: noun, gender: m, hints: { visual: "🏃⚽", mono: "🏃⚽", native: "esporte" } }
+- { lemma: erschöpft, pos: adj, hints: { visual: "😩🔋", mono: "😩🔋 = sehr müde", native: "exausto" } }
+- { lemma: Schock, pos: noun, gender: m, hints: { visual: "😱⚡", mono: "😱⚡", native: "choque" } }
+- { lemma: verzweifelt, pos: adj, hints: { visual: "😫", mono: "😫", native: "desesperado" } }
+- { lemma: Mitleid, pos: noun, gender: n, hints: { visual: "🥺🤲", mono: "🥺🤲", native: "pena, compaixão" } }
+- { lemma: tapfer, pos: adj, hints: { visual: "🦁💪", mono: "🦁💪", native: "valente, corajoso" } }
+- { lemma: Überleben, pos: noun, gender: n, auto: false, forms: [Überleben], hints: { visual: "❤️‍🩹🧍", mono: "❤️‍🩹🧍", native: "sobrevivência" } }
+- { lemma: Kindheit, pos: noun, gender: f, hints: { visual: "🧒🧸", mono: "🧒🧸", native: "infância" } }
+- { lemma: Jugend, pos: noun, gender: f, hints: { visual: "🧑‍🎤", mono: "🧑‍🎤", native: "juventude" } }
+- { lemma: Witwer, pos: noun, gender: m, hints: { visual: "🖤💍", mono: "🖤💍", native: "viúvo" } }
+- { lemma: Beerdigung, pos: noun, gender: f, plural: Beerdigungen, hints: { visual: "⚰️🌹", mono: "⚰️🌹", native: "enterro, funeral" } }
+- { lemma: begraben, pos: verb, auto: false, forms: [begraben, begräbt, begrub], hints: { visual: "⚰️⬇️", mono: "⚰️⬇️", native: "enterrar" } }
+- { lemma: Friedhof, pos: noun, gender: m, plural: Friedhöfe, hints: { visual: "🪦🌳", mono: "🪦🌳", native: "cemitério" } }
+- { lemma: Sarg, pos: noun, gender: m, plural: Särge, hints: { visual: "⚰️", mono: "⚰️", native: "caixão" } }
+- { lemma: Trauer, pos: noun, gender: f, hints: { visual: "🖤😢", mono: "🖤😢", native: "luto, tristeza" } }
+- { lemma: trauern, pos: verb, conj: weak, hints: { visual: "🖤😢", mono: "🖤😢", native: "ficar de luto" } }
+- { lemma: beten, pos: verb, conj: weak, hints: { visual: "🙏", mono: "🙏", native: "rezar" } }
+- { lemma: Glatze, pos: noun, gender: f, hints: { visual: "👨‍🦲", mono: "👨‍🦲", native: "careca" } }
+- { lemma: Rollstuhl, pos: noun, gender: m, plural: Rollstühle, hints: { visual: "🧑‍🦽", mono: "🧑‍🦽", native: "cadeira de rodas" } }
+- { lemma: Pflege, pos: noun, gender: f, hints: { visual: "🤲🧓", mono: "🤲🧓", native: "cuidado, enfermagem" } }
+- { lemma: pflegen, pos: verb, conj: weak, hints: { visual: "🤲🧓", mono: "🤲🧓", native: "cuidar" } }
+- { lemma: Pflegeheim, pos: noun, gender: n, plural: Pflegeheime, hints: { visual: "🏠🧓", mono: "🏠🧓", native: "casa de repouso" } }
+- { lemma: Zigarre, pos: noun, gender: f, plural: Zigarren, hints: { visual: "🚬🟫", mono: "🚬🟫", native: "charuto" } }
+- { lemma: Gift, pos: noun, gender: n, hints: { visual: "☠️🧪", mono: "☠️🧪", native: "veneno" } }
+- { lemma: Puls, pos: noun, gender: m, hints: { visual: "💓", mono: "💓", native: "pulso" } }
+- { lemma: Blutdruck, pos: noun, gender: m, hints: { visual: "🩸📈", mono: "🩸📈", native: "pressão arterial" } }
+- { lemma: Muskel, pos: noun, gender: m, plural: Muskeln, hints: { visual: "💪", mono: "💪", native: "músculo" } }
+- { lemma: Kehle, pos: noun, gender: f, hints: { visual: "🗣️", mono: "🗣️", native: "garganta" } }
+- { lemma: optimistisch, pos: adj, hints: { visual: "🌞🙂", mono: "🌞🙂", native: "otimista" } }
+- { lemma: pessimistisch, pos: adj, hints: { visual: "🌧️🙁", mono: "🌧️🙁", native: "pessimista" } }
+- { lemma: ängstlich, pos: adj, hints: { visual: "😟", mono: "😟", native: "medroso, ansioso" } }
+- { lemma: Vorsorge, pos: noun, gender: f, hints: { visual: "🩺📅", mono: "🩺📅", native: "prevenção, check-up" } }
+- { lemma: Ursache, pos: noun, gender: f, plural: Ursachen, hints: { visual: "❓➡️", mono: "❓➡️", native: "causa" } }
+- { lemma: Statistik, pos: noun, gender: f, plural: Statistiken, hints: { visual: "📊", mono: "📊", native: "estatística" } }
+- { lemma: Narkose, pos: noun, gender: f, hints: { visual: "😴💉", mono: "😴💉", native: "anestesia" } }
+- { lemma: aufwachen, pos: verb, auto: false, separable: { prefix: auf, base: wachen }, forms: [aufwachen, aufgewacht, aufzuwachen, aufwacht, aufwache, aufwachte], hints: { visual: "😴➡️👀", mono: "😴➡️👀", native: "acordar" } }
+- { lemma: Intensivstation, pos: noun, gender: f, hints: { visual: "🏥🚨", mono: "🏥🚨", native: "UTI" } }
+- { lemma: Besuchszeit, pos: noun, gender: f, plural: Besuchszeiten, hints: { visual: "🕒🏥", mono: "🕒🏥", native: "horário de visita" } }
+- { lemma: wachen, pos: verb, auto: false, forms: [wachen, wacht, gewacht], hints: { visual: "👀🌙", mono: "👀🌙", native: "vigiar, ficar acordado" } }
+- { lemma: Kilo, pos: noun, gender: n, plural: Kilos, hints: { visual: "⚖️1️⃣", mono: "⚖️", native: "quilo" } }
+- { lemma: Medizin, pos: noun, gender: f, hints: { visual: "💊🩺", mono: "💊🩺", native: "medicina; remédio" } }
+- { lemma: Erkältung, pos: noun, gender: f, plural: Erkältungen, hints: { visual: "🤧", mono: "🤧", native: "resfriado" } }
+- { lemma: Sessel, pos: noun, gender: m, plural: Sessel, hints: { visual: "🛋️", mono: "🛋️", native: "poltrona" } }
+- { lemma: Zelle, pos: noun, gender: f, plural: Zellen, hints: { visual: "🔬⚪", mono: "🔬⚪", native: "célula; cela" } }
+- { lemma: Pfarrer, pos: noun, gender: m, plural: Pfarrer, forms: [Pfarrerin], hints: { visual: "⛪🧑", mono: "⛪🧑", native: "padre, pastor" } }
+- { lemma: Ewigkeit, pos: noun, gender: f, hints: { visual: "♾️⏳", mono: "♾️⏳", native: "eternidade" } }
+- { lemma: blass, pos: adj, forms: [blasser], hints: { visual: "😶‍🌫️", mono: "😶‍🌫️", native: "pálido" } }
+- { lemma: stur, pos: adj, hints: { visual: "🐂", mono: "🐂", native: "teimoso" } }
