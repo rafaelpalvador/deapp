@@ -437,7 +437,8 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 - Situação na v0.15 (662 lemas): 76 % dos tokens falados; 84 % das 500 formas mais comuns, 68 % das 1000, 48 % das 2000.
 - Situação na v0.17 (1.604 lemas, 5.557 formas): 85 % dos tokens falados; 95 % das 500 formas mais comuns, 91 % das 1000, 82 % das 2000, 53 % das 5000.
 - Situação na v0.18 (1.944 lemas, 6.653 formas): 86 % dos tokens falados; 95 % das 500 formas mais comuns, 92 % das 1000, 85 % das 2000, 57 % das 5000.
-- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~15 capítulos de ~100 lemas para chegar a ~3.500 lemas.
+- Situação na v0.19 (2.283 lemas, 7.798 formas): 86,7 % dos tokens falados; 95 % das 500 formas mais comuns, 92 % das 1000, 86 % das 2000.
+- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~11 capítulos de ~100 lemas para chegar a ~3.500 lemas.
 - Por isso o vocabulário cresce em três frentes: (1) capítulos B2 escolhidos pelas lacunas do `vocab-audit` (30–40 lemas cada, priorizando as palavras mais frequentes que faltam); (2) formas novas de lemas já conhecidos (contrações, imperativos, flexões), que não custam cobertura; (3) leitura extra gerada pela IA (`lintGenerated`) para reciclar.
 
 ---
@@ -583,6 +584,12 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Capítulos 37 (*Das Gewitter*: trilha na Suíça Saxônica, tempestade e resgate — *Blitz, Donner, Hütte, Stall, Ofen, Kälte, riechen, wachsen*), 38 (*Der Drehtag*: filmagem de um *Tatort* no café — *Szene, Regisseur, Publikum, Bühne, aufnehmen, wiederholen, flüstern*), 39 (*Der Anruf*: o golpe do falso neto e um curso de segurança digital — *Betrug, Überweisung, Passwort, löschen, speichern, behaupten, angeblich*) e 40 (*Die Burg*: a condessa Cosel na Burg Stolpen e uma festa medieval — *König, Macht, Verrat, Flucht, Gefangene, vergeben, beschützen, Mittelalter*), cada um com NPC (`bauer`, `schauspielerin`, `kommissarin`, `burgfuehrerin`), diálogo offline e microcena.
 - O particípio dos verbos fracos com trema no radical sai certo (*geschämt*, não *geschämet*).
 - Resultado: 1.604 → 1.944 lemas; 85 % → 86 % dos tokens do alemão falado e 82 % → 85 % das 2000 formas mais comuns (§10.2).
+
+### Fase 19: B2 — trabalho, saúde, justiça e viagem
+
+- Capítulos 41 (*Die Kündigung*: automação, greve, requalificação e entrevista de emprego — *Roboter, Gewerkschaft, Umschulung, Vorstellungsgespräch, je… desto*), 42 (*Die Diagnose*: câncer do avô Werner, cirurgia, quimioterapia e luto — *Behandlung, Operation, Nebenwirkung, Beerdigung, Trauer*), 43 (*Der Prozess*: julgamento da quadrilha do golpe — *Anklage, Urteil, Bewährung, verteidigen, Gerechtigkeit*) e 44 (*Die Insel*: férias em Rügen e Hiddensee — *Küste, Fähre, Leuchtturm, segeln, Nebel, verirren*), com NPCs `personalchefin` e `kapitaen`.
+- Lemas que vinham sendo adiados por falta de ocasião (*dritte, vorne, dazu, Kasse, bereit, neun, herein, Nähe, herum, darin, drinnen, passen, Folge, halt, Mittag, bauen*) foram finalmente ensinados; comparativos e superlativos comuns (*älter, jünger, größte, schlimmste…*) viraram formas dos adjetivos.
+- Resultado: 1.944 → 2.283 lemas; 86 % → 86,7 % dos tokens do alemão falado (§10.2).
 
 ---
 
