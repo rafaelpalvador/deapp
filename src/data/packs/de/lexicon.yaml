@@ -3793,3 +3793,124 @@
 - { lemma: brasilianisch, pos: adj, hints: { visual: "🇧🇷", mono: "🇧🇷", native: "brasileiro (adj.)" } }
 - { lemma: Adler, pos: noun, gender: m, plural: Adler, hints: { visual: "🦅", mono: "🦅", native: "águia" } }
 - { lemma: deportieren, pos: verb, conj: weak, hints: { visual: "🚂➡️❌", mono: "🚂➡️❌", native: "deportar" } }
+# --- Kapitel 54: Die Prüfung
+- { lemma: hingegen, pos: adv, hints: { visual: "↔️", mono: "↔️", native: "por outro lado, ao contrário" } }
+- { lemma: zudem, pos: adv, hints: { visual: "➕", mono: "➕", native: "além disso" } }
+- { lemma: folglich, pos: adv, hints: { visual: "➡️", mono: "➡️", native: "consequentemente" } }
+- { lemma: somit, pos: adv, hints: { visual: "➡️✅", mono: "➡️✅", native: "portanto, assim" } }
+- { lemma: demnach, pos: adv, hints: { visual: "📄➡️", mono: "📄➡️", native: "segundo isso, portanto" } }
+- { lemma: insofern, pos: adv, hints: { visual: "📏", mono: "📏", native: "nesse sentido, na medida em que" } }
+- { lemma: sowohl, pos: adv, hints: { visual: "➕➕", mono: "➕➕", native: "tanto (sowohl … als auch = tanto … quanto)" } }
+- { lemma: sofern, pos: adv, hints: { visual: "❓✅", mono: "❓✅", native: "desde que, contanto que" } }
+- { lemma: angesichts, pos: prep, hints: { visual: "👀⚠️", mono: "👀⚠️", native: "diante de, em vista de" } }
+- { lemma: bezüglich, pos: prep, hints: { visual: "👉📄", mono: "👉📄", native: "a respeito de" } }
+- { lemma: hinsichtlich, pos: prep, hints: { visual: "👉🔍", mono: "👉🔍", native: "com relação a" } }
+- { lemma: mithilfe, pos: prep, hints: { visual: "🤝🔧", mono: "🤝🔧", native: "com a ajuda de" } }
+- { lemma: infolge, pos: prep, hints: { visual: "⬅️➡️", mono: "⬅️➡️", native: "em consequência de" } }
+- { lemma: anhand, pos: prep, hints: { visual: "✋📄", mono: "✋📄", native: "com base em, por meio de" } }
+- { lemma: gemäß, pos: prep, hints: { visual: "📏✅", mono: "📏✅", native: "conforme, de acordo com" } }
+- { lemma: zufolge, pos: prep, hints: { visual: "🗣️➡️", mono: "🗣️➡️", native: "segundo (fonte)" } }
+- { lemma: Erörterung, pos: noun, gender: f, plural: Erörterungen, hints: { visual: "⚖️✍️", mono: "⚖️✍️", native: "dissertação argumentativa" } }
+- { lemma: These, pos: noun, gender: f, plural: Thesen, hints: { visual: "☝️💭", mono: "☝️💭", native: "tese" } }
+- { lemma: Gegenargument, pos: noun, gender: n, plural: Gegenargumente, hints: { visual: "↩️💡", mono: "↩️💡", native: "contra-argumento" } }
+- { lemma: Stellungnahme, pos: noun, gender: f, plural: Stellungnahmen, hints: { visual: "✍️👍👎", mono: "✍️👍👎", native: "posicionamento, parecer" } }
+- { lemma: Schlussfolgerung, pos: noun, gender: f, plural: Schlussfolgerungen, hints: { visual: "🔚💡", mono: "🔚💡", native: "conclusão" } }
+- { lemma: Zusammenfassung, pos: noun, gender: f, plural: Zusammenfassungen, hints: { visual: "📄➡️📝", mono: "📄➡️📝", native: "resumo" } }
+- { lemma: Einleitung, pos: noun, gender: f, plural: Einleitungen, hints: { visual: "🚪📄", mono: "🚪📄", native: "introdução" } }
+- { lemma: Hauptteil, pos: noun, gender: m, hints: { visual: "📄📄", mono: "📄📄", native: "desenvolvimento (parte principal)" } }
+- { lemma: Absatz, pos: noun, gender: m, plural: Absätze, hints: { visual: "¶", mono: "¶", native: "parágrafo" } }
+- { lemma: Aufsatz, pos: noun, gender: m, plural: Aufsätze, hints: { visual: "✍️📄", mono: "✍️📄", native: "redação" } }
+- { lemma: Wortschatz, pos: noun, gender: m, hints: { visual: "🔤📚", mono: "🔤📚", native: "vocabulário" } }
+- { lemma: Grammatik, pos: noun, gender: f, hints: { visual: "📐🔤", mono: "📐🔤", native: "gramática" } }
+- { lemma: Konjunktiv, pos: noun, gender: m, hints: { visual: "💭🔤", mono: "💭🔤", native: "subjuntivo" } }
+- { lemma: Passiv, pos: noun, gender: n, hints: { visual: "🔄🔤", mono: "🔄🔤", native: "voz passiva" } }
+- { lemma: Nebensatz, pos: noun, gender: m, plural: Nebensätze, hints: { visual: "🔤↪️", mono: "🔤↪️", native: "oração subordinada" } }
+- { lemma: Prüfer, pos: noun, gender: m, plural: Prüfer, forms: [Prüferin], hints: { visual: "🧑‍🏫📝", mono: "🧑‍🏫📝", native: "examinador(a)" } }
+- { lemma: mündlich, pos: adj, hints: { visual: "🗣️", mono: "🗣️", native: "oral" } }
+- { lemma: schriftlich, pos: adj, hints: { visual: "✍️", mono: "✍️", native: "escrito" } }
+- { lemma: Punktzahl, pos: noun, gender: f, hints: { visual: "🔢✅", mono: "🔢✅", native: "pontuação" } }
+- { lemma: Nervosität, pos: noun, gender: f, hints: { visual: "😬", mono: "😬", native: "nervosismo" } }
+- { lemma: Konzentration, pos: noun, gender: f, hints: { visual: "🎯🧠", mono: "🎯🧠", native: "concentração" } }
+- { lemma: Lernplan, pos: noun, gender: m, plural: Lernpläne, hints: { visual: "📅📚", mono: "📅📚", native: "plano de estudos" } }
+- { lemma: Wiederholung, pos: noun, gender: f, plural: Wiederholungen, hints: { visual: "🔁", mono: "🔁", native: "revisão, repetição" } }
+- { lemma: Korrektur, pos: noun, gender: f, plural: Korrekturen, hints: { visual: "✏️✅", mono: "✏️✅", native: "correção" } }
+- { lemma: Rückmeldung, pos: noun, gender: f, plural: Rückmeldungen, hints: { visual: "💬↩️", mono: "💬↩️", native: "retorno, feedback" } }
+- { lemma: Feedback, pos: noun, gender: n, hints: { visual: "💬↩️", mono: "💬↩️", native: "feedback" } }
+- { lemma: diszipliniert, pos: adj, hints: { visual: "📏💪", mono: "📏💪", native: "disciplinado" } }
+- { lemma: Aufwand, pos: noun, gender: m, hints: { visual: "⏳💪", mono: "⏳💪", native: "esforço, trabalho" } }
+- { lemma: Misserfolg, pos: noun, gender: m, plural: Misserfolge, hints: { visual: "📉", mono: "📉", native: "fracasso" } }
+- { lemma: Verfügung, pos: noun, gender: f, hints: { visual: "🤲", mono: "🤲", native: "disposição (zur Verfügung = à disposição)" } }
+- { lemma: Kauf, pos: noun, gender: m, plural: Käufe, hints: { visual: "🛒", mono: "🛒", native: "compra (in Kauf nehmen = aceitar)" } }
+- { lemma: Ausdruck, pos: noun, gender: m, plural: Ausdrücke, hints: { visual: "💬🎭", mono: "💬🎭", native: "expressão" } }
+- { lemma: Auswirkung, pos: noun, gender: f, plural: Auswirkungen, hints: { visual: "💥➡️", mono: "💥➡️", native: "efeito, impacto" } }
+- { lemma: Nachteil, pos: noun, gender: m, plural: Nachteile, hints: { visual: "👎", mono: "👎", native: "desvantagem" } }
+- { lemma: Aspekt, pos: noun, gender: m, plural: Aspekte, hints: { visual: "🔍", mono: "🔍", native: "aspecto" } }
+- { lemma: Standpunkt, pos: noun, gender: m, plural: Standpunkte, hints: { visual: "📍💭", mono: "📍💭", native: "ponto de vista" } }
+- { lemma: Ansicht, pos: noun, gender: f, plural: Ansichten, hints: { visual: "👁️💭", mono: "👁️💭", native: "opinião, visão" } }
+- { lemma: Auffassung, pos: noun, gender: f, hints: { visual: "💭", mono: "💭", native: "concepção, opinião" } }
+- { lemma: vertreten, pos: verb, conj: strong, forms: [vertrete, vertrittst, vertritt, vertretet, { f: vertrat, g: [praeteritum] }, { f: vertreten, g: [perfekt_haben] }], hints: { visual: "🗣️🛡️", mono: "🗣️🛡️", native: "defender (uma opinião); representar" } }
+- { lemma: begründen, pos: verb, conj: weak, hints: { visual: "💡➡️", mono: "💡➡️", native: "justificar, fundamentar" } }
+- { lemma: Begründung, pos: noun, gender: f, plural: Begründungen, hints: { visual: "💡➡️", mono: "💡➡️", native: "justificativa" } }
+- { lemma: erläutern, pos: verb, conj: weak, hints: { visual: "💡🗣️", mono: "💡🗣️", native: "explicar, esclarecer" } }
+- { lemma: darstellen, pos: verb, auto: false, forms: [darstellen, dargestellt, darzustellen], hints: { visual: "🖼️🗣️", mono: "🖼️🗣️", native: "apresentar, representar" } }
+- { lemma: Darstellung, pos: noun, gender: f, plural: Darstellungen, hints: { visual: "🖼️", mono: "🖼️", native: "apresentação, representação" } }
+- { lemma: hervorheben, pos: verb, auto: false, forms: [hervorheben, hervorgehoben, hervorzuheben], hints: { visual: "🖍️⭐", mono: "🖍️⭐", native: "destacar, salientar" } }
+- { lemma: betonen, pos: verb, conj: weak, hints: { visual: "❗🗣️", mono: "❗🗣️", native: "enfatizar" } }
+- { lemma: zustimmen, pos: verb, auto: false, forms: [zustimmen, zugestimmt, zuzustimmen], hints: { visual: "👍", mono: "👍", native: "concordar" } }
+- { lemma: zusammenfassen, pos: verb, auto: false, forms: [zusammenfassen, zusammengefasst, zusammenzufassen], hints: { visual: "📄➡️📝", mono: "📄➡️📝", native: "resumir" } }
+- { lemma: abwägen, pos: verb, auto: false, forms: [abwägen, abgewogen, abzuwägen], hints: { visual: "⚖️", mono: "⚖️", native: "ponderar" } }
+- { lemma: Einwand, pos: noun, gender: m, plural: Einwände, hints: { visual: "✋💬", mono: "✋💬", native: "objeção" } }
+- { lemma: Homeoffice, pos: noun, gender: n, hints: { visual: "🏠💻", mono: "🏠💻", native: "home office" } }
+- { lemma: präsentieren, pos: verb, conj: weak, hints: { visual: "📊🗣️", mono: "📊🗣️", native: "apresentar" } }
+- { lemma: Folie, pos: noun, gender: f, plural: Folien, hints: { visual: "🖼️📊", mono: "🖼️📊", native: "slide; filme plástico" } }
+- { lemma: Stichwort, pos: noun, gender: n, plural: Stichwörter, hints: { visual: "🔑📝", mono: "🔑📝", native: "palavra-chave" } }
+- { lemma: Gliederung, pos: noun, gender: f, hints: { visual: "📋", mono: "📋", native: "estrutura, esquema" } }
+- { lemma: formulieren, pos: verb, conj: weak, hints: { visual: "✍️💬", mono: "✍️💬", native: "formular, redigir" } }
+- { lemma: Formulierung, pos: noun, gender: f, plural: Formulierungen, hints: { visual: "✍️💬", mono: "✍️💬", native: "formulação" } }
+- { lemma: Ausnahme, pos: noun, gender: f, plural: Ausnahmen, hints: { visual: "⭐❗", mono: "⭐❗", native: "exceção" } }
+- { lemma: Zusammenhang, pos: noun, gender: m, plural: Zusammenhänge, hints: { visual: "🔗", mono: "🔗", native: "relação, contexto" } }
+- { lemma: Quelle, pos: noun, gender: f, plural: Quellen, hints: { visual: "⛲📄", mono: "⛲📄", native: "fonte" } }
+- { lemma: Diagramm, pos: noun, gender: n, plural: Diagramme, hints: { visual: "📊", mono: "📊", native: "gráfico, diagrama" } }
+- { lemma: Dozent, pos: noun, gender: m, plural: Dozenten, forms: [Dozentin], hints: { visual: "🧑‍🏫", mono: "🧑‍🏫", native: "professor(a) (curso, universidade)" } }
+- { lemma: gestresst, pos: adj, hints: { visual: "😫", mono: "😫", native: "estressado" } }
+- { lemma: Ablenkung, pos: noun, gender: f, hints: { visual: "📱👀", mono: "📱👀", native: "distração" } }
+- { lemma: Vokabel, pos: noun, gender: f, plural: Vokabeln, hints: { visual: "🔤📇", mono: "🔤📇", native: "palavra (de vocabulário)" } }
+- { lemma: Karteikarte, pos: noun, gender: f, plural: Karteikarten, hints: { visual: "📇", mono: "📇", native: "ficha" } }
+- { lemma: Muttersprache, pos: noun, gender: f, plural: Muttersprachen, hints: { visual: "👩‍👧🗣️", mono: "👩‍👧🗣️", native: "língua materna" } }
+- { lemma: Fremdsprache, pos: noun, gender: f, plural: Fremdsprachen, hints: { visual: "🌍🗣️", mono: "🌍🗣️", native: "língua estrangeira" } }
+- { lemma: zweisprachig, pos: adj, hints: { visual: "🗣️🗣️", mono: "🗣️🗣️", native: "bilíngue" } }
+- { lemma: mehrsprachig, pos: adj, hints: { visual: "🗣️🗣️🗣️", mono: "🗣️🗣️🗣️", native: "multilíngue" } }
+- { lemma: fließend, pos: adj, hints: { visual: "🌊🗣️", mono: "🌊🗣️", native: "fluente" } }
+- { lemma: Aussprache, pos: noun, gender: f, hints: { visual: "👄🔊", mono: "👄🔊", native: "pronúncia" } }
+- { lemma: Betonung, pos: noun, gender: f, hints: { visual: "❗🔊", mono: "❗🔊", native: "entonação, ênfase" } }
+- { lemma: Redewendung, pos: noun, gender: f, plural: Redewendungen, hints: { visual: "💬🎭", mono: "💬🎭", native: "expressão idiomática" } }
+- { lemma: Sprichwort, pos: noun, gender: n, plural: Sprichwörter, hints: { visual: "📜💬", mono: "📜💬", native: "provérbio" } }
+- { lemma: umgangssprachlich, pos: adj, hints: { visual: "💬😎", mono: "💬😎", native: "coloquial" } }
+- { lemma: förmlich, pos: adj, hints: { visual: "🎩💬", mono: "🎩💬", native: "formal" } }
+- { lemma: Höflichkeit, pos: noun, gender: f, hints: { visual: "🙇", mono: "🙇", native: "cortesia" } }
+- { lemma: duzen, pos: verb, conj: weak, hints: { visual: "🙂👉du", mono: "🙂👉du", native: "tratar por «du»" } }
+- { lemma: siezen, pos: verb, conj: weak, hints: { visual: "🎩👉Sie", mono: "🎩👉Sie", native: "tratar por «Sie»" } }
+- { lemma: Modul, pos: noun, gender: n, plural: Module, hints: { visual: "🧩📝", mono: "🧩📝", native: "módulo" } }
+- { lemma: Seminar, pos: noun, gender: n, plural: Seminare, hints: { visual: "🎓🪑", mono: "🎓🪑", native: "seminário" } }
+# --- Kapitel 54: Die Prüfung (Lernen)
+- { lemma: Vortrag, pos: noun, gender: m, plural: Vorträge, hints: { visual: "🎤👨‍🏫", mono: "🎤👨‍🏫", native: "palestra, apresentação" } }
+- { lemma: Vorbereitung, pos: noun, gender: f, plural: Vorbereitungen, hints: { visual: "📋⏳", mono: "📋⏳", native: "preparação" } }
+- { lemma: Verb, pos: noun, gender: n, plural: Verben, hints: { visual: "🏃‍♂️🔤", mono: "🏃‍♂️🔤", native: "verbo" } }
+- { lemma: Konnektor, pos: noun, gender: m, plural: Konnektoren, hints: { visual: "🔗🔤", mono: "🔗🔤", native: "conector" } }
+- { lemma: Kompliment, pos: noun, gender: n, plural: Komplimente, hints: { visual: "😊👍", mono: "😊👍", native: "elogio" } }
+- { lemma: Mischung, pos: noun, gender: f, plural: Mischungen, hints: { visual: "🥣🔀", mono: "🥣🔀", native: "mistura" } }
+- { lemma: Bleistift, pos: noun, gender: m, plural: Bleistifte, hints: { visual: "✏️", mono: "✏️", native: "lápis" } }
+- { lemma: Gegensatz, pos: noun, gender: m, plural: Gegensätze, hints: { visual: "⚫⚪", mono: "⚫⚪", native: "oposição, contraste" } }
+- { lemma: Handlung, pos: noun, gender: f, plural: Handlungen, hints: { visual: "🎬🏃", mono: "🎬🏃", native: "ação; enredo" } }
+- { lemma: Endung, pos: noun, gender: f, plural: Endungen, hints: { visual: "🔚🔤", mono: "🔚🔤", native: "terminação" } }
+- { lemma: Silbe, pos: noun, gender: f, plural: Silben, hints: { visual: "🔤🔤", mono: "🔤🔤", native: "sílaba" } }
+- { lemma: Wörterbuch, pos: noun, gender: n, plural: Wörterbücher, hints: { visual: "📕🔤", mono: "📕🔤", native: "dicionário" } }
+- { lemma: Hindernis, pos: noun, gender: n, plural: Hindernisse, hints: { visual: "🚧", mono: "🚧", native: "obstáculo" } }
+- { lemma: Grundschule, pos: noun, gender: f, plural: Grundschulen, hints: { visual: "🏫🧒", mono: "🏫🧒", native: "escola primária" } }
+- { lemma: Kindergarten, pos: noun, gender: m, plural: Kindergärten, hints: { visual: "🧸🏫", mono: "🧸🏫", native: "jardim de infância" } }
+- { lemma: teilweise, pos: adv, hints: { visual: "🌗", mono: "🌗", native: "em parte, parcialmente" } }
+- { lemma: zukünftig, pos: adj, hints: { visual: "🔮", mono: "🔮", native: "futuro" } }
+- { lemma: murmeln, pos: verb, conj: weak, hints: { visual: "🤫🗣️", mono: "🤫🗣️", native: "murmurar" } }
+- { lemma: schimpfen, pos: verb, conj: weak, hints: { visual: "😠🗣️", mono: "😠🗣️", native: "xingar, reclamar" } }
+- { lemma: lohnen, pos: verb, conj: weak, hints: { visual: "💰✅", mono: "💰✅", native: "valer a pena" } }
+- { lemma: hinzufügen, pos: verb, auto: false, forms: [hinzufügen, hinzugefügt], hints: { visual: "➕", mono: "➕", native: "acrescentar" } }
