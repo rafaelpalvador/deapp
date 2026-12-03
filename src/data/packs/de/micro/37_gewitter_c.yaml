@@ -1,0 +1,8 @@
+id: m37_gewitter_c
+after: de_b2_ch37
+lemmas: [Schiff, vorwärts, fressen, Sicht, Jäger, angeln, Fuchs, Ziege, Pfad, Rucksack, klettern]
+paragraphs:
+  - "@Felix plant die nächste Reise. „Diesmal gehen wir angeln. Am See gibt es ein altes Schiff.“"
+  - "„Und keine Berge?“, fragt @Lena. „Ich will nicht wieder klettern.“ – „Nur einen kleinen Pfad.“"
+  - "„Ein Jäger hat mir gesagt, dort gibt es einen Fuchs und wilde Ziegen. Die Ziegen fressen alles, sogar Rucksäcke.“"
+  - "„Bei guter Sicht kann man weit sehen“, sagt @Felix. „Also los, vorwärts!“"
