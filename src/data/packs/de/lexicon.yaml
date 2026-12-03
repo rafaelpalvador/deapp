@@ -3470,3 +3470,103 @@
 - { lemma: Wirtshaus, pos: noun, gender: n, hints: { visual: "🍺🏠", mono: "🍺🏠", native: "taberna, bar do vilarejo" } }
 - { lemma: Stammtisch, pos: noun, gender: m, hints: { visual: "🍺🪑🧑🧑", mono: "🍺🪑🧑🧑", native: "mesa cativa (dos frequentadores)" } }
 - { lemma: Gegenwart, pos: noun, gender: f, hints: { visual: "⏺️📅", mono: "⏺️📅", native: "presente (tempo)" } }
+# --- Kapitel 51: Der Wahlkampf
+- { lemma: Wahlkampf, pos: noun, gender: m, hints: { visual: "🗳️📢", mono: "🗳️📢", native: "campanha eleitoral" } }
+- { lemma: Kanzler, pos: noun, gender: m, plural: Kanzler, forms: [Kanzlerin], hints: { visual: "🇩🇪🏛️", mono: "🇩🇪🏛️", native: "chanceler" } }
+- { lemma: Minister, pos: noun, gender: m, plural: Minister, forms: [Ministerin], hints: { visual: "🏛️👔", mono: "🏛️👔", native: "ministro(a)" } }
+- { lemma: Stadtrat, pos: noun, gender: m, plural: Stadträte, forms: [Stadträtin], hints: { visual: "🏛️🏙️", mono: "🏛️🏙️", native: "câmara municipal; vereador" } }
+- { lemma: Bundestag, pos: noun, gender: m, hints: { visual: "🇩🇪🏛️", mono: "🇩🇪🏛️", native: "parlamento federal alemão" } }
+- { lemma: demokratisch, pos: adj, hints: { visual: "🗳️✅", mono: "🗳️✅", native: "democrático" } }
+- { lemma: Opposition, pos: noun, gender: f, hints: { visual: "🏛️🙅", mono: "🏛️🙅", native: "oposição" } }
+- { lemma: Kandidat, pos: noun, gender: m, plural: Kandidaten, forms: [Kandidatin], hints: { visual: "🙋🗳️", mono: "🙋🗳️", native: "candidato(a)" } }
+- { lemma: kandidieren, pos: verb, conj: weak, hints: { visual: "🙋🗳️", mono: "🙋🗳️", native: "candidatar-se" } }
+- { lemma: abstimmen, pos: verb, conj: weak, separable: { prefix: ab, base: stimmen }, hints: { visual: "🙋✋🗳️", mono: "🙋✋🗳️", native: "votar (em assembleia)" } }
+- { lemma: Abstimmung, pos: noun, gender: f, plural: Abstimmungen, hints: { visual: "✋✋🗳️", mono: "✋✋🗳️", native: "votação" } }
+- { lemma: Minderheit, pos: noun, gender: f, plural: Minderheiten, hints: { visual: "👥➖", mono: "👥➖", native: "minoria" } }
+- { lemma: Koalition, pos: noun, gender: f, plural: Koalitionen, hints: { visual: "🤝🏛️", mono: "🤝🏛️", native: "coalizão" } }
+- { lemma: Debatte, pos: noun, gender: f, plural: Debatten, hints: { visual: "🗣️⚔️🗣️", mono: "🗣️⚔️🗣️", native: "debate" } }
+- { lemma: debattieren, pos: verb, conj: weak, hints: { visual: "🗣️⚔️🗣️", mono: "🗣️⚔️🗣️", native: "debater" } }
+- { lemma: Argument, pos: noun, gender: n, plural: Argumente, hints: { visual: "💡🗣️", mono: "💡🗣️", native: "argumento" } }
+- { lemma: argumentieren, pos: verb, conj: weak, hints: { visual: "💡🗣️", mono: "💡🗣️", native: "argumentar" } }
+- { lemma: Redner, pos: noun, gender: m, plural: Redner, forms: [Rednerin], hints: { visual: "🎤🧑", mono: "🎤🧑", native: "orador(a)" } }
+- { lemma: Umfrage, pos: noun, gender: f, plural: Umfragen, hints: { visual: "📊❓", mono: "📊❓", native: "pesquisa (de opinião)" } }
+- { lemma: sozial, pos: adj, hints: { visual: "🤝👥", mono: "🤝👥", native: "social" } }
+- { lemma: Haushalt, pos: noun, gender: m, plural: Haushalte, hints: { visual: "🏠💶📋", mono: "🏠💶📋", native: "orçamento; lar" } }
+- { lemma: Investition, pos: noun, gender: f, plural: Investitionen, hints: { visual: "💶➡️🏗️", mono: "💶➡️🏗️", native: "investimento" } }
+- { lemma: Verwaltung, pos: noun, gender: f, hints: { visual: "🏛️📁", mono: "🏛️📁", native: "administração" } }
+- { lemma: Gleichheit, pos: noun, gender: f, hints: { visual: "⚖️👥", mono: "⚖️👥", native: "igualdade" } }
+- { lemma: Integration, pos: noun, gender: f, hints: { visual: "🧩👥", mono: "🧩👥", native: "integração" } }
+- { lemma: integrieren, pos: verb, conj: weak, hints: { visual: "🧩👥", mono: "🧩👥", native: "integrar" } }
+- { lemma: Migrant, pos: noun, gender: m, plural: Migranten, forms: [Migrantin], hints: { visual: "🧳🌍", mono: "🧳🌍", native: "migrante" } }
+- { lemma: Migration, pos: noun, gender: f, hints: { visual: "🧳🌍➡️", mono: "🧳🌍➡️", native: "migração" } }
+- { lemma: Ausländer, pos: noun, gender: m, plural: Ausländer, forms: [Ausländerin], hints: { visual: "🌍🧑", mono: "🌍🧑", native: "estrangeiro(a)" } }
+- { lemma: ausländisch, pos: adj, hints: { visual: "🌍", mono: "🌍", native: "estrangeiro (adj.)" } }
+- { lemma: Flüchtling, pos: noun, gender: m, plural: Flüchtlinge, hints: { visual: "🏃🧳🌊", mono: "🏃🧳🌊", native: "refugiado(a)" } }
+- { lemma: Asyl, pos: noun, gender: n, hints: { visual: "🛡️🧳", mono: "🛡️🧳", native: "asilo" } }
+- { lemma: Rassismus, pos: noun, gender: m, hints: { visual: "✋🚫🎨", mono: "✋🚫🎨", native: "racismo" } }
+- { lemma: rassistisch, pos: adj, hints: { visual: "✋🚫🎨", mono: "✋🚫🎨", native: "racista" } }
+- { lemma: Vorurteil, pos: noun, gender: n, plural: Vorurteile, hints: { visual: "🙈⚖️", mono: "🙈⚖️", native: "preconceito" } }
+- { lemma: Toleranz, pos: noun, gender: f, hints: { visual: "🤝🌈", mono: "🤝🌈", native: "tolerância" } }
+- { lemma: tolerant, pos: adj, hints: { visual: "🤝🌈", mono: "🤝🌈", native: "tolerante" } }
+- { lemma: Protest, pos: noun, gender: m, plural: Proteste, hints: { visual: "📢✊", mono: "📢✊", native: "protesto" } }
+- { lemma: Mindestlohn, pos: noun, gender: m, hints: { visual: "💶⬇️⏱️", mono: "💶⬇️⏱️", native: "salário mínimo" } }
+- { lemma: Armut, pos: noun, gender: f, hints: { visual: "🪙😢", mono: "🪙😢", native: "pobreza" } }
+- { lemma: Reichtum, pos: noun, gender: m, hints: { visual: "💰💰", mono: "💰💰", native: "riqueza" } }
+- { lemma: Wohnungsnot, pos: noun, gender: f, hints: { visual: "🏠❌", mono: "🏠❌", native: "falta de moradia" } }
+- { lemma: Radweg, pos: noun, gender: m, plural: Radwege, hints: { visual: "🚲🛣️", mono: "🚲🛣️", native: "ciclovia" } }
+- { lemma: Spielplatz, pos: noun, gender: m, plural: Spielplätze, hints: { visual: "🛝👧", mono: "🛝👧", native: "parquinho" } }
+- { lemma: Kita, pos: noun, gender: f, plural: Kitas, hints: { visual: "🧸🏫", mono: "🧸🏫", native: "creche" } }
+- { lemma: Bildung, pos: noun, gender: f, hints: { visual: "🎓📚", mono: "🎓📚", native: "educação, formação" } }
+- { lemma: Skandal, pos: noun, gender: m, plural: Skandale, hints: { visual: "😱📰", mono: "😱📰", native: "escândalo" } }
+- { lemma: Korruption, pos: noun, gender: f, hints: { visual: "💶🤫🏛️", mono: "💶🤫🏛️", native: "corrupção" } }
+- { lemma: korrupt, pos: adj, hints: { visual: "💶🤫", mono: "💶🤫", native: "corrupto" } }
+- { lemma: Medien, pos: noun, gender: pl, hints: { visual: "📺📰📱", mono: "📺📰📱", native: "mídia, meios de comunicação" } }
+- { lemma: Kommentar, pos: noun, gender: m, plural: Kommentare, hints: { visual: "💬", mono: "💬", native: "comentário" } }
+- { lemma: Propaganda, pos: noun, gender: f, hints: { visual: "📢🎭", mono: "📢🎭", native: "propaganda (política)" } }
+- { lemma: konservativ, pos: adj, hints: { visual: "🏛️⏪", mono: "🏛️⏪", native: "conservador" } }
+- { lemma: liberal, pos: adj, hints: { visual: "🕊️", mono: "🕊️", native: "liberal" } }
+- { lemma: radikal, pos: adj, hints: { visual: "🔥", mono: "🔥", native: "radical" } }
+- { lemma: populistisch, pos: adj, hints: { visual: "📢😠", mono: "📢😠", native: "populista" } }
+- { lemma: Hetze, pos: noun, gender: f, hints: { visual: "😠📢", mono: "😠📢", native: "incitação ao ódio" } }
+- { lemma: Hass, pos: noun, gender: m, hints: { visual: "😡", mono: "😡", native: "ódio" } }
+- { lemma: Wähler, pos: noun, gender: m, plural: Wähler, forms: [Wählerin], hints: { visual: "🗳️🧑", mono: "🗳️🧑", native: "eleitor(a)" } }
+- { lemma: Wahllokal, pos: noun, gender: n, plural: Wahllokale, hints: { visual: "🏫🗳️", mono: "🏫🗳️", native: "seção eleitoral" } }
+- { lemma: Briefwahl, pos: noun, gender: f, hints: { visual: "✉️🗳️", mono: "✉️🗳️", native: "voto por correio" } }
+- { lemma: Stimmzettel, pos: noun, gender: m, plural: Stimmzettel, hints: { visual: "📄✖️", mono: "📄✖️", native: "cédula de votação" } }
+- { lemma: Flugblatt, pos: noun, gender: n, plural: Flugblätter, hints: { visual: "📄📢", mono: "📄📢", native: "panfleto" } }
+- { lemma: verteilen, pos: verb, conj: weak, hints: { visual: "📄➡️👥", mono: "📄➡️👥", native: "distribuir" } }
+- { lemma: Überzeugung, pos: noun, gender: f, plural: Überzeugungen, hints: { visual: "💪💭", mono: "💪💭", native: "convicção" } }
+- { lemma: applaudieren, pos: verb, conj: weak, hints: { visual: "👏", mono: "👏", native: "aplaudir" } }
+- { lemma: Beifall, pos: noun, gender: m, hints: { visual: "👏👏", mono: "👏👏", native: "aplausos" } }
+- { lemma: Beleidigung, pos: noun, gender: f, plural: Beleidigungen, hints: { visual: "🤬", mono: "🤬", native: "insulto, ofensa" } }
+- { lemma: Gerücht, pos: noun, gender: n, plural: Gerüchte, hints: { visual: "🗣️👂❓", mono: "🗣️👂❓", native: "boato" } }
+- { lemma: verbreiten, pos: verb, conj: weak, hints: { visual: "📢➡️🌍", mono: "📢➡️🌍", native: "espalhar, difundir" } }
+- { lemma: Behauptung, pos: noun, gender: f, plural: Behauptungen, hints: { visual: "☝️❓", mono: "☝️❓", native: "afirmação (não provada)" } }
+- { lemma: Zustimmung, pos: noun, gender: f, hints: { visual: "👍✅", mono: "👍✅", native: "aprovação, concordância" } }
+- { lemma: Ablehnung, pos: noun, gender: f, hints: { visual: "👎🙅", mono: "👎🙅", native: "rejeição" } }
+- { lemma: Rathaus, pos: noun, gender: n, hints: { visual: "🏛️🕰️", mono: "🏛️🕰️", native: "prefeitura" } }
+- { lemma: ehrenamtlich, pos: adj, hints: { visual: "🤝💚", mono: "🤝💚", native: "voluntário (sem salário)" } }
+- { lemma: Ehrenamt, pos: noun, gender: n, hints: { visual: "🤝💚", mono: "🤝💚", native: "trabalho voluntário" } }
+- { lemma: engagieren, pos: verb, conj: weak, hints: { visual: "💪🤝", mono: "💪🤝", native: "engajar-se" } }
+- { lemma: Engagement, pos: noun, gender: n, hints: { visual: "💪🤝", mono: "💪🤝", native: "engajamento" } }
+- { lemma: staatlich, pos: adj, hints: { visual: "🏛️", mono: "🏛️", native: "estatal, público" } }
+- { lemma: Verfassung, pos: noun, gender: f, hints: { visual: "📜🏛️", mono: "📜🏛️", native: "constituição" } }
+- { lemma: Grundgesetz, pos: noun, gender: n, hints: { visual: "📜🇩🇪", mono: "📜🇩🇪", native: "Lei Fundamental (constituição alemã)" } }
+- { lemma: Menschenrecht, pos: noun, gender: n, plural: Menschenrechte, hints: { visual: "🧑⚖️🌍", mono: "🧑⚖️🌍", native: "direito humano" } }
+- { lemma: Zuhörer, pos: noun, gender: m, plural: Zuhörer, forms: [Zuhörerin], hints: { visual: "👂👥", mono: "👂👥", native: "ouvinte" } }
+- { lemma: freiwillig, pos: adj, hints: { visual: "🙋💚", mono: "🙋💚", native: "voluntário, espontâneo" } }
+- { lemma: Stadtteil, pos: noun, gender: m, plural: Stadtteile, hints: { visual: "🏙️📍", mono: "🏙️📍", native: "bairro" } }
+- { lemma: Gemeinde, pos: noun, gender: f, plural: Gemeinden, hints: { visual: "🏘️", mono: "🏘️", native: "município; comunidade" } }
+- { lemma: Konkurrent, pos: noun, gender: m, plural: Konkurrenten, forms: [Konkurrentin], hints: { visual: "🏃🏃", mono: "🏃🏃", native: "concorrente" } }
+- { lemma: unfair, pos: adj, hints: { visual: "⚖️❌", mono: "⚖️❌", native: "injusto, desleal" } }
+- { lemma: anständig, pos: adj, hints: { visual: "🙂👍", mono: "🙂👍", native: "decente, correto" } }
+- { lemma: feige, pos: adj, hints: { visual: "🐔", mono: "🐔", native: "covarde" } }
+- { lemma: Abgeordnete, pos: noun, gender: m, auto: false, forms: [Abgeordnete, Abgeordneter, Abgeordneten], hints: { visual: "🏛️🧑", mono: "🏛️🧑", native: "deputado(a)" } }
+- { lemma: ankreuzen, pos: verb, auto: false, forms: [ankreuzen, angekreuzt, anzukreuzen], hints: { visual: "✖️📄", mono: "✖️📄", native: "marcar com um x" } }
+- { lemma: Sitzung, pos: noun, gender: f, plural: Sitzungen, hints: { visual: "🪑🪑📋", mono: "🪑🪑📋", native: "sessão, reunião" } }
+- { lemma: Kreuz, pos: noun, gender: n, plural: Kreuze, hints: { visual: "✖️", mono: "✖️", native: "cruz; x (na cédula)" } }
+- { lemma: Kongress, pos: noun, gender: m, plural: Kongresse, hints: { visual: "🎤👥🏢", mono: "🎤👥🏢", native: "congresso" } }
+- { lemma: Taschentuch, pos: noun, gender: n, plural: Taschentücher, hints: { visual: "🤧🧻", mono: "🤧🧻", native: "lenço" } }
+- { lemma: bezahlbar, pos: adj, hints: { visual: "💶👍", mono: "💶👍", native: "acessível (de preço)" } }
+- { lemma: Gymnasium, pos: noun, gender: n, plural: Gymnasien, hints: { visual: "🏫🎓", mono: "🏫🎓", native: "escola secundária (que prepara p/ universidade)" } }
+- { lemma: Internetseite, pos: noun, gender: f, plural: Internetseiten, hints: { visual: "💻📄", mono: "💻📄", native: "site, página da internet" } }

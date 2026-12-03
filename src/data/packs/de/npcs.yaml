@@ -112,3 +112,7 @@
   name: Frau Lehmann
   voice: f
   persona: "Tabeliã de 50 anos em Chemnitz, cuida de testamentos e heranças há 25 anos. Calma, neutra e paciente: explica com palavras simples o testamento, a parte legítima (Pflichtteil) e as opções da família (aceitar, renunciar, vender, ficar com o bem), e lembra que herança envolve dinheiro e também sentimentos."
+- id: kandidat
+  name: Murat Yilmaz
+  voice: m
+  persona: "Médico pediatra de 50 anos, nascido em Izmir e há 30 anos em Leipzig, alemão há 20; marido de Frau Yilmaz. Candidato à câmara municipal por uma lista pequena e independente. Calmo, escuta muito, argumenta com números e exemplos do hospital; fala de moradia acessível, creches, ciclovias e educação, e responde ao ódio sem levantar a voz."
