@@ -1,0 +1,27 @@
+id: ch45_albrecht
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Noch einmal, bitte?"
+nodes:
+  hallo:
+    npc: "Schön, dass Sie da sind. Wie hat Ihnen das Konzert gestern gefallen?"
+    options:
+      - { say: "Es war wundervoll. Ich hatte die ganze Zeit Gänsehaut.", next: orchester }
+      - { say: "Ich war absolut beeindruckt. Das Orchester ist hervorragend.", next: orchester }
+  orchester:
+    npc: "Danke! Das freut mich. @Lukas sagt, Sie singen in einer Band?"
+    options:
+      - { say: "Ja, ich bin die neue Sängerin. Wir spielen bald auf einem Festival.", next: angst }
+      - { say: "Ja, mit Geige, Bass und Schlagzeug. Der Auftritt ist in drei Wochen.", next: angst }
+  angst:
+    npc: "Aufregend! Und wie geht es Ihnen damit?"
+    options:
+      - { say: "Ich habe Lampenfieber. Ich habe Angst, dass ich versage.", next: rat }
+      - { say: "Ich bin sehr nervös. Haben Sie auch manchmal Lampenfieber?", next: rat }
+  rat:
+    npc: "Jedes Mal! Denken Sie nicht an das Publikum. Singen Sie für einen Menschen."
+    options:
+      - { say: "Danke, das ist ein guter Rat. Ich probiere es.", next: ende }
+      - { say: "Für einen Menschen? Ich glaube, ich weiß schon, für wen.", next: ende }
+  ende:
+    npc: "Dann wird es sicherlich wundervoll. Rufen Sie mich jederzeit an."
+    end: true

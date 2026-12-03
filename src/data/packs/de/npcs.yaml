@@ -92,3 +92,7 @@
   name: Kapitän Behrens
   voice: m
   persona: "Capitão aposentado de 76 anos em Hiddensee, navegou 40 anos por todos os mares. Calmo, lacônico, com humor seco do norte; ama o mar, respeita o tempo e se preocupa com o plástico e a proteção da costa."
+- id: dirigentin
+  name: Frau Albrecht
+  voice: f
+  persona: "Maestrina de 58 anos da orquestra do Gewandhaus e tia do Lukas. Pequena, de cabelos grisalhos curtos e risada alta; calorosa, direta e cheia de humor. Fala de música com paixão e dá conselhos práticos sobre o nervosismo de palco."

@@ -2869,3 +2869,102 @@
 - { lemma: Gedicht, pos: noun, gender: n, plural: Gedichte, hints: { visual: "📜✒️", mono: "📜✒️", native: "poema" } }
 - { lemma: mitnehmen, pos: verb, auto: false, separable: { prefix: mit, base: nehmen }, forms: [mitnehmen, mitgenommen, mitzunehmen, mitnimmt, mitnahm], hints: { visual: "🤲🧳", mono: "🤲🧳", native: "levar junto" } }
 - { lemma: loslassen, pos: verb, auto: false, separable: { prefix: los, base: lassen }, forms: [loslassen, losgelassen, loszulassen, loslässt, losließ], hints: { visual: "🤲➡️", mono: "🤲➡️", native: "soltar" } }
+# --- Kapitel 45: Das Konzert
+- { lemma: Orchester, pos: noun, gender: n, plural: Orchester, hints: { visual: "🎻🎺🥁", mono: "🎻🎺🥁", native: "orquestra" } }
+- { lemma: Dirigent, pos: noun, gender: m, plural: Dirigenten, forms: [Dirigentin], hints: { visual: "🧑‍🎤🪄", mono: "🪄🎻", native: "maestro, regente" } }
+- { lemma: Geige, pos: noun, gender: f, plural: Geigen, hints: { visual: "🎻", mono: "🎻", native: "violino" } }
+- { lemma: Klavier, pos: noun, gender: n, plural: Klaviere, hints: { visual: "🎹", mono: "🎹", native: "piano" } }
+- { lemma: Schlagzeug, pos: noun, gender: n, hints: { visual: "🥁", mono: "🥁", native: "bateria" } }
+- { lemma: Trompete, pos: noun, gender: f, plural: Trompeten, hints: { visual: "🎺", mono: "🎺", native: "trompete" } }
+- { lemma: Flöte, pos: noun, gender: f, plural: Flöten, hints: { visual: "🪈", mono: "🪈", native: "flauta" } }
+- { lemma: Cello, pos: noun, gender: n, plural: Cellos, cognate_en: true, hints: { visual: "🎻⬇️", mono: "🎻⬇️", native: "violoncelo" } }
+- { lemma: Instrument, pos: noun, gender: n, plural: Instrumente, cognate_en: true, hints: { visual: "🎸🎹🎺", mono: "🎸🎹🎺", native: "instrumento" } }
+- { lemma: Melodie, pos: noun, gender: f, plural: Melodien, cognate_en: true, hints: { visual: "🎶", mono: "🎶", native: "melodia" } }
+- { lemma: Rhythmus, pos: noun, gender: m, cognate_en: true, hints: { visual: "🥁👏", mono: "🥁👏", native: "ritmo" } }
+- { lemma: Takt, pos: noun, gender: m, hints: { visual: "🎼1️⃣2️⃣3️⃣", mono: "🎼1️⃣2️⃣3️⃣", native: "compasso, tempo" } }
+- { lemma: Lautsprecher, pos: noun, gender: m, plural: Lautsprecher, hints: { visual: "🔊", mono: "🔊", native: "alto-falante, caixa de som" } }
+- { lemma: Band, pos: noun, gender: f, plural: Bands, cognate_en: true, hints: { visual: "🎸🥁🎤", mono: "🎸🥁🎤", native: "banda" } }
+- { lemma: Sänger, pos: noun, gender: m, plural: Sänger, forms: [Sängerin], hints: { visual: "🎤", mono: "🎤", native: "cantor(a)" } }
+- { lemma: Chor, pos: noun, gender: m, plural: Chöre, hints: { visual: "👥🎶", mono: "👥🎶", native: "coral" } }
+- { lemma: Auftritt, pos: noun, gender: m, plural: Auftritte, hints: { visual: "🎤🎭", mono: "🎤🎭", native: "apresentação, show" } }
+- { lemma: Studio, pos: noun, gender: n, plural: Studios, cognate_en: true, hints: { visual: "🎙️🏠", mono: "🎙️🏠", native: "estúdio" } }
+- { lemma: Kopfhörer, pos: noun, gender: m, plural: Kopfhörer, hints: { visual: "🎧", mono: "🎧", native: "fone de ouvido" } }
+- { lemma: Album, pos: noun, gender: n, plural: Alben, cognate_en: true, hints: { visual: "💿", mono: "💿", native: "álbum" } }
+- { lemma: Bass, pos: noun, gender: m, cognate_en: true, hints: { visual: "🎸⬇️", mono: "🎸⬇️", native: "baixo (instrumento, voz)" } }
+- { lemma: Komponist, pos: noun, gender: m, plural: Komponisten, forms: [Komponistin], hints: { visual: "✍️🎼", mono: "✍️🎼", native: "compositor" } }
+- { lemma: Oper, pos: noun, gender: f, plural: Opern, hints: { visual: "🎭🎶", mono: "🎭🎶", native: "ópera" } }
+- { lemma: Jazz, pos: noun, gender: m, cognate_en: true, hints: { visual: "🎷", mono: "🎷", native: "jazz" } }
+- { lemma: Festival, pos: noun, gender: n, plural: Festivals, cognate_en: true, hints: { visual: "🎪🎶", mono: "🎪🎶", native: "festival" } }
+- { lemma: Eintrittskarte, pos: noun, gender: f, plural: Eintrittskarten, hints: { visual: "🎟️", mono: "🎟️", native: "ingresso" } }
+- { lemma: Zugabe, pos: noun, gender: f, hints: { visual: "👏🔁", mono: "👏🔁", native: "bis (no show)" } }
+- { lemma: Lampenfieber, pos: noun, gender: n, hints: { visual: "🎤😰", mono: "🎤😰", native: "nervosismo de palco" } }
+- { lemma: Orgel, pos: noun, gender: f, hints: { visual: "⛪🎹", mono: "⛪🎹", native: "órgão" } }
+- { lemma: Saite, pos: noun, gender: f, plural: Saiten, hints: { visual: "🎸〰️", mono: "🎸〰️", native: "corda (de instrumento)" } }
+- { lemma: Lautstärke, pos: noun, gender: f, hints: { visual: "🔊📈", mono: "🔊📈", native: "volume" } }
+- { lemma: Künstler, pos: noun, gender: m, plural: Künstler, forms: [Künstlerin], hints: { visual: "🎨🎤", mono: "🎨🎤", native: "artista" } }
+- { lemma: Verstärker, pos: noun, gender: m, plural: Verstärker, hints: { visual: "🔊📦", mono: "🔊📦", native: "amplificador" } }
+- { lemma: Musiker, pos: noun, gender: m, plural: Musiker, forms: [Musikerin], hints: { visual: "🎸🧑", mono: "🎸🧑", native: "músico" } }
+- { lemma: Garderobe, pos: noun, gender: f, hints: { visual: "🧥🪝", mono: "🧥🪝", native: "chapelaria; camarim" } }
+- { lemma: Klang, pos: noun, gender: m, plural: Klänge, hints: { visual: "🔔〰️", mono: "🔔〰️", native: "som, timbre" } }
+- { lemma: Gänsehaut, pos: noun, gender: f, hints: { visual: "🦢🫨", mono: "🦢🫨", native: "arrepio" } }
+- { lemma: Gesang, pos: noun, gender: m, hints: { visual: "🎤🎶", mono: "🎤🎶", native: "canto" } }
+- { lemma: Pianist, pos: noun, gender: m, plural: Pianisten, forms: [Pianistin], hints: { visual: "🎹🧑", mono: "🎹🧑", native: "pianista" } }
+- { lemma: bieten, pos: verb, conj: strong, forms: [{ f: bot, g: [praeteritum] }, { f: geboten, g: [perfekt_haben] }], hints: { visual: "🤲🎁", mono: "🤲🎁", native: "oferecer" } }
+- { lemma: anbieten, pos: verb, auto: false, separable: { prefix: an, base: bieten }, forms: [anbieten, angeboten, anzubieten, anbietet, anbot], hints: { visual: "🤲☕", mono: "🤲☕", native: "oferecer" } }
+- { lemma: verwenden, pos: verb, conj: weak, hints: { visual: "🛠️👉", mono: "🛠️👉", native: "usar, empregar" } }
+- { lemma: wirken, pos: verb, conj: weak, hints: { visual: "✨👀", mono: "✨👀", native: "parecer; fazer efeito" } }
+- { lemma: erscheinen, pos: verb, conj: strong, forms: [{ f: erschien, g: [praeteritum] }, { f: erschienen, g: [perfekt_sein] }], hints: { visual: "✨🚪", mono: "✨🚪", native: "aparecer; ser publicado" } }
+- { lemma: begrüßen, pos: verb, conj: weak, hints: { visual: "👋🤝", mono: "👋🤝", native: "cumprimentar, dar as boas-vindas" } }
+- { lemma: verabschieden, pos: verb, conj: weak, hints: { visual: "👋🚪", mono: "👋🚪", native: "despedir-se (sich verabschieden)" } }
+- { lemma: probieren, pos: verb, conj: weak, hints: { visual: "👅🥄", mono: "👅🥄", native: "provar, experimentar" } }
+- { lemma: versagen, pos: verb, conj: weak, hints: { visual: "❌😞", mono: "❌😞", native: "falhar, fracassar" } }
+- { lemma: gewöhnen, pos: verb, conj: weak, hints: { visual: "🔁😌", mono: "🔁😌", native: "acostumar-se (sich gewöhnen an)" } }
+- { lemma: bedanken, pos: verb, conj: weak, hints: { visual: "🙏", mono: "🙏", native: "agradecer (sich bedanken)" } }
+- { lemma: auftreten, pos: verb, auto: false, separable: { prefix: auf, base: treten }, forms: [auftreten, aufgetreten, aufzutreten, auftrat], hints: { visual: "🎤🎭", mono: "🎤🎭", native: "apresentar-se (no palco)" } }
+- { lemma: komponieren, pos: verb, conj: weak, hints: { visual: "✍️🎼", mono: "✍️🎼", native: "compor" } }
+- { lemma: summen, pos: verb, auto: false, forms: [summen, summe, summt, summte, gesummt], hints: { visual: "🐝🎶", mono: "🐝🎶", native: "cantarolar, zumbir" } }
+- { lemma: pfeifen, pos: verb, conj: strong, forms: [{ f: pfiff, g: [praeteritum] }, { f: gepfiffen, g: [perfekt_haben] }], hints: { visual: "😗🎶", mono: "😗🎶", native: "assobiar" } }
+- { lemma: begeistert, pos: adj, hints: { visual: "🤩", mono: "🤩", native: "entusiasmado" } }
+- { lemma: beeindruckt, pos: adj, hints: { visual: "😮👏", mono: "😮👏", native: "impressionado" } }
+- { lemma: aufregend, pos: adj, hints: { visual: "🎢", mono: "🎢", native: "emocionante" } }
+- { lemma: erstaunlich, pos: adj, hints: { visual: "😲", mono: "😲", native: "surpreendente, espantoso" } }
+- { lemma: hervorragend, pos: adj, hints: { visual: "🏆", mono: "🏆 = sehr gut", native: "excelente" } }
+- { lemma: wundervoll, pos: adj, hints: { visual: "🌟", mono: "🌟 = wunderbar", native: "maravilhoso" } }
+- { lemma: locker, pos: adj, hints: { visual: "😎", mono: "😎", native: "solto, descontraído" } }
+- { lemma: entspannt, pos: adj, hints: { visual: "😌🛋️", mono: "😌🛋️", native: "relaxado" } }
+- { lemma: ungewöhnlich, pos: adj, hints: { visual: "🦄", mono: "🦄", native: "incomum" } }
+- { lemma: gewöhnlich, pos: adj, hints: { visual: "🔁👌", mono: "🔁👌 = normal", native: "comum; normalmente" } }
+- { lemma: höflich, pos: adj, hints: { visual: "🙇", mono: "🙇", native: "educado, cortês" } }
+- { lemma: unhöflich, pos: adj, hints: { visual: "😤", mono: "😤", native: "mal-educado" } }
+- { lemma: talentiert, pos: adj, hints: { visual: "🌟🎸", mono: "🌟🎸", native: "talentoso" } }
+- { lemma: taub, pos: adj, hints: { visual: "🙉", mono: "🙉", native: "surdo" } }
+- { lemma: absolut, pos: adv, cognate_en: true, hints: { visual: "💯", mono: "💯", native: "absolutamente" } }
+- { lemma: weiterhin, pos: adv, hints: { visual: "➡️➡️", mono: "➡️➡️", native: "continuamente, ainda" } }
+- { lemma: jederzeit, pos: adv, hints: { visual: "🕐🕓🕘", mono: "🕐🕓🕘", native: "a qualquer momento" } }
+- { lemma: dauernd, pos: adv, hints: { visual: "🔁🔁", mono: "🔁🔁 = immer", native: "o tempo todo" } }
+- { lemma: stets, pos: adv, hints: { visual: "♾️", mono: "♾️ = immer", native: "sempre" } }
+- { lemma: kürzlich, pos: adv, hints: { visual: "⏪📅", mono: "⏪📅", native: "recentemente" } }
+- { lemma: neulich, pos: adv, hints: { visual: "⏪📅", mono: "⏪📅", native: "outro dia" } }
+- { lemma: heutzutage, pos: adv, hints: { visual: "📱📅", mono: "📱📅", native: "hoje em dia" } }
+- { lemma: momentan, pos: adv, hints: { visual: "⏱️👉", mono: "⏱️👉 = jetzt", native: "no momento" } }
+- { lemma: scheinbar, pos: adv, hints: { visual: "🎭👀", mono: "🎭👀", native: "aparentemente" } }
+- { lemma: sicherlich, pos: adv, hints: { visual: "✅", mono: "✅ = sicher", native: "certamente" } }
+- { lemma: äußerst, pos: adv, hints: { visual: "📈📈", mono: "📈📈 = sehr", native: "extremamente" } }
+- { lemma: ausgerechnet, pos: adv, hints: { visual: "🎯😩", mono: "🎯😩", native: "justamente, logo (quem/o que)" } }
+- { lemma: höchstens, pos: adv, hints: { visual: "⬆️🔝", mono: "⬆️🔝", native: "no máximo" } }
+- { lemma: stattdessen, pos: adv, hints: { visual: "🔄", mono: "🔄", native: "em vez disso" } }
+- { lemma: daneben, pos: adv, hints: { visual: "📦⬅️", mono: "📦⬅️", native: "ao lado" } }
+- { lemma: dahinter, pos: adv, hints: { visual: "📦🔙", mono: "📦🔙", native: "atrás disso" } }
+- { lemma: darunter, pos: adv, hints: { visual: "📦⬇️", mono: "📦⬇️", native: "embaixo disso; entre eles" } }
+- { lemma: nebenan, pos: adv, hints: { visual: "🏠🏠", mono: "🏠🏠", native: "ao lado, na casa vizinha" } }
+- { lemma: hinterher, pos: adv, hints: { visual: "⏩🔙", mono: "⏩🔙 = danach", native: "depois; atrás" } }
+- { lemma: beides, pos: pron, hints: { visual: "✌️", mono: "✌️", native: "ambos, as duas coisas" } }
+- { lemma: einiges, pos: pron, hints: { visual: "📦📦", mono: "📦📦", native: "algumas coisas, bastante" } }
+- { lemma: irgendein, pos: pron, auto: false, forms: [irgendein, irgendeine, irgendeinen, irgendeinem, irgendeiner, irgendeines], hints: { visual: "❓1️⃣", mono: "❓1️⃣", native: "algum, qualquer" } }
+- { lemma: weshalb, pos: adv, hints: { visual: "❓💡", mono: "❓💡 = warum", native: "por que" } }
+- { lemma: womit, pos: adv, hints: { visual: "❓🛠️", mono: "❓🛠️", native: "com quê" } }
+- { lemma: wovon, pos: adv, hints: { visual: "❓⬅️", mono: "❓⬅️", native: "de quê" } }
+- { lemma: woran, pos: adv, hints: { visual: "❓💭", mono: "❓💭", native: "em quê" } }
+- { lemma: dadurch, pos: adv, hints: { visual: "➡️💡", mono: "➡️💡", native: "por isso, assim" } }
+- { lemma: daraus, pos: adv, hints: { visual: "📦➡️", mono: "📦➡️", native: "disso, a partir disso" } }
+- { lemma: Zeile, pos: noun, gender: f, plural: Zeilen, hints: { visual: "📄〰️", mono: "📄〰️", native: "linha, verso" } }
