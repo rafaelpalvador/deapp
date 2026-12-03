@@ -916,7 +916,7 @@
 - { lemma: bald, pos: adv, hints: { visual: "⏩🕐", mono: "⏩ nicht jetzt, aber in 5 Minuten", native: "logo, em breve" } }
 - { lemma: zuletzt, pos: adv, hints: { visual: "🔚", mono: "🔚 Zuerst 1, dann 2, zuletzt 3.", native: "por último" } }
 - { lemma: Übersetzung, pos: noun, gender: f, plural: Übersetzungen, hints: { visual: "🇩🇪➡️🇧🇷📄", mono: "📄 Ich übersetze einen Text. Dann habe ich eine Übersetzung.", native: "tradução" } }
-- { lemma: Wort, pos: noun, gender: n, plural: Wörter, hints: { visual: "🔤", mono: "🔤 „Haus“ ist ein Wort. „Das Haus ist groß“: 4 Wörter.", native: "palavra" } }
+- { lemma: Wort, pos: noun, gender: n, plural: Wörter, forms: [Worte, Worten, Wortes], hints: { visual: "🔤", mono: "🔤 „Haus“ ist ein Wort. „Das Haus ist groß“: 4 Wörter.", native: "palavra" } }
 - { lemma: normal, pos: adj, cognate_en: true, hints: { visual: "👌", mono: "👌", native: "normal" } }
 - { lemma: Licht, pos: noun, gender: n, plural: Lichter, cognate_en: true, hints: { visual: "💡", mono: "💡", native: "luz" } }
 - { lemma: Artikel, pos: noun, gender: m, plural: Artikel, cognate_en: true, hints: { visual: "📰 der/die/das", mono: "der, die, das", native: "artigo" } }
@@ -1865,3 +1865,116 @@
 - { lemma: Spaziergang, pos: noun, gender: m, plural: Spaziergänge, hints: { visual: "🚶🌳", mono: "🚶🌳", native: "passeio a pé" } }
 - { lemma: März, pos: noun, gender: m, hints: { visual: "📅3️⃣", mono: "📅 März, April, Mai", native: "março" } }
 - { lemma: April, pos: noun, gender: m, cognate_en: true, hints: { visual: "📅4️⃣", mono: "📅 März, April, Mai", native: "abril" } }
+# --- Kapitel 34 (Wir sind das Volk)
+- { lemma: Regierung, pos: noun, gender: f, plural: Regierungen, hints: { visual: "🏛️👔", mono: "🏛️👔", native: "governo" } }
+- { lemma: Gesetz, pos: noun, gender: n, plural: Gesetze, hints: { visual: "📜⚖️", mono: "📜⚖️", native: "lei" } }
+- { lemma: Gericht, pos: noun, gender: n, plural: Gerichte, hints: { visual: "⚖️🏛️", mono: "⚖️🏛️", native: "tribunal" } }
+- { lemma: Richter, pos: noun, gender: m, plural: Richter, hints: { visual: "👨‍⚖️", mono: "👨‍⚖️", native: "juiz" } }
+- { lemma: Anwalt, pos: noun, gender: m, plural: Anwälte, hints: { visual: "👔⚖️", mono: "👔⚖️", native: "advogado" } }
+- { lemma: Präsident, pos: noun, gender: m, plural: Präsidenten, cognate_en: true, hints: { visual: "🎖️👔", mono: "🎖️👔", native: "presidente" } }
+- { lemma: Gesellschaft, pos: noun, gender: f, plural: Gesellschaften, hints: { visual: "👥👥👥", mono: "👥👥👥", native: "sociedade" } }
+- { lemma: Volk, pos: noun, gender: n, plural: Völker, hints: { visual: "👥🇩🇪", mono: "👥👥👥", native: "povo" } }
+- { lemma: Freiheit, pos: noun, gender: f, plural: Freiheiten, hints: { visual: "🕊️", mono: "🕊️ frei sein", native: "liberdade" } }
+- { lemma: Frieden, pos: noun, gender: m, hints: { visual: "☮️", mono: "☮️", native: "paz" } }
+- { lemma: Krieg, pos: noun, gender: m, plural: Kriege, hints: { visual: "⚔️", mono: "⚔️", native: "guerra" } }
+- { lemma: Wahl, pos: noun, gender: f, plural: Wahlen, hints: { visual: "🗳️", mono: "🗳️", native: "eleição; escolha" } }
+- { lemma: Partei, pos: noun, gender: f, plural: Parteien, cognate_en: true, hints: { visual: "🗳️🎗️", mono: "🗳️🎗️", native: "partido" } }
+- { lemma: Demokratie, pos: noun, gender: f, plural: Demokratien, cognate_en: true, hints: { visual: "🗳️👥", mono: "🗳️👥", native: "democracia" } }
+- { lemma: Recht, pos: noun, gender: n, plural: Rechte, hints: { visual: "⚖️✅", mono: "⚖️✅", native: "direito" } }
+- { lemma: Pflicht, pos: noun, gender: f, plural: Pflichten, hints: { visual: "📋❗", mono: "📋❗ = man muss es tun", native: "dever, obrigação" } }
+- { lemma: Grenze, pos: noun, gender: f, plural: Grenzen, hints: { visual: "🚧", mono: "🚧", native: "fronteira, limite" } }
+- { lemma: Mauer, pos: noun, gender: f, plural: Mauern, hints: { visual: "🧱", mono: "🧱", native: "muro" } }
+- { lemma: Staat, pos: noun, gender: m, plural: Staaten, cognate_en: true, hints: { visual: "🏛️🗺️", mono: "🏛️🗺️", native: "Estado" } }
+- { lemma: Politik, pos: noun, gender: f, cognate_en: true, hints: { visual: "🏛️🗳️", mono: "🏛️🗳️", native: "política" } }
+- { lemma: Politiker, pos: noun, gender: m, plural: Politiker, cognate_en: true, hints: { visual: "👔🎤", mono: "👔🎤", native: "político" } }
+- { lemma: Bürger, pos: noun, gender: m, plural: Bürger, hints: { visual: "🧑‍🤝‍🧑🏙️", mono: "🧑‍🤝‍🧑🏙️", native: "cidadão" } }
+- { lemma: Demonstration, pos: noun, gender: f, plural: Demonstrationen, cognate_en: true, hints: { visual: "📢👥", mono: "📢👥", native: "manifestação" } }
+- { lemma: Kerze, pos: noun, gender: f, plural: Kerzen, hints: { visual: "🕯️", mono: "🕯️", native: "vela" } }
+- { lemma: Soldat, pos: noun, gender: m, plural: Soldaten, cognate_en: true, hints: { visual: "💂", mono: "💂", native: "soldado" } }
+- { lemma: Waffe, pos: noun, gender: f, plural: Waffen, hints: { visual: "🛡️⚔️", mono: "⚔️", native: "arma" } }
+- { lemma: Gewalt, pos: noun, gender: f, hints: { visual: "👊💥", mono: "👊💥", native: "violência" } }
+- { lemma: Westen, pos: noun, gender: m, hints: { visual: "⬅️🧭", mono: "🧭 Osten ↔ Westen", native: "oeste" } }
+- { lemma: Osten, pos: noun, gender: m, hints: { visual: "➡️🧭", mono: "🧭 Westen ↔ Osten", native: "leste" } }
+- { lemma: Einheit, pos: noun, gender: f, plural: Einheiten, hints: { visual: "🤝🇩🇪", mono: "🤝", native: "unidade" } }
+- { lemma: Information, pos: noun, gender: f, plural: Informationen, cognate_en: true, hints: { visual: "ℹ️", mono: "📄❓", native: "informação" } }
+- { lemma: Kontakt, pos: noun, gender: m, plural: Kontakte, cognate_en: true, hints: { visual: "📇", mono: "📇", native: "contato" } }
+- { lemma: Lage, pos: noun, gender: f, plural: Lagen, hints: { visual: "📍❓", mono: "📍❓ = Situation", native: "situação; localização" } }
+- { lemma: Interesse, pos: noun, gender: n, plural: Interessen, cognate_en: true, hints: { visual: "🧐", mono: "🧐", native: "interesse" } }
+- { lemma: Druck, pos: noun, gender: m, hints: { visual: "🗜️", mono: "🗜️", native: "pressão" } }
+- { lemma: Risiko, pos: noun, gender: n, plural: Risiken, cognate_en: true, hints: { visual: "⚠️🎲", mono: "⚠️🎲", native: "risco" } }
+- { lemma: Dienst, pos: noun, gender: m, plural: Dienste, hints: { visual: "🧑‍💼", mono: "🧑‍💼", native: "serviço" } }
+- { lemma: Bericht, pos: noun, gender: m, plural: Berichte, hints: { visual: "📰", mono: "📰", native: "relatório, reportagem" } }
+- { lemma: Fernsehen, pos: noun, gender: n, hints: { visual: "📺", mono: "📺", native: "televisão" } }
+- { lemma: Radio, pos: noun, gender: n, plural: Radios, cognate_en: true, hints: { visual: "📻", mono: "📻", native: "rádio" } }
+- { lemma: Mehrheit, pos: noun, gender: f, plural: Mehrheiten, hints: { visual: "👥👥👥 > 👥", mono: "👥👥👥 > 👥", native: "maioria" } }
+- { lemma: Ausweis, pos: noun, gender: m, plural: Ausweise, hints: { visual: "🪪", mono: "🪪", native: "documento de identidade" } }
+- { lemma: Behörde, pos: noun, gender: f, plural: Behörden, hints: { visual: "🏢📋", mono: "🏢📋 = Amt", native: "órgão público, repartição" } }
+- { lemma: Erlaubnis, pos: noun, gender: f, plural: Erlaubnisse, hints: { visual: "✅📄", mono: "✅📄", native: "permissão, autorização" } }
+- { lemma: Zeuge, pos: noun, gender: m, plural: Zeugen, hints: { visual: "👀🗣️", mono: "👀🗣️", native: "testemunha" } }
+- { lemma: Erlebnis, pos: noun, gender: n, plural: Erlebnisse, hints: { visual: "🎢", mono: "🎢", native: "experiência, vivência" } }
+- { lemma: Gebäude, pos: noun, gender: n, plural: Gebäude, hints: { visual: "🏢", mono: "🏢", native: "prédio, edifício" } }
+- { lemma: Oktober, pos: noun, gender: m, cognate_en: true, hints: { visual: "📅🔟", mono: "📅 September, Oktober, November", native: "outubro" } }
+- { lemma: November, pos: noun, gender: m, cognate_en: true, hints: { visual: "📅1️⃣1️⃣", mono: "📅 Oktober, November, Dezember", native: "novembro" } }
+- { lemma: Ereignis, pos: noun, gender: n, plural: Ereignisse, hints: { visual: "📅❗", mono: "📅❗", native: "acontecimento" } }
+- { lemma: Diktatur, pos: noun, gender: f, plural: Diktaturen, cognate_en: true, hints: { visual: "⛓️🏛️", mono: "⛓️🏛️", native: "ditadura" } }
+- { lemma: Opfer, pos: noun, gender: n, plural: Opfer, hints: { visual: "🕯️", mono: "🕯️", native: "vítima; sacrifício" } }
+- { lemma: Held, pos: noun, gender: m, plural: Helden, hints: { visual: "🦸", mono: "🦸", native: "herói" } }
+- { lemma: Schild, pos: noun, gender: n, plural: Schilder, hints: { visual: "🪧", mono: "🪧", native: "placa, cartaz" } }
+- { lemma: Satz, pos: noun, gender: m, plural: Sätze, hints: { visual: "✍️📝", mono: "✍️📝", native: "frase" } }
+- { lemma: Sieg, pos: noun, gender: m, plural: Siege, hints: { visual: "🏆", mono: "🏆", native: "vitória" } }
+- { lemma: wählen, pos: verb, conj: weak, hints: { visual: "🗳️", mono: "🗳️", native: "votar; escolher" } }
+- { lemma: demonstrieren, pos: verb, conj: weak, hints: { visual: "📢👥", mono: "📢👥", native: "manifestar-se" } }
+- { lemma: erleben, pos: verb, conj: weak, hints: { visual: "🎢👀", mono: "🎢👀", native: "vivenciar, viver" } }
+- { lemma: erlauben, pos: verb, conj: weak, hints: { visual: "✅", mono: "✅ ↔ 🚫", native: "permitir" } }
+- { lemma: verbieten, pos: verb, conj: strong, forms: [verbietest, verbietet, { f: verboten, g: [perfekt_haben] }, { f: verbot, g: [praeteritum] }], hints: { visual: "🚫", mono: "🚫", native: "proibir" } }
+- { lemma: verhaften, pos: verb, conj: weak, hints: { visual: "👮⛓️", mono: "👮⛓️", native: "prender" } }
+- { lemma: kontrollieren, pos: verb, conj: weak, hints: { visual: "🔍✅", mono: "🔍✅", native: "controlar, verificar" } }
+- { lemma: protestieren, pos: verb, conj: weak, hints: { visual: "📢✊", mono: "📢✊", native: "protestar" } }
+- { lemma: fordern, pos: verb, conj: weak, hints: { visual: "✊❗", mono: "✊❗", native: "exigir" } }
+- { lemma: zerstören, pos: verb, conj: weak, hints: { visual: "💥🏚️", mono: "💥🏚️", native: "destruir" } }
+- { lemma: friedlich, pos: adj, hints: { visual: "☮️", mono: "☮️", native: "pacífico" } }
+- { lemma: politisch, pos: adj, cognate_en: true, hints: { visual: "🏛️", mono: "🏛️", native: "político" } }
+- { lemma: gerecht, pos: adj, hints: { visual: "⚖️", mono: "⚖️", native: "justo" } }
+- { lemma: ungerecht, pos: adj, hints: { visual: "⚖️❌", mono: "⚖️❌", native: "injusto" } }
+- { lemma: öffentlich, pos: adj, hints: { visual: "🏙️👥", mono: "🏙️👥", native: "público" } }
+- { lemma: berühmt, pos: adj, hints: { visual: "⭐📸", mono: "⭐📸", native: "famoso" } }
+- { lemma: mächtig, pos: adj, hints: { visual: "💪🏛️", mono: "💪", native: "poderoso" } }
+- { lemma: tausend, pos: num, forms: [Tausende, Tausenden], hints: { visual: "1️⃣0️⃣0️⃣0️⃣", mono: "1000", native: "mil" } }
+- { lemma: September, pos: noun, gender: m, cognate_en: true, hints: { visual: "📅9️⃣", mono: "📅 August, September, Oktober", native: "setembro" } }
+- { lemma: August, pos: noun, gender: m, cognate_en: true, hints: { visual: "📅8️⃣", mono: "📅 Juli, August, September", native: "agosto" } }
+- { lemma: Mitglied, pos: noun, gender: n, plural: Mitglieder, hints: { visual: "👥🎫", mono: "👥🎫", native: "membro" } }
+- { lemma: Wille, pos: noun, gender: m, forms: [Willen], hints: { visual: "💪🧠", mono: "💪🧠", native: "vontade" } }
+- { lemma: Gefängnis, pos: noun, gender: n, plural: Gefängnisse, hints: { visual: "⛓️🏢", mono: "⛓️🏢", native: "prisão" } }
+- { lemma: Schutz, pos: noun, gender: m, hints: { visual: "🛡️", mono: "🛡️ = schützen", native: "proteção" } }
+- { lemma: Feind, pos: noun, gender: m, plural: Feinde, hints: { visual: "😠⚔️", mono: "😠 Freund ↔ Feind", native: "inimigo" } }
+- { lemma: Kampf, pos: noun, gender: m, plural: Kämpfe, hints: { visual: "✊⚔️", mono: "✊⚔️", native: "luta" } }
+- { lemma: kämpfen, pos: verb, conj: weak, hints: { visual: "✊", mono: "✊", native: "lutar" } }
+- { lemma: verantwortlich, pos: adj, hints: { visual: "🧑‍💼✅", mono: "🧑‍💼✅", native: "responsável" } }
+- { lemma: deren, pos: pron, hints: { visual: "👥➡️📦", mono: "👥➡️📦", native: "cujo(s), cuja(s) (delas/deles)" } }
+- { lemma: dessen, pos: pron, hints: { visual: "👤➡️📦", mono: "👤➡️📦", native: "cujo, cuja (dele)" } }
+- { lemma: Innenstadt, pos: noun, gender: f, plural: Innenstädte, hints: { visual: "🏙️", mono: "🏙️ = Zentrum", native: "centro da cidade" } }
+- { lemma: Hauptstadt, pos: noun, gender: f, plural: Hauptstädte, hints: { visual: "🏛️🏙️", mono: "🏛️🏙️", native: "capital" } }
+- { lemma: Parlament, pos: noun, gender: n, plural: Parlamente, cognate_en: true, hints: { visual: "🏛️🗳️", mono: "🏛️🗳️", native: "parlamento" } }
+- { lemma: Presse, pos: noun, gender: f, cognate_en: true, hints: { visual: "📰🎤", mono: "📰🎤", native: "imprensa" } }
+- { lemma: Ausland, pos: noun, gender: n, hints: { visual: "🌍✈️", mono: "🌍✈️", native: "exterior (país estrangeiro)" } }
+- { lemma: Frühling, pos: noun, gender: m, plural: Frühlinge, hints: { visual: "🌷", mono: "🌷 Frühling, Sommer, Herbst, Winter", native: "primavera" } }
+- { lemma: Partner, pos: noun, gender: m, plural: Partner, cognate_en: true, hints: { visual: "🤝", mono: "🤝", native: "parceiro" } }
+- { lemma: Reihe, pos: noun, gender: f, plural: Reihen, hints: { visual: "🧍🧍🧍", mono: "🧍🧍🧍", native: "fila, fileira" } }
+- { lemma: Verkehr, pos: noun, gender: m, hints: { visual: "🚗🚌🚲", mono: "🚗🚌🚲", native: "trânsito" } }
+- { lemma: Steuer, pos: noun, gender: f, plural: Steuern, hints: { visual: "💶🏛️", mono: "💶🏛️", native: "imposto" } }
+- { lemma: Plakat, pos: noun, gender: n, plural: Plakate, hints: { visual: "🪧", mono: "🪧", native: "cartaz" } }
+- { lemma: Fabrik, pos: noun, gender: f, plural: Fabriken, cognate_en: true, hints: { visual: "🏭", mono: "🏭", native: "fábrica" } }
+- { lemma: Bürgermeister, pos: noun, gender: m, plural: Bürgermeister, hints: { visual: "🏙️👔", mono: "🏙️👔", native: "prefeito" } }
+- { lemma: Gebet, pos: noun, gender: n, plural: Gebete, hints: { visual: "🙏⛪", mono: "🙏⛪", native: "oração, reza" } }
+- { lemma: regieren, pos: verb, conj: weak, hints: { visual: "🏛️👑", mono: "🏛️👑", native: "governar" } }
+- { lemma: eigen, pos: adj, hints: { visual: "🙋📦", mono: "🙋📦 = mein, dein, sein …", native: "próprio" } }
+- { lemma: kompliziert, pos: adj, hints: { visual: "🧩😵", mono: "🧩 kompliziert ↔ einfach", native: "complicado" } }
+- { lemma: selbstverständlich, pos: adj, hints: { visual: "👌", mono: "👌 = natürlich", native: "óbvio, claro" } }
+- { lemma: studieren, pos: verb, conj: weak, hints: { visual: "🎓", mono: "🎓", native: "estudar (na universidade)" } }
+- { lemma: grau, pos: adj, hints: { visual: "🩶", mono: "🩶", native: "cinza" } }
+- { lemma: schießen, pos: verb, conj: strong, forms: [schießt, { f: geschossen, g: [perfekt_haben] }, { f: schoss, g: [praeteritum] }], hints: { visual: "💥", mono: "💥", native: "atirar" } }
+- { lemma: bereuen, pos: verb, conj: weak, hints: { visual: "😔↩️", mono: "😔↩️", native: "arrepender-se" } }
+- { lemma: riskieren, pos: verb, conj: weak, hints: { visual: "⚠️🎲", mono: "⚠️🎲", native: "arriscar" } }
+- { lemma: respektieren, pos: verb, conj: weak, hints: { visual: "🙇", mono: "🙇", native: "respeitar" } }
+- { lemma: Armee, pos: noun, gender: f, plural: Armeen, cognate_en: true, hints: { visual: "💂💂💂", mono: "💂💂💂", native: "exército" } }
+- { lemma: schweigen, pos: verb, conj: strong, forms: [schweigst, schweigt, { f: geschwiegen, g: [perfekt_haben] }, { f: schwieg, g: [praeteritum] }], hints: { visual: "🤐", mono: "🤐 = nichts sagen", native: "calar-se" } }
