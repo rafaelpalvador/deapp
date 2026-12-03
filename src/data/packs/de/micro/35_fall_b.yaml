@@ -1,0 +1,8 @@
+id: m35_fall_b
+after: de_b2_ch35
+lemmas: [Kerl, Zeug, vorhin, Verhalten, anscheinend, dringend, ähnlich, nachher, Scherz]
+paragraphs:
+  - "@Jonas kommt ins Café. „Vorhin war ein komischer Kerl hier. Er hat nach dir gefragt.“"
+  - "„Nach mir? Was wollte er?“ – „Anscheinend etwas Dringendes. Sein Verhalten war komisch.“"
+  - "„Er hat viel Zeug geredet. Ähnlich wie ein Detektiv im Fernsehen.“"
+  - "„Ist das ein Scherz?“ – „Nein. Er kommt nachher wieder.“"

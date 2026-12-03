@@ -1,0 +1,8 @@
+id: m40_burg_b
+after: de_b2_ch40
+lemmas: [Macht, Teufel, Schloss, Prinzessin, Prinz, beschützen, Wache, satt, Hexe]
+paragraphs:
+  - "@Elif liest ein Buch über ein Schloss. Eine Prinzessin, ein Prinz und eine böse Hexe."
+  - "„Die Hexe hat die Macht vom Teufel“, erklärt sie @Ana. „Aber die Wache beschützt die Prinzessin.“"
+  - "„Und der Prinz?“ – „Der ist nur satt und schläft. Wie mein Bruder.“"
+  - "@Ana lacht. „Vielleicht rettet die Prinzessin sich selbst.“ – „Genau“, sagt @Elif."

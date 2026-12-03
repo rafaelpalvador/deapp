@@ -1,0 +1,8 @@
+id: m41_kuendigung_b
+after: de_b2_ch41
+lemmas: [Karriere, feuern, Leistung, Entwicklung, Kenntnis, Mangel, Branche, Enttäuschung, automatisch]
+paragraphs:
+  - "@Lukas liest die Zeitung. „Hier steht: Mangel an Fachkräften in jeder Branche.“"
+  - "„Und trotzdem feuern sie Leute, wie @Marek“, sagt @Ana. „Wegen der Entwicklung. Alles wird automatisch.“"
+  - "„Die Enttäuschung war groß“, sagt @Lukas. „Aber gute Leistung und neue Kenntnis helfen.“"
+  - "„Vielleicht ist das der Anfang einer neuen Karriere“, sagt @Ana."

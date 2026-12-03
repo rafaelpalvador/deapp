@@ -1,0 +1,8 @@
+id: m43_prozess_b
+after: de_b2_ch43
+lemmas: [Gerechtigkeit, Lügner, verteidigen, aufgrund, Anklage, Verbrecher, Einfluss, Staatsanwalt, erneut]
+paragraphs:
+  - "Nach dem Prozess trinkt Herr @Lorenz einen Kaffee mit @Ana. „Endlich Gerechtigkeit“, sagt er."
+  - "„Der Staatsanwalt war gut. Die Anklage war klar.“ – „Und der Lügner hat sich nicht verteidigen können.“"
+  - "„Aufgrund der Beweise bleibt der Verbrecher lange im Gefängnis. Er hat keinen Einfluss mehr.“"
+  - "„Und wenn es erneut passiert?“ – „Dann rufe ich sofort die Polizei. Und dich.“"

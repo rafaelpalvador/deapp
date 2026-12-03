@@ -1,0 +1,8 @@
+id: m31_projekt_b
+after: de_b2_ch31
+lemmas: [bereits, eher, erledigen, Verantwortung, zunächst, verschieben, Besprechung, Neuigkeit, stressig]
+paragraphs:
+  - "@Ana schreibt @Lena: „Ich habe eine Neuigkeit! Ich habe mehr Verantwortung im Projekt.“"
+  - "„Toll! Und ist es stressig?“ – „Eher ja. Die Besprechung war heute zwei Stunden lang.“"
+  - "„Zunächst muss ich die Liste erledigen. Ein paar Aufgaben habe ich bereits fertig.“"
+  - "„Und den Rest?“ – „Den muss ich auf morgen verschieben. Heute gehe ich mit @Jonas essen.“"

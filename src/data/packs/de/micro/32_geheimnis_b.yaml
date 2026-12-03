@@ -1,0 +1,8 @@
+id: m32_geheimnis_b
+after: de_b2_ch32
+lemmas: [nun, etwa, niemals, bloß, Ärger, Augenblick, vermutlich, fürchten]
+paragraphs:
+  - "In der Nacht hört @Ana etwas im Keller. „Was ist das bloß?“, fragt sie leise."
+  - "„Keine Ahnung“, sagt @Jonas. „Vermutlich eine Katze.“ – „Eine Katze im Keller? Niemals.“"
+  - "„Hast du etwa Angst?“ – „Ich fürchte mich nicht. Ich will nur keinen Ärger.“"
+  - "Einen Augenblick später ist es still. „Nun“, sagt @Jonas. „Dann schlafen wir jetzt.“"

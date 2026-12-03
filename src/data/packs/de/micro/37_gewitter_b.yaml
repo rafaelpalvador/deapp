@@ -1,0 +1,8 @@
+id: m37_gewitter_b
+after: de_b2_ch37
+lemmas: [Hütte, Dunkelheit, Gebiet, Geschmack, Umgebung, Warnung, Signal, Rettung, außerhalb, woanders]
+paragraphs:
+  - "@Felix zeigt @Ana ein Foto von der Hütte. „Das war unsere Rettung in der Dunkelheit.“"
+  - "„Hattet ihr kein Signal?“ – „Nein. In dem Gebiet gibt es kein Netz, außerhalb der Dörfer.“"
+  - "„Und keine Warnung vor dem Gewitter?“ – „Doch. Aber wir dachten, das Gewitter kommt woanders.“"
+  - "„Die Umgebung ist trotzdem schön“, sagt @Felix. „Und der Tee in der Hütte hatte den besten Geschmack der Welt.“"
