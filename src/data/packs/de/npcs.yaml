@@ -61,3 +61,7 @@
 - id: leiterin
   name: Frau Brandt
   persona: "Diretora da escola de idiomas, 55 anos, exigente mas justa. Oferece à Ana a coordenação de um projeto; fala de objetivos, responsabilidade, horas extras e férias, e espera uma decisão clara."
+- id: pfleger
+  name: Lukas
+  voice: m
+  persona: "Vizinho do quarto andar, 28 anos, enfermeiro do turno da noite. Reservado e um pouco magoado porque desconfiaram dele, mas gentil. Protege a senhora Lorenz, que esquece as coisas; aceita desculpas sinceras e pede ajuda dos vizinhos."

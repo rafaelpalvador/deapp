@@ -1,0 +1,8 @@
+id: m32_geheimnis
+after: de_b2_ch32
+lemmas: [Geheimnis, Paket, Wahrheit, Beweis, Fall, Katze]
+paragraphs:
+  - "@Emre fragt: „Und? Gibt es einen Beweis? Wer ist der Dieb?“ – „Es gibt keinen Dieb. Das ist die Wahrheit.“"
+  - "„Aber die Pakete?“ – „Frau @Lorenz hat sie genommen. Sie vergisst viel. Sie ist krank.“"
+  - "„Und @Lukas?“ – „Er ist unschuldig. Er ist ihr Pfleger. Er hat die Pakete zurückgebracht.“"
+  - "„Also ist der Fall gelöst?“ – „Ja. Das Geheimnis ist vorbei. Und jetzt besuchen wir Frau @Lorenz und ihre Katze.“"
