@@ -1,0 +1,8 @@
+id: m49_faelschung_d
+after: de_b2_ch49
+lemmas: [Statue, erpressen, Inspiration, Kritik, Eigentümer, Zeichnung, Perspektive, bestechen, gierig, Lob]
+paragraphs:
+  - "@Nele zeigt @Ana eine neue Zeichnung. „Meine Inspiration war eine Statue im Park.“"
+  - "„Die Perspektive ist toll“, sagt @Ana. „Danke für das Lob. Nach der ganzen Kritik tut das gut.“"
+  - "„Hat dich @Dirk wirklich erpresst?“ – „Ja. Er war gierig. Er wollte sogar einen Experten bestechen.“"
+  - "„Und der Eigentümer vom Bild?“ – „Frau @Weber. Sie hat mir verziehen. Sie ist eine große Frau.“"

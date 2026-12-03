@@ -1,0 +1,8 @@
+id: m45_konzert_d
+after: de_b2_ch45
+lemmas: [höchstens, taub, Gesang, auftreten, Lautsprecher, Melodie, summen, Garderobe]
+paragraphs:
+  - "In der Garderobe summt @Lena eine Melodie. „Das ist für den Gesang heute Abend.“"
+  - "„Wie lange müssen wir auftreten?“, fragt @Timo. „Höchstens eine Stunde.“"
+  - "„Die Lautsprecher sind so laut“, sagt @Lukas. „Nach dem Konzert bin ich taub.“"
+  - "„Dann hörst du endlich nicht mehr, wie ich falsch singe“, sagt @Lena. Alle lachen."

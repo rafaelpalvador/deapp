@@ -1,0 +1,8 @@
+id: m54_pruefung_d
+after: de_b2_ch54
+lemmas: [Konzentration, gemäß, sofern, Handlung, zudem, Sprichwort, gestresst, Kindergarten, darstellen, Vorbereitung, förmlich]
+paragraphs:
+  - "@Ahmed bereitet seine erste Stunde in der Schule vor. Er ist gestresst."
+  - "„Die Vorbereitung ist wichtig“, sagt @Ana. „Gemäß deinem Plan machst du erst Mathematik und dann ein Spiel.“"
+  - "„Die Kinder kommen direkt aus dem Kindergarten. Ich muss nicht förmlich sein. Zudem brauchen sie Pausen für die Konzentration.“"
+  - "„Du kannst die Aufgabe als kleine Handlung darstellen, wie eine Geschichte“, sagt @Ana. „Sofern sie lachen, lernen sie. Das ist ein altes Sprichwort von mir.“"
