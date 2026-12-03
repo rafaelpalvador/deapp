@@ -2414,7 +2414,7 @@
 - { lemma: Update, pos: noun, gender: n, plural: Updates, cognate_en: true, hints: { visual: "🔄📱", mono: "🔄📱", native: "atualização" } }
 - { lemma: Kripo, pos: noun, gender: f, hints: { visual: "🕵️👮", mono: "🕵️👮", native: "polícia criminal (Kriminalpolizei)" } }
 - { lemma: Meldung, pos: noun, gender: f, plural: Meldungen, hints: { visual: "📢📰", mono: "📢📰", native: "notícia, aviso, comunicado" } }
-- { lemma: Notar, pos: noun, gender: m, plural: Notare, hints: { visual: "📜🖋️", mono: "📜🖋️", native: "tabelião" } }
+- { lemma: Notar, pos: noun, gender: m, plural: Notare, forms: [Notarin], hints: { visual: "📜🖋️", mono: "📜🖋️", native: "tabelião" } }
 - { lemma: löschen, pos: verb, conj: weak, hints: { visual: "🗑️💻", mono: "🗑️💻", native: "apagar, excluir" } }
 - { lemma: speichern, pos: verb, conj: weak, hints: { visual: "💾", mono: "💾", native: "salvar, guardar" } }
 - { lemma: hacken, pos: verb, conj: weak, hints: { visual: "💻🦹", mono: "💻🦹", native: "hackear" } }
@@ -3278,3 +3278,410 @@
 - { lemma: Klimaforscher, pos: noun, gender: m, plural: Klimaforscher, forms: [Klimaforscherin], hints: { visual: "🧑‍🔬🌍", mono: "🧑‍🔬🌍", native: "climatologista" } }
 - { lemma: schmelzen, pos: verb, conj: strong, forms: [schmilzt, { f: schmolz, g: [praeteritum] }, { f: geschmolzen, g: [perfekt_sein] }], hints: { visual: "🧊➡️💧", mono: "🧊➡️💧", native: "derreter" } }
 - { lemma: pflanzen, pos: verb, auto: false, forms: [pflanzen, pflanzt, gepflanzt, pflanzte, pflanzten], hints: { visual: "🌱🕳️", mono: "🌱🕳️", native: "plantar" } }
+# --- Kapitel 49: Die Fälschung
+- { lemma: Maler, pos: noun, gender: m, plural: Maler, forms: [Malerin], hints: { visual: "🧑‍🎨", mono: "🧑‍🎨", native: "pintor(a)" } }
+- { lemma: Gemälde, pos: noun, gender: n, plural: Gemälde, hints: { visual: "🖼️", mono: "🖼️", native: "pintura, quadro" } }
+- { lemma: Pinsel, pos: noun, gender: m, plural: Pinsel, hints: { visual: "🖌️", mono: "🖌️", native: "pincel" } }
+- { lemma: Rahmen, pos: noun, gender: m, plural: Rahmen, hints: { visual: "🖼️⬜", mono: "🖼️⬜", native: "moldura; quadro (contexto)" } }
+- { lemma: Signatur, pos: noun, gender: f, plural: Signaturen, hints: { visual: "✍️🖼️", mono: "✍️🖼️", native: "assinatura (de obra)" } }
+- { lemma: Original, pos: noun, gender: n, plural: Originale, cognate_en: true, hints: { visual: "🖼️✅", mono: "🖼️✅", native: "original" } }
+- { lemma: kopieren, pos: verb, conj: weak, cognate_en: true, hints: { visual: "📄➡️📄", mono: "📄➡️📄", native: "copiar" } }
+- { lemma: Fälschung, pos: noun, gender: f, plural: Fälschungen, hints: { visual: "🖼️❌", mono: "🖼️❌", native: "falsificação" } }
+- { lemma: fälschen, pos: verb, conj: weak, hints: { visual: "🖌️🎭", mono: "🖌️🎭", native: "falsificar" } }
+- { lemma: Fälscher, pos: noun, gender: m, plural: Fälscher, forms: [Fälscherin], hints: { visual: "🎭🖌️", mono: "🎭🖌️", native: "falsificador(a)" } }
+- { lemma: wertvoll, pos: adj, hints: { visual: "💎", mono: "💎", native: "valioso" } }
+- { lemma: Auktion, pos: noun, gender: f, plural: Auktionen, hints: { visual: "🔨💶", mono: "🔨💶", native: "leilão" } }
+- { lemma: versteigern, pos: verb, conj: weak, hints: { visual: "🔨💶", mono: "🔨💶", native: "leiloar" } }
+- { lemma: Galerie, pos: noun, gender: f, plural: Galerien, hints: { visual: "🖼️🏛️", mono: "🖼️🏛️", native: "galeria" } }
+- { lemma: ausstellen, pos: verb, conj: weak, separable: { prefix: aus, base: stellen }, hints: { visual: "🖼️👀", mono: "🖼️👀", native: "expor" } }
+- { lemma: Sammler, pos: noun, gender: m, plural: Sammler, forms: [Sammlerin], hints: { visual: "🖼️🖼️🧑", mono: "🖼️🖼️🧑", native: "colecionador(a)" } }
+- { lemma: Sammlung, pos: noun, gender: f, plural: Sammlungen, hints: { visual: "🖼️🖼️🖼️", mono: "🖼️🖼️🖼️", native: "coleção" } }
+- { lemma: Kunsthistoriker, pos: noun, gender: m, plural: Kunsthistoriker, forms: [Kunsthistorikerin], hints: { visual: "🖼️📚", mono: "🖼️📚", native: "historiador(a) da arte" } }
+- { lemma: Gutachten, pos: noun, gender: n, plural: Gutachten, hints: { visual: "📄🔍", mono: "📄🔍", native: "laudo, parecer técnico" } }
+- { lemma: Stil, pos: noun, gender: m, plural: Stile, hints: { visual: "🎨✨", mono: "🎨✨", native: "estilo" } }
+- { lemma: Epoche, pos: noun, gender: f, plural: Epochen, hints: { visual: "📜⏳", mono: "📜⏳", native: "época" } }
+- { lemma: Porträt, pos: noun, gender: n, plural: Porträts, cognate_en: true, hints: { visual: "🖼️👩", mono: "🖼️👩", native: "retrato" } }
+- { lemma: Skulptur, pos: noun, gender: f, plural: Skulpturen, cognate_en: true, hints: { visual: "🗿", mono: "🗿", native: "escultura" } }
+- { lemma: Statue, pos: noun, gender: f, plural: Statuen, cognate_en: true, hints: { visual: "🗽", mono: "🗽", native: "estátua" } }
+- { lemma: Zeichnung, pos: noun, gender: f, plural: Zeichnungen, hints: { visual: "✏️🖼️", mono: "✏️🖼️", native: "desenho" } }
+- { lemma: zeichnen, pos: verb, auto: false, forms: [zeichnen, zeichne, zeichnest, zeichnet, gezeichnet, zeichnete, zeichneten], hints: { visual: "✏️", mono: "✏️", native: "desenhar" } }
+- { lemma: Skizze, pos: noun, gender: f, plural: Skizzen, hints: { visual: "✏️〰️", mono: "✏️〰️", native: "esboço" } }
+- { lemma: Perspektive, pos: noun, gender: f, plural: Perspektiven, cognate_en: true, hints: { visual: "👁️📐", mono: "👁️📐", native: "perspectiva" } }
+- { lemma: Kontrast, pos: noun, gender: m, plural: Kontraste, cognate_en: true, hints: { visual: "⚫⚪", mono: "⚫⚪", native: "contraste" } }
+- { lemma: abstrakt, pos: adj, cognate_en: true, hints: { visual: "🟥🔵〰️", mono: "🟥🔵〰️", native: "abstrato" } }
+- { lemma: realistisch, pos: adj, cognate_en: true, hints: { visual: "📷🖼️", mono: "📷🖼️", native: "realista" } }
+- { lemma: klassisch, pos: adj, hints: { visual: "🏛️🎻", mono: "🏛️🎻", native: "clássico" } }
+- { lemma: kreativ, pos: adj, cognate_en: true, hints: { visual: "💡🎨", mono: "💡🎨", native: "criativo" } }
+- { lemma: Kreativität, pos: noun, gender: f, hints: { visual: "💡🎨", mono: "💡🎨", native: "criatividade" } }
+- { lemma: Fantasie, pos: noun, gender: f, hints: { visual: "🦄💭", mono: "🦄💭", native: "imaginação, fantasia" } }
+- { lemma: Inspiration, pos: noun, gender: f, cognate_en: true, hints: { visual: "💡✨", mono: "💡✨", native: "inspiração" } }
+- { lemma: Meisterwerk, pos: noun, gender: n, plural: Meisterwerke, hints: { visual: "🖼️🏆", mono: "🖼️🏆", native: "obra-prima" } }
+- { lemma: Atelier, pos: noun, gender: n, plural: Ateliers, hints: { visual: "🎨🏠", mono: "🎨🏠", native: "ateliê" } }
+- { lemma: Erbstück, pos: noun, gender: n, plural: Erbstücke, hints: { visual: "👵🎁", mono: "👵🎁", native: "herança (objeto de família)" } }
+- { lemma: Nachlass, pos: noun, gender: m, hints: { visual: "📦⚰️", mono: "📦⚰️", native: "espólio" } }
+- { lemma: Vorfahr, pos: noun, gender: m, plural: Vorfahren, hints: { visual: "👴🌳", mono: "👴🌳", native: "antepassado" } }
+- { lemma: Käufer, pos: noun, gender: m, plural: Käufer, forms: [Käuferin], hints: { visual: "🛒🧑", mono: "🛒🧑", native: "comprador(a)" } }
+- { lemma: Katalog, pos: noun, gender: m, plural: Kataloge, hints: { visual: "📖🖼️", mono: "📖🖼️", native: "catálogo" } }
+- { lemma: Herkunft, pos: noun, gender: f, hints: { visual: "🌍➡️", mono: "🌍➡️", native: "origem, procedência" } }
+- { lemma: Eigentümer, pos: noun, gender: m, plural: Eigentümer, forms: [Eigentümerin], hints: { visual: "🏠🔑", mono: "🏠🔑", native: "proprietário(a)" } }
+- { lemma: Diebstahl, pos: noun, gender: m, hints: { visual: "🦹💰", mono: "🦹💰", native: "roubo, furto" } }
+- { lemma: Versteck, pos: noun, gender: n, hints: { visual: "🙈📦", mono: "🙈📦", native: "esconderijo" } }
+- { lemma: enthüllen, pos: verb, conj: weak, hints: { visual: "🎭➡️😮", mono: "🎭➡️😮", native: "revelar" } }
+- { lemma: Rätsel, pos: noun, gender: n, plural: Rätsel, hints: { visual: "🧩❓", mono: "🧩❓", native: "enigma" } }
+- { lemma: Hinweis, pos: noun, gender: m, plural: Hinweise, hints: { visual: "👉🔍", mono: "👉🔍", native: "pista, indicação" } }
+- { lemma: Öl, pos: noun, gender: n, hints: { visual: "🫒💧", mono: "🫒💧", native: "óleo" } }
+- { lemma: Ölfarbe, pos: noun, gender: f, plural: Ölfarben, hints: { visual: "🎨🫒", mono: "🎨🫒", native: "tinta a óleo" } }
+- { lemma: Aquarell, pos: noun, gender: n, plural: Aquarelle, hints: { visual: "🎨💧", mono: "🎨💧", native: "aquarela" } }
+- { lemma: staubig, pos: adj, hints: { visual: "💨🕸️", mono: "💨🕸️", native: "empoeirado" } }
+- { lemma: Leiter, pos: noun, gender: f, hints: { visual: "🪜", mono: "🪜", native: "escada (de mão)" } }
+- { lemma: Gier, pos: noun, gender: f, hints: { visual: "🤑", mono: "🤑", native: "ganância" } }
+- { lemma: gierig, pos: adj, hints: { visual: "🤑", mono: "🤑", native: "ganancioso" } }
+- { lemma: pleite, pos: adj, auto: false, forms: [pleite], hints: { visual: "💸0️⃣", mono: "💸0️⃣", native: "falido, sem dinheiro" } }
+- { lemma: Handwerker, pos: noun, gender: m, plural: Handwerker, hints: { visual: "🧑‍🔧🔨", mono: "🧑‍🔧🔨", native: "artesão, operário (reformas)" } }
+- { lemma: Schätzung, pos: noun, gender: f, plural: Schätzungen, hints: { visual: "🤔💶", mono: "🤔💶", native: "estimativa" } }
+- { lemma: folgen, pos: verb, auto: false, forms: [folgen, folgt, folgst, gefolgt, folgte, folgten], hints: { visual: "🚶➡️🚶", mono: "🚶➡️🚶", native: "seguir" } }
+- { lemma: enden, pos: verb, auto: false, forms: [enden, endet, endete, endeten, geendet], hints: { visual: "🏁", mono: "🏁", native: "terminar, acabar" } }
+- { lemma: bestellen, pos: verb, conj: weak, hints: { visual: "🧾☕", mono: "🧾☕", native: "pedir, encomendar" } }
+- { lemma: gelten, pos: verb, conj: strong, forms: [gilt, { f: galt, g: [praeteritum] }, { f: gegolten, g: [perfekt_haben] }], hints: { visual: "✅📜", mono: "✅📜", native: "valer; ser considerado" } }
+- { lemma: klauen, pos: verb, conj: weak, hints: { visual: "🦝👜", mono: "🦝👜", native: "roubar, surrupiar" } }
+- { lemma: kapieren, pos: verb, conj: weak, hints: { visual: "💡👌", mono: "💡👌 = verstehen", native: "sacar, entender" } }
+- { lemma: schnappen, pos: verb, conj: weak, hints: { visual: "🫳💨", mono: "🫳💨", native: "agarrar; pegar (alguém)" } }
+- { lemma: irgendjemand, pos: pron, auto: false, forms: [irgendjemand, irgendjemanden, irgendjemandem], hints: { visual: "❓🧑", mono: "❓🧑", native: "alguém (qualquer)" } }
+- { lemma: irgendwelche, pos: pron, auto: false, forms: [irgendwelche, irgendwelchen, irgendwelcher], hints: { visual: "❓📦📦", mono: "❓📦📦", native: "quaisquer, alguns" } }
+- { lemma: derjenige, pos: pron, auto: false, forms: [derjenige, diejenige, dasjenige, diejenigen, denjenigen, demjenigen, derjenigen], hints: { visual: "👉🧑", mono: "👉🧑", native: "aquele (que)" } }
+- { lemma: abgesehen, pos: adv, hints: { visual: "➖👉", mono: "➖👉", native: "(abgesehen von) tirando, exceto" } }
+- { lemma: Zugang, pos: noun, gender: m, hints: { visual: "🚪🔑", mono: "🚪🔑", native: "acesso" } }
+- { lemma: Wesen, pos: noun, gender: n, plural: Wesen, hints: { visual: "🧚", mono: "🧚", native: "ser, criatura; natureza" } }
+- { lemma: Meister, pos: noun, gender: m, plural: Meister, forms: [Meisterin], hints: { visual: "🏆🧑‍🎨", mono: "🏆🧑‍🎨", native: "mestre" } }
+- { lemma: erpressen, pos: verb, conj: weak, hints: { visual: "📩💰😨", mono: "📩💰😨", native: "chantagear" } }
+- { lemma: Erpressung, pos: noun, gender: f, hints: { visual: "📩💰😨", mono: "📩💰😨", native: "chantagem" } }
+- { lemma: bestechen, pos: verb, conj: strong, forms: [besticht, { f: bestach, g: [praeteritum] }, { f: bestochen, g: [perfekt_haben] }], hints: { visual: "💶🤫", mono: "💶🤫", native: "subornar" } }
+- { lemma: täuschen, pos: verb, conj: weak, hints: { visual: "🎭👀", mono: "🎭👀", native: "enganar" } }
+- { lemma: Täuschung, pos: noun, gender: f, hints: { visual: "🎭", mono: "🎭", native: "engano, ilusão" } }
+- { lemma: vertraulich, pos: adj, hints: { visual: "🤫📄", mono: "🤫📄", native: "confidencial" } }
+- { lemma: Misstrauen, pos: noun, gender: n, hints: { visual: "🤨", mono: "🤨", native: "desconfiança" } }
+- { lemma: eröffnen, pos: verb, conj: weak, hints: { visual: "✂️🎀", mono: "✂️🎀", native: "inaugurar, abrir" } }
+- { lemma: Vernissage, pos: noun, gender: f, hints: { visual: "🖼️🥂", mono: "🖼️🥂", native: "vernissage" } }
+- { lemma: Kritik, pos: noun, gender: f, hints: { visual: "📝👎", mono: "📝👎", native: "crítica" } }
+- { lemma: Kritiker, pos: noun, gender: m, plural: Kritiker, forms: [Kritikerin], hints: { visual: "🧐📝", mono: "🧐📝", native: "crítico(a)" } }
+- { lemma: kritisieren, pos: verb, conj: weak, hints: { visual: "👉👎", mono: "👉👎", native: "criticar" } }
+- { lemma: loben, pos: verb, conj: weak, hints: { visual: "👏😊", mono: "👏😊", native: "elogiar" } }
+- { lemma: Lob, pos: noun, gender: n, hints: { visual: "👏", mono: "👏", native: "elogio" } }
+- { lemma: bewundern, pos: verb, conj: weak, hints: { visual: "😍👏", mono: "😍👏", native: "admirar" } }
+- { lemma: Bewunderung, pos: noun, gender: f, hints: { visual: "😍", mono: "😍", native: "admiração" } }
+- { lemma: Verkäufer, pos: noun, gender: m, plural: Verkäufer, forms: [Verkäuferin], hints: { visual: "🧑‍💼💶", mono: "🧑‍💼💶 kaufen ↔ verkaufen", native: "vendedor(a)" } }
+# --- Kapitel 50: Das Erbe
+- { lemma: Testament, pos: noun, gender: n, plural: Testamente, hints: { visual: "📜✍️⚰️", mono: "📜✍️⚰️", native: "testamento" } }
+- { lemma: erben, pos: verb, auto: false, forms: [erben, erbt, erbst, geerbt, erbte, erbten], hints: { visual: "👴🎁➡️🧑", mono: "👴🎁➡️🧑", native: "herdar" } }
+- { lemma: Erbe, pos: noun, gender: n, auto: false, forms: [Erbe], hints: { visual: "👴🏠➡️🧑", mono: "👴🏠➡️🧑", native: "herança" } }
+- { lemma: Erbschaft, pos: noun, gender: f, plural: Erbschaften, hints: { visual: "👴💶➡️🧑", mono: "👴💶➡️🧑", native: "herança (bens)" } }
+- { lemma: vererben, pos: verb, conj: weak, hints: { visual: "👴➡️🧑🎁", mono: "👴➡️🧑🎁", native: "deixar de herança" } }
+- { lemma: Immobilie, pos: noun, gender: f, plural: Immobilien, hints: { visual: "🏠💶", mono: "🏠💶", native: "imóvel" } }
+- { lemma: Grundstück, pos: noun, gender: n, plural: Grundstücke, hints: { visual: "🟩📐🏠", mono: "🟩📐🏠", native: "terreno" } }
+- { lemma: Hypothek, pos: noun, gender: f, plural: Hypotheken, hints: { visual: "🏠🏦💶", mono: "🏠🏦💶", native: "hipoteca" } }
+- { lemma: Vermögen, pos: noun, gender: n, hints: { visual: "💰🏠📈", mono: "💰🏠📈", native: "patrimônio, fortuna" } }
+- { lemma: Besitz, pos: noun, gender: m, hints: { visual: "🏠🔑🧑", mono: "🏠🔑🧑", native: "posse, propriedade" } }
+- { lemma: Anteil, pos: noun, gender: m, plural: Anteile, hints: { visual: "🥧🔪", mono: "🥧🔪", native: "parte, cota" } }
+- { lemma: Geschwister, pos: noun, gender: pl, auto: false, forms: [Geschwister, Geschwistern], hints: { visual: "👧👦", mono: "👧👦", native: "irmãos (irmão e irmã)" } }
+- { lemma: Urkunde, pos: noun, gender: f, plural: Urkunden, hints: { visual: "📜🔏", mono: "📜🔏", native: "certidão, documento oficial" } }
+- { lemma: Andenken, pos: noun, gender: n, plural: Andenken, hints: { visual: "🎁💭", mono: "🎁💭", native: "lembrança, recordação (objeto)" } }
+- { lemma: Blumenstrauß, pos: noun, gender: m, plural: Blumensträuße, hints: { visual: "💐", mono: "💐", native: "buquê de flores" } }
+- { lemma: Kranz, pos: noun, gender: m, plural: Kränze, hints: { visual: "🌿⭕", mono: "🌿⭕", native: "coroa (de flores)" } }
+- { lemma: Asche, pos: noun, gender: f, hints: { visual: "🔥➡️⚫", mono: "🔥➡️⚫", native: "cinza(s)" } }
+- { lemma: Urne, pos: noun, gender: f, plural: Urnen, hints: { visual: "⚱️", mono: "⚱️", native: "urna" } }
+- { lemma: Beileid, pos: noun, gender: n, hints: { visual: "🖤🤝", mono: "🖤🤝", native: "pêsames, condolências" } }
+- { lemma: Bauernhof, pos: noun, gender: m, plural: Bauernhöfe, hints: { visual: "🏡🐄🌾", mono: "🏡🐄🌾", native: "sítio, fazenda" } }
+- { lemma: Landwirt, pos: noun, gender: m, plural: Landwirte, forms: [Landwirtin], hints: { visual: "🧑‍🌾", mono: "🧑‍🌾", native: "agricultor(a)" } }
+- { lemma: Landwirtschaft, pos: noun, gender: f, hints: { visual: "🌾🚜", mono: "🌾🚜", native: "agricultura" } }
+- { lemma: Schwein, pos: noun, gender: n, plural: Schweine, hints: { visual: "🐷", mono: "🐷", native: "porco" } }
+- { lemma: Scheune, pos: noun, gender: f, plural: Scheunen, hints: { visual: "🛖🌾", mono: "🛖🌾", native: "celeiro" } }
+- { lemma: Traktor, pos: noun, gender: m, plural: Traktoren, hints: { visual: "🚜", mono: "🚜", native: "trator" } }
+- { lemma: Ernte, pos: noun, gender: f, plural: Ernten, hints: { visual: "🌾🧺", mono: "🌾🧺", native: "colheita" } }
+- { lemma: ernten, pos: verb, auto: false, forms: [ernten, erntet, geerntet, erntete, ernteten], hints: { visual: "🧺🍎", mono: "🧺🍎", native: "colher" } }
+- { lemma: Acker, pos: noun, gender: m, plural: Äcker, hints: { visual: "🟫🌱", mono: "🟫🌱", native: "campo de lavoura" } }
+- { lemma: Getreide, pos: noun, gender: n, hints: { visual: "🌾", mono: "🌾", native: "cereais, grãos" } }
+- { lemma: Weizen, pos: noun, gender: m, hints: { visual: "🌾🍞", mono: "🌾🍞", native: "trigo" } }
+- { lemma: Heu, pos: noun, gender: n, hints: { visual: "🌾🟨🐄", mono: "🌾🟨🐄", native: "feno" } }
+- { lemma: Stroh, pos: noun, gender: n, hints: { visual: "🟨🌾", mono: "🟨🌾", native: "palha" } }
+- { lemma: Nachbarschaft, pos: noun, gender: f, hints: { visual: "🏠🏠🏠", mono: "🏠🏠🏠", native: "vizinhança" } }
+- { lemma: Gemeinschaft, pos: noun, gender: f, plural: Gemeinschaften, hints: { visual: "🧑‍🤝‍🧑🧑‍🤝‍🧑", mono: "🧑‍🤝‍🧑🧑‍🤝‍🧑", native: "comunidade" } }
+- { lemma: renovieren, pos: verb, conj: weak, hints: { visual: "🏚️➡️🏠", mono: "🏚️➡️🏠", native: "reformar" } }
+- { lemma: Renovierung, pos: noun, gender: f, hints: { visual: "🏚️🔨🏠", mono: "🏚️🔨🏠", native: "reforma" } }
+- { lemma: Ziegel, pos: noun, gender: m, plural: Ziegel, hints: { visual: "🧱", mono: "🧱", native: "tijolo; telha" } }
+- { lemma: Balken, pos: noun, gender: m, plural: Balken, hints: { visual: "🪵➖", mono: "🪵➖", native: "viga" } }
+- { lemma: Kamin, pos: noun, gender: m, plural: Kamine, hints: { visual: "🔥🧱", mono: "🔥🧱", native: "lareira; chaminé" } }
+- { lemma: Brennholz, pos: noun, gender: n, hints: { visual: "🪵🔥", mono: "🪵🔥", native: "lenha" } }
+- { lemma: Säge, pos: noun, gender: f, plural: Sägen, hints: { visual: "🪚", mono: "🪚", native: "serrote" } }
+- { lemma: Axt, pos: noun, gender: f, hints: { visual: "🪓", mono: "🪓", native: "machado" } }
+- { lemma: Schaufel, pos: noun, gender: f, plural: Schaufeln, hints: { visual: "🧑‍🌾⛏️", mono: "🧑‍🌾⛏️", native: "pá" } }
+- { lemma: morsch, pos: adj, hints: { visual: "🪵🐛", mono: "🪵🐛", native: "podre (madeira)" } }
+- { lemma: verfallen, pos: adj, auto: false, forms: [verfallen, verfallene, verfallenen, verfallenes], hints: { visual: "🏚️", mono: "🏚️", native: "em ruínas, decadente" } }
+- { lemma: Ruine, pos: noun, gender: f, plural: Ruinen, hints: { visual: "🏚️🧱", mono: "🏚️🧱", native: "ruína" } }
+- { lemma: Kirsche, pos: noun, gender: f, plural: Kirschen, hints: { visual: "🍒", mono: "🍒", native: "cereja" } }
+- { lemma: Pflaume, pos: noun, gender: f, plural: Pflaumen, hints: { visual: "🟣🍑", mono: "🟣🍑", native: "ameixa" } }
+- { lemma: Birne, pos: noun, gender: f, plural: Birnen, hints: { visual: "🍐", mono: "🍐", native: "pera" } }
+- { lemma: Obstbaum, pos: noun, gender: m, plural: Obstbäume, hints: { visual: "🌳🍎", mono: "🌳🍎", native: "árvore frutífera" } }
+- { lemma: Kirschbaum, pos: noun, gender: m, plural: Kirschbäume, hints: { visual: "🌳🍒", mono: "🌳🍒", native: "cerejeira" } }
+- { lemma: pflücken, pos: verb, conj: weak, hints: { visual: "🫳🍒", mono: "🫳🍒", native: "colher (frutas, flores)" } }
+- { lemma: Marmelade, pos: noun, gender: f, plural: Marmeladen, hints: { visual: "🍓🫙", mono: "🍓🫙", native: "geleia" } }
+- { lemma: Vorrat, pos: noun, gender: m, plural: Vorräte, hints: { visual: "🫙🫙🥔", mono: "🫙🫙🥔", native: "estoque, provisão" } }
+- { lemma: Speisekammer, pos: noun, gender: f, hints: { visual: "🚪🫙🥫", mono: "🚪🫙🥫", native: "despensa" } }
+- { lemma: Zaun, pos: noun, gender: m, plural: Zäune, hints: { visual: "🚧🪵", mono: "🚧🪵", native: "cerca" } }
+- { lemma: Teich, pos: noun, gender: m, plural: Teiche, hints: { visual: "💧🦆", mono: "💧🦆", native: "lago pequeno, lagoa" } }
+- { lemma: Ente, pos: noun, gender: f, plural: Enten, hints: { visual: "🦆", mono: "🦆", native: "pato" } }
+- { lemma: Gans, pos: noun, gender: f, plural: Gänse, hints: { visual: "🪿", mono: "🪿", native: "ganso" } }
+- { lemma: Hahn, pos: noun, gender: m, hints: { visual: "🐓", mono: "🐓", native: "galo" } }
+- { lemma: Wolle, pos: noun, gender: f, hints: { visual: "🐑🧶", mono: "🐑🧶", native: "lã" } }
+- { lemma: reiten, pos: verb, conj: strong, forms: [reite, reitet, reitest, { f: geritten, g: [perfekt_sein] }, { f: ritt, g: [praeteritum] }], hints: { visual: "🏇", mono: "🏇", native: "cavalgar, montar" } }
+- { lemma: bellen, pos: verb, conj: weak, hints: { visual: "🐕💬", mono: "🐕💬", native: "latir" } }
+- { lemma: DDR, pos: noun, gender: f, hints: { visual: "🇩🇪🧱", mono: "🇩🇪🧱", native: "Alemanha Oriental (RDA)" } }
+- { lemma: Wende, pos: noun, gender: f, hints: { visual: "🧱💥🎉", mono: "🧱💥🎉", native: "a virada (queda do Muro, 1989)" } }
+- { lemma: Stasi, pos: noun, gender: f, hints: { visual: "🕵️👂", mono: "🕵️👂", native: "Stasi (polícia secreta da RDA)" } }
+- { lemma: Sozialismus, pos: noun, gender: m, hints: { visual: "🏭⭐", mono: "🏭⭐", native: "socialismo" } }
+- { lemma: Kommunismus, pos: noun, gender: m, hints: { visual: "☭", mono: "☭", native: "comunismo" } }
+- { lemma: enteignen, pos: verb, conj: weak, hints: { visual: "🏠➡️🏛️", mono: "🏠➡️🏛️", native: "desapropriar" } }
+- { lemma: Enteignung, pos: noun, gender: f, hints: { visual: "🏠➡️🏛️", mono: "🏠➡️🏛️", native: "desapropriação" } }
+- { lemma: Genossenschaft, pos: noun, gender: f, plural: Genossenschaften, hints: { visual: "🧑‍🌾🧑‍🌾🤝", mono: "🧑‍🌾🧑‍🌾🤝", native: "cooperativa" } }
+- { lemma: Fotoalbum, pos: noun, gender: n, hints: { visual: "📖📷", mono: "📖📷", native: "álbum de fotos" } }
+- { lemma: Nachkomme, pos: noun, gender: m, plural: Nachkommen, hints: { visual: "👴➡️👶", mono: "👴➡️👶", native: "descendente" } }
+- { lemma: Urgroßvater, pos: noun, gender: m, forms: [Urgroßmutter, Urgroßeltern], hints: { visual: "👴👴", mono: "👴👴", native: "bisavô / bisavó" } }
+- { lemma: Schwager, pos: noun, gender: m, forms: [Schwägerin], hints: { visual: "👨‍👩➕👨", mono: "👨‍👩➕👨", native: "cunhado(a)" } }
+- { lemma: Schwiegervater, pos: noun, gender: m, forms: [Schwiegereltern], hints: { visual: "💍👴", mono: "💍👴", native: "sogro / sogra" } }
+- { lemma: verzichten, pos: verb, conj: weak, hints: { visual: "🙅🎁", mono: "🙅🎁", native: "renunciar, abrir mão" } }
+- { lemma: Verzicht, pos: noun, gender: m, hints: { visual: "🙅🎁", mono: "🙅🎁", native: "renúncia" } }
+- { lemma: Pflichtteil, pos: noun, gender: m, hints: { visual: "⚖️🥧", mono: "⚖️🥧", native: "legítima (parte obrigatória da herança)" } }
+- { lemma: Einigung, pos: noun, gender: f, hints: { visual: "🤝✅", mono: "🤝✅", native: "acordo" } }
+- { lemma: Ausweg, pos: noun, gender: m, hints: { visual: "🚪➡️☀️", mono: "🚪➡️☀️", native: "saída, solução" } }
+- { lemma: beerdigen, pos: verb, conj: weak, hints: { visual: "⚰️🌹", mono: "⚰️🌹", native: "enterrar, sepultar" } }
+- { lemma: Trauerfeier, pos: noun, gender: f, hints: { visual: "🖤🕯️", mono: "🖤🕯️", native: "cerimônia fúnebre" } }
+- { lemma: Grabstein, pos: noun, gender: m, hints: { visual: "🪦", mono: "🪦", native: "lápide" } }
+- { lemma: Stammbaum, pos: noun, gender: m, hints: { visual: "🌳👨‍👩‍👧", mono: "🌳👨‍👩‍👧", native: "árvore genealógica" } }
+- { lemma: Gebirge, pos: noun, gender: n, hints: { visual: "⛰️⛰️", mono: "⛰️⛰️", native: "serra, cordilheira" } }
+- { lemma: Glocke, pos: noun, gender: f, plural: Glocken, hints: { visual: "🔔", mono: "🔔", native: "sino" } }
+- { lemma: läuten, pos: verb, conj: weak, hints: { visual: "🔔🔊", mono: "🔔🔊", native: "tocar (sino)" } }
+- { lemma: Priester, pos: noun, gender: m, plural: Priester, forms: [Priesterin], hints: { visual: "⛪🧑", mono: "⛪🧑", native: "padre, sacerdote" } }
+- { lemma: tröstlich, pos: adj, hints: { visual: "🤗", mono: "🤗", native: "reconfortante" } }
+- { lemma: würdig, pos: adj, hints: { visual: "🎖️", mono: "🎖️", native: "digno" } }
+- { lemma: Mieter, pos: noun, gender: m, plural: Mieter, forms: [Mieterin], hints: { visual: "🏠🔑💶", mono: "🏠🔑💶", native: "inquilino(a)" } }
+- { lemma: vermieten, pos: verb, conj: weak, hints: { visual: "🏠➡️💶", mono: "🏠➡️💶", native: "alugar (para alguém)" } }
+- { lemma: Pacht, pos: noun, gender: f, hints: { visual: "🟩💶📅", mono: "🟩💶📅", native: "arrendamento" } }
+- { lemma: pachten, pos: verb, conj: weak, hints: { visual: "🟩💶", mono: "🟩💶", native: "arrendar" } }
+- { lemma: Darlehen, pos: noun, gender: n, hints: { visual: "🏦💶➡️", mono: "🏦💶➡️", native: "empréstimo" } }
+- { lemma: Wirtshaus, pos: noun, gender: n, hints: { visual: "🍺🏠", mono: "🍺🏠", native: "taberna, bar do vilarejo" } }
+- { lemma: Stammtisch, pos: noun, gender: m, hints: { visual: "🍺🪑🧑🧑", mono: "🍺🪑🧑🧑", native: "mesa cativa (dos frequentadores)" } }
+- { lemma: Gegenwart, pos: noun, gender: f, hints: { visual: "⏺️📅", mono: "⏺️📅", native: "presente (tempo)" } }
+# --- Kapitel 51: Der Wahlkampf
+- { lemma: Wahlkampf, pos: noun, gender: m, hints: { visual: "🗳️📢", mono: "🗳️📢", native: "campanha eleitoral" } }
+- { lemma: Kanzler, pos: noun, gender: m, plural: Kanzler, forms: [Kanzlerin], hints: { visual: "🇩🇪🏛️", mono: "🇩🇪🏛️", native: "chanceler" } }
+- { lemma: Minister, pos: noun, gender: m, plural: Minister, forms: [Ministerin], hints: { visual: "🏛️👔", mono: "🏛️👔", native: "ministro(a)" } }
+- { lemma: Stadtrat, pos: noun, gender: m, plural: Stadträte, forms: [Stadträtin], hints: { visual: "🏛️🏙️", mono: "🏛️🏙️", native: "câmara municipal; vereador" } }
+- { lemma: Bundestag, pos: noun, gender: m, hints: { visual: "🇩🇪🏛️", mono: "🇩🇪🏛️", native: "parlamento federal alemão" } }
+- { lemma: demokratisch, pos: adj, hints: { visual: "🗳️✅", mono: "🗳️✅", native: "democrático" } }
+- { lemma: Opposition, pos: noun, gender: f, hints: { visual: "🏛️🙅", mono: "🏛️🙅", native: "oposição" } }
+- { lemma: Kandidat, pos: noun, gender: m, plural: Kandidaten, forms: [Kandidatin], hints: { visual: "🙋🗳️", mono: "🙋🗳️", native: "candidato(a)" } }
+- { lemma: kandidieren, pos: verb, conj: weak, hints: { visual: "🙋🗳️", mono: "🙋🗳️", native: "candidatar-se" } }
+- { lemma: abstimmen, pos: verb, conj: weak, separable: { prefix: ab, base: stimmen }, hints: { visual: "🙋✋🗳️", mono: "🙋✋🗳️", native: "votar (em assembleia)" } }
+- { lemma: Abstimmung, pos: noun, gender: f, plural: Abstimmungen, hints: { visual: "✋✋🗳️", mono: "✋✋🗳️", native: "votação" } }
+- { lemma: Minderheit, pos: noun, gender: f, plural: Minderheiten, hints: { visual: "👥➖", mono: "👥➖", native: "minoria" } }
+- { lemma: Koalition, pos: noun, gender: f, plural: Koalitionen, hints: { visual: "🤝🏛️", mono: "🤝🏛️", native: "coalizão" } }
+- { lemma: Debatte, pos: noun, gender: f, plural: Debatten, hints: { visual: "🗣️⚔️🗣️", mono: "🗣️⚔️🗣️", native: "debate" } }
+- { lemma: debattieren, pos: verb, conj: weak, hints: { visual: "🗣️⚔️🗣️", mono: "🗣️⚔️🗣️", native: "debater" } }
+- { lemma: Argument, pos: noun, gender: n, plural: Argumente, hints: { visual: "💡🗣️", mono: "💡🗣️", native: "argumento" } }
+- { lemma: argumentieren, pos: verb, conj: weak, hints: { visual: "💡🗣️", mono: "💡🗣️", native: "argumentar" } }
+- { lemma: Redner, pos: noun, gender: m, plural: Redner, forms: [Rednerin], hints: { visual: "🎤🧑", mono: "🎤🧑", native: "orador(a)" } }
+- { lemma: Umfrage, pos: noun, gender: f, plural: Umfragen, hints: { visual: "📊❓", mono: "📊❓", native: "pesquisa (de opinião)" } }
+- { lemma: sozial, pos: adj, hints: { visual: "🤝👥", mono: "🤝👥", native: "social" } }
+- { lemma: Haushalt, pos: noun, gender: m, plural: Haushalte, hints: { visual: "🏠💶📋", mono: "🏠💶📋", native: "orçamento; lar" } }
+- { lemma: Investition, pos: noun, gender: f, plural: Investitionen, hints: { visual: "💶➡️🏗️", mono: "💶➡️🏗️", native: "investimento" } }
+- { lemma: Verwaltung, pos: noun, gender: f, hints: { visual: "🏛️📁", mono: "🏛️📁", native: "administração" } }
+- { lemma: Gleichheit, pos: noun, gender: f, hints: { visual: "⚖️👥", mono: "⚖️👥", native: "igualdade" } }
+- { lemma: Integration, pos: noun, gender: f, hints: { visual: "🧩👥", mono: "🧩👥", native: "integração" } }
+- { lemma: integrieren, pos: verb, conj: weak, hints: { visual: "🧩👥", mono: "🧩👥", native: "integrar" } }
+- { lemma: Migrant, pos: noun, gender: m, plural: Migranten, forms: [Migrantin], hints: { visual: "🧳🌍", mono: "🧳🌍", native: "migrante" } }
+- { lemma: Migration, pos: noun, gender: f, hints: { visual: "🧳🌍➡️", mono: "🧳🌍➡️", native: "migração" } }
+- { lemma: Ausländer, pos: noun, gender: m, plural: Ausländer, forms: [Ausländerin], hints: { visual: "🌍🧑", mono: "🌍🧑", native: "estrangeiro(a)" } }
+- { lemma: ausländisch, pos: adj, hints: { visual: "🌍", mono: "🌍", native: "estrangeiro (adj.)" } }
+- { lemma: Flüchtling, pos: noun, gender: m, plural: Flüchtlinge, hints: { visual: "🏃🧳🌊", mono: "🏃🧳🌊", native: "refugiado(a)" } }
+- { lemma: Asyl, pos: noun, gender: n, hints: { visual: "🛡️🧳", mono: "🛡️🧳", native: "asilo" } }
+- { lemma: Rassismus, pos: noun, gender: m, hints: { visual: "✋🚫🎨", mono: "✋🚫🎨", native: "racismo" } }
+- { lemma: rassistisch, pos: adj, hints: { visual: "✋🚫🎨", mono: "✋🚫🎨", native: "racista" } }
+- { lemma: Vorurteil, pos: noun, gender: n, plural: Vorurteile, hints: { visual: "🙈⚖️", mono: "🙈⚖️", native: "preconceito" } }
+- { lemma: Toleranz, pos: noun, gender: f, hints: { visual: "🤝🌈", mono: "🤝🌈", native: "tolerância" } }
+- { lemma: tolerant, pos: adj, hints: { visual: "🤝🌈", mono: "🤝🌈", native: "tolerante" } }
+- { lemma: Protest, pos: noun, gender: m, plural: Proteste, hints: { visual: "📢✊", mono: "📢✊", native: "protesto" } }
+- { lemma: Mindestlohn, pos: noun, gender: m, hints: { visual: "💶⬇️⏱️", mono: "💶⬇️⏱️", native: "salário mínimo" } }
+- { lemma: Armut, pos: noun, gender: f, hints: { visual: "🪙😢", mono: "🪙😢", native: "pobreza" } }
+- { lemma: Reichtum, pos: noun, gender: m, hints: { visual: "💰💰", mono: "💰💰", native: "riqueza" } }
+- { lemma: Wohnungsnot, pos: noun, gender: f, hints: { visual: "🏠❌", mono: "🏠❌", native: "falta de moradia" } }
+- { lemma: Radweg, pos: noun, gender: m, plural: Radwege, hints: { visual: "🚲🛣️", mono: "🚲🛣️", native: "ciclovia" } }
+- { lemma: Spielplatz, pos: noun, gender: m, plural: Spielplätze, hints: { visual: "🛝👧", mono: "🛝👧", native: "parquinho" } }
+- { lemma: Kita, pos: noun, gender: f, plural: Kitas, hints: { visual: "🧸🏫", mono: "🧸🏫", native: "creche" } }
+- { lemma: Bildung, pos: noun, gender: f, hints: { visual: "🎓📚", mono: "🎓📚", native: "educação, formação" } }
+- { lemma: Skandal, pos: noun, gender: m, plural: Skandale, hints: { visual: "😱📰", mono: "😱📰", native: "escândalo" } }
+- { lemma: Korruption, pos: noun, gender: f, hints: { visual: "💶🤫🏛️", mono: "💶🤫🏛️", native: "corrupção" } }
+- { lemma: korrupt, pos: adj, hints: { visual: "💶🤫", mono: "💶🤫", native: "corrupto" } }
+- { lemma: Medien, pos: noun, gender: pl, hints: { visual: "📺📰📱", mono: "📺📰📱", native: "mídia, meios de comunicação" } }
+- { lemma: Kommentar, pos: noun, gender: m, plural: Kommentare, hints: { visual: "💬", mono: "💬", native: "comentário" } }
+- { lemma: Propaganda, pos: noun, gender: f, hints: { visual: "📢🎭", mono: "📢🎭", native: "propaganda (política)" } }
+- { lemma: konservativ, pos: adj, hints: { visual: "🏛️⏪", mono: "🏛️⏪", native: "conservador" } }
+- { lemma: liberal, pos: adj, hints: { visual: "🕊️", mono: "🕊️", native: "liberal" } }
+- { lemma: radikal, pos: adj, hints: { visual: "🔥", mono: "🔥", native: "radical" } }
+- { lemma: populistisch, pos: adj, hints: { visual: "📢😠", mono: "📢😠", native: "populista" } }
+- { lemma: Hetze, pos: noun, gender: f, hints: { visual: "😠📢", mono: "😠📢", native: "incitação ao ódio" } }
+- { lemma: Hass, pos: noun, gender: m, hints: { visual: "😡", mono: "😡", native: "ódio" } }
+- { lemma: Wähler, pos: noun, gender: m, plural: Wähler, forms: [Wählerin], hints: { visual: "🗳️🧑", mono: "🗳️🧑", native: "eleitor(a)" } }
+- { lemma: Wahllokal, pos: noun, gender: n, plural: Wahllokale, hints: { visual: "🏫🗳️", mono: "🏫🗳️", native: "seção eleitoral" } }
+- { lemma: Briefwahl, pos: noun, gender: f, hints: { visual: "✉️🗳️", mono: "✉️🗳️", native: "voto por correio" } }
+- { lemma: Stimmzettel, pos: noun, gender: m, plural: Stimmzettel, hints: { visual: "📄✖️", mono: "📄✖️", native: "cédula de votação" } }
+- { lemma: Flugblatt, pos: noun, gender: n, plural: Flugblätter, hints: { visual: "📄📢", mono: "📄📢", native: "panfleto" } }
+- { lemma: verteilen, pos: verb, conj: weak, hints: { visual: "📄➡️👥", mono: "📄➡️👥", native: "distribuir" } }
+- { lemma: Überzeugung, pos: noun, gender: f, plural: Überzeugungen, hints: { visual: "💪💭", mono: "💪💭", native: "convicção" } }
+- { lemma: applaudieren, pos: verb, conj: weak, hints: { visual: "👏", mono: "👏", native: "aplaudir" } }
+- { lemma: Beifall, pos: noun, gender: m, hints: { visual: "👏👏", mono: "👏👏", native: "aplausos" } }
+- { lemma: Beleidigung, pos: noun, gender: f, plural: Beleidigungen, hints: { visual: "🤬", mono: "🤬", native: "insulto, ofensa" } }
+- { lemma: Gerücht, pos: noun, gender: n, plural: Gerüchte, hints: { visual: "🗣️👂❓", mono: "🗣️👂❓", native: "boato" } }
+- { lemma: verbreiten, pos: verb, conj: weak, hints: { visual: "📢➡️🌍", mono: "📢➡️🌍", native: "espalhar, difundir" } }
+- { lemma: Behauptung, pos: noun, gender: f, plural: Behauptungen, hints: { visual: "☝️❓", mono: "☝️❓", native: "afirmação (não provada)" } }
+- { lemma: Zustimmung, pos: noun, gender: f, hints: { visual: "👍✅", mono: "👍✅", native: "aprovação, concordância" } }
+- { lemma: Ablehnung, pos: noun, gender: f, hints: { visual: "👎🙅", mono: "👎🙅", native: "rejeição" } }
+- { lemma: Rathaus, pos: noun, gender: n, hints: { visual: "🏛️🕰️", mono: "🏛️🕰️", native: "prefeitura" } }
+- { lemma: ehrenamtlich, pos: adj, hints: { visual: "🤝💚", mono: "🤝💚", native: "voluntário (sem salário)" } }
+- { lemma: Ehrenamt, pos: noun, gender: n, hints: { visual: "🤝💚", mono: "🤝💚", native: "trabalho voluntário" } }
+- { lemma: engagieren, pos: verb, conj: weak, hints: { visual: "💪🤝", mono: "💪🤝", native: "engajar-se" } }
+- { lemma: Engagement, pos: noun, gender: n, hints: { visual: "💪🤝", mono: "💪🤝", native: "engajamento" } }
+- { lemma: staatlich, pos: adj, hints: { visual: "🏛️", mono: "🏛️", native: "estatal, público" } }
+- { lemma: Verfassung, pos: noun, gender: f, hints: { visual: "📜🏛️", mono: "📜🏛️", native: "constituição" } }
+- { lemma: Grundgesetz, pos: noun, gender: n, hints: { visual: "📜🇩🇪", mono: "📜🇩🇪", native: "Lei Fundamental (constituição alemã)" } }
+- { lemma: Menschenrecht, pos: noun, gender: n, plural: Menschenrechte, hints: { visual: "🧑⚖️🌍", mono: "🧑⚖️🌍", native: "direito humano" } }
+- { lemma: Zuhörer, pos: noun, gender: m, plural: Zuhörer, forms: [Zuhörerin], hints: { visual: "👂👥", mono: "👂👥", native: "ouvinte" } }
+- { lemma: freiwillig, pos: adj, hints: { visual: "🙋💚", mono: "🙋💚", native: "voluntário, espontâneo" } }
+- { lemma: Stadtteil, pos: noun, gender: m, plural: Stadtteile, hints: { visual: "🏙️📍", mono: "🏙️📍", native: "bairro" } }
+- { lemma: Gemeinde, pos: noun, gender: f, plural: Gemeinden, hints: { visual: "🏘️", mono: "🏘️", native: "município; comunidade" } }
+- { lemma: Konkurrent, pos: noun, gender: m, plural: Konkurrenten, forms: [Konkurrentin], hints: { visual: "🏃🏃", mono: "🏃🏃", native: "concorrente" } }
+- { lemma: unfair, pos: adj, hints: { visual: "⚖️❌", mono: "⚖️❌", native: "injusto, desleal" } }
+- { lemma: anständig, pos: adj, hints: { visual: "🙂👍", mono: "🙂👍", native: "decente, correto" } }
+- { lemma: feige, pos: adj, hints: { visual: "🐔", mono: "🐔", native: "covarde" } }
+- { lemma: Abgeordnete, pos: noun, gender: m, auto: false, forms: [Abgeordnete, Abgeordneter, Abgeordneten], hints: { visual: "🏛️🧑", mono: "🏛️🧑", native: "deputado(a)" } }
+- { lemma: ankreuzen, pos: verb, auto: false, forms: [ankreuzen, angekreuzt, anzukreuzen], hints: { visual: "✖️📄", mono: "✖️📄", native: "marcar com um x" } }
+- { lemma: Sitzung, pos: noun, gender: f, plural: Sitzungen, hints: { visual: "🪑🪑📋", mono: "🪑🪑📋", native: "sessão, reunião" } }
+- { lemma: Kreuz, pos: noun, gender: n, plural: Kreuze, hints: { visual: "✖️", mono: "✖️", native: "cruz; x (na cédula)" } }
+- { lemma: Kongress, pos: noun, gender: m, plural: Kongresse, hints: { visual: "🎤👥🏢", mono: "🎤👥🏢", native: "congresso" } }
+- { lemma: Taschentuch, pos: noun, gender: n, plural: Taschentücher, hints: { visual: "🤧🧻", mono: "🤧🧻", native: "lenço" } }
+- { lemma: bezahlbar, pos: adj, hints: { visual: "💶👍", mono: "💶👍", native: "acessível (de preço)" } }
+- { lemma: Gymnasium, pos: noun, gender: n, plural: Gymnasien, hints: { visual: "🏫🎓", mono: "🏫🎓", native: "escola secundária (que prepara p/ universidade)" } }
+- { lemma: Internetseite, pos: noun, gender: f, plural: Internetseiten, hints: { visual: "💻📄", mono: "💻📄", native: "site, página da internet" } }
+# --- Kapitel 52: Wien
+- { lemma: Kaffeehaus, pos: noun, gender: n, plural: Kaffeehäuser, hints: { visual: "☕🏛️", mono: "☕🏛️", native: "café tradicional (Viena)" } }
+- { lemma: Melange, pos: noun, gender: f, hints: { visual: "☕🥛", mono: "☕🥛", native: "melange (café com leite vienense)" } }
+- { lemma: Sahne, pos: noun, gender: f, hints: { visual: "🥛🍰", mono: "🥛🍰", native: "creme de leite, nata" } }
+- { lemma: Schlagsahne, pos: noun, gender: f, hints: { visual: "🍰⛰️", mono: "🍰⛰️", native: "chantili" } }
+- { lemma: Ober, pos: noun, gender: m, hints: { visual: "🤵☕", mono: "🤵☕", native: "garçom (tradicional)" } }
+- { lemma: Palast, pos: noun, gender: m, plural: Paläste, hints: { visual: "🏰👑", mono: "🏰👑", native: "palácio" } }
+- { lemma: Kaiser, pos: noun, gender: m, plural: Kaiser, forms: [Kaiserin], hints: { visual: "👑🦅", mono: "👑🦅", native: "imperador / imperatriz" } }
+- { lemma: Monarchie, pos: noun, gender: f, hints: { visual: "👑🏛️", mono: "👑🏛️", native: "monarquia" } }
+- { lemma: Herrschaft, pos: noun, gender: f, hints: { visual: "👑⚔️", mono: "👑⚔️", native: "domínio, reinado" } }
+- { lemma: herrschen, pos: verb, conj: weak, hints: { visual: "👑👇", mono: "👑👇", native: "reinar, dominar; haver (es herrscht)" } }
+- { lemma: Walzer, pos: noun, gender: m, plural: Walzer, hints: { visual: "💃🕺🎻", mono: "💃🕺🎻", native: "valsa" } }
+- { lemma: Smoking, pos: noun, gender: m, hints: { visual: "🤵🎀", mono: "🤵🎀", native: "smoking" } }
+- { lemma: Riesenrad, pos: noun, gender: n, hints: { visual: "🎡", mono: "🎡", native: "roda-gigante" } }
+- { lemma: Gondel, pos: noun, gender: f, plural: Gondeln, hints: { visual: "🎡🚡", mono: "🎡🚡", native: "cabine, gôndola" } }
+- { lemma: Gemütlichkeit, pos: noun, gender: f, hints: { visual: "🛋️☕😌", mono: "🛋️☕😌", native: "aconchego" } }
+- { lemma: Weinberg, pos: noun, gender: m, plural: Weinberge, hints: { visual: "🍇⛰️", mono: "🍇⛰️", native: "vinhedo" } }
+- { lemma: Traube, pos: noun, gender: f, plural: Trauben, hints: { visual: "🍇", mono: "🍇", native: "uva" } }
+- { lemma: Dialekt, pos: noun, gender: m, plural: Dialekte, hints: { visual: "🗣️🏔️", mono: "🗣️🏔️", native: "dialeto" } }
+- { lemma: Akzent, pos: noun, gender: m, plural: Akzente, hints: { visual: "🗣️🎵", mono: "🗣️🎵", native: "sotaque" } }
+- { lemma: Hochdeutsch, pos: noun, gender: n, hints: { visual: "🇩🇪📖", mono: "🇩🇪📖", native: "alemão padrão" } }
+- { lemma: Österreicher, pos: noun, gender: m, plural: Österreicher, forms: [Österreicherin], hints: { visual: "🇦🇹🧑", mono: "🇦🇹🧑", native: "austríaco(a)" } }
+- { lemma: österreichisch, pos: adj, hints: { visual: "🇦🇹", mono: "🇦🇹", native: "austríaco (adj.)" } }
+- { lemma: Schweizer, pos: noun, gender: m, plural: Schweizer, forms: [Schweizerin], hints: { visual: "🇨🇭🧑", mono: "🇨🇭🧑", native: "suíço(a)" } }
+- { lemma: Psychologe, pos: noun, gender: m, plural: Psychologen, forms: [Psychologin], hints: { visual: "🧠🛋️", mono: "🧠🛋️", native: "psicólogo(a)" } }
+- { lemma: Psychoanalyse, pos: noun, gender: f, hints: { visual: "🧠🛋️💭", mono: "🧠🛋️💭", native: "psicanálise" } }
+- { lemma: träumen, pos: verb, auto: false, forms: [träumen, träumst, träumt, geträumt, träumte, träumten], hints: { visual: "💭😴", mono: "💭😴", native: "sonhar" } }
+- { lemma: Heiratsantrag, pos: noun, gender: m, hints: { visual: "💍🧎", mono: "💍🧎", native: "pedido de casamento" } }
+- { lemma: Diamant, pos: noun, gender: m, plural: Diamanten, hints: { visual: "💎", mono: "💎", native: "diamante" } }
+- { lemma: Ohrring, pos: noun, gender: m, plural: Ohrringe, hints: { visual: "💎👂", mono: "💎👂", native: "brinco" } }
+- { lemma: Reiseführer, pos: noun, gender: m, plural: Reiseführer, forms: [Reiseführerin], hints: { visual: "📘🗺️", mono: "📘🗺️", native: "guia de viagem (livro ou pessoa)" } }
+- { lemma: Kutsche, pos: noun, gender: f, plural: Kutschen, hints: { visual: "🐴🛞", mono: "🐴🛞", native: "carruagem" } }
+- { lemma: Dom, pos: noun, gender: m, plural: Dome, hints: { visual: "⛪🗼", mono: "⛪🗼", native: "catedral" } }
+- { lemma: gotisch, pos: adj, hints: { visual: "⛪🔺", mono: "⛪🔺", native: "gótico" } }
+- { lemma: Barock, pos: noun, gender: m, hints: { visual: "⛪🌀✨", mono: "⛪🌀✨", native: "barroco" } }
+- { lemma: prächtig, pos: adj, hints: { visual: "✨🏰", mono: "✨🏰", native: "suntuoso, esplêndido" } }
+- { lemma: Pracht, pos: noun, gender: f, hints: { visual: "✨👑", mono: "✨👑", native: "esplendor" } }
+- { lemma: Kronleuchter, pos: noun, gender: m, plural: Kronleuchter, hints: { visual: "💡✨", mono: "💡✨", native: "lustre" } }
+- { lemma: golden, pos: adj, hints: { visual: "🟡✨", mono: "🟡✨", native: "dourado" } }
+- { lemma: Marmor, pos: noun, gender: m, hints: { visual: "⚪🪨", mono: "⚪🪨", native: "mármore" } }
+- { lemma: Säule, pos: noun, gender: f, plural: Säulen, hints: { visual: "🏛️", mono: "🏛️", native: "coluna" } }
+- { lemma: Kuppel, pos: noun, gender: f, plural: Kuppeln, hints: { visual: "🕌", mono: "🕌", native: "cúpula" } }
+- { lemma: Denkmal, pos: noun, gender: n, plural: Denkmäler, hints: { visual: "🗽", mono: "🗽", native: "monumento" } }
+- { lemma: Gasse, pos: noun, gender: f, plural: Gassen, hints: { visual: "↔️🏘️", mono: "↔️🏘️", native: "viela, ruela" } }
+- { lemma: Allee, pos: noun, gender: f, plural: Alleen, hints: { visual: "🌳🛣️🌳", mono: "🌳🛣️🌳", native: "alameda" } }
+- { lemma: Senf, pos: noun, gender: m, hints: { visual: "🌭🟡", mono: "🌭🟡", native: "mostarda" } }
+- { lemma: Gurke, pos: noun, gender: f, plural: Gurken, hints: { visual: "🥒", mono: "🥒", native: "pepino" } }
+- { lemma: Knödel, pos: noun, gender: m, plural: Knödel, hints: { visual: "⚪🍽️", mono: "⚪🍽️", native: "bolinho (de batata/pão)" } }
+- { lemma: Schnitzel, pos: noun, gender: n, plural: Schnitzel, hints: { visual: "🍖🍋", mono: "🍖🍋", native: "bife à milanesa" } }
+- { lemma: Strudel, pos: noun, gender: m, plural: Strudel, hints: { visual: "🥧🍎", mono: "🥧🍎", native: "strudel" } }
+- { lemma: Semmel, pos: noun, gender: f, plural: Semmeln, hints: { visual: "🥖", mono: "🥖", native: "pãozinho (Áustria/Baviera)" } }
+- { lemma: Aprikose, pos: noun, gender: f, plural: Aprikosen, hints: { visual: "🍑", mono: "🍑", native: "damasco" } }
+- { lemma: Pfannkuchen, pos: noun, gender: m, plural: Pfannkuchen, hints: { visual: "🥞", mono: "🥞", native: "panqueca" } }
+- { lemma: Krapfen, pos: noun, gender: m, plural: Krapfen, hints: { visual: "🍩", mono: "🍩", native: "sonho (doce frito)" } }
+- { lemma: Tänzer, pos: noun, gender: m, plural: Tänzer, forms: [Tänzerin], hints: { visual: "💃🕺", mono: "💃🕺", native: "dançarino(a)" } }
+- { lemma: Tanzschule, pos: noun, gender: f, hints: { visual: "💃🏫", mono: "💃🏫", native: "escola de dança" } }
+- { lemma: Loge, pos: noun, gender: f, plural: Logen, hints: { visual: "🎭🪑", mono: "🎭🪑", native: "camarote" } }
+- { lemma: ausverkauft, pos: adj, hints: { visual: "🎟️❌", mono: "🎟️❌", native: "esgotado" } }
+- { lemma: Zoll, pos: noun, gender: m, hints: { visual: "🛃", mono: "🛃", native: "alfândega" } }
+- { lemma: Stufe, pos: noun, gender: f, plural: Stufen, hints: { visual: "🪜", mono: "🪜", native: "degrau" } }
+- { lemma: beeindruckend, pos: adj, hints: { visual: "😮✨", mono: "😮✨", native: "impressionante" } }
+- { lemma: atemberaubend, pos: adj, hints: { visual: "😮💨", mono: "😮💨", native: "de tirar o fôlego" } }
+- { lemma: Dämmerung, pos: noun, gender: f, hints: { visual: "🌆", mono: "🌆", native: "crepúsculo" } }
+- { lemma: glänzen, pos: verb, conj: weak, hints: { visual: "✨", mono: "✨", native: "brilhar, reluzir" } }
+- { lemma: funkeln, pos: verb, conj: weak, hints: { visual: "✨💎", mono: "✨💎", native: "cintilar" } }
+- { lemma: leuchten, pos: verb, conj: weak, hints: { visual: "💡", mono: "💡", native: "iluminar, brilhar" } }
+- { lemma: kitschig, pos: adj, hints: { visual: "💖🧸", mono: "💖🧸", native: "brega, kitsch" } }
+- { lemma: Kitsch, pos: noun, gender: m, hints: { visual: "💖🧸", mono: "💖🧸", native: "kitsch, breguice" } }
+- { lemma: Klischee, pos: noun, gender: n, plural: Klischees, hints: { visual: "🎭📦", mono: "🎭📦", native: "clichê" } }
+- { lemma: überfüllt, pos: adj, hints: { visual: "👥👥👥", mono: "👥👥👥", native: "lotado" } }
+- { lemma: Schlange, pos: noun, gender: f, plural: Schlangen, hints: { visual: "🧍🧍🧍🐍", mono: "🧍🧍🧍🐍", native: "fila; cobra" } }
+- { lemma: Stadtplan, pos: noun, gender: m, plural: Stadtpläne, hints: { visual: "🗺️🏙️", mono: "🗺️🏙️", native: "mapa da cidade" } }
+- { lemma: Umweg, pos: noun, gender: m, plural: Umwege, hints: { visual: "↪️🛣️", mono: "↪️🛣️", native: "desvio, volta" } }
+- { lemma: Abkürzung, pos: noun, gender: f, plural: Abkürzungen, hints: { visual: "✂️🛣️", mono: "✂️🛣️", native: "atalho; abreviação" } }
+- { lemma: Fußgänger, pos: noun, gender: m, plural: Fußgänger, forms: [Fußgängerin], hints: { visual: "🚶", mono: "🚶", native: "pedestre" } }
+- { lemma: Nachtzug, pos: noun, gender: m, plural: Nachtzüge, hints: { visual: "🚆🌙", mono: "🚆🌙", native: "trem noturno" } }
+- { lemma: Abteil, pos: noun, gender: n, plural: Abteile, hints: { visual: "🚆🚪", mono: "🚆🚪", native: "cabine (de trem)" } }
+- { lemma: Schaffner, pos: noun, gender: m, plural: Schaffner, forms: [Schaffnerin], hints: { visual: "🚆🎫", mono: "🚆🎫", native: "cobrador (de trem)" } }
+- { lemma: Trinkgeld, pos: noun, gender: n, hints: { visual: "💶🙏", mono: "💶🙏", native: "gorjeta" } }
+- { lemma: Tradition, pos: noun, gender: f, plural: Traditionen, hints: { visual: "🏛️🔁", mono: "🏛️🔁", native: "tradição" } }
+- { lemma: traditionell, pos: adj, hints: { visual: "🏛️🔁", mono: "🏛️🔁", native: "tradicional" } }
+- { lemma: Hochzeitstag, pos: noun, gender: m, hints: { visual: "💍📅", mono: "💍📅", native: "aniversário de casamento" } }
+- { lemma: Jubiläum, pos: noun, gender: n, hints: { visual: "🎉🔢", mono: "🎉🔢", native: "aniversário (comemorativo), jubileu" } }
+- { lemma: feierlich, pos: adj, hints: { visual: "🎩✨", mono: "🎩✨", native: "solene" } }
+- { lemma: elegant, pos: adj, hints: { visual: "🎩✨", mono: "🎩✨", native: "elegante" } }
+- { lemma: Eleganz, pos: noun, gender: f, hints: { visual: "🎩✨", mono: "🎩✨", native: "elegância" } }
+- { lemma: knien, pos: verb, auto: false, forms: [knien, kniet, gekniet, kniete], hints: { visual: "🧎", mono: "🧎", native: "ajoelhar-se" } }
+# --- Kapitel 52: Wien (Grundwortschatz)
+- { lemma: Schachtel, pos: noun, gender: f, plural: Schachteln, hints: { visual: "📦🎀", mono: "📦🎀", native: "caixinha" } }
+- { lemma: Lokal, pos: noun, gender: n, plural: Lokale, hints: { visual: "🍽️🏠", mono: "🍽️🏠", native: "restaurante, bar, local" } }
+- { lemma: Gasthaus, pos: noun, gender: n, plural: Gasthäuser, hints: { visual: "🍺🍽️🏠", mono: "🍺🍽️🏠", native: "restaurante típico, taverna" } }
+- { lemma: Keks, pos: noun, gender: m, plural: Kekse, hints: { visual: "🍪", mono: "🍪", native: "biscoito" } }
+- { lemma: Wurst, pos: noun, gender: f, plural: Würste, hints: { visual: "🌭", mono: "🌭", native: "linguiça, salsicha" } }
+- { lemma: Zitrone, pos: noun, gender: f, plural: Zitronen, hints: { visual: "🍋", mono: "🍋", native: "limão-siciliano" } }
+- { lemma: Soße, pos: noun, gender: f, plural: Soßen, hints: { visual: "🥣", mono: "🥣", native: "molho" } }
+- { lemma: Nachtisch, pos: noun, gender: m, hints: { visual: "🍮", mono: "🍮", native: "sobremesa" } }
+- { lemma: Scheibe, pos: noun, gender: f, plural: Scheiben, hints: { visual: "🍞🔪", mono: "🍞🔪", native: "fatia" } }
+- { lemma: Großeltern, pos: noun, gender: pl, hints: { visual: "👴👵", mono: "👴👵", native: "avós" } }
+- { lemma: Kreis, pos: noun, gender: m, plural: Kreise, hints: { visual: "⭕", mono: "⭕", native: "círculo" } }
+- { lemma: Muster, pos: noun, gender: n, plural: Muster, hints: { visual: "🔷🔶🔷", mono: "🔷🔶🔷", native: "padrão, estampa" } }
+- { lemma: Schriftsteller, pos: noun, gender: m, plural: Schriftsteller, forms: [Schriftstellerin], hints: { visual: "✍️📚", mono: "✍️📚", native: "escritor(a)" } }
+- { lemma: Dichter, pos: noun, gender: m, plural: Dichter, forms: [Dichterin], hints: { visual: "✍️📜", mono: "✍️📜", native: "poeta" } }
+- { lemma: religiös, pos: adj, hints: { visual: "🙏", mono: "🙏", native: "religioso" } }
+- { lemma: reif, pos: adj, hints: { visual: "🍇✅", mono: "🍇✅", native: "maduro" } }
+- { lemma: blühen, pos: verb, conj: weak, hints: { visual: "🌸", mono: "🌸", native: "florescer" } }
+- { lemma: winken, pos: verb, conj: weak, hints: { visual: "👋", mono: "👋", native: "acenar" } }
+- { lemma: spazieren, pos: verb, conj: weak, hints: { visual: "🚶🌳", mono: "🚶🌳", native: "passear (a pé)" } }
+- { lemma: unfreundlich, pos: adj, hints: { visual: "😠", mono: "😠", native: "antipático, mal-educado" } }
+- { lemma: Konditor, pos: noun, gender: m, plural: Konditoren, forms: [Konditorin], hints: { visual: "🎂👨‍🍳", mono: "🎂👨‍🍳", native: "confeiteiro(a)" } }
+- { lemma: Erleichterung, pos: noun, gender: f, hints: { visual: "😮‍💨", mono: "😮‍💨", native: "alívio" } }
+- { lemma: schwindelig, pos: adj, hints: { visual: "💫😵", mono: "💫😵", native: "tonto" } }
+- { lemma: Marille, pos: noun, gender: f, plural: Marillen, hints: { visual: "🍑🇦🇹", mono: "🍑🇦🇹", native: "damasco (Áustria)" } }
+- { lemma: Palatschinke, pos: noun, gender: f, plural: Palatschinken, hints: { visual: "🥞🇦🇹", mono: "🥞🇦🇹", native: "panqueca (Áustria)" } }
+- { lemma: braten, pos: verb, conj: strong, forms: [brate, brät, brätst, { f: briet, g: [praeteritum] }, { f: gebraten, g: [perfekt_haben] }], hints: { visual: "🍳🔥", mono: "🍳🔥", native: "fritar, assar (na panela)" } }
+- { lemma: Wiener, pos: adj, auto: false, forms: [Wiener], hints: { visual: "🇦🇹🏙️", mono: "🇦🇹🏙️", native: "vienense" } }

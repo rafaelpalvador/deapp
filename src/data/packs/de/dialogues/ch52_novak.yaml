@@ -1,0 +1,27 @@
+id: ch52_novak
+start: hallo
+fallback: "Wie bitte? Das habe ich nicht verstanden. Fragen Sie mich noch einmal."
+nodes:
+  hallo:
+    npc: "Guten Tag und willkommen in der @Hofburg! Haben Sie Fragen zum Palast?"
+    options:
+      - { say: "Ja. Wer hat hier gewohnt?", next: kaiser }
+      - { say: "Wie lange haben die Kaiser hier geherrscht?", next: kaiser }
+  kaiser:
+    npc: "Die @Habsburger. Ihre Herrschaft hat fast 700 Jahre gedauert. Die Monarchie war sehr groß."
+    options:
+      - { say: "Und wer war die Kaiserin @Sisi?", next: sisi }
+      - { say: "Was wissen Sie über die Kaiserin @Elisabeth?", next: sisi }
+  sisi:
+    npc: "Sie war eine moderne Frau in einer alten Welt. Sie wollte frei sein, aber sie war nicht glücklich."
+    options:
+      - { say: "Noch eine Frage: Warum heißt das Brötchen hier Semmel?", next: woerter }
+      - { say: "Ist österreichisches Deutsch ein Dialekt?", next: woerter }
+  woerter:
+    npc: "Nein, das ist österreichisches Hochdeutsch. Wir sagen Semmel für Brötchen, Marille für Aprikose und Palatschinken für Pfannkuchen."
+    options:
+      - { say: "Das ist schön! Ich lerne gern neue Wörter.", next: ende }
+      - { say: "Und der Dialekt ist noch ganz anders, oder?", next: ende }
+  ende:
+    npc: "Genau. Deutsch ist eine große Familie mit vielen Kindern. Viel Spaß in @Wien!"
+    end: true

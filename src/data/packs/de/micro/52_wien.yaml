@@ -1,0 +1,8 @@
+id: m52_wien
+after: de_b2_ch52
+lemmas: [Riesenrad, Gondel, Heiratsantrag, Walzer, Diamant]
+paragraphs:
+  - "@Lena schreibt @Ana: „Zeig mir den Ring! Ich will alles wissen. Wo war der Heiratsantrag?“"
+  - "„Im Riesenrad in @Wien“, schreibt @Ana. „Ganz oben in der Gondel. Er hat gekniet!“"
+  - "„Und der Ring? Ist das ein Diamant?“ – „Ja, ein kleiner. Es ist der Ring von Oma @Erika.“"
+  - "„Und weißt du was? Er hat heimlich Walzer gelernt. Drei Wochen lang!“"

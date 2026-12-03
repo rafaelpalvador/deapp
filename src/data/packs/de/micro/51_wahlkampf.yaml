@@ -1,0 +1,8 @@
+id: m51_wahlkampf
+after: de_b2_ch51
+lemmas: [Stadtrat, Wahl, Kita, Stimmzettel, Demokratie]
+paragraphs:
+  - "@Elif schreibt @Ana: „Papa ist im Stadtrat! Ich kann es immer noch nicht glauben.“"
+  - "„Ich auch nicht“, schreibt @Ana. „Was war für dich das Beste an der Wahl?“"
+  - "„Als @Ahmed mit dem Stimmzettel aus dem Wahllokal gekommen ist. Er hat geweint.“"
+  - "„Und jetzt? Die erste Abstimmung?“ – „Zehn neue Kitas! Das ist Demokratie.“"

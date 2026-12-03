@@ -1,0 +1,27 @@
+id: ch51_yilmaz
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Fragen Sie mich ruhig noch einmal."
+nodes:
+  hallo:
+    npc: "Guten Tag! Ich bin @Murat @Yilmaz. Ich kandidiere für den Stadtrat. Möchten Sie ein Flugblatt?"
+    options:
+      - { say: "Gern. Warum kandidieren Sie?", next: warum }
+      - { say: "Danke. Warum wollen Sie in den Stadtrat?", next: warum }
+  warum:
+    npc: "Als Arzt sehe ich jeden Tag, was falsch läuft. Ich will nicht nur reden, ich will etwas ändern."
+    options:
+      - { say: "Was steht in Ihrem Programm?", next: programm }
+      - { say: "Was wollen Sie für den Stadtteil tun?", next: programm }
+  programm:
+    npc: "Mehr bezahlbare Wohnungen gegen die Wohnungsnot, mehr Plätze in der Kita und mehr Radwege."
+    options:
+      - { say: "Und was machen Sie gegen den Hass im Internet?", next: hass }
+      - { say: "Es gibt viele Gerüchte über Sie. Was sagen Sie dazu?", next: hass }
+  hass:
+    npc: "Ich bleibe ruhig und sage die Wahrheit. Hetze zeige ich bei der Polizei an."
+    options:
+      - { say: "Ich kann nicht wählen, aber ich helfe gern im Wahlkampf.", next: ende }
+      - { say: "Viel Glück bei der Wahl! Ich wähle Sie.", next: ende }
+  ende:
+    npc: "Danke! Demokratie ist nicht nur die Wahl. Jeder kann helfen."
+    end: true
