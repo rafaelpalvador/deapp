@@ -1,0 +1,8 @@
+id: m49_faelschung
+after: de_b2_ch49
+lemmas: [Gemälde, Fälschung, Original, Maler, Auktion, Vernissage]
+paragraphs:
+  - "@Nele schreibt @Ana: „Kommst du am Freitag zu meiner Vernissage? Ich bin so nervös!“"
+  - "„Natürlich!“, schreibt @Ana. „Frau @Weber kommt auch. Sie hat schon ein neues Kleid gekauft.“"
+  - "„Nach der Auktion und der Fälschung brauche ich gute Nachrichten“, schreibt @Nele. „Jetzt bin ich nicht mehr nur die Malerin von Kopien.“"
+  - "„Du bist eine echte Malerin“, schreibt @Ana. „Deine Gemälde sind Originale. Wie du.“"

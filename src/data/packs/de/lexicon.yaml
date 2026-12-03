@@ -3278,3 +3278,95 @@
 - { lemma: Klimaforscher, pos: noun, gender: m, plural: Klimaforscher, forms: [Klimaforscherin], hints: { visual: "🧑‍🔬🌍", mono: "🧑‍🔬🌍", native: "climatologista" } }
 - { lemma: schmelzen, pos: verb, conj: strong, forms: [schmilzt, { f: schmolz, g: [praeteritum] }, { f: geschmolzen, g: [perfekt_sein] }], hints: { visual: "🧊➡️💧", mono: "🧊➡️💧", native: "derreter" } }
 - { lemma: pflanzen, pos: verb, auto: false, forms: [pflanzen, pflanzt, gepflanzt, pflanzte, pflanzten], hints: { visual: "🌱🕳️", mono: "🌱🕳️", native: "plantar" } }
+# --- Kapitel 49: Die Fälschung
+- { lemma: Maler, pos: noun, gender: m, plural: Maler, forms: [Malerin], hints: { visual: "🧑‍🎨", mono: "🧑‍🎨", native: "pintor(a)" } }
+- { lemma: Gemälde, pos: noun, gender: n, plural: Gemälde, hints: { visual: "🖼️", mono: "🖼️", native: "pintura, quadro" } }
+- { lemma: Pinsel, pos: noun, gender: m, plural: Pinsel, hints: { visual: "🖌️", mono: "🖌️", native: "pincel" } }
+- { lemma: Rahmen, pos: noun, gender: m, plural: Rahmen, hints: { visual: "🖼️⬜", mono: "🖼️⬜", native: "moldura; quadro (contexto)" } }
+- { lemma: Signatur, pos: noun, gender: f, plural: Signaturen, hints: { visual: "✍️🖼️", mono: "✍️🖼️", native: "assinatura (de obra)" } }
+- { lemma: Original, pos: noun, gender: n, plural: Originale, cognate_en: true, hints: { visual: "🖼️✅", mono: "🖼️✅", native: "original" } }
+- { lemma: kopieren, pos: verb, conj: weak, cognate_en: true, hints: { visual: "📄➡️📄", mono: "📄➡️📄", native: "copiar" } }
+- { lemma: Fälschung, pos: noun, gender: f, plural: Fälschungen, hints: { visual: "🖼️❌", mono: "🖼️❌", native: "falsificação" } }
+- { lemma: fälschen, pos: verb, conj: weak, hints: { visual: "🖌️🎭", mono: "🖌️🎭", native: "falsificar" } }
+- { lemma: Fälscher, pos: noun, gender: m, plural: Fälscher, forms: [Fälscherin], hints: { visual: "🎭🖌️", mono: "🎭🖌️", native: "falsificador(a)" } }
+- { lemma: wertvoll, pos: adj, hints: { visual: "💎", mono: "💎", native: "valioso" } }
+- { lemma: Auktion, pos: noun, gender: f, plural: Auktionen, hints: { visual: "🔨💶", mono: "🔨💶", native: "leilão" } }
+- { lemma: versteigern, pos: verb, conj: weak, hints: { visual: "🔨💶", mono: "🔨💶", native: "leiloar" } }
+- { lemma: Galerie, pos: noun, gender: f, plural: Galerien, hints: { visual: "🖼️🏛️", mono: "🖼️🏛️", native: "galeria" } }
+- { lemma: ausstellen, pos: verb, conj: weak, separable: { prefix: aus, base: stellen }, hints: { visual: "🖼️👀", mono: "🖼️👀", native: "expor" } }
+- { lemma: Sammler, pos: noun, gender: m, plural: Sammler, forms: [Sammlerin], hints: { visual: "🖼️🖼️🧑", mono: "🖼️🖼️🧑", native: "colecionador(a)" } }
+- { lemma: Sammlung, pos: noun, gender: f, plural: Sammlungen, hints: { visual: "🖼️🖼️🖼️", mono: "🖼️🖼️🖼️", native: "coleção" } }
+- { lemma: Kunsthistoriker, pos: noun, gender: m, plural: Kunsthistoriker, forms: [Kunsthistorikerin], hints: { visual: "🖼️📚", mono: "🖼️📚", native: "historiador(a) da arte" } }
+- { lemma: Gutachten, pos: noun, gender: n, plural: Gutachten, hints: { visual: "📄🔍", mono: "📄🔍", native: "laudo, parecer técnico" } }
+- { lemma: Stil, pos: noun, gender: m, plural: Stile, hints: { visual: "🎨✨", mono: "🎨✨", native: "estilo" } }
+- { lemma: Epoche, pos: noun, gender: f, plural: Epochen, hints: { visual: "📜⏳", mono: "📜⏳", native: "época" } }
+- { lemma: Porträt, pos: noun, gender: n, plural: Porträts, cognate_en: true, hints: { visual: "🖼️👩", mono: "🖼️👩", native: "retrato" } }
+- { lemma: Skulptur, pos: noun, gender: f, plural: Skulpturen, cognate_en: true, hints: { visual: "🗿", mono: "🗿", native: "escultura" } }
+- { lemma: Statue, pos: noun, gender: f, plural: Statuen, cognate_en: true, hints: { visual: "🗽", mono: "🗽", native: "estátua" } }
+- { lemma: Zeichnung, pos: noun, gender: f, plural: Zeichnungen, hints: { visual: "✏️🖼️", mono: "✏️🖼️", native: "desenho" } }
+- { lemma: zeichnen, pos: verb, auto: false, forms: [zeichnen, zeichne, zeichnest, zeichnet, gezeichnet, zeichnete, zeichneten], hints: { visual: "✏️", mono: "✏️", native: "desenhar" } }
+- { lemma: Skizze, pos: noun, gender: f, plural: Skizzen, hints: { visual: "✏️〰️", mono: "✏️〰️", native: "esboço" } }
+- { lemma: Perspektive, pos: noun, gender: f, plural: Perspektiven, cognate_en: true, hints: { visual: "👁️📐", mono: "👁️📐", native: "perspectiva" } }
+- { lemma: Kontrast, pos: noun, gender: m, plural: Kontraste, cognate_en: true, hints: { visual: "⚫⚪", mono: "⚫⚪", native: "contraste" } }
+- { lemma: abstrakt, pos: adj, cognate_en: true, hints: { visual: "🟥🔵〰️", mono: "🟥🔵〰️", native: "abstrato" } }
+- { lemma: realistisch, pos: adj, cognate_en: true, hints: { visual: "📷🖼️", mono: "📷🖼️", native: "realista" } }
+- { lemma: klassisch, pos: adj, hints: { visual: "🏛️🎻", mono: "🏛️🎻", native: "clássico" } }
+- { lemma: kreativ, pos: adj, cognate_en: true, hints: { visual: "💡🎨", mono: "💡🎨", native: "criativo" } }
+- { lemma: Kreativität, pos: noun, gender: f, hints: { visual: "💡🎨", mono: "💡🎨", native: "criatividade" } }
+- { lemma: Fantasie, pos: noun, gender: f, hints: { visual: "🦄💭", mono: "🦄💭", native: "imaginação, fantasia" } }
+- { lemma: Inspiration, pos: noun, gender: f, cognate_en: true, hints: { visual: "💡✨", mono: "💡✨", native: "inspiração" } }
+- { lemma: Meisterwerk, pos: noun, gender: n, plural: Meisterwerke, hints: { visual: "🖼️🏆", mono: "🖼️🏆", native: "obra-prima" } }
+- { lemma: Atelier, pos: noun, gender: n, plural: Ateliers, hints: { visual: "🎨🏠", mono: "🎨🏠", native: "ateliê" } }
+- { lemma: Erbstück, pos: noun, gender: n, plural: Erbstücke, hints: { visual: "👵🎁", mono: "👵🎁", native: "herança (objeto de família)" } }
+- { lemma: Nachlass, pos: noun, gender: m, hints: { visual: "📦⚰️", mono: "📦⚰️", native: "espólio" } }
+- { lemma: Vorfahr, pos: noun, gender: m, plural: Vorfahren, hints: { visual: "👴🌳", mono: "👴🌳", native: "antepassado" } }
+- { lemma: Käufer, pos: noun, gender: m, plural: Käufer, forms: [Käuferin], hints: { visual: "🛒🧑", mono: "🛒🧑", native: "comprador(a)" } }
+- { lemma: Katalog, pos: noun, gender: m, plural: Kataloge, hints: { visual: "📖🖼️", mono: "📖🖼️", native: "catálogo" } }
+- { lemma: Herkunft, pos: noun, gender: f, hints: { visual: "🌍➡️", mono: "🌍➡️", native: "origem, procedência" } }
+- { lemma: Eigentümer, pos: noun, gender: m, plural: Eigentümer, forms: [Eigentümerin], hints: { visual: "🏠🔑", mono: "🏠🔑", native: "proprietário(a)" } }
+- { lemma: Diebstahl, pos: noun, gender: m, hints: { visual: "🦹💰", mono: "🦹💰", native: "roubo, furto" } }
+- { lemma: Versteck, pos: noun, gender: n, hints: { visual: "🙈📦", mono: "🙈📦", native: "esconderijo" } }
+- { lemma: enthüllen, pos: verb, conj: weak, hints: { visual: "🎭➡️😮", mono: "🎭➡️😮", native: "revelar" } }
+- { lemma: Rätsel, pos: noun, gender: n, plural: Rätsel, hints: { visual: "🧩❓", mono: "🧩❓", native: "enigma" } }
+- { lemma: Hinweis, pos: noun, gender: m, plural: Hinweise, hints: { visual: "👉🔍", mono: "👉🔍", native: "pista, indicação" } }
+- { lemma: Öl, pos: noun, gender: n, hints: { visual: "🫒💧", mono: "🫒💧", native: "óleo" } }
+- { lemma: Ölfarbe, pos: noun, gender: f, plural: Ölfarben, hints: { visual: "🎨🫒", mono: "🎨🫒", native: "tinta a óleo" } }
+- { lemma: Aquarell, pos: noun, gender: n, plural: Aquarelle, hints: { visual: "🎨💧", mono: "🎨💧", native: "aquarela" } }
+- { lemma: staubig, pos: adj, hints: { visual: "💨🕸️", mono: "💨🕸️", native: "empoeirado" } }
+- { lemma: Leiter, pos: noun, gender: f, hints: { visual: "🪜", mono: "🪜", native: "escada (de mão)" } }
+- { lemma: Gier, pos: noun, gender: f, hints: { visual: "🤑", mono: "🤑", native: "ganância" } }
+- { lemma: gierig, pos: adj, hints: { visual: "🤑", mono: "🤑", native: "ganancioso" } }
+- { lemma: pleite, pos: adj, auto: false, forms: [pleite], hints: { visual: "💸0️⃣", mono: "💸0️⃣", native: "falido, sem dinheiro" } }
+- { lemma: Handwerker, pos: noun, gender: m, plural: Handwerker, hints: { visual: "🧑‍🔧🔨", mono: "🧑‍🔧🔨", native: "artesão, operário (reformas)" } }
+- { lemma: Schätzung, pos: noun, gender: f, plural: Schätzungen, hints: { visual: "🤔💶", mono: "🤔💶", native: "estimativa" } }
+- { lemma: folgen, pos: verb, auto: false, forms: [folgen, folgt, folgst, gefolgt, folgte, folgten], hints: { visual: "🚶➡️🚶", mono: "🚶➡️🚶", native: "seguir" } }
+- { lemma: enden, pos: verb, auto: false, forms: [enden, endet, endete, endeten, geendet], hints: { visual: "🏁", mono: "🏁", native: "terminar, acabar" } }
+- { lemma: bestellen, pos: verb, conj: weak, hints: { visual: "🧾☕", mono: "🧾☕", native: "pedir, encomendar" } }
+- { lemma: gelten, pos: verb, conj: strong, forms: [gilt, { f: galt, g: [praeteritum] }, { f: gegolten, g: [perfekt_haben] }], hints: { visual: "✅📜", mono: "✅📜", native: "valer; ser considerado" } }
+- { lemma: klauen, pos: verb, conj: weak, hints: { visual: "🦝👜", mono: "🦝👜", native: "roubar, surrupiar" } }
+- { lemma: kapieren, pos: verb, conj: weak, hints: { visual: "💡👌", mono: "💡👌 = verstehen", native: "sacar, entender" } }
+- { lemma: schnappen, pos: verb, conj: weak, hints: { visual: "🫳💨", mono: "🫳💨", native: "agarrar; pegar (alguém)" } }
+- { lemma: irgendjemand, pos: pron, auto: false, forms: [irgendjemand, irgendjemanden, irgendjemandem], hints: { visual: "❓🧑", mono: "❓🧑", native: "alguém (qualquer)" } }
+- { lemma: irgendwelche, pos: pron, auto: false, forms: [irgendwelche, irgendwelchen, irgendwelcher], hints: { visual: "❓📦📦", mono: "❓📦📦", native: "quaisquer, alguns" } }
+- { lemma: derjenige, pos: pron, auto: false, forms: [derjenige, diejenige, dasjenige, diejenigen, denjenigen, demjenigen, derjenigen], hints: { visual: "👉🧑", mono: "👉🧑", native: "aquele (que)" } }
+- { lemma: abgesehen, pos: adv, hints: { visual: "➖👉", mono: "➖👉", native: "(abgesehen von) tirando, exceto" } }
+- { lemma: Zugang, pos: noun, gender: m, hints: { visual: "🚪🔑", mono: "🚪🔑", native: "acesso" } }
+- { lemma: Wesen, pos: noun, gender: n, plural: Wesen, hints: { visual: "🧚", mono: "🧚", native: "ser, criatura; natureza" } }
+- { lemma: Meister, pos: noun, gender: m, plural: Meister, forms: [Meisterin], hints: { visual: "🏆🧑‍🎨", mono: "🏆🧑‍🎨", native: "mestre" } }
+- { lemma: erpressen, pos: verb, conj: weak, hints: { visual: "📩💰😨", mono: "📩💰😨", native: "chantagear" } }
+- { lemma: Erpressung, pos: noun, gender: f, hints: { visual: "📩💰😨", mono: "📩💰😨", native: "chantagem" } }
+- { lemma: bestechen, pos: verb, conj: strong, forms: [besticht, { f: bestach, g: [praeteritum] }, { f: bestochen, g: [perfekt_haben] }], hints: { visual: "💶🤫", mono: "💶🤫", native: "subornar" } }
+- { lemma: täuschen, pos: verb, conj: weak, hints: { visual: "🎭👀", mono: "🎭👀", native: "enganar" } }
+- { lemma: Täuschung, pos: noun, gender: f, hints: { visual: "🎭", mono: "🎭", native: "engano, ilusão" } }
+- { lemma: vertraulich, pos: adj, hints: { visual: "🤫📄", mono: "🤫📄", native: "confidencial" } }
+- { lemma: Misstrauen, pos: noun, gender: n, hints: { visual: "🤨", mono: "🤨", native: "desconfiança" } }
+- { lemma: eröffnen, pos: verb, conj: weak, hints: { visual: "✂️🎀", mono: "✂️🎀", native: "inaugurar, abrir" } }
+- { lemma: Vernissage, pos: noun, gender: f, hints: { visual: "🖼️🥂", mono: "🖼️🥂", native: "vernissage" } }
+- { lemma: Kritik, pos: noun, gender: f, hints: { visual: "📝👎", mono: "📝👎", native: "crítica" } }
+- { lemma: Kritiker, pos: noun, gender: m, plural: Kritiker, forms: [Kritikerin], hints: { visual: "🧐📝", mono: "🧐📝", native: "crítico(a)" } }
+- { lemma: kritisieren, pos: verb, conj: weak, hints: { visual: "👉👎", mono: "👉👎", native: "criticar" } }
+- { lemma: loben, pos: verb, conj: weak, hints: { visual: "👏😊", mono: "👏😊", native: "elogiar" } }
+- { lemma: Lob, pos: noun, gender: n, hints: { visual: "👏", mono: "👏", native: "elogio" } }
+- { lemma: bewundern, pos: verb, conj: weak, hints: { visual: "😍👏", mono: "😍👏", native: "admirar" } }
+- { lemma: Bewunderung, pos: noun, gender: f, hints: { visual: "😍", mono: "😍", native: "admiração" } }
+- { lemma: Verkäufer, pos: noun, gender: m, plural: Verkäufer, forms: [Verkäuferin], hints: { visual: "🧑‍💼💶", mono: "🧑‍💼💶 kaufen ↔ verkaufen", native: "vendedor(a)" } }

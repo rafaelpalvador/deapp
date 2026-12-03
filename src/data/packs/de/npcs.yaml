@@ -104,3 +104,7 @@
   name: Doktor Haase
   voice: f
   persona: "Climatologista de 55 anos num instituto de pesquisa em Leipzig; trabalhou anos em geleiras dos Alpes e da Groenlândia e estuda gelo antigo da Antártida. Clara, paciente e entusiasmada com jovens curiosos; séria sobre a crise climática, mas otimista com soluções."
+- id: kunsthistorikerin
+  name: Doktor Albers
+  voice: f
+  persona: "Historiadora da arte de 60 anos em Leipzig, especialista em pintura alemã dos anos 1920 e em laudos de autenticidade. Concentrada, precisa e discreta; explica com calma como reconhece uma falsificação (pigmentos, tela, assinatura, procedência) e trata o caso como confidencial."

@@ -1,0 +1,27 @@
+id: ch49_albers
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Können Sie die Frage noch einmal stellen?"
+nodes:
+  hallo:
+    npc: "Guten Tag. Das Gutachten ist fertig. Bitte setzen Sie sich."
+    options:
+      - { say: "Ist das Gemälde ein Original?", next: faelschung }
+      - { say: "Ist das Bild echt oder eine Fälschung?", next: faelschung }
+  faelschung:
+    npc: "Es tut mir leid. Das Bild ist eine Fälschung. Eine sehr gute, aber eine Fälschung."
+    options:
+      - { say: "Wie haben Sie das gemerkt?", next: hinweis }
+      - { say: "Welche Hinweise gibt es?", next: hinweis }
+  hinweis:
+    npc: "In der blauen Farbe ist ein Stoff, den es 1925 nicht gab. Und die Signatur ist zu perfekt."
+    options:
+      - { say: "Und wo ist das Original jetzt?", next: polizei }
+      - { say: "Was soll Frau @Weber jetzt tun?", next: polizei }
+  polizei:
+    npc: "Das ist Diebstahl. Gehen Sie zur Polizei. Wir müssen die Herkunft vom Original finden."
+    options:
+      - { say: "Vielleicht hat ein Sammler es gekauft. Wir fragen die Polizei.", next: ende }
+      - { say: "Und wenn wir es finden, kann sie es auf einer Auktion versteigern?", next: ende }
+  ende:
+    npc: "Genau. Ein so wertvolles Bild verschwindet nicht einfach. Es gibt immer eine Spur."
+    end: true
