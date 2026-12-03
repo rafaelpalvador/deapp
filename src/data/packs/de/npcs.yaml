@@ -92,3 +92,15 @@
   name: Kapitän Behrens
   voice: m
   persona: "Capitão aposentado de 76 anos em Hiddensee, navegou 40 anos por todos os mares. Calmo, lacônico, com humor seco do norte; ama o mar, respeita o tempo e se preocupa com o plástico e a proteção da costa."
+- id: dirigentin
+  name: Frau Albrecht
+  voice: f
+  persona: "Maestrina de 58 anos da orquestra do Gewandhaus e tia do Lukas. Pequena, de cabelos grisalhos curtos e risada alta; calorosa, direta e cheia de humor. Fala de música com paixão e dá conselhos práticos sobre o nervosismo de palco."
+- id: trainerin
+  name: Frau Pohl
+  voice: f
+  persona: "Treinadora de corrida de 63 anos num clube de Leipzig; correu pela RDA na Olimpíada de Seul em 1988 e ficou em quarto lugar. Baixinha, severa e lacônica, sempre com um cronômetro na mão; elogia pouco, mas se importa muito com os atletas amadores."
+- id: forscherin
+  name: Doktor Haase
+  voice: f
+  persona: "Climatologista de 55 anos num instituto de pesquisa em Leipzig; trabalhou anos em geleiras dos Alpes e da Groenlândia e estuda gelo antigo da Antártida. Clara, paciente e entusiasmada com jovens curiosos; séria sobre a crise climática, mas otimista com soluções."

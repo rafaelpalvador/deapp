@@ -438,7 +438,8 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 - Situação na v0.17 (1.604 lemas, 5.557 formas): 85 % dos tokens falados; 95 % das 500 formas mais comuns, 91 % das 1000, 82 % das 2000, 53 % das 5000.
 - Situação na v0.18 (1.944 lemas, 6.653 formas): 86 % dos tokens falados; 95 % das 500 formas mais comuns, 92 % das 1000, 85 % das 2000, 57 % das 5000.
 - Situação na v0.19 (2.283 lemas, 7.798 formas): 86,7 % dos tokens falados; 95 % das 500 formas mais comuns, 92 % das 1000, 86 % das 2000.
-- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~11 capítulos de ~100 lemas para chegar a ~3.500 lemas.
+- Situação na v0.20 (2.688 lemas, 9.121 formas): 87,7 % dos tokens falados; 96 % das 500 formas mais comuns, 93 % das 1000, 87 % das 2000, 67 % das 5000.
+- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~7 capítulos de ~110 lemas para chegar a ~3.500 lemas.
 - Por isso o vocabulário cresce em três frentes: (1) capítulos B2 escolhidos pelas lacunas do `vocab-audit` (30–40 lemas cada, priorizando as palavras mais frequentes que faltam); (2) formas novas de lemas já conhecidos (contrações, imperativos, flexões), que não custam cobertura; (3) leitura extra gerada pela IA (`lintGenerated`) para reciclar.
 
 ---
@@ -590,6 +591,14 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Capítulos 41 (*Die Kündigung*: automação, greve, requalificação e entrevista de emprego — *Roboter, Gewerkschaft, Umschulung, Vorstellungsgespräch, je… desto*), 42 (*Die Diagnose*: câncer do avô Werner, cirurgia, quimioterapia e luto — *Behandlung, Operation, Nebenwirkung, Beerdigung, Trauer*), 43 (*Der Prozess*: julgamento da quadrilha do golpe — *Anklage, Urteil, Bewährung, verteidigen, Gerechtigkeit*) e 44 (*Die Insel*: férias em Rügen e Hiddensee — *Küste, Fähre, Leuchtturm, segeln, Nebel, verirren*), com NPCs `personalchefin` e `kapitaen`.
 - Lemas que vinham sendo adiados por falta de ocasião (*dritte, vorne, dazu, Kasse, bereit, neun, herein, Nähe, herum, darin, drinnen, passen, Folge, halt, Mittag, bauen*) foram finalmente ensinados; comparativos e superlativos comuns (*älter, jünger, größte, schlimmste…*) viraram formas dos adjetivos.
 - Resultado: 1.944 → 2.283 lemas; 86 % → 86,7 % dos tokens do alemão falado (§10.2).
+
+### Fase 20: B2 — música, esporte, relações e ciência
+
+- Capítulos 45 (*Das Konzert*: a banda de Jonas, a orquestra do Gewandhaus, a Thomaskirche e o festival — *Orchester, Lampenfieber, Zugabe, auftreten, komponieren*), 46 (*Der Marathon*: treino, dieta, lesão e a maratona de Leipzig pelo avô Werner — *Training, Ausdauer, Krampf, durchhalten, anfeuern*), 47 (*Die Trennung*: a separação dos vizinhos Kaya, a filha Mia some, ciúme e reconciliação — *Scheidung, Sorgerecht, Eifersucht, Missverständnis, versöhnen*) e 48 (*Das Labor*: a turma de Lukas num instituto de pesquisa do clima — *Forschung, Gletscher, Meeresspiegel, Prognose, nachhaltig*), com NPCs `dirigentin`, `trainerin` e `forscherin`.
+- Além do tema, cada capítulo ensina palavras de alta frequência que faltavam: advérbios (*absolut, dauernd, neulich, heutzutage, ausgerechnet, einerseits/andererseits*), pronomes interrogativos (*weshalb, womit, wovon, woran*), partículas de direção (*hin, her, ab, fort, heraus, hinaus, dahin*), verbos comuns (*bieten, wirken, erscheinen, vermeiden, zwingen, erfüllen, verursachen, existieren, klappen*) e adjetivos (*großzügig, vernünftig, notwendig, sinnlos, komplex, extrem*).
+- Verbos separáveis muito usados nos capítulos antigos de forma separada (*zurückkommen, aufmachen, ausgehen, kennenlernen*) ficaram de fora do léxico para não quebrar o texto já existente; *streiten* passou a ser ensinado no capítulo 33, onde já aparecia.
+- Continuidade: o baterista adulto da banda se chama Timo (Emre é o filho de 5 anos dos vizinhos Yilmaz) e Lena, casada com Felix desde o capítulo 33, conta do primeiro casamento na Polônia.
+- Resultado: 2.283 → 2.688 lemas; 86,7 % → 87,7 % dos tokens do alemão falado e 86 % → 87 % das 2000 formas mais comuns (§10.2).
 
 ---
 

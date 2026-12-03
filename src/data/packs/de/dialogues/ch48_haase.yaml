@@ -1,0 +1,27 @@
+id: ch48_haase
+start: hallo
+fallback: "Interessante Frage, aber ich habe sie nicht ganz verstanden. Noch einmal?"
+nodes:
+  hallo:
+    npc: "Willkommen im Institut! Haben Sie eine Frage an die Wissenschaft?"
+    options:
+      - { say: "Ja! Woran forschen Sie genau?", next: forschung }
+      - { say: "Was messen Sie hier im Labor?", next: forschung }
+  forschung:
+    npc: "Ich untersuche Gletscher und sehr altes Eis. Im Eis ist Luft aus 800000 Jahren."
+    options:
+      - { say: "Und was zeigen Ihre Messungen?", next: kueste }
+      - { say: "Wie schnell schmelzen die Gletscher in den @Alpen?", next: kueste }
+  kueste:
+    npc: "Leider sehr schnell. Das Wasser geht ins Meer, und der Meeresspiegel steigt."
+    options:
+      - { say: "Meine Familie wohnt in @Recife, direkt an der Küste. Ist das gefährlich?", next: tun }
+      - { say: "Gibt es dann mehr Überschwemmungen an der Küste?", next: tun }
+  tun:
+    npc: "Ja, die Gefahr ist groß. Aber wir können noch viel ändern."
+    options:
+      - { say: "Was kann ich selbst tun? Weniger Energie verbrauchen?", next: ende }
+      - { say: "Ich will nachhaltiger leben: weniger Fleisch, mehr Rad.", next: ende }
+  ende:
+    npc: "Genau. Technologie allein reicht nicht. Wir müssen auch unser Leben ändern."
+    end: true

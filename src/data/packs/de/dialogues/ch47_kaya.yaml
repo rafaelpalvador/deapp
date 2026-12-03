@@ -1,0 +1,27 @@
+id: ch47_kaya
+start: hallo
+fallback: "Entschuldigung, ich bin heute nicht ganz da. Was haben Sie gesagt?"
+nodes:
+  hallo:
+    npc: "Ach, @Ana. Entschuldigung, ich sitze hier einfach auf der Treppe."
+    options:
+      - { say: "Ist alles in Ordnung, Herr @Kaya? Sie sehen traurig aus.", next: trennung }
+      - { say: "Kein Problem. Was ist passiert?", next: trennung }
+  trennung:
+    npc: "Meine Frau und ich haben uns getrennt. Nach 15 Jahren."
+    options:
+      - { say: "Oh, das tut mir leid. Wollen Sie sich scheiden lassen?", next: mia }
+      - { say: "Oh nein. Das ist bestimmt eine schwere Zeit für Sie.", next: mia }
+  mia:
+    npc: "Ja. Und @Mia ist mitten in der Pubertät. Ich weiß nicht, wie sie damit umgeht."
+    options:
+      - { say: "Sie braucht jetzt viel Rücksicht. Und Eltern, die nicht vor ihr streiten.", next: hilfe }
+      - { say: "Vielleicht hilft ein Therapeut, für die ganze Familie.", next: hilfe }
+  hilfe:
+    npc: "Sie haben recht. Wir müssen einen Kompromiss finden. Für @Mia."
+    options:
+      - { say: "Wenn Sie irgendetwas brauchen, ich wohne direkt nebenan.", next: ende }
+      - { say: "Ich habe auch gerade Streit mit @Lukas. Liebe ist nicht leicht.", next: ende }
+  ende:
+    npc: "Danke, @Ana. Ein Streit ist nicht das Ende. Schweigen ist das Ende."
+    end: true
