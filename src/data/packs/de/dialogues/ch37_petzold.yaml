@@ -1,0 +1,27 @@
+id: ch37_petzold
+start: hallo
+fallback: "Langsam, langsam. Erzählen Sie noch einmal, ganz ruhig."
+nodes:
+  hallo:
+    npc: "Was machen Sie denn hier, mitten in der Nacht? Sie sind ja ganz nass!"
+    options:
+      - { say: "Wir brauchen Hilfe! Wir haben uns im Gewitter verlaufen.", next: freund }
+      - { say: "Bitte helfen Sie uns! Im Wald ist ein Notfall.", next: freund }
+  freund:
+    npc: "Ganz ruhig. Was ist passiert? Sind Sie allein?"
+    options:
+      - { say: "Nein, unser Freund ist noch oben im Wald. Er hat sich am Knöchel verletzt.", next: wo }
+      - { say: "Unser Freund ist gefallen. Er kann nicht laufen. Seine Frau ist bei ihm.", next: wo }
+  wo:
+    npc: "Wo genau ist er? Zeigen Sie es mir auf der Karte."
+    options:
+      - { say: "Hier, unter den Felsen, nicht weit von dem alten Weg.", next: telefon }
+      - { say: "Ich glaube, hier. Wir sind eine Stunde nach Süden gegangen.", next: telefon }
+  telefon:
+    npc: "Ich kenne die Stelle. Haben Sie schon die Rettung gerufen?"
+    options:
+      - { say: "Nein, wir hatten kein Netz. Haben Sie ein Telefon?", next: ende }
+      - { say: "Das ging nicht. Im Tal gibt es keinen Empfang.", next: ende }
+  ende:
+    npc: "Ich rufe sofort die @Bergwacht. Dann nehme ich ein Seil und eine Lampe, und wir gehen zusammen hinauf."
+    end: true

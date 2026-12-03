@@ -2179,3 +2179,106 @@
 - { lemma: arbeitslos, pos: adj, hints: { visual: "🚫💼", mono: "🚫💼 = ohne Arbeit", native: "desempregado" } }
 - { lemma: wirtschaftlich, pos: adj, hints: { visual: "🏭💶", mono: "🏭💶", native: "econômico" } }
 - { lemma: regelmäßig, pos: adj, hints: { visual: "🔁📅", mono: "🔁📅", native: "regular, regularmente" } }
+
+# --- Kapitel 37 (Das Gewitter)
+- { lemma: Natur, pos: noun, gender: f, hints: { visual: "🌳🏞️", mono: "🌳🏞️", native: "natureza" } }
+- { lemma: Erde, pos: noun, gender: f, hints: { visual: "🌍🟤", mono: "🌍🟤", native: "terra, Terra" } }
+- { lemma: Feuer, pos: noun, gender: n, hints: { visual: "🔥", mono: "🔥", native: "fogo" } }
+- { lemma: Wolke, pos: noun, gender: f, plural: Wolken, hints: { visual: "☁️", mono: "☁️", native: "nuvem" } }
+- { lemma: Kuh, pos: noun, gender: f, plural: Kühe, hints: { visual: "🐄", mono: "🐄", native: "vaca" } }
+- { lemma: Berg, pos: noun, gender: m, plural: Berge, hints: { visual: "⛰️", mono: "⛰️", native: "montanha" } }
+- { lemma: Vogel, pos: noun, gender: m, auto: false, lemmaForm: false, forms: [Vögel, Vögeln], hints: { visual: "🐦", mono: "🐦", native: "pássaro" } }
+- { lemma: Gras, pos: noun, gender: n, hints: { visual: "🌱", mono: "🌱", native: "grama" } }
+- { lemma: Mond, pos: noun, gender: m, hints: { visual: "🌙", mono: "🌙", native: "lua" } }
+- { lemma: Kilometer, pos: noun, gender: m, plural: Kilometer, cognate_en: true, hints: { visual: "📏🛣️", mono: "📏🛣️", native: "quilômetro" } }
+- { lemma: Meter, pos: noun, gender: m, plural: Meter, cognate_en: true, hints: { visual: "📏", mono: "📏", native: "metro" } }
+- { lemma: Hütte, pos: noun, gender: f, plural: Hütten, hints: { visual: "🛖", mono: "🛖", native: "cabana, refúgio" } }
+- { lemma: Fahrt, pos: noun, gender: f, plural: Fahrten, hints: { visual: "🚆➡️", mono: "🚆➡️", native: "viagem, trajeto" } }
+- { lemma: Gebiet, pos: noun, gender: n, plural: Gebiete, hints: { visual: "🗺️", mono: "🗺️", native: "região, área" } }
+- { lemma: Norden, pos: noun, gender: m, hints: { visual: "🧭⬆️", mono: "🧭⬆️", native: "norte" } }
+- { lemma: Süden, pos: noun, gender: m, hints: { visual: "🧭⬇️", mono: "🧭⬇️", native: "sul" } }
+- { lemma: Dunkelheit, pos: noun, gender: f, hints: { visual: "🌑", mono: "🌑", native: "escuridão" } }
+- { lemma: Gewitter, pos: noun, gender: n, plural: Gewitter, hints: { visual: "⛈️", mono: "⛈️", native: "tempestade (com raios)" } }
+- { lemma: Blitz, pos: noun, gender: m, plural: Blitze, hints: { visual: "⚡", mono: "⚡", native: "raio, relâmpago" } }
+- { lemma: Donner, pos: noun, gender: m, hints: { visual: "🔊⛈️", mono: "🔊⛈️", native: "trovão" } }
+- { lemma: Nebel, pos: noun, gender: m, hints: { visual: "🌫️", mono: "🌫️", native: "neblina" } }
+- { lemma: Felsen, pos: noun, gender: m, plural: Felsen, hints: { visual: "🪨⛰️", mono: "🪨⛰️", native: "rocha, penhasco" } }
+- { lemma: Pfad, pos: noun, gender: m, plural: Pfade, hints: { visual: "🥾〰️", mono: "🥾〰️ = ein kleiner Weg", native: "trilha" } }
+- { lemma: Gipfel, pos: noun, gender: m, plural: Gipfel, hints: { visual: "🏔️🔝", mono: "🏔️🔝", native: "cume, topo" } }
+- { lemma: Tal, pos: noun, gender: n, plural: Täler, hints: { visual: "🏞️⬇️", mono: "🏞️⬇️", native: "vale" } }
+- { lemma: Ufer, pos: noun, gender: n, plural: Ufer, hints: { visual: "🏞️🌊", mono: "🏞️🌊", native: "margem" } }
+- { lemma: Welle, pos: noun, gender: f, plural: Wellen, hints: { visual: "🌊", mono: "🌊", native: "onda" } }
+- { lemma: Schiff, pos: noun, gender: n, plural: Schiffe, hints: { visual: "🛳️", mono: "🛳️", native: "navio, barco" } }
+- { lemma: Kapitän, pos: noun, gender: m, plural: Kapitäne, hints: { visual: "👨‍✈️🛳️", mono: "👨‍✈️🛳️", native: "capitão" } }
+- { lemma: Bord, pos: noun, gender: m, hints: { visual: "🛳️🧍", mono: "🛳️🧍", native: "bordo (an Bord = a bordo)" } }
+- { lemma: Zelt, pos: noun, gender: n, plural: Zelte, hints: { visual: "⛺", mono: "⛺", native: "barraca" } }
+- { lemma: Rucksack, pos: noun, gender: m, plural: Rucksäcke, hints: { visual: "🎒", mono: "🎒", native: "mochila" } }
+- { lemma: Kompass, pos: noun, gender: m, plural: Kompasse, hints: { visual: "🧭", mono: "🧭", native: "bússola" } }
+- { lemma: Seil, pos: noun, gender: n, plural: Seile, hints: { visual: "🪢", mono: "🪢", native: "corda" } }
+- { lemma: Taschenlampe, pos: noun, gender: f, plural: Taschenlampen, hints: { visual: "🔦", mono: "🔦", native: "lanterna" } }
+- { lemma: Holz, pos: noun, gender: n, hints: { visual: "🪵", mono: "🪵", native: "madeira, lenha" } }
+- { lemma: Ast, pos: noun, gender: m, plural: Äste, hints: { visual: "🌳🦴", mono: "🌳🦴", native: "galho" } }
+- { lemma: Blatt, pos: noun, gender: n, plural: Blätter, hints: { visual: "🍃📄", mono: "🍃📄", native: "folha" } }
+- { lemma: Hirsch, pos: noun, gender: m, plural: Hirsche, hints: { visual: "🦌", mono: "🦌", native: "cervo" } }
+- { lemma: Fuchs, pos: noun, gender: m, plural: Füchse, hints: { visual: "🦊", mono: "🦊", native: "raposa" } }
+- { lemma: Mücke, pos: noun, gender: f, plural: Mücken, hints: { visual: "🦟", mono: "🦟", native: "mosquito" } }
+- { lemma: Pilz, pos: noun, gender: m, plural: Pilze, hints: { visual: "🍄", mono: "🍄", native: "cogumelo" } }
+- { lemma: Beere, pos: noun, gender: f, plural: Beeren, hints: { visual: "🫐", mono: "🫐", native: "fruta silvestre, baga" } }
+- { lemma: Wanderung, pos: noun, gender: f, plural: Wanderungen, hints: { visual: "🥾⛰️", mono: "🥾⛰️", native: "caminhada, trilha" } }
+- { lemma: Stille, pos: noun, gender: f, hints: { visual: "🤫🌲", mono: "🤫🌲", native: "silêncio" } }
+- { lemma: Geruch, pos: noun, gender: m, plural: Gerüche, hints: { visual: "👃", mono: "👃", native: "cheiro" } }
+- { lemma: Duft, pos: noun, gender: m, plural: Düfte, hints: { visual: "👃🌸", mono: "👃🌸", native: "aroma, perfume" } }
+- { lemma: Geschmack, pos: noun, gender: m, hints: { visual: "👅", mono: "👅", native: "gosto, sabor" } }
+- { lemma: Echo, pos: noun, gender: n, cognate_en: true, hints: { visual: "🗣️🔁", mono: "🗣️🔁", native: "eco" } }
+- { lemma: Sicht, pos: noun, gender: f, hints: { visual: "👀🌫️", mono: "👀🌫️", native: "visibilidade, vista" } }
+- { lemma: Aussicht, pos: noun, gender: f, plural: Aussichten, hints: { visual: "🏔️👀", mono: "🏔️👀", native: "vista, panorama" } }
+- { lemma: Landschaft, pos: noun, gender: f, plural: Landschaften, hints: { visual: "🏞️", mono: "🏞️", native: "paisagem" } }
+- { lemma: Umgebung, pos: noun, gender: f, hints: { visual: "🗺️🔄", mono: "🗺️🔄", native: "arredores" } }
+- { lemma: Bauer, pos: noun, gender: m, plural: Bauern, forms: [Bäuerin], hints: { visual: "👨‍🌾", mono: "👨‍🌾", native: "agricultor, fazendeiro" } }
+- { lemma: Wiese, pos: noun, gender: f, plural: Wiesen, hints: { visual: "🌼🌱", mono: "🌼🌱", native: "prado, campo" } }
+- { lemma: Schaf, pos: noun, gender: n, plural: Schafe, hints: { visual: "🐑", mono: "🐑", native: "ovelha" } }
+- { lemma: Ziege, pos: noun, gender: f, plural: Ziegen, hints: { visual: "🐐", mono: "🐐", native: "cabra" } }
+- { lemma: Huhn, pos: noun, gender: n, plural: Hühner, hints: { visual: "🐔", mono: "🐔", native: "galinha" } }
+- { lemma: Jäger, pos: noun, gender: m, plural: Jäger, hints: { visual: "🏹🌲", mono: "🏹🌲", native: "caçador" } }
+- { lemma: Rettung, pos: noun, gender: f, hints: { visual: "🛟", mono: "🛟", native: "resgate, salvação" } }
+- { lemma: Hubschrauber, pos: noun, gender: m, plural: Hubschrauber, hints: { visual: "🚁", mono: "🚁", native: "helicóptero" } }
+- { lemma: Notfall, pos: noun, gender: m, plural: Notfälle, hints: { visual: "🆘", mono: "🆘", native: "emergência" } }
+- { lemma: Akku, pos: noun, gender: m, plural: Akkus, hints: { visual: "🔋", mono: "🔋", native: "bateria" } }
+- { lemma: Netz, pos: noun, gender: n, plural: Netze, hints: { visual: "📶", mono: "📶", native: "rede; sinal de celular" } }
+- { lemma: Signal, pos: noun, gender: n, plural: Signale, cognate_en: true, hints: { visual: "📶", mono: "📶", native: "sinal" } }
+- { lemma: Empfang, pos: noun, gender: m, hints: { visual: "📶✔️", mono: "📶✔️", native: "recepção (sinal); recepção (hotel)" } }
+- { lemma: Warnung, pos: noun, gender: f, plural: Warnungen, hints: { visual: "⚠️", mono: "⚠️", native: "aviso, alerta" } }
+- { lemma: Knöchel, pos: noun, gender: m, plural: Knöchel, hints: { visual: "🦶🦴", mono: "🦶🦴", native: "tornozelo" } }
+- { lemma: schwimmen, pos: verb, conj: strong, forms: [schwimmst, schwimmt, { f: geschwommen, g: [perfekt_sein] }, { f: schwamm, g: [praeteritum] }, { f: schwammen, g: [praeteritum] }], hints: { visual: "🏊", mono: "🏊", native: "nadar" } }
+- { lemma: springen, pos: verb, conj: strong, forms: [springst, springt, { f: gesprungen, g: [perfekt_sein] }, { f: sprang, g: [praeteritum] }], hints: { visual: "🦘", mono: "🦘", native: "pular, saltar" } }
+- { lemma: klettern, pos: verb, conj: weak, hints: { visual: "🧗", mono: "🧗", native: "escalar" } }
+- { lemma: verlaufen, pos: verb, conj: strong, forms: [verläufst, verläuft, { f: verlief, g: [praeteritum] }, { f: verliefen, g: [praeteritum] }], hints: { visual: "🥾❓🗺️", mono: "🥾❓🗺️", native: "perder-se (sich verlaufen)" } }
+- { lemma: frieren, pos: verb, conj: strong, forms: [frierst, { f: gefroren, g: [perfekt_haben] }, { f: fror, g: [praeteritum] }, { f: froren, g: [praeteritum] }], hints: { visual: "🥶", mono: "🥶", native: "sentir frio, congelar" } }
+- { lemma: schmecken, pos: verb, conj: weak, hints: { visual: "😋", mono: "😋", native: "ter gosto, saber (bem)" } }
+- { lemma: warnen, pos: verb, conj: weak, hints: { visual: "⚠️🗣️", mono: "⚠️🗣️", native: "avisar, alertar" } }
+- { lemma: jagen, pos: verb, conj: weak, hints: { visual: "🏹", mono: "🏹", native: "caçar" } }
+- { lemma: angeln, pos: verb, conj: weak, hints: { visual: "🎣", mono: "🎣", native: "pescar (com vara)" } }
+- { lemma: wild, pos: adj, hints: { visual: "🐺", mono: "🐺", native: "selvagem" } }
+- { lemma: steil, pos: adj, hints: { visual: "📐⛰️", mono: "📐⛰️", native: "íngreme" } }
+- { lemma: trocken, pos: adj, hints: { visual: "🏜️", mono: "🏜️ ≠ nass", native: "seco" } }
+- { lemma: hungrig, pos: adj, hints: { visual: "😋🍽️", mono: "😋🍽️ = Ich habe Hunger.", native: "com fome" } }
+- { lemma: durstig, pos: adj, hints: { visual: "🥵💧", mono: "🥵💧 = Ich habe Durst.", native: "com sede" } }
+- { lemma: fern, pos: adj, hints: { visual: "🔭", mono: "🔭 = weit weg", native: "distante" } }
+- { lemma: hinauf, pos: adv, hints: { visual: "⬆️", mono: "⬆️ = nach oben", native: "para cima" } }
+- { lemma: hinunter, pos: adv, hints: { visual: "⬇️", mono: "⬇️ = nach unten", native: "para baixo" } }
+- { lemma: dorthin, pos: adv, hints: { visual: "👉📍", mono: "👉📍", native: "para lá" } }
+- { lemma: woanders, pos: adv, hints: { visual: "📍❓", mono: "📍❓ = an einem anderen Ort", native: "em outro lugar" } }
+- { lemma: nirgendwo, pos: adv, hints: { visual: "🚫📍", mono: "🚫📍", native: "em lugar nenhum" } }
+- { lemma: außerhalb, pos: prep, hints: { visual: "⬜➡️", mono: "⬜➡️", native: "fora de" } }
+- { lemma: vorwärts, pos: adv, hints: { visual: "➡️", mono: "➡️", native: "para a frente" } }
+- { lemma: Stall, pos: noun, gender: m, plural: Ställe, hints: { visual: "🐄🏠", mono: "🐄🏠", native: "estábulo" } }
+- { lemma: Ofen, pos: noun, gender: m, plural: Öfen, hints: { visual: "🔥🏠", mono: "🔥🏠", native: "forno, fogão a lenha" } }
+- { lemma: Rand, pos: noun, gender: m, plural: Ränder, hints: { visual: "⬜🔲", mono: "⬜🔲", native: "borda, beira" } }
+- { lemma: Haut, pos: noun, gender: f, plural: Häute, hints: { visual: "🖐️", mono: "🖐️", native: "pele" } }
+- { lemma: Kälte, pos: noun, gender: f, hints: { visual: "🥶❄️", mono: "🥶❄️", native: "frio" } }
+- { lemma: Gemüse, pos: noun, gender: n, hints: { visual: "🥕🥦", mono: "🥕🥦", native: "legumes, verduras" } }
+- { lemma: Kartoffel, pos: noun, gender: f, plural: Kartoffeln, hints: { visual: "🥔", mono: "🥔", native: "batata" } }
+- { lemma: nicken, pos: verb, conj: weak, hints: { visual: "🙂↕️", mono: "🙂↕️ = ja", native: "acenar com a cabeça" } }
+- { lemma: fressen, pos: verb, conj: strong, forms: [frisst, { f: gefressen, g: [perfekt_haben] }, { f: fraß, g: [praeteritum] }], hints: { visual: "🐄🌱", mono: "🐄🌱", native: "comer (animais)" } }
+- { lemma: kühl, pos: adj, hints: { visual: "🌬️", mono: "🌬️ = ein bisschen kalt", native: "fresco, frio" } }
+- { lemma: klug, pos: adj, hints: { visual: "🧠✨", mono: "🧠✨", native: "inteligente, sensato" } }
