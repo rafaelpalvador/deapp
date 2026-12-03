@@ -117,6 +117,8 @@ Toda palavra que pode aparecer no pacote está aqui. O compilador **não adivinh
 
 - **Formas flexionadas** apontam para o lema; artigos (`der/die/das/den/dem/des`) e pronomes também são lemas próprios.
 - **Verbos separáveis:** o compilador reconhece o prefixo no fim da oração (`ich stehe um 7 Uhr auf`) e liga os dois tokens a `aufstehen`. Se houver ambiguidade, o autor desambigua no YAML com `{auf|aufstehen}`.
+- **Conjugação automática:** `conj: weak` gera as formas regulares do verbo fraco (presente, particípio, Präteritum, imperativo; nos separáveis, também as formas juntas da oração subordinada, como *vorstellt*); `conj: strong` gera só *ich* e *ihr*, o resto vai em `forms`. `auto: false` desliga tudo e usa só `forms`.
+- **`lemmaForm: false`:** o próprio lema não conta como forma no texto, quando o infinitivo colide com outra palavra (*gefallen* ≠ particípio de *fallen*; *meinen* ≠ possessivo). Quando a colisão é real (*gehört*: *hören* ou *gehören*), o autor desambigua com `{gehört|hören}`.
 - **Chunks** (`es gibt`, `wie geht's`, `ich hätte gern`) contam como uma unidade.
 - **Compostos** novos (`Schlüsselbund`) precisam estar no léxico; o campo `parts: [Schlüssel, Bund]` deixa a dica de nível 2 sugerir a decomposição.
 - **Nomes próprios e números:** marcados no texto com `@Name` e reconhecidos automaticamente; não contam na cobertura.
@@ -433,7 +435,8 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 
 - `npm run vocab-audit -- <lista>` mede a cobertura do pacote contra uma lista de frequência do alemão falado (ex.: FrequencyWords `de_50k`, CC-BY-SA, fora do repositório) e lista as palavras frequentes que faltam.
 - Situação na v0.15 (662 lemas): 76 % dos tokens falados; 84 % das 500 formas mais comuns, 68 % das 1000, 48 % das 2000.
-- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~30 palavras de texto; um capítulo de ~1.300 palavras ensina ~35–40.
+- Situação na v0.16 (1.295 lemas, 4.413 formas): 83 % dos tokens falados; 94 % das 500 formas mais comuns, 89 % das 1000, 75 % das 2000, 46 % das 5000.
+- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~18 capítulos assim para chegar a ~3.500 lemas.
 - Por isso o vocabulário cresce em três frentes: (1) capítulos B2 escolhidos pelas lacunas do `vocab-audit` (30–40 lemas cada, priorizando as palavras mais frequentes que faltam); (2) formas novas de lemas já conhecidos (contrações, imperativos, flexões), que não custam cobertura; (3) leitura extra gerada pela IA (`lintGenerated`) para reciclar.
 
 ---
@@ -443,7 +446,7 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 | Parâmetro | A1 | A2 | B1 | B2 | C1 | C2 |
 |---|---|---|---|---|---|---|
 | `ttsRate` | 0,78 | 0,88 | 0,95 | 1,0 | 1,05 | 1,1 |
-| Lemas novos por capítulo | ≤ 15 | ≤ 20 | ≤ 30 | ≤ 40 | livre* | livre* |
+| Lemas novos por capítulo | ≤ 15 | ≤ 20 | ≤ 60 | ≤ 120 | ≤ 160* | ≤ 200* |
 | Cobertura mínima | 80 → 95% | 95% | 96% | 97% | 98% | 98% |
 | Palavras por oração (aviso) | 12 | 16 | 22 | 30 | — | — |
 | Palavras por fala do NPC | 12 | 22 | 40 | 60 | 90 | — |
@@ -561,6 +564,13 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Flashcards com repetição espaçada (§10.1) e evento `review` no modelo de memória.
 - Escuta contínua: **Ouvir tudo** na leitura e na microcena (frase a frase, com a frase atual destacada e seguida na tela); **Ouvir conversa** na missão (cada fala na voz de quem fala) e 🔊 em cada fala.
 - `vocab-audit` (§10.2) e capítulos 27 (*Bei Familie Yilmaz*: família, números, *geben/mögen/tun*) e 28 (*Das Fahrrad ist weg*: *lassen, zurück, jemand, durch, gegen, zwischen, bevor, während*…), com +77 lemas de alta frequência e formas novas (imperativos, *zum/zur/ins*).
+
+### Fase 16: Rumo ao B2 (capítulos longos)
+
+- Limites de lemas novos maiores no B1/B2 (§11): o capítulo continua preso à cobertura mínima de 97 %, então mais lemas pedem mais texto.
+- Capítulos 29 (*Der Unfall*: corpo, saúde, conectores), 30 (*Jonas zieht um*: casa, móveis, mudança), 31 (*Das Projekt*: trabalho, decisões, *trotz/statt/wegen, entweder…oder, weder…noch*), 32 (*Das Geheimnis im Haus*: partículas e verbos de altíssima frequência — *nun, gar, überhaupt, bloß, euch, lieben, laufen, bitten*) e 33 (*Die Hochzeit*: relações, sentimentos, *worüber/wofür/wozu*), cada um com NPC, diálogo offline e microcena.
+- Conjugação automática dos verbos fracos (`conj`), formas juntas dos separáveis e `lemmaForm: false` (§4.1); formas que faltavam em verbos básicos (*solltest, vergiss, hilf, sei, wüsste…*).
+- Resultado: 662 → 1.295 lemas; 76 % → 83 % dos tokens do alemão falado (§10.2).
 
 ---
 
