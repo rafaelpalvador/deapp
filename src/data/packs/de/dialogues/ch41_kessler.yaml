@@ -1,0 +1,27 @@
+id: ch41_kessler
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Können Sie das bitte noch einmal sagen?"
+nodes:
+  hallo:
+    npc: "Guten Tag und willkommen bei @Robotec. Erzählen Sie mir bitte etwas über Ihre Erfahrung."
+    options:
+      - { say: "Ich habe zwanzig Jahre Erfahrung mit Maschinen in einem großen Werk.", next: ausbildung }
+      - { say: "Ich habe viele Jahre in der Produktion gearbeitet, mit Maschinen und Anlagen.", next: ausbildung }
+  ausbildung:
+    npc: "Sehr gut. Und welche Ausbildung oder Qualifikation haben Sie?"
+    options:
+      - { say: "Ich habe eine Ausbildung als Mechaniker und eine Umschulung für Roboter gemacht.", next: warum }
+      - { say: "Ich habe einen Abschluss als Mechaniker und eine neue Qualifikation für Roboter.", next: warum }
+  warum:
+    npc: "Warum möchten Sie mit Robotern arbeiten?"
+    options:
+      - { say: "Ich will die neue Technik verstehen. Wer die Roboter versteht, wird nicht ersetzt.", next: fragen }
+      - { say: "Ich arbeite lieber mit den Robotern als gegen sie. Und ich lerne gern.", next: fragen }
+  fragen:
+    npc: "Das gefällt mir. Haben Sie noch Fragen an uns?"
+    options:
+      - { say: "Ja. Ist der Vertrag befristet? Und wie lange ist die Probezeit?", next: ende }
+      - { say: "Gibt es bei Ihnen Weiterbildung? Und wie lange ist die Probezeit?", next: ende }
+  ende:
+    npc: "Der Vertrag ist zuerst auf ein Jahr befristet, mit sechs Monaten Probezeit. Weiterbildung gibt es jedes Jahr. Ich melde mich bis Freitag."
+    end: true

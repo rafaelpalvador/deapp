@@ -1,0 +1,27 @@
+id: ch42_werner
+start: hallo
+fallback: "Was? Sprechen Sie lauter, ich bin alt. Also, noch einmal bitte."
+nodes:
+  hallo:
+    npc: "Oh, Besuch! Kommen Sie rein. Sie sehen aus, als ob Sie Mitleid mit mir haben. Bitte nicht."
+    options:
+      - { say: "Kein Mitleid, versprochen. Wie geht es Ihnen nach der Operation?", next: wie }
+      - { say: "Ich habe kein Mitleid. Wie war die letzte Chemotherapie?", next: wie }
+  wie:
+    npc: "Die Wunde heilt gut. Aber die Chemotherapie macht mich müde, und ich habe keinen Appetit."
+    options:
+      - { say: "Sie müssen trotzdem essen. Ihr Gewicht ist zu niedrig.", next: essen }
+      - { say: "Haben Sie Schmerzen? Oder andere Nebenwirkungen?", next: essen }
+  essen:
+    npc: "Ein bisschen Schmerzen im Magen. @Jonas kocht jeden Tag, aber ich esse nur wenig."
+    options:
+      - { say: "Ich habe Kuchen aus dem Café dabei. Ein kleines Stück geht immer.", next: zukunft }
+      - { say: "Denken Sie an Herrn @Fuchs: Ein bisschen ist zu wenig!", next: zukunft }
+  zukunft:
+    npc: "Gut, gut, ich esse. Und was sagen Sie mir sonst noch?"
+    options:
+      - { say: "Vergessen Sie die Vorsorge nicht. Alle drei Monate zum Arzt!", next: ende }
+      - { say: "Wenn Sie wieder gesund sind, machen wir Sport zusammen im Park.", next: ende }
+  ende:
+    npc: "Sie sind schlimmer als meine Ärztin. Aber danke. Ohne euch hätte ich es nicht geschafft."
+    end: true

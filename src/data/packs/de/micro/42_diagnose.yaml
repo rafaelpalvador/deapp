@@ -1,0 +1,8 @@
+id: m42_diagnose
+after: de_b2_ch42
+lemmas: [Krebs, Operation, Chemotherapie, Glatze, Beerdigung, Vorsorge]
+paragraphs:
+  - "@Emre fragt: „Wie geht es Opa @Werner?“ – „Besser. Er hatte Krebs in der Lunge, aber die Operation war erfolgreich.“"
+  - "„Warum hat @Jonas eine Glatze?“ – „Opa @Werner hat durch die Chemotherapie seine Haare verloren. @Jonas wollte nicht, dass er allein ist.“"
+  - "„Und sein Freund aus der Klinik?“ – „Herr @Fuchs ist gestorben. Wir waren alle bei der Beerdigung.“"
+  - "„Raucht Opa @Werner noch?“ – „Nein, nie mehr. Er geht jetzt zur Vorsorge und läuft jeden Morgen durch den Park.“"

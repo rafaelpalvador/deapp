@@ -1,0 +1,8 @@
+id: m41_kuendigung
+after: de_b2_ch41
+lemmas: [Kündigung, Werk, Roboter, Umschulung, Vorstellungsgespräch, Stelle]
+paragraphs:
+  - "@Emre fragt: „Was ist mit @Marek aus deinem Kurs passiert?“ – „Ein Konzern hat sein Werk übernommen. Er hat eine Kündigung bekommen.“"
+  - "„Warum?“ – „Die neuen Roboter sollen die Menschen ersetzen.“"
+  - "„Und jetzt?“ – „Er hat eine Umschulung gemacht. Jetzt kennt er die Technik und die Software.“"
+  - "„Hat er eine neue Stelle?“ – „Ja! Nach dem Vorstellungsgespräch hat er die Stelle bekommen. Jetzt repariert er Roboter.“"

@@ -1,0 +1,27 @@
+id: ch44_behrens
+start: hallo
+fallback: "Der Wind ist laut hier im Hafen. Was haben Sie gesagt?"
+nodes:
+  hallo:
+    npc: "Na, haben Sie den Sturm gut überlebt? Ihr Freund war ganz grün im Gesicht."
+    options:
+      - { say: "Ja, aber ich hatte Angst. Die Wellen waren sehr hoch.", next: sturm }
+      - { say: "Mein Freund war seekrank. Ich hatte nur ein bisschen Angst.", next: sturm }
+  sturm:
+    npc: "Das war kein Sturm, nur ein bisschen Wind. Was haben Sie auf der Insel schon gesehen?"
+    options:
+      - { say: "Wir haben einen Seehund gesehen und den Leuchtturm besucht.", next: leben }
+      - { say: "Die Klippen aus Kreide auf @Rügen und viele Möwen.", next: leben }
+  leben:
+    npc: "Schön. Ich war vierzig Jahre auf allen Meeren der Welt. Haben Sie Fragen?"
+    options:
+      - { say: "Wie schützt man die Küste und das Meer?", next: umwelt }
+      - { say: "Gibt es viel Müll im Meer, zum Beispiel Plastik?", next: umwelt }
+  umwelt:
+    npc: "Zu viel Plastik. Jedes Jahr mehr. Der Naturschutz ist wichtiger als jeder Hafen."
+    options:
+      - { say: "Dann nehme ich meinen Müll immer mit nach Hause.", next: ende }
+      - { say: "Danke für alles, Herr Kapitän. Es war ein tolles Abenteuer.", next: ende }
+  ende:
+    npc: "Gute Reise! Und vergessen Sie nicht: Das Meer ist immer stärker als wir."
+    end: true
