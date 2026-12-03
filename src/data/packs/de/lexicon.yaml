@@ -47,7 +47,7 @@
 - { lemma: gut, pos: adj, forms: [{ f: besser, g: [komparativ] }, { f: beste, g: [komparativ] }, { f: besten, g: [komparativ] }, { f: bessere, g: [komparativ] }, { f: besseren, g: [komparativ] }, { f: besserer, g: [komparativ] }, { f: besseres, g: [komparativ] }], cognate_en: true, hints: { visual: "👍", mono: "👍", native: "bom, bem" } }
 - { lemma: alt, pos: adj, forms: [{ f: älter, g: [komparativ] }, { f: ältere, g: [komparativ] }, { f: älteren, g: [komparativ] }, { f: älterer, g: [komparativ] }, { f: älteste, g: [komparativ] }, { f: ältesten, g: [komparativ] }], cognate_en: true, hints: { visual: "👴", mono: "👴", native: "velho" } }
 - { lemma: neu, pos: adj, cognate_en: true, hints: { visual: "✨", mono: "✨", native: "novo" } }
-- { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
+- { lemma: warm, pos: adj, cognate_en: true, forms: [{ f: wärmer, g: [komparativ] }, { f: wärmere, g: [komparativ] }], hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
 - { lemma: kalt, pos: adj, cognate_en: true, hints: { visual: "🥶", mono: "🥶", native: "frio" } }
 - { lemma: trinken, pos: verb, grammar: [praesens_regular], forms: [trinke, trinkst, trinkt, { f: getrunken, g: [perfekt_haben] }, { f: trink, g: [imperativ] }, { f: trank, g: [praeteritum] }, { f: tranken, g: [praeteritum] }], cognate_en: true, hints: { visual: "🥤", mono: "🥤", native: "beber" } }
 - { lemma: bringen, pos: verb, grammar: [praesens_regular], forms: [bringe, bringst, bringt, { f: gebracht, g: [perfekt_haben] }, { f: brachte, g: [praeteritum] }, { f: bring, g: [imperativ] }], cognate_en: true, hints: { visual: "🤲➡️", mono: "🤲➡️", native: "trazer" } }
@@ -976,7 +976,7 @@
 - { lemma: Fisch, pos: noun, gender: m, plural: Fische, cognate_en: true, hints: { visual: "🐟", mono: "🐟", native: "peixe" } }
 - { lemma: Baby, pos: noun, gender: n, plural: Babys, cognate_en: true, hints: { visual: "👶", mono: "👶", native: "bebê" } }
 - { lemma: Hund, pos: noun, gender: m, plural: Hunde, cognate_en: true, hints: { visual: "🐕", mono: "🐕", native: "cachorro" } }
-- { lemma: heiß, pos: adj, auto: false, forms: [heiß], hints: { visual: "🥵☀️", mono: "🥵 sehr, sehr warm", native: "quente (muito)" } }
+- { lemma: heiß, pos: adj, auto: false, forms: [heiß, { f: heißer, g: [komparativ] }], hints: { visual: "🥵☀️", mono: "🥵 sehr, sehr warm", native: "quente (muito)" } }
 - { lemma: heimlich, pos: adj, hints: { visual: "🤫", mono: "🤫 Keiner weiß es: Ich mache es heimlich.", native: "em segredo, escondido" } }
 - { lemma: vorher, pos: adv, hints: { visual: "⬅️🕐", mono: "⬅️ Zuerst 1, dann 2: 1 ist vorher.", native: "antes" } }
 - { lemma: nachdem, pos: conj, grammar: [plusquamperfekt], hints: { visual: "1️⃣➡️2️⃣", mono: "1️⃣➡️2️⃣ Nachdem ich gegessen hatte, bin ich geschlafen.", native: "depois que" } }
@@ -1170,7 +1170,7 @@
 - { lemma: wahr, pos: adj, hints: { visual: "✅", mono: "✅ Das ist nicht falsch, das ist richtig: Das ist wahr.", native: "verdadeiro" } }
 - { lemma: erste, pos: adj, auto: false, forms: [erste, ersten, erster, erstes, erstem], hints: { visual: "1️⃣🥇", mono: "1️⃣ Montag ist der erste Tag der Woche.", native: "primeiro" } }
 - { lemma: letzte, pos: adj, auto: false, forms: [letzte, letzten, letzter, letztes, letztem], hints: { visual: "🔚", mono: "🔚 Sonntag ist der letzte Tag der Woche.", native: "último" } }
-- { lemma: kurz, pos: adj, hints: { visual: "📏⬇️", mono: "📏 Nicht lang: kurz. Fünf Minuten sind eine kurze Zeit.", native: "curto, rápido" } }
+- { lemma: kurz, pos: adj, forms: [{ f: kürzer, g: [komparativ] }, { f: kürzere, g: [komparativ] }], hints: { visual: "📏⬇️", mono: "📏 Nicht lang: kurz. Fünf Minuten sind eine kurze Zeit.", native: "curto, rápido" } }
 - { lemma: schlecht, pos: adj, hints: { visual: "👎", mono: "👎 Nicht gut: schlecht.", native: "ruim, mal" } }
 - { lemma: hoch, pos: adj, auto: false, forms: [hoch, hohe, hohen, hoher, hohes, hohem, { f: höher, g: [komparativ] }, { f: höhere, g: [komparativ] }, { f: höheren, g: [komparativ] }, { f: höherer, g: [komparativ] }, { f: höchste, g: [komparativ] }, { f: höchsten, g: [komparativ] }], hints: { visual: "⬆️🏢", mono: "⬆️ Das Haus hat zehn Stock: Es ist sehr hoch.", native: "alto" } }
 - { lemma: ernst, pos: adj, hints: { visual: "😐", mono: "😐 Das ist kein Spaß. Das ist ernst.", native: "sério" } }
@@ -3169,3 +3169,112 @@
 - { lemma: Mama, pos: noun, gender: f, plural: Mamas, hints: { visual: "👩‍👧", mono: "👩‍👧 = Mutter", native: "mamãe" } }
 - { lemma: Papa, pos: noun, gender: m, plural: Papas, hints: { visual: "👨‍👧", mono: "👨‍👧 = Vater", native: "papai" } }
 - { lemma: Feigling, pos: noun, gender: m, plural: Feiglinge, hints: { visual: "🐔😨", mono: "🐔😨", native: "covarde" } }
+# --- Kapitel 48: Das Labor
+- { lemma: Wissenschaft, pos: noun, gender: f, plural: Wissenschaften, hints: { visual: "🔬📚", mono: "🔬📚", native: "ciência" } }
+- { lemma: Wissenschaftler, pos: noun, gender: m, plural: Wissenschaftler, forms: [Wissenschaftlerin, Wissenschaftlerinnen], hints: { visual: "🧑‍🔬", mono: "🧑‍🔬", native: "cientista" } }
+- { lemma: wissenschaftlich, pos: adj, hints: { visual: "🔬✅", mono: "🔬✅", native: "científico" } }
+- { lemma: Theorie, pos: noun, gender: f, plural: Theorien, cognate_en: true, hints: { visual: "💭📐", mono: "💭📐", native: "teoria" } }
+- { lemma: Hypothese, pos: noun, gender: f, plural: Hypothesen, cognate_en: true, hints: { visual: "❓💡", mono: "❓💡", native: "hipótese" } }
+- { lemma: Forschung, pos: noun, gender: f, hints: { visual: "🔬🔎", mono: "🔬🔎", native: "pesquisa" } }
+- { lemma: forschen, pos: verb, conj: weak, hints: { visual: "🔎🧪", mono: "🔎🧪", native: "pesquisar" } }
+- { lemma: Forscher, pos: noun, gender: m, plural: Forscher, forms: [Forscherin], hints: { visual: "🧑‍🔬🔎", mono: "🧑‍🔬🔎", native: "pesquisador(a)" } }
+- { lemma: Experiment, pos: noun, gender: n, plural: Experimente, cognate_en: true, hints: { visual: "🧪⚗️", mono: "🧪⚗️", native: "experimento" } }
+- { lemma: Mikroskop, pos: noun, gender: n, plural: Mikroskope, cognate_en: true, hints: { visual: "🔬", mono: "🔬", native: "microscópio" } }
+- { lemma: Bakterie, pos: noun, gender: f, plural: Bakterien, hints: { visual: "🦠", mono: "🦠", native: "bactéria" } }
+- { lemma: Chemie, pos: noun, gender: f, hints: { visual: "⚗️", mono: "⚗️", native: "química" } }
+- { lemma: Physik, pos: noun, gender: f, hints: { visual: "⚛️🍎", mono: "⚛️🍎", native: "física" } }
+- { lemma: Biologie, pos: noun, gender: f, hints: { visual: "🧬🌱", mono: "🧬🌱", native: "biologia" } }
+- { lemma: Mathematik, pos: noun, gender: f, hints: { visual: "➗📐", mono: "➗📐", native: "matemática" } }
+- { lemma: Formel, pos: noun, gender: f, plural: Formeln, hints: { visual: "E=mc²", mono: "🧮", native: "fórmula" } }
+- { lemma: Atom, pos: noun, gender: n, plural: Atome, cognate_en: true, hints: { visual: "⚛️", mono: "⚛️", native: "átomo" } }
+- { lemma: Temperatur, pos: noun, gender: f, plural: Temperaturen, hints: { visual: "🌡️", mono: "🌡️", native: "temperatura" } }
+- { lemma: messen, pos: verb, conj: strong, forms: [misst, { f: maß, g: [praeteritum] }, { f: gemessen, g: [perfekt_haben] }], hints: { visual: "📏🌡️", mono: "📏🌡️", native: "medir" } }
+- { lemma: Messung, pos: noun, gender: f, plural: Messungen, hints: { visual: "📏📊", mono: "📏📊", native: "medição" } }
+- { lemma: Klima, pos: noun, gender: n, hints: { visual: "🌍🌡️", mono: "🌍🌡️", native: "clima" } }
+- { lemma: Klimawandel, pos: noun, gender: m, hints: { visual: "🌍🔥", mono: "🌍🔥", native: "mudança climática" } }
+- { lemma: Erwärmung, pos: noun, gender: f, hints: { visual: "🌡️⬆️", mono: "🌡️⬆️", native: "aquecimento" } }
+- { lemma: Gletscher, pos: noun, gender: m, plural: Gletscher, hints: { visual: "🏔️🧊", mono: "🏔️🧊", native: "geleira" } }
+- { lemma: Meeresspiegel, pos: noun, gender: m, hints: { visual: "🌊📏", mono: "🌊📏", native: "nível do mar" } }
+- { lemma: Kohle, pos: noun, gender: f, hints: { visual: "⚫⛏️", mono: "⚫⛏️", native: "carvão; (gíria) grana" } }
+- { lemma: Gas, pos: noun, gender: n, plural: Gase, cognate_en: true, hints: { visual: "💨🔥", mono: "💨🔥", native: "gás" } }
+- { lemma: nachhaltig, pos: adj, hints: { visual: "♻️🌱", mono: "♻️🌱", native: "sustentável" } }
+- { lemma: Rohstoff, pos: noun, gender: m, plural: Rohstoffe, hints: { visual: "⛏️🪨", mono: "⛏️🪨", native: "matéria-prima" } }
+- { lemma: Abfall, pos: noun, gender: m, hints: { visual: "🗑️", mono: "🗑️ = Müll", native: "lixo, resíduo" } }
+- { lemma: Recycling, pos: noun, gender: n, cognate_en: true, hints: { visual: "♻️", mono: "♻️", native: "reciclagem" } }
+- { lemma: Katastrophe, pos: noun, gender: f, plural: Katastrophen, hints: { visual: "🌪️💥", mono: "🌪️💥", native: "catástrofe" } }
+- { lemma: Dürre, pos: noun, gender: f, hints: { visual: "☀️🏜️", mono: "☀️🏜️", native: "seca" } }
+- { lemma: Überschwemmung, pos: noun, gender: f, plural: Überschwemmungen, hints: { visual: "🌊🏠", mono: "🌊🏠", native: "enchente" } }
+- { lemma: Hitzewelle, pos: noun, gender: f, plural: Hitzewellen, hints: { visual: "🥵🌡️", mono: "🥵🌡️", native: "onda de calor" } }
+- { lemma: Prognose, pos: noun, gender: f, plural: Prognosen, hints: { visual: "🔮📈", mono: "🔮📈", native: "previsão, prognóstico" } }
+- { lemma: Modell, pos: noun, gender: n, plural: Modelle, cognate_en: true, hints: { visual: "🧩💻", mono: "🧩💻", native: "modelo" } }
+- { lemma: berechnen, pos: verb, auto: false, forms: [berechnen, berechne, berechnet, berechnete, berechneten], hints: { visual: "🧮", mono: "🧮", native: "calcular" } }
+- { lemma: Durchschnitt, pos: noun, gender: m, hints: { visual: "📊➗", mono: "📊➗", native: "média" } }
+- { lemma: durchschnittlich, pos: adj, hints: { visual: "📊➗", mono: "📊➗", native: "médio; em média" } }
+- { lemma: Universität, pos: noun, gender: f, plural: Universitäten, hints: { visual: "🏛️🎓", mono: "🏛️🎓", native: "universidade" } }
+- { lemma: Professor, pos: noun, gender: m, plural: Professoren, forms: [Professorin], cognate_en: true, hints: { visual: "👨‍🏫🎓", mono: "👨‍🏫🎓", native: "professor(a) universitário(a)" } }
+- { lemma: Doktorand, pos: noun, gender: m, plural: Doktoranden, forms: [Doktorandin], hints: { visual: "🎓📝", mono: "🎓📝", native: "doutorando(a)" } }
+- { lemma: Studie, pos: noun, gender: f, plural: Studien, hints: { visual: "📄📊", mono: "📄📊", native: "estudo (científico)" } }
+- { lemma: veröffentlichen, pos: verb, conj: weak, hints: { visual: "📰📢", mono: "📰📢", native: "publicar" } }
+- { lemma: Zeitschrift, pos: noun, gender: f, plural: Zeitschriften, hints: { visual: "📰", mono: "📰", native: "revista" } }
+- { lemma: Teleskop, pos: noun, gender: n, plural: Teleskope, cognate_en: true, hints: { visual: "🔭", mono: "🔭", native: "telescópio" } }
+- { lemma: Planet, pos: noun, gender: m, plural: Planeten, cognate_en: true, hints: { visual: "🪐", mono: "🪐", native: "planeta" } }
+- { lemma: Universum, pos: noun, gender: n, hints: { visual: "🌌", mono: "🌌", native: "universo" } }
+- { lemma: Weltall, pos: noun, gender: n, hints: { visual: "🌌🚀", mono: "🌌🚀", native: "espaço sideral" } }
+- { lemma: Astronaut, pos: noun, gender: m, plural: Astronauten, forms: [Astronautin], cognate_en: true, hints: { visual: "🧑‍🚀", mono: "🧑‍🚀", native: "astronauta" } }
+- { lemma: Rakete, pos: noun, gender: f, plural: Raketen, hints: { visual: "🚀", mono: "🚀", native: "foguete" } }
+- { lemma: Satellit, pos: noun, gender: m, plural: Satelliten, hints: { visual: "🛰️", mono: "🛰️", native: "satélite" } }
+- { lemma: Schwerkraft, pos: noun, gender: f, hints: { visual: "🍎⬇️", mono: "🍎⬇️", native: "gravidade" } }
+- { lemma: Entdeckung, pos: noun, gender: f, plural: Entdeckungen, hints: { visual: "🔎✨", mono: "🔎✨", native: "descoberta" } }
+- { lemma: Erfinder, pos: noun, gender: m, plural: Erfinder, forms: [Erfinderin], hints: { visual: "💡🛠️", mono: "💡🛠️", native: "inventor(a)" } }
+- { lemma: Fortschritt, pos: noun, gender: m, plural: Fortschritte, hints: { visual: "📈🚶", mono: "📈🚶", native: "progresso" } }
+- { lemma: Technologie, pos: noun, gender: f, plural: Technologien, cognate_en: true, hints: { visual: "💻⚙️", mono: "💻⚙️", native: "tecnologia" } }
+- { lemma: Realität, pos: noun, gender: f, cognate_en: true, hints: { visual: "🌍👁️", mono: "🌍👁️", native: "realidade" } }
+- { lemma: Wirklichkeit, pos: noun, gender: f, hints: { visual: "🌍👁️", mono: "🌍👁️", native: "realidade" } }
+- { lemma: Material, pos: noun, gender: n, plural: Materialien, cognate_en: true, hints: { visual: "🧱🪵", mono: "🧱🪵", native: "material" } }
+- { lemma: Stoff, pos: noun, gender: m, plural: Stoffe, hints: { visual: "🧪🧵", mono: "🧪🧵", native: "substância; tecido" } }
+- { lemma: Flüssigkeit, pos: noun, gender: f, plural: Flüssigkeiten, hints: { visual: "💧🧪", mono: "💧🧪", native: "líquido" } }
+- { lemma: flüssig, pos: adj, hints: { visual: "💧", mono: "💧", native: "líquido; fluente" } }
+- { lemma: Schutzbrille, pos: noun, gender: f, plural: Schutzbrillen, hints: { visual: "🥽", mono: "🥽", native: "óculos de proteção" } }
+- { lemma: Kittel, pos: noun, gender: m, plural: Kittel, hints: { visual: "🥼", mono: "🥼", native: "jaleco" } }
+- { lemma: Batterie, pos: noun, gender: f, plural: Batterien, hints: { visual: "🔋", mono: "🔋", native: "bateria, pilha" } }
+- { lemma: Kraftwerk, pos: noun, gender: n, plural: Kraftwerke, hints: { visual: "🏭⚡", mono: "🏭⚡", native: "usina" } }
+- { lemma: Windrad, pos: noun, gender: n, plural: Windräder, hints: { visual: "🌬️⚡", mono: "🌬️⚡", native: "turbina eólica" } }
+- { lemma: Verbrauch, pos: noun, gender: m, hints: { visual: "🔌📉", mono: "🔌📉", native: "consumo" } }
+- { lemma: verbrauchen, pos: verb, conj: weak, hints: { visual: "🔌⬇️", mono: "🔌⬇️", native: "consumir, gastar" } }
+- { lemma: Generation, pos: noun, gender: f, plural: Generationen, cognate_en: true, hints: { visual: "👴👨👦", mono: "👴👨👦", native: "geração" } }
+- { lemma: aussterben, pos: verb, auto: false, separable: { prefix: aus, base: sterben }, forms: [aussterben, ausgestorben, auszusterben, ausstirbt, ausstarb], hints: { visual: "🦤❌", mono: "🦤❌", native: "extinguir-se" } }
+- { lemma: Biene, pos: noun, gender: f, plural: Bienen, hints: { visual: "🐝", mono: "🐝", native: "abelha" } }
+- { lemma: Wurzel, pos: noun, gender: f, plural: Wurzeln, hints: { visual: "🌱⬇️", mono: "🌱⬇️", native: "raiz" } }
+- { lemma: Samen, pos: noun, gender: m, plural: Samen, hints: { visual: "🌰🌱", mono: "🌰🌱", native: "semente" } }
+- { lemma: Sauerstoff, pos: noun, gender: m, hints: { visual: "O₂", mono: "🫁🌳", native: "oxigênio" } }
+- { lemma: Kohlendioxid, pos: noun, gender: n, hints: { visual: "CO₂", mono: "🏭💨", native: "dióxido de carbono" } }
+- { lemma: Ozean, pos: noun, gender: m, plural: Ozeane, cognate_en: true, hints: { visual: "🌊🌍", mono: "🌊🌍", native: "oceano" } }
+- { lemma: theoretisch, pos: adj, hints: { visual: "💭📐", mono: "💭📐", native: "teórico; em teoria" } }
+- { lemma: logisch, pos: adj, cognate_en: true, hints: { visual: "🧠✔️", mono: "🧠✔️", native: "lógico" } }
+- { lemma: chemisch, pos: adj, hints: { visual: "⚗️", mono: "⚗️", native: "químico" } }
+- { lemma: giftig, pos: adj, hints: { visual: "☠️", mono: "☠️", native: "venenoso, tóxico" } }
+- { lemma: elektrisch, pos: adj, cognate_en: true, hints: { visual: "⚡", mono: "⚡", native: "elétrico" } }
+- { lemma: global, pos: adj, cognate_en: true, hints: { visual: "🌍", mono: "🌍", native: "global" } }
+- { lemma: enorm, pos: adj, cognate_en: true, hints: { visual: "🐘", mono: "🐘 = riesig", native: "enorme" } }
+- { lemma: extrem, pos: adj, cognate_en: true, hints: { visual: "🔥🔥", mono: "🔥🔥", native: "extremo" } }
+- { lemma: winzig, pos: adj, hints: { visual: "🐜", mono: "🐜", native: "minúsculo" } }
+- { lemma: komplex, pos: adj, cognate_en: true, hints: { visual: "🧩🧩", mono: "🧩🧩", native: "complexo" } }
+- { lemma: Neugier, pos: noun, gender: f, hints: { visual: "🧐", mono: "🧐", native: "curiosidade" } }
+- { lemma: Beobachtung, pos: noun, gender: f, plural: Beobachtungen, hints: { visual: "👀📝", mono: "👀📝", native: "observação" } }
+- { lemma: Irrtum, pos: noun, gender: m, plural: Irrtümer, hints: { visual: "❌💭", mono: "❌💭", native: "erro, engano" } }
+- { lemma: Methode, pos: noun, gender: f, plural: Methoden, cognate_en: true, hints: { visual: "🧭📋", mono: "🧭📋", native: "método" } }
+- { lemma: Geschwindigkeit, pos: noun, gender: f, hints: { visual: "⏩💨", mono: "⏩💨", native: "velocidade" } }
+- { lemma: Länge, pos: noun, gender: f, hints: { visual: "↔️📏", mono: "↔️📏", native: "comprimento" } }
+- { lemma: Höhe, pos: noun, gender: f, hints: { visual: "↕️📏", mono: "↕️📏", native: "altura" } }
+- { lemma: Tiefe, pos: noun, gender: f, hints: { visual: "⬇️🌊", mono: "⬇️🌊", native: "profundidade" } }
+- { lemma: Milliarde, pos: noun, gender: f, plural: Milliarden, hints: { visual: "1️⃣0️⃣0️⃣0️⃣💰", mono: "1000 × 1000 × 1000", native: "bilhão" } }
+- { lemma: Jahrtausend, pos: noun, gender: n, plural: Jahrtausende, hints: { visual: "📅×1000", mono: "1000 📅", native: "milênio" } }
+- { lemma: Institut, pos: noun, gender: n, plural: Institute, cognate_en: true, hints: { visual: "🏢🔬", mono: "🏢🔬", native: "instituto" } }
+- { lemma: Biologe, pos: noun, gender: m, plural: Biologen, forms: [Biologin], hints: { visual: "🧑‍🔬🌱", mono: "🧑‍🔬🌱", native: "biólogo(a)" } }
+- { lemma: Atomkraft, pos: noun, gender: f, hints: { visual: "⚛️⚡", mono: "⚛️⚡", native: "energia nuclear" } }
+- { lemma: Grafik, pos: noun, gender: f, plural: Grafiken, hints: { visual: "📈", mono: "📈", native: "gráfico" } }
+- { lemma: Heft, pos: noun, gender: n, plural: Hefte, hints: { visual: "📓", mono: "📓", native: "caderno" } }
+- { lemma: Blüte, pos: noun, gender: f, plural: Blüten, hints: { visual: "🌼", mono: "🌼", native: "flor (de planta)" } }
+- { lemma: Klimaforscher, pos: noun, gender: m, plural: Klimaforscher, forms: [Klimaforscherin], hints: { visual: "🧑‍🔬🌍", mono: "🧑‍🔬🌍", native: "climatologista" } }
+- { lemma: schmelzen, pos: verb, conj: strong, forms: [schmilzt, { f: schmolz, g: [praeteritum] }, { f: geschmolzen, g: [perfekt_sein] }], hints: { visual: "🧊➡️💧", mono: "🧊➡️💧", native: "derreter" } }
+- { lemma: pflanzen, pos: verb, auto: false, forms: [pflanzen, pflanzt, gepflanzt, pflanzte, pflanzten], hints: { visual: "🌱🕳️", mono: "🌱🕳️", native: "plantar" } }

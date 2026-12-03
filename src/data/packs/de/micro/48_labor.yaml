@@ -1,0 +1,8 @@
+id: m48_labor
+after: de_b2_ch48
+lemmas: [Labor, Mikroskop, Gletscher, Planet, Teleskop, Samen]
+paragraphs:
+  - "@Ben schreibt @Ana: „Danke für die Hilfe im Labor! Das Mikroskop war super.“"
+  - "„Am besten fand ich das alte Eis“, schreibt @Ana. „Und die Fotos von den Gletschern.“"
+  - "„Ich fand das Teleskop am besten“, schreibt @Ben. „Den @Saturn mit seinen Ringen. Ein echter Planet!“"
+  - "„Und dein Samen?“ – „Er wächst! Er hat schon vier Blätter. Morgen messe ich ihn wieder.“"
