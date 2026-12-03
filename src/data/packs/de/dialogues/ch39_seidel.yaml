@@ -1,0 +1,27 @@
+id: ch39_seidel
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Können Sie das bitte genauer erklären?"
+nodes:
+  hallo:
+    npc: "Guten Tag, Frau @Ana. Danke, dass Sie gekommen sind. Erzählen Sie mir bitte, was passiert ist."
+    options:
+      - { say: "Ein Mann hat Frau @Lorenz angerufen und behauptet, er ist ihr Enkel.", next: anruf }
+      - { say: "Meine Nachbarin hat einen Anruf von einem falschen Enkel bekommen.", next: anruf }
+  anruf:
+    npc: "Der Trick mit dem Enkel. Welche Nummer stand auf dem Display?"
+    options:
+      - { say: "Keine. Die Nummer war unterdrückt.", next: geld }
+      - { say: "Auf dem Display stand: Nummer unterdrückt.", next: geld }
+  geld:
+    npc: "Das ist normal bei diesem Trick. Und was wollten die Betrüger?"
+    options:
+      - { say: "20.000 Euro für eine Kaution. Ein Bote sollte das Bargeld abholen.", next: zweifel }
+      - { say: "Bargeld. Angeblich hatte der Enkel einen Unfall und brauchte eine Kaution.", next: zweifel }
+  zweifel:
+    npc: "Und wie haben Sie gemerkt, dass es ein Betrug ist?"
+    options:
+      - { say: "Ich habe den echten Enkel auf seiner eigenen Nummer angerufen.", next: ende }
+      - { say: "Ich hatte eine Meldung in der Zeitung gelesen. Dann habe ich den echten Enkel angerufen.", next: ende }
+  ende:
+    npc: "Sehr klug. Sie haben genau richtig gehandelt. Mit Ihrer Hilfe stellen wir dem Boten eine Falle."
+    end: true

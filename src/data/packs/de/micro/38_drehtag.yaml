@@ -1,0 +1,8 @@
+id: m38_drehtag
+after: de_b2_ch38
+lemmas: [Szene, Statist, Autogramm, Fan, Premiere, Schauspieler]
+paragraphs:
+  - "@Emre fragt: „Ist es wahr? Du warst im @Tatort?“ – „Ja, als Statistin. Ich habe eine Kellnerin gespielt.“"
+  - "„Und hast du die Schauspieler getroffen?“ – „Ja! @Katrin @Berger war sehr nett. @Jonas hat ein Autogramm bekommen.“"
+  - "„@Jonas ist ein großer Fan, oder?“ – „Ja, ein sehr großer! Er hat das Autogramm an die Wand im Café gehängt.“"
+  - "„Wie lange bist du im Film zu sehen?“ – „Zwei Sekunden, in einer Szene im Café. Wir haben es bei der Premiere im Kino gesehen.“"

@@ -1,0 +1,27 @@
+id: ch40_hennig
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Können Sie die Frage noch einmal stellen?"
+nodes:
+  hallo:
+    npc: "Hat Ihnen die Führung gefallen? Haben Sie noch Fragen zur Burg?"
+    options:
+      - { say: "Ja, sehr. Wer war die Gräfin @Cosel genau?", next: wer }
+      - { say: "Ja. Ich möchte mehr über die Gräfin wissen.", next: wer }
+  wer:
+    npc: "Sie war die Geliebte vom König, @August der Starke. Viele Jahre war sie die wichtigste Frau am Hof."
+    options:
+      - { say: "Und warum war sie dann eine Gefangene auf der Burg?", next: warum }
+      - { say: "Warum hat der König sie auf die Burg gebracht?", next: warum }
+  warum:
+    npc: "Sie hatte ein Papier vom König und wollte es nicht zurückgeben. Sie ist nach @Berlin geflohen, aber man hat sie verraten."
+    options:
+      - { say: "Wie lange war sie im Turm?", next: lange }
+      - { say: "Die Flucht hat also nicht funktioniert. Wie viele Jahre war sie hier?", next: lange }
+  lange:
+    npc: "49 Jahre, bis zu ihrem Tod. Und wie gefällt Ihnen unser Fest?"
+    options:
+      - { say: "Das Fest ist toll! Die Ritter, der Braten, der Met, alles wie im Mittelalter.", next: ende }
+      - { say: "Sehr gut. Mein Freund hat mit dem Bogen geschossen, aber nicht sehr gut.", next: ende }
+  ende:
+    npc: "Das freut mich. Und passen Sie heute Nacht auf: Man sagt, die Gräfin läuft nachts durch den Turm."
+    end: true

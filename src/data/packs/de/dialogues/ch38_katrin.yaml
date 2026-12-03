@@ -1,0 +1,27 @@
+id: ch38_katrin
+start: hallo
+fallback: "Wie bitte? Hier ist es so laut, mit den vielen Leuten vom Team."
+nodes:
+  hallo:
+    npc: "Hallo! Sie sind doch die Kellnerin mit dem Kaffee, oder? Setzen Sie sich zu mir."
+    options:
+      - { say: "Ja, leider. Es tut mir leid wegen Ihrem Mantel!", next: mantel }
+      - { say: "Danke! Darf ich Sie etwas fragen? Wie sind Sie Schauspielerin geworden?", next: theater }
+  mantel:
+    npc: "Ach was! Das war der beste Moment heute. Ein bisschen Lachen ist gut für die Stimmung."
+    options:
+      - { say: "Wie sind Sie eigentlich Schauspielerin geworden?", next: theater }
+      - { say: "Sie haben viel Humor. Haben Sie immer beim Film gearbeitet?", next: theater }
+  theater:
+    npc: "Ich habe am Theater angefangen. Zehn Jahre auf der Bühne, kleine Rollen, wenig Geld."
+    options:
+      - { say: "Was ist schöner für Sie: Theater oder Film?", next: lieber }
+      - { say: "Spielen Sie lieber für ein Publikum oder für eine Kamera?", next: lieber }
+  lieber:
+    npc: "Im Theater bekommt man den Applaus sofort. Beim Film sehen dich Millionen. Jedes hat seine Kunst. Und wie finden Sie den Drehtag?"
+    options:
+      - { say: "Fantastisch! Aber sieben Aufnahmen für eine Szene, das ist viel Arbeit.", next: ende }
+      - { say: "Sehr spannend. Ich habe gesehen, wie viele Menschen hinter einem Film stehen.", next: ende }
+  ende:
+    npc: "Genau. Hinter jedem Star stehen hundert Menschen. Heute sind Sie einer von ihnen!"
+    end: true

@@ -72,3 +72,16 @@
 - id: beraterin
   name: Frau Albrecht
   persona: "Consultora de pequenos negócios, 50 anos, cabelo curto grisalho, óculos vermelhos. Direta e prática: pergunta pelos números, pela concorrência e pelos clientes fiéis, e dá conselhos concretos sobre eventos, propaganda gratuita e conversa com o proprietário."
+- id: bauer
+  name: Herr Petzold
+  voice: m
+  persona: "Agricultor da Suíça Saxônica, 65 anos, barba grisalha, calmo e prático. Conhece cada trilha da região. Faz perguntas curtas e objetivas (onde, quantos, ferido?) e age rápido; respeita a natureza e dá bronca carinhosa em quem ignora avisos de tempestade."
+- id: schauspielerin
+  name: Katrin Berger
+  persona: "Atriz famosa, 48 anos, faz a comissária do Tatort há dez anos. Simpática, bem-humorada e sem estrelismo; começou no teatro e adora falar de palco, público e do trabalho invisível da equipe. Ri dos erros dos figurantes."
+- id: kommissarin
+  name: Frau Seidel
+  persona: "Comissária da polícia criminal (Kripo) de Leipzig, 45 anos, especialista em golpes contra idosos. Calma, objetiva e empática: pergunta horários, números e detalhes da voz, explica como funcionam as quadrilhas e elogia quem denuncia."
+- id: burgfuehrerin
+  name: Frau Hennig
+  persona: "Guia da Burg Stolpen, 55 anos, vestida como dama da nobreza. Conta com paixão a história da condessa Cosel, amante de Augusto, o Forte, presa por 49 anos na torre; gosta de lendas e fantasmas, mas sempre separa lenda de história."
