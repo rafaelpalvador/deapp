@@ -1,0 +1,27 @@
+id: ch54_wagner
+start: hallo
+fallback: "Entschuldigung, können Sie das bitte noch einmal anders formulieren?"
+nodes:
+  hallo:
+    npc: "Guten Tag. Ihr Thema ist: Homeoffice, ein Modell für die Zukunft? Bitte beginnen Sie."
+    options:
+      - { say: "Viele Menschen arbeiten heute im Homeoffice. Ich möchte die Vorteile und Nachteile abwägen.", next: vorteile }
+      - { say: "Das Homeoffice ist ein wichtiges Thema. Zuerst nenne ich die Vorteile.", next: vorteile }
+  vorteile:
+    npc: "Gut. Welche Vorteile sehen Sie?"
+    options:
+      - { say: "Man spart Zeit und Geld. Zudem kann man die Arbeit besser mit der Familie verbinden.", next: nachteile }
+      - { say: "Man fährt nicht ins Büro. Außerdem kann man ruhiger arbeiten.", next: nachteile }
+  nachteile:
+    npc: "Und die Nachteile? Was spricht dagegen?"
+    options:
+      - { say: "Der Kontakt mit Kollegen fehlt. Viele Menschen fühlen sich hingegen allein.", next: meinung }
+      - { say: "Es ist schwer, Arbeit und Freizeit zu trennen. Folglich sind viele gestresst.", next: meinung }
+  meinung:
+    npc: "Und was ist Ihr eigener Standpunkt?"
+    options:
+      - { say: "Meiner Ansicht nach ist eine Mischung die beste Lösung. Somit hängt es vom Beruf ab.", next: ende }
+      - { say: "Ich finde Homeoffice gut, aber nicht jeden Tag. Das ist meine Schlussfolgerung.", next: ende }
+  ende:
+    npc: "Vielen Dank. Sie haben Ihre Argumente gut begründet."
+    end: true

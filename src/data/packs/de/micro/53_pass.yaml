@@ -1,0 +1,8 @@
+id: m53_pass
+after: de_b2_ch53
+lemmas: [Einbürgerung, Pass, Urkunde, Bekenntnis, Identität]
+paragraphs:
+  - "@Elif schreibt @Ana: „Und? Wie fühlt es sich an mit dem deutschen Pass?“"
+  - "„Komisch und schön“, schreibt @Ana. „Nach der Einbürgerung habe ich die Urkunde an die Wand gehängt.“"
+  - "„Ich war bei der Feier! Beim Bekenntnis warst du sehr laut!“"
+  - "„Meine Identität ist jetzt doppelt“, schreibt @Ana. „Zwei Pässe, ein Herz.“"

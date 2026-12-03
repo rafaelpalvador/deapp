@@ -1,0 +1,27 @@
+id: ch55_lena
+start: hallo
+fallback: "Wie bitte? Hier ist es so laut! Sag das noch einmal."
+nodes:
+  hallo:
+    npc: "Was für eine Hochzeit! Ich muss gleich eine Rede halten. Hilfst du mir? Wie findest du die Feier?"
+    options:
+      - { say: "Die Feier ist wunderbar. Alle Gäste sind glücklich.", next: deko }
+      - { say: "Das Fest ist toll! Das Brautpaar tanzt schon.", next: deko }
+  deko:
+    npc: "Und die Dekoration? Nach dem Gewitter hatte ich solche Angst."
+    options:
+      - { say: "Die Lichterkette und die Girlanden sind sehr schön, auch wenn sie schief sind.", next: rede }
+      - { say: "Die Blumen und die Torte sind wunderschön.", next: rede }
+  rede:
+    npc: "Gut. Und was soll ich in meiner Rede sagen?"
+    options:
+      - { say: "Erzähl, wie du sie getroffen hast. Und dann sag: Auf das Brautpaar!", next: prost }
+      - { say: "Sag, dass sie ein tolles Paar sind. Dann hebst du dein Glas.", next: prost }
+  prost:
+    npc: "Und dann?"
+    options:
+      - { say: "Dann müssen alle mit Champagner anstoßen. Prost!", next: ende }
+      - { say: "Dann heben alle das Glas und sagen: Prost!", next: ende }
+  ende:
+    npc: "Perfekt. Danke! Jetzt brauche ich nur noch ein Glas Champagner für meinen Mut."
+    end: true

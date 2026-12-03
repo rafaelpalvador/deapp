@@ -1,0 +1,8 @@
+id: m54_pruefung
+after: de_b2_ch54
+lemmas: [Prüfer, Punktzahl, mündlich, schriftlich, Zertifikat]
+paragraphs:
+  - "@Ahmed schreibt @Ana: „Mein Zertifikat ist da! Mit Stempel!“"
+  - "„Mein Zertifikat ist auch da“, schreibt @Ana. „Die Punktzahl im mündlichen Teil war sehr gut. Im schriftlichen Teil war sie nicht so gut.“"
+  - "„Der Prüfer hat gesagt, mein Deutsch ist gut für einen Lehrer“, schreibt @Ahmed. „Ich bin so stolz.“"
+  - "„Du darfst stolz sein“, schreibt @Ana. „Ab September bist du wieder Lehrer!“"

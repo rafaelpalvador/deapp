@@ -1,0 +1,27 @@
+id: ch56_severino
+start: hallo
+fallback: "Wie bitte? Das Meer ist so laut. Sag es noch einmal, langsam."
+nodes:
+  hallo:
+    npc: "Guten Abend. Du bist nicht von hier, oder? Woher kommst du?"
+    options:
+      - { say: "Doch, ich komme aus @Recife. Aber ich wohne jetzt in @Deutschland.", next: wohnen }
+      - { say: "Ich bin hier geboren, aber ich lebe seit sechs Jahren in @Leipzig.", next: wohnen }
+  wohnen:
+    npc: "So weit weg! Ist es dort nicht kalt? Was machst du dort?"
+    options:
+      - { say: "Ja, es ist kalt. Aber ich habe dort Arbeit, Freunde und einen Mann.", next: zuhause }
+      - { say: "Im Winter ist es sehr kalt. Aber meine Familie dort ist warm.", next: zuhause }
+  zuhause:
+    npc: "Und wo ist dein Zuhause?"
+    options:
+      - { say: "Hier und dort. Ich habe zwei Länder und zwei Sprachen.", next: meer }
+      - { say: "Mein Zuhause ist da, wo meine Familie ist. Hier und in @Deutschland.", next: meer }
+  meer:
+    npc: "Das Meer ist auch an zwei Orten. Bei Ebbe hier, bei Flut dort. Es ist trotzdem das gleiche Meer."
+    options:
+      - { say: "Das ist schön. Ich lebe wie das Meer.", next: ende }
+      - { say: "Sie haben recht. Danke für das Gespräch.", next: ende }
+  ende:
+    npc: "Gute Reise, Kind. Und komm wieder."
+    end: true
