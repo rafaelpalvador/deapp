@@ -1637,7 +1637,7 @@
 - { lemma: Richtung, pos: noun, gender: f, plural: Richtungen, hints: { visual: "🧭➡️", mono: "🧭⬅️➡️", native: "direção" } }
 - { lemma: Gedanke, pos: noun, gender: m, plural: Gedanken, hints: { visual: "💭", mono: "💭", native: "pensamento" } }
 - { lemma: Augenblick, pos: noun, gender: m, plural: Augenblicke, hints: { visual: "⏱️👁️", mono: "⏱️ = Moment", native: "instante, momento" } }
-- { lemma: Schuld, pos: noun, gender: f, hints: { visual: "👉😳", mono: "👉😳", native: "culpa" } }
+- { lemma: Schuld, pos: noun, gender: f, plural: Schulden, hints: { visual: "👉😳", mono: "👉😳", native: "culpa (Schulden = dívidas)" } }
 - { lemma: Ärger, pos: noun, gender: m, hints: { visual: "😠💢", mono: "😠💢", native: "aborrecimento, encrenca" } }
 - { lemma: Typ, pos: noun, gender: m, plural: Typen, cognate_en: true, hints: { visual: "🧍‍♂️", mono: "🧍‍♂️ = ein Mann", native: "cara, sujeito; tipo" } }
 - { lemma: Stück, pos: noun, gender: n, plural: Stücke, hints: { visual: "🍰", mono: "🍰", native: "pedaço" } }
@@ -2078,3 +2078,104 @@
 - { lemma: spannend, pos: adj, hints: { visual: "😮📖", mono: "😮📖", native: "emocionante, cheio de suspense" } }
 - { lemma: geheim, pos: adj, hints: { visual: "🤫", mono: "🤫", native: "secreto" } }
 - { lemma: eifersüchtig, pos: adj, hints: { visual: "😠💔", mono: "😠💔", native: "ciumento" } }
+
+# --- Kapitel 36 (Das Café in Gefahr)
+- { lemma: Rechnung, pos: noun, gender: f, plural: Rechnungen, hints: { visual: "🧾", mono: "🧾", native: "conta, fatura" } }
+- { lemma: Prozent, pos: noun, gender: n, plural: Prozente, hints: { visual: "%", mono: "%", native: "por cento" } }
+- { lemma: Unterstützung, pos: noun, gender: f, hints: { visual: "🤝💪", mono: "🤝💪 = Hilfe", native: "apoio" } }
+- { lemma: Vorstellung, pos: noun, gender: f, plural: Vorstellungen, hints: { visual: "💭🖼️", mono: "💭🖼️", native: "ideia, imagem (mental); apresentação" } }
+- { lemma: Eindruck, pos: noun, gender: m, plural: Eindrücke, hints: { visual: "👀💭", mono: "👀💭", native: "impressão" } }
+- { lemma: Absicht, pos: noun, gender: f, plural: Absichten, hints: { visual: "🎯💭", mono: "🎯💭", native: "intenção" } }
+- { lemma: Unternehmen, pos: noun, gender: n, plural: Unternehmen, hints: { visual: "🏢💼", mono: "🏢💼 = eine Firma", native: "empresa" } }
+- { lemma: Programm, pos: noun, gender: n, plural: Programme, cognate_en: true, hints: { visual: "📋🗓️", mono: "📋🗓️", native: "programa, programação" } }
+- { lemma: Talent, pos: noun, gender: n, plural: Talente, cognate_en: true, hints: { visual: "🌟", mono: "🌟", native: "talento" } }
+- { lemma: Fähigkeit, pos: noun, gender: f, plural: Fähigkeiten, hints: { visual: "💪🧠", mono: "💪🧠", native: "habilidade, capacidade" } }
+- { lemma: Mühe, pos: noun, gender: f, plural: Mühen, hints: { visual: "😓💪", mono: "😓💪", native: "esforço" } }
+- { lemma: Tatsache, pos: noun, gender: f, plural: Tatsachen, hints: { visual: "✔️📌", mono: "✔️📌", native: "fato" } }
+- { lemma: Einsatz, pos: noun, gender: m, plural: Einsätze, hints: { visual: "💪🔥", mono: "💪🔥", native: "empenho, dedicação; operação" } }
+- { lemma: Aufmerksamkeit, pos: noun, gender: f, hints: { visual: "👀❗", mono: "👀❗", native: "atenção" } }
+- { lemma: Panik, pos: noun, gender: f, cognate_en: true, hints: { visual: "😱", mono: "😱", native: "pânico" } }
+- { lemma: Nerv, pos: noun, gender: m, plural: Nerven, hints: { visual: "😬⚡", mono: "😬⚡", native: "nervo" } }
+- { lemma: Bedeutung, pos: noun, gender: f, plural: Bedeutungen, hints: { visual: "💡📖", mono: "💡📖", native: "significado, importância" } }
+- { lemma: Konkurrenz, pos: noun, gender: f, hints: { visual: "🥊🏪", mono: "🥊🏪", native: "concorrência" } }
+- { lemma: Produkt, pos: noun, gender: n, plural: Produkte, cognate_en: true, hints: { visual: "📦🏷️", mono: "📦🏷️", native: "produto" } }
+- { lemma: Verkauf, pos: noun, gender: m, plural: Verkäufe, hints: { visual: "🏷️💶", mono: "🏷️💶", native: "venda" } }
+- { lemma: Krise, pos: noun, gender: f, plural: Krisen, cognate_en: true, hints: { visual: "📉😟", mono: "📉😟", native: "crise" } }
+- { lemma: Kredit, pos: noun, gender: m, plural: Kredite, cognate_en: true, hints: { visual: "🏦💶", mono: "🏦💶", native: "empréstimo, crédito" } }
+- { lemma: Gewinn, pos: noun, gender: m, plural: Gewinne, hints: { visual: "📈💶", mono: "📈💶", native: "lucro" } }
+- { lemma: Verlust, pos: noun, gender: m, plural: Verluste, hints: { visual: "📉💸", mono: "📉💸", native: "prejuízo, perda" } }
+- { lemma: Wirtschaft, pos: noun, gender: f, hints: { visual: "🏭💶", mono: "🏭💶", native: "economia" } }
+- { lemma: Mittel, pos: noun, gender: n, plural: Mittel, hints: { visual: "🧰", mono: "🧰", native: "meio, recurso; remédio" } }
+- { lemma: Werbung, pos: noun, gender: f, hints: { visual: "📣🪧", mono: "📣🪧", native: "propaganda, publicidade" } }
+- { lemma: Lieferant, pos: noun, gender: m, plural: Lieferanten, hints: { visual: "🚚📦", mono: "🚚📦", native: "fornecedor" } }
+- { lemma: Bohne, pos: noun, gender: f, plural: Bohnen, hints: { visual: "🫘", mono: "🫘", native: "feijão; grão (de café)" } }
+- { lemma: Ausgabe, pos: noun, gender: f, plural: Ausgaben, hints: { visual: "💸➡️", mono: "💸➡️", native: "gasto, despesa" } }
+- { lemma: Einnahme, pos: noun, gender: f, plural: Einnahmen, hints: { visual: "➡️💶", mono: "➡️💶", native: "receita, entrada (de dinheiro)" } }
+- { lemma: Konto, pos: noun, gender: n, plural: Konten, hints: { visual: "🏦🔢", mono: "🏦🔢", native: "conta (bancária)" } }
+- { lemma: Zins, pos: noun, gender: m, plural: Zinsen, hints: { visual: "🏦%", mono: "🏦%", native: "juro" } }
+- { lemma: Rabatt, pos: noun, gender: m, plural: Rabatte, hints: { visual: "🏷️➖", mono: "🏷️➖", native: "desconto" } }
+- { lemma: Gutschein, pos: noun, gender: m, plural: Gutscheine, hints: { visual: "🎟️", mono: "🎟️", native: "vale, cupom" } }
+- { lemma: Stammgast, pos: noun, gender: m, plural: Stammgäste, hints: { visual: "☕🔁🙋", mono: "☕🔁🙋", native: "cliente habitual, freguês" } }
+- { lemma: Veranstaltung, pos: noun, gender: f, plural: Veranstaltungen, hints: { visual: "🎤🎉", mono: "🎤🎉", native: "evento" } }
+- { lemma: Lesung, pos: noun, gender: f, plural: Lesungen, hints: { visual: "📖🎤", mono: "📖🎤", native: "leitura pública (de um livro)" } }
+- { lemma: Atmosphäre, pos: noun, gender: f, cognate_en: true, hints: { visual: "🕯️🛋️", mono: "🕯️🛋️", native: "atmosfera, clima" } }
+- { lemma: Qualität, pos: noun, gender: f, plural: Qualitäten, cognate_en: true, hints: { visual: "⭐⭐⭐", mono: "⭐⭐⭐", native: "qualidade" } }
+- { lemma: Personal, pos: noun, gender: n, hints: { visual: "👥☕", mono: "👥☕", native: "pessoal, funcionários" } }
+- { lemma: Aushilfe, pos: noun, gender: f, plural: Aushilfen, hints: { visual: "🙋‍♀️☕", mono: "🙋‍♀️☕", native: "ajudante, funcionário temporário" } }
+- { lemma: Umsatz, pos: noun, gender: m, plural: Umsätze, hints: { visual: "💶📊", mono: "💶📊", native: "faturamento" } }
+- { lemma: Markt, pos: noun, gender: m, plural: Märkte, hints: { visual: "🏪🍎", mono: "🏪🍎", native: "mercado" } }
+- { lemma: Besitzer, pos: noun, gender: m, plural: Besitzer, forms: [Besitzerin], hints: { visual: "🔑🙋", mono: "🔑🙋", native: "dono, proprietário" } }
+- { lemma: Berater, pos: noun, gender: m, plural: Berater, forms: [Beraterin], hints: { visual: "💼🗣️", mono: "💼🗣️", native: "consultor" } }
+- { lemma: Rat, pos: noun, gender: m, auto: false, forms: [Rat, Rates], hints: { visual: "💡🗣️", mono: "💡🗣️", native: "conselho" } }
+- { lemma: Tabelle, pos: noun, gender: f, plural: Tabellen, hints: { visual: "📊", mono: "📊", native: "tabela, planilha" } }
+- { lemma: entlassen, pos: verb, conj: strong, forms: [entlässt, { f: entließ, g: [praeteritum] }], hints: { visual: "🚪👋💼", mono: "🚪👋💼", native: "demitir" } }
+- { lemma: kündigen, pos: verb, conj: weak, hints: { visual: "📄✂️", mono: "📄✂️", native: "rescindir, pedir demissão" } }
+- { lemma: nutzen, pos: verb, conj: weak, hints: { visual: "🛠️", mono: "🛠️", native: "usar, aproveitar" } }
+- { lemma: handeln, pos: verb, conj: weak, hints: { visual: "🏃‍♂️💡", mono: "🏃‍♂️💡", native: "agir; negociar" } }
+- { lemma: konzentrieren, pos: verb, conj: weak, hints: { visual: "🎯🧠", mono: "🎯🧠", native: "concentrar(-se)" } }
+- { lemma: überzeugen, pos: verb, conj: weak, hints: { visual: "🗣️👍", mono: "🗣️👍", native: "convencer" } }
+- { lemma: merken, pos: verb, conj: weak, hints: { visual: "💡👀", mono: "💡👀", native: "perceber; memorizar" } }
+- { lemma: bemerken, pos: verb, conj: weak, hints: { visual: "👀❗", mono: "👀❗", native: "notar, perceber" } }
+- { lemma: erwähnen, pos: verb, conj: weak, hints: { visual: "🗣️👉", mono: "🗣️👉", native: "mencionar" } }
+- { lemma: verhindern, pos: verb, conj: weak, hints: { visual: "🛑✋", mono: "🛑✋", native: "impedir, evitar" } }
+- { lemma: entwickeln, pos: verb, conj: weak, hints: { visual: "🌱➡️🌳", mono: "🌱➡️🌳", native: "desenvolver" } }
+- { lemma: akzeptieren, pos: verb, conj: weak, cognate_en: true, hints: { visual: "👍", mono: "👍", native: "aceitar" } }
+- { lemma: unterstützen, pos: verb, conj: weak, hints: { visual: "🤝💪", mono: "🤝💪 = helfen", native: "apoiar" } }
+- { lemma: begleiten, pos: verb, conj: weak, hints: { visual: "🚶‍♀️🚶", mono: "🚶‍♀️🚶", native: "acompanhar" } }
+- { lemma: beantworten, pos: verb, conj: weak, hints: { visual: "❓➡️💬", mono: "❓➡️💬", native: "responder (a algo)" } }
+- { lemma: klären, pos: verb, conj: weak, hints: { visual: "❓➡️✔️", mono: "❓➡️✔️", native: "esclarecer, resolver" } }
+- { lemma: leisten, pos: verb, conj: weak, hints: { visual: "💪💶", mono: "💪💶", native: "realizar; sich leisten = poder pagar" } }
+- { lemma: gründen, pos: verb, conj: weak, hints: { visual: "🏗️🏢", mono: "🏗️🏢", native: "fundar" } }
+- { lemma: scheitern, pos: verb, conj: weak, hints: { visual: "💥📉", mono: "💥📉", native: "fracassar" } }
+- { lemma: investieren, pos: verb, conj: weak, cognate_en: true, hints: { visual: "💶➡️🌱", mono: "💶➡️🌱", native: "investir" } }
+- { lemma: senken, pos: verb, conj: weak, hints: { visual: "⬇️", mono: "⬇️", native: "baixar, reduzir" } }
+- { lemma: sinken, pos: verb, conj: strong, forms: [sinkt, { f: gesunken, g: [perfekt_sein] }, { f: sank, g: [praeteritum] }], hints: { visual: "📉", mono: "📉", native: "cair, baixar" } }
+- { lemma: rechnen, pos: verb, conj: weak, forms: [rechnest, rechnet, gerechnet, rechnete, rechneten], hints: { visual: "🧮", mono: "🧮", native: "calcular, contar (mit = com)" } }
+- { lemma: werben, pos: verb, conj: strong, forms: [wirbt, { f: geworben, g: [perfekt_haben] }, { f: warb, g: [praeteritum] }], hints: { visual: "📣", mono: "📣", native: "fazer propaganda" } }
+- { lemma: erhöhen, pos: verb, conj: weak, hints: { visual: "⬆️", mono: "⬆️", native: "aumentar, elevar" } }
+- { lemma: beraten, pos: verb, conj: strong, forms: [berät, { f: beriet, g: [praeteritum] }], hints: { visual: "💼🗣️", mono: "💼🗣️", native: "aconselhar, dar consultoria" } }
+- { lemma: peinlich, pos: adj, hints: { visual: "😳", mono: "😳", native: "constrangedor, vergonhoso" } }
+- { lemma: aufgeregt, pos: adj, hints: { visual: "😬💓", mono: "😬💓", native: "agitado, ansioso, empolgado" } }
+- { lemma: deutlich, pos: adj, hints: { visual: "🔍✔️", mono: "🔍✔️ = klar", native: "claro, nítido" } }
+- { lemma: eindeutig, pos: adj, hints: { visual: "1️⃣✔️", mono: "1️⃣✔️ = ganz klar", native: "inequívoco, claramente" } }
+- { lemma: bewusst, pos: adj, hints: { visual: "🧠💡", mono: "🧠💡", native: "consciente" } }
+- { lemma: möglicherweise, pos: adv, hints: { visual: "🤔", mono: "🤔 = vielleicht", native: "possivelmente" } }
+- { lemma: definitiv, pos: adv, cognate_en: true, hints: { visual: "💯", mono: "💯", native: "definitivamente" } }
+- { lemma: ebenfalls, pos: adv, hints: { visual: "🟰", mono: "🟰 = auch", native: "igualmente, também" } }
+- { lemma: jedoch, pos: adv, hints: { visual: "↔️", mono: "↔️ = aber", native: "porém, no entanto" } }
+- { lemma: dennoch, pos: adv, hints: { visual: "↩️💪", mono: "↩️💪 = trotzdem", native: "mesmo assim" } }
+- { lemma: immerhin, pos: adv, hints: { visual: "🙂👍", mono: "🙂👍", native: "pelo menos, afinal" } }
+- { lemma: mehrere, pos: pron, auto: false, forms: [mehrere, mehreren, mehrerer], hints: { visual: "🔢🔢🔢", mono: "🔢🔢🔢 = einige", native: "vários" } }
+- { lemma: selten, pos: adj, hints: { visual: "🦄", mono: "🦄 = nicht oft", native: "raro, raramente" } }
+- { lemma: öfter, pos: adv, hints: { visual: "🔁🔁", mono: "🔁🔁 = mehr als oft", native: "com mais frequência" } }
+- { lemma: rechtzeitig, pos: adj, hints: { visual: "⏰✔️", mono: "⏰✔️", native: "a tempo, pontualmente" } }
+- { lemma: knapp, pos: adj, hints: { visual: "🤏", mono: "🤏", native: "apertado, escasso, por pouco" } }
+- { lemma: komplett, pos: adj, cognate_en: true, hints: { visual: "💯", mono: "💯 = ganz", native: "completo, totalmente" } }
+- { lemma: vollkommen, pos: adj, hints: { visual: "💯", mono: "💯 = ganz", native: "perfeito; completamente" } }
+- { lemma: offiziell, pos: adj, cognate_en: true, hints: { visual: "📜✅", mono: "📜✅", native: "oficial" } }
+- { lemma: umsonst, pos: adv, hints: { visual: "🆓", mono: "🆓 = ohne Geld", native: "de graça; em vão" } }
+- { lemma: erfolgreich, pos: adj, hints: { visual: "🏆", mono: "🏆", native: "bem-sucedido" } }
+- { lemma: selbstständig, pos: adj, hints: { visual: "🧍💼", mono: "🧍💼", native: "autônomo, independente" } }
+- { lemma: arbeitslos, pos: adj, hints: { visual: "🚫💼", mono: "🚫💼 = ohne Arbeit", native: "desempregado" } }
+- { lemma: wirtschaftlich, pos: adj, hints: { visual: "🏭💶", mono: "🏭💶", native: "econômico" } }
+- { lemma: regelmäßig, pos: adj, hints: { visual: "🔁📅", mono: "🔁📅", native: "regular, regularmente" } }

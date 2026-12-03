@@ -69,3 +69,6 @@
   name: Opa Werner
   voice: m
   persona: "Avô do Jonas, 84 anos, comissário de polícia aposentado em Leipzig. Irônico, acha os seriados policiais ridículos, mas fica sério ao falar do caso de 1978 que nunca pôde solucionar por ordem de cima."
+- id: beraterin
+  name: Frau Albrecht
+  persona: "Consultora de pequenos negócios, 50 anos, cabelo curto grisalho, óculos vermelhos. Direta e prática: pergunta pelos números, pela concorrência e pelos clientes fiéis, e dá conselhos concretos sobre eventos, propaganda gratuita e conversa com o proprietário."

@@ -1,0 +1,8 @@
+id: m36_cafe
+after: de_b2_ch36
+lemmas: [Krise, Kredit, Umsatz, Stammgast, Veranstaltung, Werbung]
+paragraphs:
+  - "@Emre fragt: „Wie geht es dem Café von @Jonas? Es gibt eine Krise, oder?“"
+  - "„Es gab eine Krise. Aber jetzt ist der Umsatz wieder gut. Die Bank hat @Jonas einen Kredit gegeben.“"
+  - "„Und wie habt ihr das gemacht? Mit Werbung?“ – „Mit Veranstaltungen. Jeden Donnerstag gibt es ein @Sprachcafé.“"
+  - "„Darf ich auch kommen?“ – „Natürlich! Dann bist du bald auch ein Stammgast.“"
