@@ -439,7 +439,8 @@ Depois de "Encerrar", uma chamada de análise (ou uma heurística offline) produ
 - Situação na v0.18 (1.944 lemas, 6.653 formas): 86 % dos tokens falados; 95 % das 500 formas mais comuns, 92 % das 1000, 85 % das 2000, 57 % das 5000.
 - Situação na v0.19 (2.283 lemas, 7.798 formas): 86,7 % dos tokens falados; 95 % das 500 formas mais comuns, 92 % das 1000, 86 % das 2000.
 - Situação na v0.20 (2.688 lemas, 9.121 formas): 87,7 % dos tokens falados; 96 % das 500 formas mais comuns, 93 % das 1000, 87 % das 2000, 67 % das 5000.
-- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~7 capítulos de ~110 lemas para chegar a ~3.500 lemas.
+- Situação na v0.21 (3.090 lemas, 10.415 formas): 88,2 % dos tokens falados; 96 % das 500 formas mais comuns, 93 % das 1000, 88 % das 2000, 69 % das 5000.
+- Meta: B1 ≈ 1.500–2.000 lemas, B2 ≈ 3.000–4.000. Com a cobertura exigida no B2 (97 %), cada palavra nova pede ~33 palavras de texto. Desde a v0.16 os capítulos B2 são longos (~4.000 palavras, 10–14 cenas) e ensinam até 120 lemas cada; faltam ~4 capítulos de ~110 lemas para chegar a ~3.500 lemas.
 - Por isso o vocabulário cresce em três frentes: (1) capítulos B2 escolhidos pelas lacunas do `vocab-audit` (30–40 lemas cada, priorizando as palavras mais frequentes que faltam); (2) formas novas de lemas já conhecidos (contrações, imperativos, flexões), que não custam cobertura; (3) leitura extra gerada pela IA (`lintGenerated`) para reciclar.
 
 ---
@@ -599,6 +600,14 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Verbos separáveis muito usados nos capítulos antigos de forma separada (*zurückkommen, aufmachen, ausgehen, kennenlernen*) ficaram de fora do léxico para não quebrar o texto já existente; *streiten* passou a ser ensinado no capítulo 33, onde já aparecia.
 - Continuidade: o baterista adulto da banda se chama Timo (Emre é o filho de 5 anos dos vizinhos Yilmaz) e Lena, casada com Felix desde o capítulo 33, conta do primeiro casamento na Polônia.
 - Resultado: 2.283 → 2.688 lemas; 86,7 % → 87,7 % dos tokens do alemão falado e 86 % → 87 % das 2000 formas mais comuns (§10.2).
+
+### Fase 21: B2 — arte, herança, política e viagem
+
+- Capítulos 49 (*Die Fälschung*: o retrato herdado de Frau Weber é uma falsificação; a pintora Nele, o sobrinho Dirk e o leilão — *Gemälde, Gutachten, Fälschung, versteigern, bestechen*), 50 (*Das Erbe*: a morte do avô Werner, o testamento e o sítio da família no Erzgebirge, com a história da RDA — *Testament, Pflichtteil, Enteignung, Genossenschaft, renovieren*), 51 (*Der Wahlkampf*: o vizinho Murat Yilmaz se candidata à câmara municipal; ódio, boatos e a eleição — *kandidieren, Wahllokal, Stimmzettel, Hetze, Koalition*) e 52 (*Wien*: café vienense, Hofburg, Stephansdom, alemão da Áustria e o pedido de casamento na roda-gigante — *Kaffeehaus, Monarchie, Dialekt, Heiratsantrag, Walzer*), com NPCs `kunsthistorikerin`, `notarin`, `kandidat` e `reisefuehrerin`.
+- Também entraram palavras básicas que ainda faltavam e apareceram no `vocab-audit` ou no texto: *behalten, Verkäufer, Wurst, Zitrone, Soße, Nachtisch, Scheibe, Großeltern, Kreis, Schachtel, Keks, braten, spazieren, winken, Sitzung, Kreuz, Taschentuch, Gymnasium*.
+- Colisões de maiúscula/minúscula (substantivo × verbo: *Ruf/ruf, Glaube/glauben, Träume/träume, Erbe/erbe, Ernte/ernte*) foram resolvidas tirando o substantivo ou listando as formas do verbo à mão (`auto: false`).
+- Lemas planejados e adiados por limite de 120 por capítulo (*Sehenswürdigkeit, Kathedrale, Rezeption, Bundesland, Romantik, Jahrzehnt, Sinfonie…*) ficam para os próximos capítulos.
+- Resultado: 2.688 → 3.090 lemas; 87,7 % → 88,2 % dos tokens do alemão falado e 87 % → 88 % das 2000 formas mais comuns (§10.2).
 
 ---
 
