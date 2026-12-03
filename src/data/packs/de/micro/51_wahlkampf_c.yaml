@@ -1,0 +1,8 @@
+id: m51_wahlkampf_c
+after: de_b2_ch51
+lemmas: [Kreuz, Verfassung, Beleidigung, Haushalt, Kanzler, Kandidat, Investition, Überzeugung, Verwaltung, engagieren]
+paragraphs:
+  - "@Elif hat im Unterricht über die Verfassung gelernt. „Jeder darf sein Kreuz machen, auch für den Kanzler.“"
+  - "„Mein Papa ist Kandidat gewesen“, erzählt sie stolz. „Er will sich für die Stadt engagieren.“"
+  - "„Im Haushalt der Stadt braucht es mehr Investition in Schulen. Das ist seine Überzeugung.“"
+  - "„Die Verwaltung ist langsam“, sagt @Murat. „Aber eine Beleidigung bringt nichts. Nur Arbeit.“"

@@ -1,0 +1,8 @@
+id: m35_fall_c
+after: de_b2_ch35
+lemmas: [Leiche, lächerlich, Wahnsinn, Zustand, Erklärung, Verdacht, Schreibtisch, erwischen, Gedächtnis, Motiv]
+paragraphs:
+  - "@Ana liest einen Krimi. „Sie finden eine Leiche unter dem Schreibtisch. Wahnsinn!“"
+  - "„Und wer ist es?“, fragt @Jonas. „Ich habe einen Verdacht. Der Bruder hat ein Motiv.“"
+  - "„Die Polizei hat ihn noch nicht erwischt. Er sagt, er hat kein Gedächtnis mehr.“"
+  - "„Das ist lächerlich“, sagt @Jonas. „Ich will eine bessere Erklärung.“ – „Du bist in einem schlimmen Zustand. Du musst es selbst lesen.“"

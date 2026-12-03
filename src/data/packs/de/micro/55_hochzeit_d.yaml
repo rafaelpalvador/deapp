@@ -1,0 +1,8 @@
+id: m55_hochzeit_d
+after: de_b2_ch55
+lemmas: [Rückkehr, daheim, verbergen, betreten, Garage, Eile, innen, Wäsche, übersehen, außen, keinerlei, ruinieren]
+paragraphs:
+  - "Nach der Rückkehr aus @Hohenwalde ist die Wohnung voller Wäsche. @Ana hat keinerlei Lust zu waschen."
+  - "@Jonas betritt die Küche und verbirgt etwas hinter dem Rücken. „Eine Überraschung aus der Garage von Opa.“"
+  - "Es ist eine alte Kiste, außen schmutzig, innen voller Fotos. „Die hätte ich fast übersehen.“"
+  - "„Ohne Eile“, sagt @Ana. „Wir sind daheim. Nichts kann diesen Abend ruinieren.“"

@@ -1,0 +1,8 @@
+id: m45_konzert_c
+after: de_b2_ch45
+lemmas: [einiges, weshalb, äußerst, verabschieden, Auftritt, scheinbar, gewöhnlich, kürzlich, Studio, ungewöhnlich]
+paragraphs:
+  - "Nach dem Auftritt sitzt die Band im Studio. „Das war äußerst gut“, sagt @Timo."
+  - "„Scheinbar mögen die Leute auch unsere ungewöhnlichen Lieder“, sagt @Lukas. „Gewöhnlich wollen sie nur die alten.“"
+  - "„Kürzlich hat uns ein Mann vom Radio angerufen. Ich weiß nicht, weshalb.“"
+  - "„Das bedeutet einiges“, sagt @Lena. Dann verabschieden sich alle. Morgen ist wieder Probe."

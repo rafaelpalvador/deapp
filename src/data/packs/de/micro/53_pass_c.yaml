@@ -1,0 +1,8 @@
+id: m53_pass_c
+after: de_b2_ch53
+lemmas: [Sünde, Paradies, Jude, Kloster, Adler, Messe, Ritual, Nonne, Christ, Taufe]
+paragraphs:
+  - "@Ana erzählt @Elif von ihrer Taufe in @Brasilien. „Meine Tante war fast eine Nonne, in einem Kloster.“"
+  - "„Bei uns gibt es auch Rituale“, sagt @Elif. „Aber ich bin keine Christin. Ist das eine Sünde?“"
+  - "„Nein“, sagt @Ana. „Ein Christ, ein Muslim, ein Jude: Alle können Freunde sein. Das ist mein Paradies.“"
+  - "„Und der Adler auf dem Pass?“ – „Der ist nicht in der Messe. Der ist nur für den Staat.“"

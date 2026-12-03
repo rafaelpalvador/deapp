@@ -1,0 +1,8 @@
+id: m54_pruefung_b
+after: de_b2_ch54
+lemmas: [Quelle, Korrektur, Ausdruck, Ausnahme, Kompliment, zustimmen, angesichts, zufolge, Zusammenhang, Ansicht]
+paragraphs:
+  - "@Oleg schreibt dem Kurs: „Ich mache das Schreiben noch einmal. Wer kann mir helfen?“"
+  - "@Ana antwortet: „Du musst immer eine Quelle nennen. Einer Studie zufolge … Das wirkt gut. Und zeig den Zusammenhang zwischen den Argumenten.“"
+  - "„Herr @Petersen sagt: Jede Regel hat eine Ausnahme, aber nicht in der Prüfung“, schreibt @Carmen. „Und am Ende musst du alles zur Korrektur lesen.“"
+  - "„Angesichts eurer Hilfe kann ich nur zustimmen: Ihr seid die Besten. Meiner Ansicht nach ist das kein Kompliment, sondern ein Ausdruck von Wahrheit.“"

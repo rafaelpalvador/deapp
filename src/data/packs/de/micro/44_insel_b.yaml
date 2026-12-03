@@ -1,0 +1,8 @@
+id: m44_insel_b
+after: de_b2_ch44
+lemmas: [Abenteuer, Motor, merkwürdig, unheimlich, angenehm, Höhle, Gepäck, Ankunft, baden, tauchen]
+paragraphs:
+  - "@Lena zeigt @Ana die Fotos von der Insel. „Das war ein Abenteuer! Bei der Ankunft war der Motor vom Boot kaputt.“"
+  - "„Und das Gepäck?“ – „Nass. Alles nass.“"
+  - "„Hier ist eine Höhle am Meer. Sie war ein bisschen unheimlich. Und es gab merkwürdige Geräusche.“"
+  - "„Und dann?“ – „Dann sind wir baden gegangen. @Jonas wollte tauchen. Das Wasser war kalt, aber angenehm.“"

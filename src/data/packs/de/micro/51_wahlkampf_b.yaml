@@ -1,0 +1,8 @@
+id: m51_wahlkampf_b
+after: de_b2_ch51
+lemmas: [Minister, Sitzung, unfair, anständig, verteilen, Gerücht, Zustimmung, Bildung, Debatte, feige]
+paragraphs:
+  - "@Murat kommt von seiner ersten Sitzung im Stadtrat. „Die Debatte war lang, aber anständig.“"
+  - "„Und das Gerücht über dich?“, fragt @Ana. „Vergessen. Es war unfair und feige.“"
+  - "„Was ist dein erstes Thema?“ – „Bildung. Mehr Geld für die Schulen. Ich habe schon viel Zustimmung.“"
+  - "„Morgen verteilen wir wieder Flugblätter“, sagt @Elif. „Papa wird später Minister!“ @Murat lacht. „Langsam, langsam.“"

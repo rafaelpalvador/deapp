@@ -1,0 +1,8 @@
+id: m38_dreh_c
+after: de_b2_ch38
+lemmas: [irre, ebenso, Explosion, Uniform, Maske, Applaus, Aufnahme, Hintergrund, genial, Ausgang]
+paragraphs:
+  - "@Lukas sieht den Film im Kino. „Die Explosion ist irre! Und da ist unser Café im Hintergrund.“"
+  - "„Der Mann mit der Maske und der Uniform, das ist ein Schauspieler aus @Berlin“, sagt @Jonas."
+  - "„Die Aufnahme am Ausgang hat zwanzig Versuche gebraucht“, erzählt @Ana. „Ebenso die Szene im Café.“"
+  - "Am Ende gibt es Applaus. „Genial“, sagt @Lukas. „Ihr seid berühmt.“"

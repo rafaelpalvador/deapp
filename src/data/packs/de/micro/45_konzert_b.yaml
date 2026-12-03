@@ -1,0 +1,8 @@
+id: m45_konzert_b
+after: de_b2_ch45
+lemmas: [neulich, jederzeit, wundervoll, wirken, Klang, heutzutage, momentan, verwenden, sicherlich]
+paragraphs:
+  - "@Lukas spielt @Ana ein neues Lied vor. „Das habe ich neulich geschrieben.“"
+  - "„Wundervoll! Der Klang ist so warm.“ – „Ich verwende eine alte Gitarre von meinem Vater.“"
+  - "„Heutzutage machen alle Musik mit dem Computer“, sagt er. „Momentan will ich es anders machen.“"
+  - "„Es wirkt sehr ehrlich“, sagt @Ana. „Sicherlich mögen die Leute das. Spiel es jederzeit wieder.“"

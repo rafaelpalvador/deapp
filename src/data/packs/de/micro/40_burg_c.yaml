@@ -1,0 +1,8 @@
+id: m40_burg_c
+after: de_b2_ch40
+lemmas: [Hölle, Majestät, Schande, Botschaft, Flucht, angreifen, Diener, Graf, Verrat, Legende, Krone]
+paragraphs:
+  - "@Elif spielt mit ihrem Bruder ein Spiel über die Burg. Sie trägt eine Krone aus Papier."
+  - "„Majestät, eine Botschaft!“, ruft ihr Bruder. Er ist der Diener. „Der Graf will die Burg angreifen!“"
+  - "„Verrat!“, ruft @Elif. „Das ist eine Schande! Er soll in die Hölle gehen!“"
+  - "„Und jetzt?“ – „Jetzt die Flucht durch den Garten. So steht es in der Legende.“ Beide rennen aus dem Zimmer und lachen."

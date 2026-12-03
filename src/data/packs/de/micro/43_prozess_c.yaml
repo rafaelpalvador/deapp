@@ -1,0 +1,8 @@
+id: m43_prozess_c
+after: de_b2_ch43
+lemmas: [anstatt, Gnade, täglich, Verteidigung, korrekt, ignorieren, Reporter, durchsuchen, Handschellen, beschreiben]
+paragraphs:
+  - "Ein Reporter spricht mit Frau @Lorenz. „Können Sie beschreiben, wie Sie sich fühlen?“"
+  - "„Ich habe gesehen, wie sie ihn mit Handschellen gebracht haben. Die Polizei hat seine Wohnung durchsucht.“"
+  - "„Die Verteidigung wollte Gnade. Aber der Richter war korrekt. Man kann so etwas nicht ignorieren.“"
+  - "„Und jetzt?“ – „Anstatt Angst zu haben, erzähle ich täglich meine Geschichte. Damit andere nicht hereinfallen.“"

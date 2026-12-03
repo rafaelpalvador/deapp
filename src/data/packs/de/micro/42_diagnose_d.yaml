@@ -1,0 +1,8 @@
+id: m42_diagnose_d
+after: de_b2_ch42
+lemmas: [Kehle, Leber, Pille, Husten, Tumor, Heilung, Chirurg, Pflege, pflegen, Sessel, Erkältung]
+paragraphs:
+  - "@Werner sitzt im Sessel am Fenster. Er hat Husten, und seine Kehle tut weh."
+  - "„Nur eine Erkältung“, sagt er. „Nicht der Tumor. Der Chirurg ist zufrieden.“"
+  - "„Und die Leber?“, fragt @Jonas. „Alles gut. Ich nehme jeden Tag eine Pille.“"
+  - "@Petra kümmert sich um die Pflege. „Ich pflege ihn gern“, sagt sie. „Die Heilung braucht Zeit.“"

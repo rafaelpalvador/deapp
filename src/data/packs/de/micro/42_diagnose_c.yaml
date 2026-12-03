@@ -1,0 +1,8 @@
+id: m42_diagnose_c
+after: de_b2_ch42
+lemmas: [Überleben, Gift, Zelle, Mitleid, Jugend, Puls, Blutdruck, operieren, Spritze]
+paragraphs:
+  - "@Werner sitzt im Garten. „Der Arzt sagt, sie können operieren. Die Chance zum Überleben ist gut.“"
+  - "„Die Therapie ist wie Gift für die kranken Zellen“, erklärt er @Jonas. „Jeden Tag eine Spritze.“"
+  - "„Puls und Blutdruck sind gut. Ich will kein Mitleid, nur Kuchen.“"
+  - "„In meiner Jugend war ich nie krank“, sagt er. „Jetzt hole ich alles nach.“ @Jonas lacht und holt den Kuchen."

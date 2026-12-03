@@ -1,0 +1,8 @@
+id: m42_diagnose_b
+after: de_b2_ch42
+lemmas: [heilen, Medizin, Magen, Wunde, Appetit, Gewicht, erschöpft, Wirkung, Therapie]
+paragraphs:
+  - "@Jonas besucht @Werner im Krankenhaus. „Wie geht es dir nach der Therapie, Opa?“"
+  - "„Ich bin erschöpft. Die Medizin hat eine starke Wirkung. Mein Magen will nichts.“"
+  - "„Hast du keinen Appetit?“ – „Wenig. Ich habe drei Kilo Gewicht verloren.“"
+  - "„Die Wunde muss heilen, dann wird es besser“, sagt @Jonas und stellt einen Kuchen auf den Tisch. „Nur ein kleines Stück. Von @Ana.“"

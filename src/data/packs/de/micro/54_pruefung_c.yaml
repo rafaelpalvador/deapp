@@ -1,0 +1,8 @@
+id: m54_pruefung_c
+after: de_b2_ch54
+lemmas: [Kauf, Verfügung, bezüglich, vertreten, Gegensatz, präsentieren, sowohl, Ablenkung, somit, Vortrag]
+paragraphs:
+  - "@Ana muss im Büro einen Vortrag halten. Sie soll ein neues Programm präsentieren."
+  - "„Bezüglich der Software habe ich zwei Angebote für einen Kauf“, beginnt sie. „Im Gegensatz zum alten Programm ist das neue schneller.“"
+  - "„Es hat sowohl Vorteile als auch Nachteile. Somit müssen wir gut überlegen.“"
+  - "Die Chefin nickt. „Sie haben Ihren Standpunkt gut vertreten. Das Geld steht zur Verfügung.“ Ohne Ablenkung war es leicht."

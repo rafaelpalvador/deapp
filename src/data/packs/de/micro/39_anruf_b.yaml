@@ -1,0 +1,8 @@
+id: m39_anruf_b
+after: de_b2_ch39
+lemmas: [Code, Virus, löschen, Summe, Betrag, überweisen, installieren, Update, Beamte]
+paragraphs:
+  - "Frau @Lorenz ruft @Ana an. „Mein Telefon sagt, ich habe ein Virus! Ich soll ein Programm installieren.“"
+  - "„Nein! Löschen Sie die Nachricht“, sagt @Ana. „Das ist ein Trick.“"
+  - "„Und der Mann will, dass ich eine Summe überweise. Einen kleinen Betrag, sagt er. Mit einem Code.“"
+  - "„Kein Beamter fragt so etwas am Telefon. Machen Sie nur das normale Update. Ich komme gleich.“"

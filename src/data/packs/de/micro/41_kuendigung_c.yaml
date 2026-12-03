@@ -1,0 +1,8 @@
+id: m41_kuendigung_c
+after: de_b2_ch41
+lemmas: [Intelligenz, Agentur, ernähren, Produktion, Angestellte, Gewerkschaft, Mechaniker, Arbeitgeber, Zeugnis, motiviert]
+paragraphs:
+  - "@Marek hat einen neuen Job gefunden, über eine Agentur. „Ich bin wieder Mechaniker!“, sagt er."
+  - "„Die Produktion in der alten Firma macht jetzt eine künstliche Intelligenz“, erzählt er. „Viele Angestellte sind weg.“"
+  - "„Die Gewerkschaft hat gekämpft. Mein alter Arbeitgeber hat mir ein gutes Zeugnis gegeben.“"
+  - "„Jetzt kann ich meine Familie wieder ernähren. Ich bin so motiviert wie lange nicht.“"
