@@ -1,0 +1,27 @@
+id: ch53_kowalski
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Bitte noch einmal, aber kurz."
+nodes:
+  hallo:
+    npc: "Guten Tag. Nehmen Sie Platz. Es geht um die Einbürgerung, richtig?"
+    options:
+      - { say: "Ja. Welche Unterlagen brauche ich?", next: unterlagen }
+      - { say: "Genau. Was brauche ich für den Antrag?", next: unterlagen }
+  unterlagen:
+    npc: "Ihren Pass, die Geburtsurkunde mit einer Übersetzung, die beglaubigt ist, einen Nachweis über Ihr Deutsch und das Zertifikat vom Einbürgerungstest."
+    options:
+      - { say: "Und was kostet die Einbürgerung?", next: kosten }
+      - { say: "Wie hoch ist die Gebühr?", next: kosten }
+  kosten:
+    npc: "Die Gebühr kostet 255 Euro. Die Bearbeitung dauert im Moment zwölf bis 18 Monate."
+    options:
+      - { say: "So lange? Kann ich meinen brasilianischen Pass behalten?", next: doppelt }
+      - { say: "Verliere ich meine Staatsbürgerschaft aus @Brasilien?", next: doppelt }
+  doppelt:
+    npc: "Nein. Heute erlaubt @Deutschland zwei Pässe. Sie bleiben auch Brasilianerin."
+    options:
+      - { say: "Das ist toll! Dann komme ich mit allen Papieren.", next: ende }
+      - { say: "Danke. Ich lerne jetzt für den Einbürgerungstest.", next: ende }
+  ende:
+    npc: "Gut. Bitte kommen Sie mit allen Papieren, vollständig. Sonst beginnt alles von vorne."
+    end: true
