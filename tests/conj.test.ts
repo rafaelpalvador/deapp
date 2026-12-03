@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { weakVerbForms } from '../src/engine/lexicon/lexicon';
+import { expandForms, weakVerbForms } from '../src/engine/lexicon/lexicon';
 
 describe('conjugação automática de verbos fracos', () => {
   it('regular', () => {
@@ -39,5 +39,12 @@ describe('-ern', () => {
   });
   it('vorbereiten (separável sobre verbo com be-)', () => {
     expect(weakVerbForms('vorbereiten', { prefix: 'vor', base: 'bereiten' })).toEqual(['vorbereitet', 'vorzubereiten', 'vorbereite', 'vorbereitest', 'vorbereitet', 'vorbereitete', 'vorbereiteten']);
+  });
+});
+
+describe('lemmaForm: false', () => {
+  it('o lema não vira forma no texto', () => {
+    const forms = expandForms({ lemma: 'gefallen', pos: 'verb', auto: false, lemmaForm: false, forms: ['gefällt'] } as never).map((f) => f.f);
+    expect(forms).toEqual(['gefällt']);
   });
 });

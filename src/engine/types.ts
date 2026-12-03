@@ -32,6 +32,8 @@ export interface LexEntrySource {
    * de verbos regulares; 'strong' gera só as formas sempre regulares (ich, ihr) e o resto vai em forms.
    */
   conj?: 'weak' | 'strong';
+  /** false: o próprio lema não conta como forma no texto (colide com forma de outro lema). */
+  lemmaForm?: false;
   /** Só para pos: chunk. Sequência de palavras, ex.: ["es", "gibt"]. */
   pattern?: string[];
   /** Outras ordens do mesmo chunk, ex.: ["gibt", "es"] para "es gibt" (Wo gibt es…?). */

@@ -1,0 +1,8 @@
+id: m33_hochzeit
+after: de_b2_ch33
+lemmas: [Hochzeit, Braut, Ring, Kleid, Feier, Torte]
+paragraphs:
+  - "@Lena fragt: „Und? Wie hat dir die Hochzeit gefallen?“ – „Sie war wunderschön. Die Braut auch!“"
+  - "„Und die Ringe?“ – „Aus Gold, ganz einfach. Und dein Kleid war perfekt.“"
+  - "„Und die Feier?“ – „Großartig. Nur die Torte war zu schnell weg.“"
+  - "„Und @Felix?“ – „Er ist mit den Pferden gefahren. Das war der beste Beweis für Liebe.“"

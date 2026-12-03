@@ -34,7 +34,7 @@ scenes:
       - "Ich bin zu Hause. Ich habe zu Hause Deutsch gelernt, und dann habe ich ein Buch gelesen. Das Buch ist toll!"
       - "Dann habe ich gekocht. Ich habe Tomaten und Salat gekauft, und ich habe zu Hause gegessen. Gut gegessen!"
       - "Ich habe auch Frau @Weber gesehen. „Hallo, @Ana! Das Wetter ist kalt, ja? Hier ist ein Tee.“ – „Danke, Frau @Weber! Der Tee ist warm und gut.“"
-      - "Und dann? Dann habe ich Musik gehört, oder ich habe einen Film gesehen. Der Film ist schön."
+      - "Und dann? Dann habe ich Musik {gehört|hören}, oder ich habe einen Film gesehen. Der Film ist schön."
       - "Und gestern, Sonntag? Was habe ich gestern gemacht?"
     choices:
       - text: "Gestern habe ich @Jonas besucht."

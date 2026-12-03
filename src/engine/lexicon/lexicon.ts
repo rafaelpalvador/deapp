@@ -59,7 +59,8 @@ export function expandForms(src: LexEntrySource): LexForm[] {
     out.set(f, set);
   };
 
-  if (src.pos !== 'chunk') add(src.lemma);
+  // lemmaForm: false — o lema não aparece como forma no texto (ex.: gefallen ≠ particípio de fallen)
+  if (src.pos !== 'chunk' && src.lemmaForm !== false) add(src.lemma);
 
   if (src.auto !== false) {
     if (src.pos === 'noun' && src.plural) {
