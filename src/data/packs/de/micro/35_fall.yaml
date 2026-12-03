@@ -1,0 +1,8 @@
+id: m35_fall
+after: de_b2_ch35
+lemmas: [Kommissar, Mord, Kette, Täter, Großvater, Krimi]
+paragraphs:
+  - "@Emre fragt: „Was hast du am Wochenende gemacht?“ – „Ich war mit @Jonas in @Dresden, mit seinem Großvater.“"
+  - "„Sein Großvater war Kommissar, oder?“ – „Ja. Wir haben zusammen einen alten Mord aus dem Jahr 1978 gelöst.“"
+  - "„Wie im Krimi! Und habt ihr den Täter gefunden?“ – „Ja, aber er ist längst tot. Er hat nie eine Strafe bekommen.“"
+  - "„Und was habt ihr in @Dresden gemacht?“ – „Wir haben der Schwester von der Toten eine alte Kette gebracht.“"

@@ -1,0 +1,164 @@
+id: de_b2_ch34
+cefr: B2
+title: Wir sind das Volk
+new_lemmas: [Regierung, Gesetz, Gericht, Richter, Anwalt, Präsident, Gesellschaft, Volk, Freiheit, Frieden, Krieg, Wahl, Partei, Demokratie, Recht, Pflicht, Grenze, Mauer, Staat, Politik, Politiker, Bürger, Demonstration, Kerze, Soldat, Waffe, Gewalt, Westen, Osten, Einheit, Information, Kontakt, Lage, Interesse, Druck, Risiko, Dienst, Bericht, Fernsehen, Radio, Mehrheit, Ausweis, Behörde, Erlaubnis, Zeuge, Erlebnis, Gebäude, Oktober, November, Ereignis, Diktatur, Opfer, Held, Schild, Satz, Sieg, wählen, demonstrieren, erleben, erlauben, verbieten, verhaften, kontrollieren, protestieren, fordern, zerstören, friedlich, politisch, gerecht, ungerecht, öffentlich, berühmt, mächtig, tausend, September, August, Mitglied, Wille, Gefängnis, Schutz, Feind, Kampf, kämpfen, verantwortlich, deren, dessen, Innenstadt, Hauptstadt, Parlament, Presse, Ausland, Frühling, Partner, Reihe, Verkehr, Steuer, Plakat, Fabrik, Bürgermeister, Gebet, regieren, eigen, kompliziert, selbstverständlich, studieren, grau, schießen, bereuen, riskieren, respektieren, dabei, hundert, sechzehn, Armee, schweigen]
+scenes:
+  - id: brief
+    image: ch34/brief.webp
+    paragraphs:
+      - "Im August bekomme ich einen Brief von der Behörde. Meine Erlaubnis, in @Deutschland zu leben, ist nur noch bis Dezember gut. Ich lese den Brief dreimal. Ich verstehe jedes Wort, aber die Sätze sind so lang und so kompliziert, dass ich am Ende trotzdem nicht sicher bin, was die Behörde von mir will."
+      - "Ich zeige den Brief @Jonas. Er liest ihn und lacht. „Das ist Deutsch von einer Behörde. Das verstehen nicht einmal die Deutschen.“ Dann erklärt er: „Du kannst eine neue Erlaubnis bekommen, für immer. Aber dafür musst du einen Test machen. Er heißt Leben in @Deutschland. Es gibt Fragen über Politik, Geschichte und Gesellschaft.“"
+      - "„Politik? Geschichte? Das ist ja wie in der Schule!“ – „Ein bisschen. Es sind 33 Fragen, und du musst 17 richtig haben. Die meisten Leute bestehen den Test.“ Ich bin nicht so sicher. Was weiß ich über die Politik in @Deutschland? Ich weiß, dass es eine Regierung gibt und viele Parteien. Mehr nicht."
+      - "Am nächsten Tag gehe ich zur Behörde. Das Gebäude ist grau und groß. Im Flur warten viele Menschen aus vielen Ländern, mit Formularen in der Hand. Eine Frau kontrolliert meinen Ausweis und gibt mir eine Nummer. Ich warte zwei Stunden. Dann bekomme ich einen Termin für den Test: im November."
+      - "Auf dem Weg nach Hause denke ich: Drei Monate. Das ist genug Zeit, um zu lernen. Ich kaufe ein Buch mit allen Fragen. Es sind 300 Fragen. Auf der ersten Seite steht: Was ist eine Demokratie? Ich lese die Frage und sehe, dass ich die Antwort nicht genau weiß. Ich lebe seit drei Jahren in einer Demokratie, aber ich habe nie darüber nachgedacht."
+    next: lernen
+
+  - id: lernen
+    image: ch34/lernen.webp
+    paragraphs:
+      - "Jeden Abend lerne ich eine Stunde. Ich lerne, dass @Deutschland ein Staat mit sechzehn Ländern ist. Ich lerne, dass die Bürger alle vier Jahre wählen. Ich lerne, dass die Partei mit den meisten Stimmen oft nicht allein regieren kann. Dann suchen die Parteien Partner und machen zusammen eine Regierung. Das ist kompliziert, aber auch interessant."
+      - "Ich lerne auch etwas über die Gesetze. In einer Demokratie gibt es Gerichte, die von der Regierung frei sind. Ein Richter muss gerecht sein, nicht politisch. Wenn ein Bürger glaubt, dass ein Gesetz ungerecht ist, kann er vor Gericht gehen. Er kann sich einen Anwalt nehmen. Sogar gegen den Staat."
+      - "Ein Satz im Buch gefällt mir besonders. Ich verstehe zuerst nicht alle Wörter. @Jonas erklärt ihn mir: Jeder Mensch hat einen Wert, den niemand ihm nehmen darf. Kein Staat, keine Regierung, kein Präsident. Das ist der erste Satz im wichtigsten Gesetz von @Deutschland."
+      - "Dann lerne ich die Rechte und die Pflichten von den Bürgern. Ein Recht ist zum Beispiel die Freiheit, seine Meinung öffentlich zu sagen. Oder das Recht, eine Partei zu wählen. Oder das Recht, zu demonstrieren. Eine Pflicht ist zum Beispiel, dass Kinder in die Schule gehen müssen. Oder dass man die Gesetze respektiert."
+      - "Ich denke an @Brasilien. Auch dort gibt es Wahlen, Parteien und Gerichte. Aber meine Mutter hat mir erzählt, dass es in @Brasilien früher auch eine Diktatur gab. Damals durfte man nicht alles sagen. Manche Menschen kamen ins Gefängnis, nur wegen ihrer Meinung. Freiheit ist offenbar nicht selbstverständlich. Man muss sie schützen."
+    next: rahimi
+
+  - id: rahimi
+    image: ch34/rahimi.webp
+    paragraphs:
+      - "Im September erzähle ich im Kurs von dem Test. Herr @Rahimi hört sehr interessiert zu. Nach dem Kurs kommt er zu mir. „Frau @Ana, darf ich Sie etwas fragen? Es ist persönlich.“ Er erzählt, dass er Probleme mit der Behörde hat. Seine Erlaubnis ist nur für ein Jahr. Jedes Jahr muss er neu fragen, ob er bleiben darf. Und jedes Jahr ist der Druck größer."
+      - "„In @Afghanistan ist Krieg“, sagt er leise. „Seit vielen Jahren. Der Krieg hat meine Stadt zerstört. Meine Schule, in der ich Lehrer war, ist zerstört. Viele Menschen sind Opfer geworden, auch Kinder. Ich bin gegangen, weil ich keine Wahl hatte. Wer dort für die Freiheit kämpft, riskiert sein Leben.“ Ich weiß nicht, was ich sagen soll. Ich habe so etwas nie erlebt."
+      - "„Jetzt hat die Behörde einen Brief geschickt“, sagt er. „Sie wollen weitere Informationen. Sie wollen wissen, ob es in meiner Gegend wirklich gefährlich ist. Ich verstehe den Brief nicht. Und ich habe Angst, dass ich etwas Falsches sage.“ Er gibt mir den Brief. Es ist dasselbe Deutsch wie in meinem Brief: lange Sätze, viele Wörter, wenig Sinn."
+      - "Ich verspreche ihm, dass ich helfe. Am Abend rufe ich @Lukas an. Er hat einen Freund, der Anwalt ist, Herr @Schulz. Ich nehme Kontakt mit ihm auf, und er will sofort helfen. „Für Menschen, deren Leben in Gefahr ist, mache ich das gern“, sagt er. „Das ist mein Dienst und mein Beruf. Und auch meine Pflicht.“"
+      - "Eine Woche später sitzen Herr @Rahimi und ich im Büro von dem Anwalt. Herr @Schulz erklärt die Lage. „Sie haben ein Recht auf Schutz. Das steht im Gesetz. Wenn die Behörde Nein sagt, können wir vor Gericht gehen. Dann entscheidet ein Richter. Die Gerichte sind frei. Sie müssen nicht tun, was die Behörde will.“"
+      - "„Und was ist das Risiko?“, fragt Herr @Rahimi. – „Das Risiko ist klein“, sagt der Anwalt. „Ihre Situation ist klar. Wir brauchen nur Zeugen, die erzählen, was in Ihrer Stadt passiert ist. Haben Sie Kontakt zu Menschen von dort?“ Herr @Rahimi sagt nur: „Ja. Mein Bruder lebt in @Hamburg. Er war ein Zeuge. Er hat alles gesehen.“"
+      - "Nach dem Termin ist Herr @Rahimi still. Dann sagt er: „In meinem Land kann man nicht gegen den Staat vor Gericht gehen. Wer es versucht, ist ein Feind. Hier sagt ein Anwalt zu mir: Sie haben Rechte. Ich wusste das, aus dem Buch für den Test. Aber heute habe ich es zum ersten Mal erlebt.“ Für ihn ist das ein großes Erlebnis. Für mich auch."
+    next: fragen
+
+  - id: fragen
+    image: ch34/fragen.webp
+    paragraphs:
+      - "Am Wochenende stellt mir @Jonas Fragen. Er nimmt das Buch und liest die Fragen vor, wie ein strenger Lehrer. „Frage eins: Wie heißt die Hauptstadt von @Deutschland?“ – „@Berlin. Das ist zu leicht.“ – „Frage zwei: Wer wählt die Regierung?“ – „Das Volk wählt das Parlament, und das Parlament wählt den Chef von der Regierung.“ – „Richtig!“"
+      - "„Frage drei: Was bedeutet Freiheit der Presse?“ Ich denke nach. „Dass die Zeitungen, das Radio und das Fernsehen schreiben und sagen dürfen, was sie wollen. Auch gegen die Regierung. Die Regierung darf die Berichte nicht kontrollieren.“ – „Sehr gut. Du bist ja schon besser als ich.“"
+      - "Dann kommt eine Frage über die Geschichte. „Was geschah am 9. November 1989?“ Das weiß ich. „Die Mauer ist gefallen. Die Grenze zwischen Osten und Westen war plötzlich offen.“ – „Und was geschah am 9. Oktober 1989 in @Leipzig?“ Das steht nicht im Buch. @Jonas lächelt. „Das solltest du Frau @Lorenz fragen. Sie war dabei.“"
+      - "„Frau @Lorenz? Sie vergisst doch so viel.“ – „Das, was gestern war, vergisst sie. Aber an das, was vor vielen Jahren war, erinnert sie sich gut. Das ist bei dieser Krankheit oft so. Frag sie. Ich wette, sie erzählt dir mehr, als in jedem Buch steht.“"
+    next: lorenz
+
+  - id: lorenz
+    image: ch34/lorenz.webp
+    paragraphs:
+      - "Am Donnerstag sitze ich wie jede Woche bei Frau @Lorenz. Ich erzähle ihr von dem Test und von der Frage über den 9. Oktober. Sie sagt lange nichts. Sie hat ihre Katze auf den Beinen. Dann sieht sie mich an, und ihr Blick ist ganz klar. „Der 9. Oktober“, sagt sie leise. „Das war der wichtigste Tag in meinem Leben. Wichtiger als meine Hochzeit. Aber das darf @Heinz nicht hören.“"
+      - "„Damals war @Leipzig im Osten, in der @DDR“, erzählt sie. „Die @DDR war ein Staat ohne Freiheit. Man durfte nicht sagen, was man denkt. Man durfte nicht reisen, wohin man will. Nicht in den Westen. Zwischen Osten und Westen war eine Grenze mit einer Mauer, mit Soldaten und mit Waffen. Wer über die Grenze wollte, hat sein Leben riskiert.“"
+      - "„Und die Regierung hat alles kontrolliert. Die Zeitungen, das Radio, das Fernsehen. Es gab überall Leute, die für den Staat Berichte über ihre Nachbarn geschrieben haben. Man wusste nie, wem man vertrauen kann. Vielleicht hat der Nachbar für den Staat gearbeitet, oder der Kollege, oder sogar ein Mitglied der Familie. Das war sehr schlimm: diese Angst, immer und überall.“"
+      - "„Aber im Herbst 1989 war die Lage anders. Viele Menschen hatten keine Angst mehr. Oder besser gesagt: Sie hatten Angst, aber sie hatten mehr Mut als Angst. Jeden Montag haben sich Menschen in der @Nikolaikirche getroffen, zum Gebet für den Frieden. Und nach dem Gebet sind sie auf die Straße gegangen. Am Anfang waren es nur einige Hundert. Dann Tausende.“"
+      - "„Waren Sie auch dabei?“, frage ich. – „Am Anfang nicht. Ich hatte Angst. Ich hatte zwei Kinder, und @Heinz hatte eine gute Stelle. Wir wussten: Wer demonstriert, kann seine Arbeit verlieren oder ins Gefängnis kommen. Aber dann hat die Polizei Menschen verhaftet, junge Leute, nur weil sie Kerzen in der Hand hatten. Da hat @Heinz gesagt: Jetzt gehen wir auch.“"
+    next: oktober
+
+  - id: oktober
+    image: ch34/oktober.webp
+    paragraphs:
+      - "„Am 9. Oktober hatten alle große Angst“, erzählt Frau @Lorenz weiter. „Es gab Informationen, dass die Regierung die Demonstration mit Gewalt beenden will. In den Krankenhäusern hat man Betten frei gemacht, für Verletzte. Soldaten und Polizisten mit Waffen waren in der ganzen Innenstadt. Viele haben gedacht: Heute schießen sie. Heute sterben Menschen.“"
+      - "„Am Morgen hat @Heinz gesagt: Du bleibst zu Hause bei den Kindern. Ich habe gesagt: Nein. Wenn du gehst, gehe ich auch. Die Kinder waren bei meiner Mutter. Und am Abend sind wir in die Innenstadt gegangen, Hand in Hand. Jeder hatte eine Kerze dabei. Eine Kerze ist keine Waffe. Mit einer Hand hält man die Kerze, mit der anderen schützt man das Licht. Da hat man keine Hand frei für Gewalt.“"
+      - "Frau @Lorenz macht eine Pause. Ihre Augen sind nass. „Wir waren nicht ein paar Hundert. Wir waren 70.000 Menschen! Die ganze Straße um die Innenstadt war voller Menschen. Wir sind langsam gegangen, ganz friedlich. Und wir haben gerufen: Keine Gewalt! Und dann den Satz, den heute alle kennen: Wir sind das Volk!“"
+      - "„Wir sind das Volk“, sage ich leise noch einmal. „Was bedeutet das genau?“ – „Es bedeutet: Ihr, die Regierung, sagt, dass ihr für das Volk regiert. Aber das Volk sind wir. Nicht ihr. Wir sind hier, auf der Straße, und wir wollen Freiheit. Wir fordern unsere Rechte. Ihr könnt uns nicht alle ins Gefängnis stecken.“ Ihre Stimme ist jetzt laut und stark, wie die Stimme von einer jungen Frau."
+      - "„Und dann? Haben die Soldaten geschossen?“ Frau @Lorenz sagt: „Nein. Niemand hat geschossen. Die Polizei und die Soldaten haben nur gewartet. Es waren zu viele Menschen, und alle waren friedlich. Vielleicht hatten auch die Soldaten keinen Willen, auf ihre eigenen Nachbarn zu schießen. An diesem Abend wussten wir: Wir haben gewonnen. Ohne Waffen. Nur mit Kerzen.“"
+    next: november
+
+  - id: november
+    image: ch34/november.webp
+    paragraphs:
+      - "„Und einen Monat später ist die Mauer gefallen“, sage ich. – „Ja, am 9. November. Das haben wir im Fernsehen gesehen. Menschen auf der Mauer in @Berlin, sie haben getanzt und geweint. @Heinz hat eine Flasche Sekt geöffnet, die wir zehn Jahre lang für einen großen Tag gespart hatten. Er hat gesagt: Jetzt ist der Tag gekommen.“"
+      - "„Danach ging alles sehr schnell. Im Frühling gab es die erste freie Wahl in der @DDR. Zum ersten Mal konnten wir wirklich wählen. Nicht nur eine Partei, sondern viele. Ich war eine halbe Stunde vor der Schule, wo man gewählt hat, und habe geweint, bevor ich rein bin. Und im Oktober 1990 kam die Einheit. Osten und Westen waren wieder ein Land.“"
+      - "„War danach alles gut?“, frage ich. Frau @Lorenz lacht ein bisschen. „Nein, nicht alles. Viele Menschen im Osten haben ihre Arbeit verloren. Die Fabriken waren alt, viele mussten schließen. Manche Leute waren enttäuscht. Sie hatten sich die Freiheit leichter vorgestellt. Freiheit heißt nicht, dass alles einfach ist. Freiheit heißt, dass man selbst verantwortlich ist.“"
+      - "„Aber ich habe es nie bereut“, sagt sie. „Nie. Meine Kinder konnten studieren, was sie wollten. Mein Sohn lebt heute in @Hamburg. Das war früher Westen, das war Ausland. Er hätte nie dort leben dürfen. Und Sie, meine Liebe, Sie wären nie nach @Leipzig gekommen. Sie sehen: Ohne diesen Abend im Oktober würden wir hier nicht zusammen Tee trinken.“"
+      - "Ich bin lange still. Dann sage ich: „Frau @Lorenz, Sie waren sehr mutig. Sie sind ein Held.“ Sie lacht. „Quatsch. Ich war nur eine von 70.000. Die Helden waren alle zusammen. Kein Mensch allein. Das ist das Wichtigste, was ich Ihnen sagen kann: Allein ist man schwach. Zusammen ist man mächtig.“ Dann sieht sie ihre Katze an und fragt: „Hat @Heinz schon angerufen?“ Und der Moment ist vorbei."
+    next: feiertag
+
+  - id: feiertag
+    image: ch34/feiertag.webp
+    paragraphs:
+      - "Am 3. Oktober müssen wir nicht arbeiten. Es ist der Tag der Einheit. An diesem Tag feiert @Deutschland, dass Osten und Westen seit 1990 wieder ein Land sind. In der Hauptstadt gibt es ein großes Fest. Der Präsident hält eine Rede, und viele Politiker sind da. Sie sagen, dass Politiker im Dienst von den Bürgern stehen."
+      - "Die Mutter von @Jonas ist zu Besuch, und wir sehen die Rede zusammen im Fernsehen. Der Präsident spricht über Freiheit und über Frieden. Er sagt: Wir leben seit vielen Jahren in Frieden. Das ist nicht selbstverständlich. In vielen Ländern ist Krieg, und viele Menschen müssen ihre Heimat verlassen. Eine Demokratie braucht Bürger, die sich für Politik interessieren und ihre Meinung sagen."
+      - "@Jonas hört nicht richtig zu. Er macht Frühstück. „Die Rede ist jedes Jahr dieselbe“, sagt er. Aber seine Mutter ist anderer Meinung. Sie hat bis 1990 in der @DDR gelebt. „Für dich ist das normal, @Jonas“, sagt sie. „Du bist nach der Einheit auf die Welt gekommen. Du hast die Mauer nie erlebt. Für dich sind Frieden und Freiheit selbstverständlich.“"
+      - "„Ich durfte als junge Frau nicht ins Ausland reisen, nicht einmal nach @Polen, ohne Erlaubnis. Ich durfte nicht studieren, was ich wollte, weil mein Vater nicht in der richtigen Partei war. Der Staat hat es verboten. Ich wollte Ärztin werden. Ich habe dann in einer Fabrik gearbeitet. Ich bereue nichts, aber manchmal denke ich: Was wäre gewesen, wenn …“"
+      - "„Wie war das im Herbst 1989?“, frage ich. „In unserem Dorf gab es keine großen Demonstrationen. Aber wir haben jeden Abend Radio {gehört|hören}, Radio aus dem Westen. Das war eigentlich verboten, aber alle haben es gemacht. So haben wir von @Leipzig erfahren. Am 9. Oktober habe ich die ganze Nacht nicht geschlafen. Ich hatte Angst um die Menschen dort.“"
+      - "„Und als die Mauer gefallen ist?“ – „Da bin ich mit meiner Schwester nach @Berlin gefahren. Wir sind durch die Grenze gegangen, einfach so, ohne Ausweis. Die Soldaten an der Grenze waren freundlich. Auf der anderen Seite haben uns Menschen aus dem Westen umarmt und uns Sekt gegeben. Das war ein Sieg für alle, ohne Kampf. Dieses Erlebnis vergesse ich nie.“"
+    next: museum
+
+  - id: museum
+    image: ch34/museum.webp
+    paragraphs:
+      - "Am Samstag gehe ich mit @Emre ins Museum. Es ist in einem alten Gebäude in der Innenstadt. Früher war dort die @Stasi, die politische Polizei von der @DDR. Hier haben sie Menschen beobachtet, Berichte geschrieben, Telefone kontrolliert. Hier haben sie Menschen verhaftet. Heute ist es ein Museum, damit niemand vergisst, was passiert ist."
+      - "@Emre ist zuerst nicht sehr interessiert. „Museen sind langweilig“, sagt er. Aber dann sieht er die Kameras, die in Büchern und in Taschen versteckt waren. Er sieht die Dinge, mit denen man Telefone kontrolliert hat. Und er sieht Listen mit den Namen von Tausenden Menschen. „Was ist das?“, fragt er. Eine Frau vom Museum erklärt: Das sind die Menschen, die der Staat beobachtet hat."
+      - "@Emre findet das schrecklich. „Das ist ja verrückt! Wieso haben die das gemacht?“ – „Weil sie Angst hatten“, sage ich. „Eine Regierung, die das eigene Volk so beobachtet, hat Angst vor dem Volk. Sie sieht ihre eigenen Bürger als Feinde.“ @Emre denkt nach. „Dann war das Volk mächtiger als die Regierung.“ – „Am Ende, ja.“"
+      - "In einem Raum hängen Fotos von der Demonstration am 9. Oktober. Tausende Menschen mit Kerzen. Auf einem Foto sieht man ein Schild: Keine Gewalt! Ich suche Frau @Lorenz auf den Fotos, aber es sind zu viele Gesichter. „Sie ist irgendwo auf diesen Fotos“, sage ich zu @Emre. „Eine von 70.000.“ Er sieht sich die Fotos sehr lange an."
+      - "Auf dem Weg nach Hause fragt @Emre: „Glaubst du, dass so etwas wieder passieren kann? Eine Diktatur, hier?“ Ich denke an die Worte von Frau @Lorenz. „Ich hoffe nicht. Aber Freiheit ist nicht für immer. Man muss etwas dafür tun. Zum Beispiel wählen. Oder seine Meinung sagen. Oder protestieren, wenn etwas ungerecht ist.“ – „Und nicht vergessen“, sagt @Emre. „Genau. Und nicht vergessen.“"
+    next: kurs
+
+  - id: kurs
+    image: ch34/kurs.webp
+    paragraphs:
+      - "In meinem Kurs sprechen wir über das Thema Freiheit. Ich habe ein Plakat an die Wand gehängt, mit dem Satz: Wir sind das Volk. Neben dem Plakat hängt ein Foto von einem Schild aus dem Jahr 1989. Ich frage die Teilnehmer: Was bedeutet Freiheit für Sie? Zuerst schweigen alle. Dann meldet sich Frau @Haddad."
+      - "„In @Syrien ist seit vielen Jahren Krieg“, sagt sie. „Im Frühling 2011 haben viele Menschen gegen die Regierung protestiert. Sie haben Freiheit gefordert, wie hier 1989. Aber dort hat die Armee geschossen. Viele Menschen sind gestorben, viele sind im Gefängnis. Meine Stadt ist zerstört. Für mich bedeutet Freiheit: Man kann seine Meinung öffentlich sagen, ohne Angst.“"
+      - "Alle im Raum schweigen. Dann sagt Herr @Rahimi: „Für mich bedeutet Freiheit, dass meine Kinder in die Schule gehen dürfen, auch meine Töchter. In meiner Heimat ist das für Mädchen oft verboten.“ Der Koch aus dem Kurs sagt: „Für mich bedeutet Freiheit Frieden. Kein Krieg, keine Armee in der Straße, keine Angst in der Nacht. Ich will nie wieder kämpfen müssen.“"
+      - "Ich höre zu, und ich lerne mehr als in jedem Buch. Diese Menschen haben erlebt, was für mich nur Geschichte ist. Sie sind Zeugen, und manche waren Opfer. Ich sage: „Danke, dass Sie das erzählt haben. Ich glaube, unsere Gesellschaft braucht Ihre Geschichten. Damit wir nicht vergessen, dass Freiheit nicht selbstverständlich ist. Jeder ist ein bisschen verantwortlich dafür.“"
+      - "Am Ende gebe ich Hausaufgaben: Jeder soll einen Text über ein wichtiges Ereignis in seinem Land schreiben. Frau @Haddad fragt: „Darf ich auch über etwas Schönes schreiben?“ – „Natürlich. Das ist erlaubt. Hier ist alles erlaubt, was niemanden verletzt.“ Sie lächelt. „Dann schreibe ich über den Tag, an dem ich in @Leipzig angekommen bin. Das war auch ein wichtiges Ereignis. Für mich.“"
+    next: abend
+
+  - id: abend
+    image: ch34/abend.webp
+    paragraphs:
+      - "Am Abend lese ich in der Zeitung einen Artikel über die Lage in der Welt. Die Presse schreibt über Menschen, die gegen ihre Regierung protestieren. In manchen Ländern regieren mächtige Männer, die keine andere Meinung respektieren. Wer dort öffentlich demonstriert, riskiert viel. Die Polizei kann ihn verhaften, und ein Richter, der nicht frei ist, schickt ihn ins Gefängnis. Das ist ungerecht."
+      - "Ein Mann, dessen Bruder seit Jahren im Gefängnis ist, erzählt in dem Artikel von seinem Kampf. Er kämpft seit sechzehn Jahren für seinen Bruder. Er sagt: „Ich bereue nichts. Der Druck ist groß, aber mein Wille ist größer.“ Er ist inzwischen berühmt, auch im Ausland. Für die Regierung ist er ein Feind. Für viele Menschen ist er ein Held. Er fordert nur eines: Freiheit für seinen Bruder. Es ist ein Kampf für alle Menschen, deren Familie im Gefängnis ist."
+      - "Ich zeige @Jonas den Artikel. Er liest ihn und sagt: „Politik ist kompliziert. Aber manche Dinge sind einfach: Niemand soll für seine Meinung ins Gefängnis gehen.“ Ich respektiere das. @Jonas sagt, dass er jetzt mehr Interesse an Politik hat. Im September ist die Wahl in der Stadt, am letzten Sonntag im September. Er will eine Partei wählen, die etwas gegen den Verkehr in der Innenstadt macht und die Steuern gerecht macht. Ein politischer Mensch, dessen Interesse echt ist. Das ist neu."
+      - "Dann erzählt er von einer Reise im August, vor vielen Jahren, in die Hauptstadt. „Wir haben ein graues Gebäude gesehen, ein altes Gebäude der @Stasi. Davor stand ein Schild mit Informationen über die Opfer. Mehr als hundert Menschen waren dort im Gefängnis. Ich war sechzehn, und ich habe das nicht verstanden. Ich habe es erst verstanden, als ich Geschichte studiert habe.“"
+      - "„Unsere Gesellschaft hat viel gelernt“, sage ich. „Heute darf jeder seine Meinung sagen, ohne Druck vom Staat. Das ist erlaubt. Aber jeder ist auch verantwortlich: Man muss Informationen lesen und wählen gehen. Die Mehrheit entscheidet, aber jeder Mensch braucht Schutz, auch wenn er nicht zur Mehrheit {gehört|gehören}. Das ist für mich Demokratie. Der Schutz von allen, nicht der Wille von wenigen.“"
+      - "Im Frühling will @Jonas mit mir nach @Berlin fahren, als Partner auf einer Reise durch die Geschichte. Nicht im August, da ist es zu heiß. „Wir stehen dann in einer Reihe mit Menschen aus der ganzen Welt vor der Mauer“, sagt er. „Und ich erzähle dir alles. Das wird ein Erlebnis.“ Wir stehen in einer Reihe, denke ich, wie die Menschen im Herbst 1989. Ohne Risiko kein Sieg. Berühmte Worte von einem grauen Herbst, und dann kam der Frühling."
+    next: test
+
+  - id: test
+    image: ch34/test.webp
+    paragraphs:
+      - "Im November ist der Test. Ich bin nervös, wie vor einer Prüfung in der Schule. Ich muss meinen Ausweis zeigen, dann bekomme ich die Fragen auf Papier. 33 Fragen, 60 Minuten. Im Raum sitzen zwanzig Menschen aus zwanzig Ländern. Niemand spricht. Man hört nur die Uhr an der Wand."
+      - "Die ersten Fragen sind leicht. Wie viele Länder hat @Deutschland? Wann ist die Wahl für das Parlament? Was ist in @Deutschland verboten? Dann kommt eine Frage über die Gerichte: Wer kontrolliert in einer Demokratie die Regierung? Ich wähle die richtige Antwort: Die Gerichte, das Parlament und die freie Presse."
+      - "Dann kommt eine Frage, bei der ich lächeln muss: Was geschah im Herbst 1989 in der @DDR? Die richtige Antwort ist: Friedliche Demonstrationen für die Freiheit. Ich denke an Frau @Lorenz und an ihre Kerze. Ich denke an @Heinz und an die Flasche Sekt. Für die Leute im Raum ist das eine Frage im Test. Für mich ist es eine Geschichte von einer Freundin."
+      - "Nach 30 Minuten bin ich fertig. Ich lese alle Antworten noch einmal. Bei einer Frage bin ich nicht sicher: Welches Recht {gehört|gehören} zu den wichtigsten Rechten in @Deutschland? Ich wähle: Die Freiheit der Meinung. Dann gebe ich der Frau das Papier. Die Frau von der Behörde sagt: „Das Ergebnis bekommen Sie in vier Wochen.“ Vier Wochen! Das ist eine lange Zeit."
+    next: wahl
+
+  - id: wahl
+    image: ch34/wahl.webp
+    paragraphs:
+      - "In diesen Wochen gibt es in @Leipzig eine Wahl für den Bürgermeister. Überall in der Stadt hängen Plakate von Politikern. Sie lächeln von jeder Wand und versprechen alles: mehr Wohnungen, neue Schulen, weniger Verkehr. @Jonas sagt: „Vor einer Wahl sind alle Politiker deine besten Freunde. Nach der Wahl hast du keinen Kontakt mehr zu ihnen.“"
+      - "Am Sonntag geht @Jonas wählen. Ich gehe mit, aber ich darf nicht wählen. Ich bin keine Deutsche. Man wählt in einer Schule. Viele Menschen stehen in einer Reihe: Junge, Alte, Familien mit Kindern. Frau @Weber ist auch da. „Ich habe noch nie eine Wahl verpasst“, sagt sie stolz. „Seit 1990 nicht. Wählen ist ein Recht, aber für mich ist es auch eine Pflicht.“"
+      - "Ich warte draußen und denke nach. Es ist ein komisches Gefühl. Ich lebe hier, ich arbeite hier, ich bezahle hier Steuern. Die Politik in @Leipzig ist auch meine Politik. Die Schulen, die Straßen, die Mieten: das alles ist für mich wichtig. Aber ich habe keine Stimme. Ist das gerecht? Ich weiß es nicht. Vielleicht kann ich später einmal Deutsche werden. Dann kann ich auch wählen."
+      - "Am Abend sehen wir den Bericht im Fernsehen. Das Ergebnis ist fast gleich für zwei Parteien. Keine Partei hat die Mehrheit. Die Politiker sprechen im Fernsehen, und jeder sagt, dass er gewonnen hat. @Jonas lacht. „Das ist auch Demokratie. Nach einer Wahl haben alle gewonnen.“ Dann wird er ernst. „Aber weißt du, was ich wirklich gut finde? Dass ich darüber lachen darf. Das durfte Frau @Lorenz früher nicht.“"
+      - "Später im Bett denke ich noch lange an diesen Tag. In @Brasilien habe ich nie viel über Politik nachgedacht. Ich habe gewählt, weil man wählen muss. In @Brasilien ist Wählen nämlich eine Pflicht. Aber erst hier, ohne Stimme, verstehe ich, was es bedeutet, eine Stimme zu haben. Manchmal versteht man den Wert von einer Sache erst, wenn man sie nicht hat."
+    next: gespraech
+
+  - id: gespraech
+    image: ch34/gespraech.webp
+    paragraphs:
+      - "Am nächsten Tag ist die Wahl das Thema in jedem Café, in jedem Bus, in jedem Büro. Im Büro von den Lehrern streiten zwei Kollegen über die Politik. Einer ist für mehr Steuern, der andere ist dagegen. Frau @Brandt sagt: „Bitte, Kollegen. Wir sind eine Schule, kein Parlament.“ Alle lachen. Aber ich finde es gut, dass sie streiten. Wer streiten will, hat Interesse."
+      - "In der Pause frage ich Frau @Hahn, ob sie gewählt hat. „Natürlich“, sagt sie. „Aber ehrlich gesagt war ich nicht sicher, wen. Keine Partei ist perfekt. Ich habe die Partei gewählt, deren Ideen mir noch am besten gefallen.“ Sie lacht. „Das ist auch eine Art von Freiheit: Man darf zwischen schlechten Lösungen wählen.“"
+      - "Am Nachmittag ist im Radio ein Bericht über den neuen Bürgermeister. Er ist nicht sehr berühmt, aber er hat die Mehrheit im Parlament von der Stadt gewonnen, mit einem Partner. Für seine Partei ist es ein großer Sieg. Er sagt, dass er im Dienst von allen Bürgern arbeiten will. Er spricht über den Verkehr, über neue Wohnungen und über die alten Fabriken im Westen der Stadt. Dort sollen neue Schulen und Wohnungen kommen."
+      - "@Jonas hört den Bericht mit mir. „Der neue Bürgermeister ist der Sohn von einem Mann, dessen Name in @Leipzig sehr bekannt ist“, sagt er. „Sein Vater war 1989 auch auf der Straße. Er war einer von den Leuten, die die Gebete in der Kirche geplant haben.“ – „Dann kennt er vielleicht Frau @Lorenz“, sage ich. – „Vielleicht. 1989 kannte in @Leipzig jeder jeden.“"
+      - "Am Abend denke ich darüber nach, was das für ein Ereignis war, im Herbst 1989. Ein Ereignis, das die Welt verändert hat. Und es hat in dieser Stadt angefangen, mit einfachen Menschen und mit Kerzen. Kein Präsident, keine Armee, kein großer Held. Nur Menschen, die nicht mehr schweigen wollten. Ich glaube, dass ich jetzt verstehe, warum man @Leipzig manchmal die Stadt der Helden nennt."
+    next: ende
+
+  - id: ende
+    image: ch34/ende.webp
+    paragraphs:
+      - "Im Dezember kommt ein Brief von der Behörde. Ich öffne ihn mit kalten Händen. Ergebnis: 32 von 33 Fragen richtig. Bestanden! Ich habe nur eine Frage falsch: Wie viele Mitglieder hat der @Bundestag? Das wusste ich wirklich nicht. @Jonas sagt: „Das weiß ich auch nicht. Das weiß niemand. Nicht einmal die Mitglieder selbst.“"
+      - "Zwei Wochen später bekomme ich meine neue Erlaubnis. Eine kleine Karte, nicht größer als mein Ausweis. Darauf steht, dass ich für immer in @Deutschland leben darf. Ich sehe die Karte lange an. Drei Jahre, viele Prüfungen, ein Unfall, ein Umzug, eine Hochzeit, ein Geheimnis. Und jetzt diese kleine Karte."
+      - "Ich gehe sofort zu Frau @Lorenz und zeige ihr die Karte. Sie versteht nicht genau, was es ist. Aber sie sieht, dass ich glücklich bin, und sie freut sich mit mir. „Dann bleiben Sie jetzt hier?“, fragt sie. „Ja“, sage ich. „Ich bleibe.“ – „Gut“, sagt sie. „Dann trinken wir weiter jeden Donnerstag Tee. Das ist auch eine Art von Freiheit.“"
+      - "Am Abend gehe ich allein in die Innenstadt, zur @Nikolaikirche. Es ist kalt und dunkel. Vor der Kirche stehen ein paar Kerzen, wie jeden Tag. Ich stelle auch eine Kerze zu den anderen. Für Frau @Lorenz und für @Heinz. Für die 70.000. Und für alle Menschen auf der Welt, die heute noch ohne Freiheit leben, in einem Staat, der ihnen ihre Rechte nimmt."
+      - "Dann gehe ich langsam nach Hause, über den @Augustusplatz, wo damals die Menschen mit ihren Kerzen gegangen sind. Ich bin keine Deutsche. Aber ich gehöre jetzt zu dieser Stadt, und diese Stadt hat eine Geschichte, auf die man stolz sein kann. Eine Geschichte, in der ein Volk ohne Waffen gegen eine Diktatur gewonnen hat. Mit Kerzen, mit Mut und mit einem einzigen Satz."
+voice_mission:
+  npc: frau_weber
+  goal_pt: "No dia da eleição, a Frau Weber conta que nunca perdeu uma eleição. Pergunte por que votar é importante para ela, fale do teste que você fez e diga o que você acha da liberdade e da democracia."
+  success_criteria:
+    - any_lemma: [Wahl, wählen, Stimme, Partei]
+    - any_lemma: [Test, Prüfung, Frage, bestehen]
+    - any_lemma: [Freiheit, Demokratie, Recht, Pflicht]
+  max_turns: 10
+  offline_dialogue: ch34_weber

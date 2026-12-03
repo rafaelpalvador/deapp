@@ -1,0 +1,27 @@
+id: ch34_weber
+start: hallo
+fallback: "Wie bitte? Sprechen Sie ein bisschen lauter, hier sind so viele Menschen."
+nodes:
+  hallo:
+    npc: "Guten Tag, Frau @Ana! Ich gehe wählen. Ich habe noch nie eine Wahl verpasst."
+    options:
+      - { say: "Wirklich nie? Warum ist die Wahl so wichtig für Sie?", next: warum }
+      - { say: "Warum ist Wählen für Sie so wichtig?", next: warum }
+  warum:
+    npc: "Früher, im Osten, hatten wir keine freie Wahl. Seit 1990 wähle ich immer. Das ist ein Recht, aber für mich auch eine Pflicht."
+    options:
+      - { say: "Das verstehe ich. Ich habe gerade den Test Leben in @Deutschland gemacht.", next: test }
+      - { say: "Ich habe einen Test gemacht, mit vielen Fragen über Politik.", next: test }
+  test:
+    npc: "Ach, den Test! Und, haben Sie ihn bestanden?"
+    options:
+      - { say: "Ich hoffe es. Das Ergebnis kommt in vier Wochen.", next: freiheit }
+      - { say: "Ich glaube schon. Die meisten Fragen waren leicht.", next: freiheit }
+  freiheit:
+    npc: "Das freut mich. Und was denken Sie über die Freiheit hier?"
+    options:
+      - { say: "Ich finde, Freiheit ist sehr wichtig. Man muss die Demokratie schützen.", next: ende }
+      - { say: "Freiheit ist nicht für immer. Man muss etwas dafür tun.", next: ende }
+  ende:
+    npc: "Sehr richtig. Jetzt gehe ich aber wählen!"
+    end: true

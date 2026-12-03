@@ -1,0 +1,27 @@
+id: ch36_albrecht
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Können Sie das bitte noch einmal erklären?"
+nodes:
+  hallo:
+    npc: "Guten Tag! Setzen Sie sich. Erzählen Sie mir: Was ist das Problem mit dem Café?"
+    options:
+      - { say: "Der Vermieter will die Miete um dreißig Prozent erhöhen.", next: konkurrenz }
+      - { say: "Der Umsatz ist gesunken, und jetzt will der Vermieter mehr Miete.", next: konkurrenz }
+  konkurrenz:
+    npc: "Das ist schwierig. Und wie ist die Konkurrenz in der Gegend?"
+    options:
+      - { say: "Gegenüber gibt es ein großes Café mit billigen Preisen und viel Werbung.", next: rat }
+      - { say: "Die Konkurrenz ist stark. Seitdem kommen weniger Gäste.", next: rat }
+  rat:
+    npc: "Mit dem Preis gewinnen Sie nicht. Aber Sie haben Stammgäste und eine persönliche Atmosphäre. Das müssen Sie nutzen."
+    options:
+      - { say: "Was sollen wir jetzt tun?", next: idee }
+      - { say: "Wie können wir mehr Gäste bekommen?", next: idee }
+  idee:
+    npc: "Machen Sie Veranstaltungen. Ein Café mit Programm ist mehr als ein Café. Haben Sie schon eine Idee?"
+    options:
+      - { say: "Ja! Ein @Sprachcafé jeden Donnerstag, für Menschen aus vielen Ländern.", next: ende }
+      - { say: "Wir wollen ein @Sprachcafé machen, mit meinen Teilnehmern aus dem Kurs.", next: ende }
+  ende:
+    npc: "Das ist eine sehr gute Idee. Aber handeln Sie rechtzeitig, nicht erst im April!"
+    end: true
