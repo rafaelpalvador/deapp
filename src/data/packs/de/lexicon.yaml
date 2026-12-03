@@ -44,8 +44,8 @@
 - { lemma: Winter, pos: noun, gender: m, plural: Winter, cognate_en: true, hints: { visual: "❄️", mono: "❄️", native: "inverno" } }
 - { lemma: Mann, pos: noun, gender: m, plural: Männer, cognate_en: true, hints: { visual: "👨", mono: "👨", native: "homem" } }
 - { lemma: Familie, pos: noun, gender: f, plural: Familien, cognate_en: true, hints: { visual: "👨‍👩‍👧", mono: "👨‍👩‍👧", native: "família" } }
-- { lemma: gut, pos: adj, forms: [{ f: besser, g: [komparativ] }, { f: beste, g: [komparativ] }, { f: besten, g: [komparativ] }], cognate_en: true, hints: { visual: "👍", mono: "👍", native: "bom, bem" } }
-- { lemma: alt, pos: adj, cognate_en: true, hints: { visual: "👴", mono: "👴", native: "velho" } }
+- { lemma: gut, pos: adj, forms: [{ f: besser, g: [komparativ] }, { f: beste, g: [komparativ] }, { f: besten, g: [komparativ] }, { f: bessere, g: [komparativ] }, { f: besseren, g: [komparativ] }, { f: besserer, g: [komparativ] }, { f: besseres, g: [komparativ] }], cognate_en: true, hints: { visual: "👍", mono: "👍", native: "bom, bem" } }
+- { lemma: alt, pos: adj, forms: [{ f: älter, g: [komparativ] }, { f: ältere, g: [komparativ] }, { f: älteren, g: [komparativ] }, { f: älterer, g: [komparativ] }, { f: älteste, g: [komparativ] }, { f: ältesten, g: [komparativ] }], cognate_en: true, hints: { visual: "👴", mono: "👴", native: "velho" } }
 - { lemma: neu, pos: adj, cognate_en: true, hints: { visual: "✨", mono: "✨", native: "novo" } }
 - { lemma: warm, pos: adj, cognate_en: true, hints: { visual: "🔥", mono: "🔥", native: "quente, morno" } }
 - { lemma: kalt, pos: adj, cognate_en: true, hints: { visual: "🥶", mono: "🥶", native: "frio" } }
@@ -117,7 +117,7 @@
 - { lemma: Tisch, pos: noun, gender: m, plural: Tische, hints: { visual: "🪑", mono: "🪑 Hier ist ein Tisch.", native: "mesa" } }
 - { lemma: frei, pos: adj, hints: { visual: "🪑✅", mono: "🪑✅ Der Tisch ist frei.", native: "livre" } }
 - { lemma: auch, pos: adv, hints: { visual: "➕", mono: "➕ Ich bin hier. Du auch!", native: "também" } }
-- { lemma: jung, pos: adj, cognate_en: true, hints: { visual: "🧑", mono: "🧑 jung ↔ alt 👴", native: "jovem" } }
+- { lemma: jung, pos: adj, forms: [{ f: jünger, g: [komparativ] }, { f: jüngere, g: [komparativ] }, { f: jüngeren, g: [komparativ] }, { f: jüngerer, g: [komparativ] }, { f: jüngste, g: [komparativ] }, { f: jüngsten, g: [komparativ] }], cognate_en: true, hints: { visual: "🧑", mono: "🧑 jung ↔ alt 👴", native: "jovem" } }
 
 # --- Capítulo 3: Der Supermarkt ---
 - lemma: haben
@@ -285,7 +285,7 @@
 - { lemma: Stunde, pos: noun, gender: f, plural: Stunden, hints: { visual: "🕐", mono: "🕐 60 Minuten = eine Stunde", native: "hora (duração)" } }
 - { lemma: spät, pos: adj, hints: { visual: "🏃⏰", mono: "⏰ 10 Uhr: Der Zug kommt. ⏰ 10 Uhr 5: Ich komme. Ich bin spät!", native: "tarde, atrasado" } }
 - { lemma: früh, pos: adj, hints: { visual: "🌅", mono: "🌅 Ich stehe um 5 Uhr auf. Das ist früh!", native: "cedo" } }
-- { lemma: schnell, pos: adj, hints: { visual: "⚡", mono: "🐢 ↔ ⚡ schnell", native: "rápido" } }
+- { lemma: schnell, pos: adj, forms: [{ f: schneller, g: [komparativ] }, { f: schnellere, g: [komparativ] }, { f: schnellsten, g: [komparativ] }, { f: schnellste, g: [komparativ] }], hints: { visual: "⚡", mono: "🐢 ↔ ⚡ schnell", native: "rápido" } }
 - lemma: fahren
   pos: verb
   grammar: [praesens_regular]
@@ -1103,7 +1103,7 @@
   forms: [glaube, glaubst, glaubt, { f: geglaubt, g: [perfekt_haben] }, { f: glaubte, g: [praeteritum] }, glaub]
   hints: { visual: "🤔💭", mono: "🤔 Ich weiß es nicht genau, aber ich glaube, @Jonas kommt.", native: "acreditar, achar" }
 - { lemma: Stock, pos: noun, gender: m, auto: false, forms: [Stock], hints: { visual: "🏢3️⃣", mono: "🏢 Unten wohnt Frau @Weber. Ich wohne im 1. Stock, @Jonas im 2. Stock.", native: "andar (de prédio)" } }
-- { lemma: Papier, pos: noun, gender: n, cognate_en: true, hints: { visual: "📄", mono: "📄", native: "papel" } }
+- { lemma: Papier, pos: noun, gender: n, plural: Papiere, cognate_en: true, hints: { visual: "📄", mono: "📄", native: "papel" } }
 - { lemma: Plastik, pos: noun, gender: n, cognate_en: true, hints: { visual: "🧴", mono: "🧴", native: "plástico" } }
 # --- capítulo 27: família, números, escola (alta frequência na fala) ---
 - { lemma: Tochter, pos: noun, gender: f, plural: Töchter, hints: { visual: "👨‍👩‍👧", mono: "👨‍👩‍👧 Ich bin ein Kind von meiner Mutter und meinem Vater: Ich bin die Tochter.", native: "filha" } }
@@ -1172,7 +1172,7 @@
 - { lemma: letzte, pos: adj, auto: false, forms: [letzte, letzten, letzter, letztes, letztem], hints: { visual: "🔚", mono: "🔚 Sonntag ist der letzte Tag der Woche.", native: "último" } }
 - { lemma: kurz, pos: adj, hints: { visual: "📏⬇️", mono: "📏 Nicht lang: kurz. Fünf Minuten sind eine kurze Zeit.", native: "curto, rápido" } }
 - { lemma: schlecht, pos: adj, hints: { visual: "👎", mono: "👎 Nicht gut: schlecht.", native: "ruim, mal" } }
-- { lemma: hoch, pos: adj, auto: false, forms: [hoch, hohe, hohen, hoher, hohes, hohem, { f: höher, g: [komparativ] }], hints: { visual: "⬆️🏢", mono: "⬆️ Das Haus hat zehn Stock: Es ist sehr hoch.", native: "alto" } }
+- { lemma: hoch, pos: adj, auto: false, forms: [hoch, hohe, hohen, hoher, hohes, hohem, { f: höher, g: [komparativ] }, { f: höhere, g: [komparativ] }, { f: höheren, g: [komparativ] }, { f: höherer, g: [komparativ] }, { f: höchste, g: [komparativ] }, { f: höchsten, g: [komparativ] }], hints: { visual: "⬆️🏢", mono: "⬆️ Das Haus hat zehn Stock: Es ist sehr hoch.", native: "alto" } }
 - { lemma: ernst, pos: adj, hints: { visual: "😐", mono: "😐 Das ist kein Spaß. Das ist ernst.", native: "sério" } }
 - { lemma: ziemlich, pos: adv, hints: { visual: "📈", mono: "📈 Nicht sehr, aber auch nicht wenig: Es ist ziemlich kalt.", native: "bastante, bem" } }
 - { lemma: sogar, pos: adv, hints: { visual: "‼️", mono: "‼️ Alle sind gekommen, sogar @Jonas! Das war nicht normal für ihn.", native: "até, inclusive" } }
@@ -1589,7 +1589,7 @@
 - { lemma: Flug, pos: noun, gender: m, plural: Flüge, hints: { visual: "✈️", mono: "✈️", native: "voo" } }
 - { lemma: Freizeit, pos: noun, gender: f, hints: { visual: "🎮🌳", mono: "🎮 Zeit ohne Arbeit.", native: "tempo livre" } }
 - { lemma: Glückwunsch, pos: noun, gender: m, plural: Glückwünsche, hints: { visual: "🎉", mono: "🎉", native: "parabéns" } }
-- { lemma: Ingenieur, pos: noun, gender: m, plural: Ingenieure, cognate_en: true, hints: { visual: "👷📐", mono: "👷📐", native: "engenheiro" } }
+- { lemma: Ingenieur, pos: noun, gender: m, plural: Ingenieure, forms: [Ingenieurin, Ingenieurinnen], cognate_en: true, hints: { visual: "👷📐", mono: "👷📐", native: "engenheiro" } }
 - { lemma: Mai, pos: noun, gender: m, cognate_en: true, hints: { visual: "🌸", mono: "🌸", native: "maio" } }
 - { lemma: Juni, pos: noun, gender: m, cognate_en: true, hints: { visual: "☀️", mono: "☀️", native: "junho" } }
 - { lemma: Juli, pos: noun, gender: m, cognate_en: true, hints: { visual: "🏖️", mono: "🏖️", native: "julho" } }
@@ -2281,7 +2281,7 @@
 - { lemma: nicken, pos: verb, conj: weak, hints: { visual: "🙂↕️", mono: "🙂↕️ = ja", native: "acenar com a cabeça" } }
 - { lemma: fressen, pos: verb, conj: strong, forms: [frisst, { f: gefressen, g: [perfekt_haben] }, { f: fraß, g: [praeteritum] }], hints: { visual: "🐄🌱", mono: "🐄🌱", native: "comer (animais)" } }
 - { lemma: kühl, pos: adj, hints: { visual: "🌬️", mono: "🌬️ = ein bisschen kalt", native: "fresco, frio" } }
-- { lemma: klug, pos: adj, hints: { visual: "🧠✨", mono: "🧠✨", native: "inteligente, sensato" } }
+- { lemma: klug, pos: adj, forms: [{ f: klüger, g: [komparativ] }, { f: klügere, g: [komparativ] }, { f: klügste, g: [komparativ] }], hints: { visual: "🧠✨", mono: "🧠✨", native: "inteligente, sensato" } }
 
 # --- Kapitel 38 (Der Drehtag)
 - { lemma: Szene, pos: noun, gender: f, plural: Szenen, cognate_en: true, hints: { visual: "🎬", mono: "🎬", native: "cena" } }
@@ -2526,3 +2526,88 @@
 - { lemma: weiß, pos: adj, auto: false, lemmaForm: false, forms: [weiße, weißen, weißer, weißes, weißem], hints: { visual: "⚪", mono: "⚪", native: "branco" } }
 - { lemma: greifen, pos: verb, conj: strong, forms: [greifst, greift, { f: griff, g: [praeteritum] }, { f: gegriffen, g: [perfekt_haben] }], hints: { visual: "✊", mono: "✊", native: "agarrar, pegar" } }
 - { lemma: zurückgeben, pos: verb, auto: false, separable: { prefix: zurück, base: geben }, forms: [zurückgeben, zurückgegeben, zurückzugeben, zurückgibt, zurückgab], hints: { visual: "🔙🤲", mono: "🔙🤲", native: "devolver" } }
+# --- Kapitel 41 (Die Kündigung)
+- { lemma: Werk, pos: noun, gender: n, plural: Werke, hints: { visual: "🏭", mono: "🏭", native: "fábrica, usina; obra" } }
+- { lemma: Produktion, pos: noun, gender: f, hints: { visual: "🏭📦", mono: "🏭📦", native: "produção" } }
+- { lemma: produzieren, pos: verb, conj: weak, hints: { visual: "🏭➡️📦", mono: "🏭➡️📦", native: "produzir" } }
+- { lemma: Maschine, pos: noun, gender: f, plural: Maschinen, hints: { visual: "⚙️🏭", mono: "⚙️🏭", native: "máquina" } }
+- { lemma: Roboter, pos: noun, gender: m, plural: Roboter, hints: { visual: "🤖", mono: "🤖", native: "robô" } }
+- { lemma: Anlage, pos: noun, gender: f, plural: Anlagen, hints: { visual: "⚙️⚙️🏭", mono: "⚙️⚙️🏭", native: "instalação, equipamento; anexo" } }
+- { lemma: Technik, pos: noun, gender: f, hints: { visual: "🔧💻", mono: "🔧💻", native: "técnica, tecnologia" } }
+- { lemma: technisch, pos: adj, hints: { visual: "🔧", mono: "🔧", native: "técnico" } }
+- { lemma: automatisch, pos: adj, hints: { visual: "🤖🔁", mono: "🤖🔁", native: "automático" } }
+- { lemma: digital, pos: adj, hints: { visual: "💻0️⃣1️⃣", mono: "💻0️⃣1️⃣", native: "digital" } }
+- { lemma: Software, pos: noun, gender: f, hints: { visual: "💻📀", mono: "💻📀", native: "software" } }
+- { lemma: Programmierer, pos: noun, gender: m, plural: Programmierer, forms: [Programmiererin, Programmiererinnen], hints: { visual: "👩‍💻", mono: "👩‍💻", native: "programador" } }
+- { lemma: künstlich, pos: adj, hints: { visual: "🤖🧪", mono: "🤖 ≠ natürlich", native: "artificial" } }
+- { lemma: Intelligenz, pos: noun, gender: f, hints: { visual: "🧠💡", mono: "🧠💡", native: "inteligência" } }
+- { lemma: Gehirn, pos: noun, gender: n, plural: Gehirne, hints: { visual: "🧠", mono: "🧠", native: "cérebro" } }
+- { lemma: Entwicklung, pos: noun, gender: f, plural: Entwicklungen, hints: { visual: "🌱➡️🌳", mono: "🌱➡️🌳", native: "desenvolvimento" } }
+- { lemma: erfinden, pos: verb, conj: strong, forms: [erfindest, { f: erfand, g: [praeteritum] }, { f: erfunden, g: [perfekt_haben] }], hints: { visual: "💡🔧", mono: "💡🔧", native: "inventar" } }
+- { lemma: Erfindung, pos: noun, gender: f, plural: Erfindungen, hints: { visual: "💡🔧", mono: "💡🔧", native: "invenção" } }
+- { lemma: ersetzen, pos: verb, conj: weak, hints: { visual: "🔄🧍➡️🤖", mono: "🔄", native: "substituir" } }
+- { lemma: Konzern, pos: noun, gender: m, plural: Konzerne, hints: { visual: "🏢🏢🌍", mono: "🏢🏢🌍", native: "conglomerado, grupo empresarial" } }
+- { lemma: Übernahme, pos: noun, gender: f, plural: Übernahmen, hints: { visual: "🏢➡️🏢", mono: "🏢➡️🏢", native: "aquisição, tomada de controle" } }
+- { lemma: übernehmen, pos: verb, conj: strong, forms: [übernimmt, übernimmst, { f: übernahm, g: [praeteritum] }, { f: übernommen, g: [perfekt_haben] }], hints: { visual: "🤲➡️", mono: "🤲➡️", native: "assumir; adquirir" } }
+- { lemma: Aktie, pos: noun, gender: f, plural: Aktien, hints: { visual: "📈📄", mono: "📈📄", native: "ação (bolsa)" } }
+- { lemma: Investor, pos: noun, gender: m, plural: Investoren, hints: { visual: "💰🧑‍💼", mono: "💰🧑‍💼", native: "investidor" } }
+- { lemma: Direktor, pos: noun, gender: m, plural: Direktoren, forms: [Direktorin], hints: { visual: "🧑‍💼🏢", mono: "🧑‍💼🏢", native: "diretor" } }
+- { lemma: Abteilung, pos: noun, gender: f, plural: Abteilungen, hints: { visual: "🏢🧩", mono: "🏢🧩", native: "departamento, setor" } }
+- { lemma: Betrieb, pos: noun, gender: m, plural: Betriebe, hints: { visual: "🏭🏢", mono: "🏭🏢", native: "empresa; funcionamento" } }
+- { lemma: Betriebsrat, pos: noun, gender: m, hints: { visual: "🧑‍🤝‍🧑🏭", mono: "🧑‍🤝‍🧑🏭", native: "comissão de funcionários" } }
+- { lemma: Gewerkschaft, pos: noun, gender: f, plural: Gewerkschaften, hints: { visual: "✊🧑‍🏭", mono: "✊🧑‍🏭", native: "sindicato" } }
+- { lemma: Streik, pos: noun, gender: m, plural: Streiks, hints: { visual: "🪧✊", mono: "🪧✊", native: "greve" } }
+- { lemma: streiken, pos: verb, auto: false, forms: [streiken, streike, streikt, gestreikt, streikte, streikten], hints: { visual: "🪧✊", mono: "🪧✊", native: "fazer greve" } }
+- { lemma: Konferenz, pos: noun, gender: f, plural: Konferenzen, hints: { visual: "🧑‍💼🗣️🧑‍💼", mono: "🧑‍💼🗣️🧑‍💼", native: "conferência, reunião" } }
+- { lemma: Arbeitgeber, pos: noun, gender: m, plural: Arbeitgeber, hints: { visual: "🏢➡️💶", mono: "🏢➡️💶", native: "empregador" } }
+- { lemma: Arbeitnehmer, pos: noun, gender: m, plural: Arbeitnehmer, forms: [Arbeitnehmerin], hints: { visual: "🧑‍🏭💶", mono: "🧑‍🏭💶", native: "empregado, trabalhador" } }
+- { lemma: Angestellte, pos: noun, gender: m, auto: false, forms: [Angestellte, Angestellten, Angestellter], hints: { visual: "🧑‍💼", mono: "🧑‍💼", native: "funcionário" } }
+- { lemma: Kündigung, pos: noun, gender: f, plural: Kündigungen, hints: { visual: "📄❌🧑‍🏭", mono: "📄❌🧑‍🏭", native: "demissão, rescisão" } }
+- { lemma: feuern, pos: verb, auto: false, forms: [feuern, feuert, gefeuert, feuerte, feuerten], hints: { visual: "🔥🧑‍💼👋", mono: "👋🚪", native: "demitir (col.)" } }
+- { lemma: Abfindung, pos: noun, gender: f, plural: Abfindungen, hints: { visual: "📄💶", mono: "📄💶", native: "indenização (demissão)" } }
+- { lemma: Arbeitslosigkeit, pos: noun, gender: f, hints: { visual: "🧑‍🏭❌", mono: "🧑‍🏭❌", native: "desemprego" } }
+- { lemma: Lohn, pos: noun, gender: m, plural: Löhne, hints: { visual: "💶🧑‍🏭", mono: "💶🧑‍🏭", native: "salário (por hora/mês)" } }
+- { lemma: Einkommen, pos: noun, gender: n, hints: { visual: "💶⬇️", mono: "💶⬇️", native: "renda" } }
+- { lemma: Ersparnisse, pos: noun, gender: f, hints: { visual: "🐷💶", mono: "🐷💶", native: "economias" } }
+- { lemma: ernähren, pos: verb, conj: weak, hints: { visual: "🍲👨‍👩‍👧", mono: "🍲👨‍👩‍👧", native: "alimentar, sustentar" } }
+- { lemma: Enttäuschung, pos: noun, gender: f, plural: Enttäuschungen, hints: { visual: "😞", mono: "😞", native: "decepção" } }
+- { lemma: Zigarette, pos: noun, gender: f, plural: Zigaretten, hints: { visual: "🚬", mono: "🚬", native: "cigarro" } }
+- { lemma: rauchen, pos: verb, auto: false, forms: [rauchen, rauche, rauchst, raucht, geraucht, rauchte, rauchten], hints: { visual: "🚬💨", mono: "🚬💨", native: "fumar" } }
+- { lemma: Weiterbildung, pos: noun, gender: f, plural: Weiterbildungen, hints: { visual: "📚➕", mono: "📚➕", native: "formação continuada" } }
+- { lemma: Umschulung, pos: noun, gender: f, plural: Umschulungen, hints: { visual: "📚🔄🧑‍🏭", mono: "📚🔄🧑‍🏭", native: "requalificação profissional" } }
+- { lemma: Ausbildung, pos: noun, gender: f, plural: Ausbildungen, hints: { visual: "🧑‍🎓🔧", mono: "🧑‍🎓🔧", native: "formação profissional" } }
+- { lemma: Praktikum, pos: noun, gender: n, plural: Praktika, hints: { visual: "🧑‍🎓🏢", mono: "🧑‍🎓🏢", native: "estágio" } }
+- { lemma: Abschluss, pos: noun, gender: m, plural: Abschlüsse, hints: { visual: "🎓📄", mono: "🎓📄", native: "diploma, conclusão" } }
+- { lemma: Zeugnis, pos: noun, gender: n, plural: Zeugnisse, hints: { visual: "📄⭐", mono: "📄⭐", native: "certificado; boletim; carta de referência" } }
+- { lemma: Qualifikation, pos: noun, gender: f, plural: Qualifikationen, hints: { visual: "🎓✅", mono: "🎓✅", native: "qualificação" } }
+- { lemma: qualifiziert, pos: adj, hints: { visual: "🎓✅", mono: "🎓✅", native: "qualificado" } }
+- { lemma: Kenntnis, pos: noun, gender: f, plural: Kenntnisse, hints: { visual: "🧠📚", mono: "🧠📚", native: "conhecimento" } }
+- { lemma: Fachkraft, pos: noun, gender: f, plural: Fachkräfte, hints: { visual: "🧑‍🔧⭐", mono: "🧑‍🔧⭐", native: "profissional qualificado" } }
+- { lemma: Experte, pos: noun, gender: m, plural: Experten, forms: [Expertin], hints: { visual: "🧑‍🔬⭐", mono: "🧑‍🔬⭐", native: "especialista" } }
+- { lemma: Mangel, pos: noun, gender: m, hints: { visual: "📉❗", mono: "📉❗", native: "falta, escassez" } }
+- { lemma: Branche, pos: noun, gender: f, plural: Branchen, hints: { visual: "🏭🏥🏦", mono: "🏭🏥🏦", native: "ramo, setor" } }
+- { lemma: Karriere, pos: noun, gender: f, hints: { visual: "📈🧑‍💼", mono: "📈🧑‍💼", native: "carreira" } }
+- { lemma: Leistung, pos: noun, gender: f, plural: Leistungen, hints: { visual: "💪📈", mono: "💪📈", native: "desempenho" } }
+- { lemma: Vorstellungsgespräch, pos: noun, gender: n, plural: Vorstellungsgespräche, hints: { visual: "🤝🧑‍💼🗣️", mono: "🤝🧑‍💼🗣️", native: "entrevista de emprego" } }
+- { lemma: Bewerber, pos: noun, gender: m, plural: Bewerber, forms: [Bewerberin, Bewerberinnen], hints: { visual: "🧑📄", mono: "🧑📄", native: "candidato" } }
+- { lemma: Krawatte, pos: noun, gender: f, plural: Krawatten, hints: { visual: "👔", mono: "👔", native: "gravata" } }
+- { lemma: selbstbewusst, pos: adj, hints: { visual: "😎💪", mono: "😎💪", native: "autoconfiante" } }
+- { lemma: motiviert, pos: adj, hints: { visual: "🔥💪", mono: "🔥💪", native: "motivado" } }
+- { lemma: Motivation, pos: noun, gender: f, hints: { visual: "🔥💪", mono: "🔥💪", native: "motivação" } }
+- { lemma: flexibel, pos: adj, auto: false, forms: [flexible, flexiblen, flexibler, flexibles, flexiblem], hints: { visual: "🤸", mono: "🤸", native: "flexível" } }
+- { lemma: befristet, pos: adj, hints: { visual: "📄⏳", mono: "📄⏳", native: "por prazo determinado" } }
+- { lemma: unbefristet, pos: adj, hints: { visual: "📄♾️", mono: "📄♾️", native: "por prazo indeterminado" } }
+- { lemma: Probezeit, pos: noun, gender: f, hints: { visual: "⏳🧪", mono: "⏳🧪", native: "período de experiência" } }
+- { lemma: Vollzeit, pos: noun, gender: f, hints: { visual: "🕘➡️🕔", mono: "🕘➡️🕔", native: "tempo integral" } }
+- { lemma: Form, pos: noun, gender: f, plural: Formen, hints: { visual: "🔺⚪⬛", mono: "🔺⚪⬛", native: "forma" } }
+- { lemma: raten, pos: verb, conj: strong, forms: [rätst, rät, { f: riet, g: [praeteritum] }, { f: geraten, g: [perfekt_haben] }], hints: { visual: "💭❓", mono: "💭❓", native: "adivinhar; aconselhar" } }
+- { lemma: desto, pos: adv, hints: { visual: "⬆️➡️⬆️", mono: "je mehr, desto besser", native: "tanto (mais)" } }
+- { lemma: Verbindung, pos: noun, gender: f, plural: Verbindungen, hints: { visual: "🔗", mono: "🔗", native: "ligação, conexão" } }
+- { lemma: Mechaniker, pos: noun, gender: m, plural: Mechaniker, forms: [Mechanikerin], hints: { visual: "🧑‍🔧🔧", mono: "🧑‍🔧🔧", native: "mecânico" } }
+- { lemma: Arbeiter, pos: noun, gender: m, plural: Arbeiter, forms: [Arbeiterin, Arbeiterinnen], hints: { visual: "🧑‍🏭", mono: "🧑‍🏭", native: "operário, trabalhador" } }
+- { lemma: Metall, pos: noun, gender: n, plural: Metalle, hints: { visual: "🔩", mono: "🔩", native: "metal" } }
+- { lemma: Kantine, pos: noun, gender: f, plural: Kantinen, hints: { visual: "🍽️🏭", mono: "🍽️🏭", native: "refeitório, cantina" } }
+- { lemma: Antrag, pos: noun, gender: m, plural: Anträge, hints: { visual: "📄✍️", mono: "📄✍️", native: "requerimento, pedido" } }
+- { lemma: Agentur, pos: noun, gender: f, plural: Agenturen, hints: { visual: "🏢📋", mono: "🏢📋", native: "agência" } }
+- { lemma: beibringen, pos: verb, auto: false, separable: { prefix: bei, base: bringen }, forms: [beibringen, beigebracht, beizubringen, beibringt, beibrachte], hints: { visual: "🧑‍🏫➡️🧒", mono: "🧑‍🏫➡️🧒", native: "ensinar" } }
+- { lemma: anerkennen, pos: verb, auto: false, separable: { prefix: an, base: kennen }, forms: [anerkennen, anerkannt, anzuerkennen, anerkennt], hints: { visual: "📄✅", mono: "📄✅", native: "reconhecer (oficialmente)" } }
