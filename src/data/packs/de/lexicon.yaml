@@ -100,7 +100,7 @@
 - lemma: heißen
   pos: verb
   grammar: [praesens_regular]
-  forms: [heiße, heißt]
+  forms: [heiße, heißt, hieß, hießen]
   hints: { visual: "🏷️", mono: "🏷️ Ich heiße @Ana. Mein Name ist @Ana.", native: "chamar-se" }
 - lemma: kosten
   pos: verb
@@ -1978,3 +1978,103 @@
 - { lemma: respektieren, pos: verb, conj: weak, hints: { visual: "🙇", mono: "🙇", native: "respeitar" } }
 - { lemma: Armee, pos: noun, gender: f, plural: Armeen, cognate_en: true, hints: { visual: "💂💂💂", mono: "💂💂💂", native: "exército" } }
 - { lemma: schweigen, pos: verb, conj: strong, forms: [schweigst, schweigt, { f: geschwiegen, g: [perfekt_haben] }, { f: schwieg, g: [praeteritum] }], hints: { visual: "🤐", mono: "🤐 = nichts sagen", native: "calar-se" } }
+
+# --- Kapitel 35 (Der alte Fall)
+- { lemma: Mord, pos: noun, gender: m, plural: Morde, hints: { visual: "🔪💀", mono: "🔪💀", native: "assassinato" } }
+- { lemma: Mörder, pos: noun, gender: m, plural: Mörder, forms: [Mörders], hints: { visual: "🔪🕴️", mono: "🔪🕴️", native: "assassino" } }
+- { lemma: Leiche, pos: noun, gender: f, plural: Leichen, hints: { visual: "⚰️", mono: "⚰️", native: "cadáver" } }
+- { lemma: Verbrechen, pos: noun, gender: n, plural: Verbrechen, hints: { visual: "🚨🦹", mono: "🚨🦹", native: "crime" } }
+- { lemma: Schuss, pos: noun, gender: m, plural: Schüsse, hints: { visual: "🔫💥", mono: "🔫💥", native: "tiro, disparo" } }
+- { lemma: Täter, pos: noun, gender: m, plural: Täter, hints: { visual: "🦹❓", mono: "🦹❓", native: "autor (do crime), culpado" } }
+- { lemma: Kommissar, pos: noun, gender: m, plural: Kommissare, forms: [Kommissarin], hints: { visual: "🕵️👮", mono: "🕵️👮", native: "comissário, delegado" } }
+- { lemma: Motiv, pos: noun, gender: n, plural: Motive, cognate_en: true, hints: { visual: "❓💭", mono: "❓💭", native: "motivo" } }
+- { lemma: Alibi, pos: noun, gender: n, plural: Alibis, cognate_en: true, hints: { visual: "📍🕗", mono: "📍🕗", native: "álibi" } }
+- { lemma: Lüge, pos: noun, gender: f, auto: false, forms: [Lüge], hints: { visual: "🤥", mono: "🤥", native: "mentira" } }
+- { lemma: Verdacht, pos: noun, gender: m, hints: { visual: "🤨", mono: "🤨", native: "suspeita" } }
+- { lemma: Pistole, pos: noun, gender: f, plural: Pistolen, hints: { visual: "🔫", mono: "🔫", native: "pistola" } }
+- { lemma: Krimi, pos: noun, gender: m, plural: Krimis, hints: { visual: "📺🕵️", mono: "📺🕵️", native: "romance/filme policial" } }
+- { lemma: Geräusch, pos: noun, gender: n, plural: Geräusche, hints: { visual: "🔊❓", mono: "🔊❓", native: "barulho, ruído" } }
+- { lemma: Schatten, pos: noun, gender: m, plural: Schatten, hints: { visual: "👤🌑", mono: "👤🌑", native: "sombra" } }
+- { lemma: Kerl, pos: noun, gender: m, plural: Kerle, hints: { visual: "🧔", mono: "🧔 = ein Mann", native: "cara, sujeito" } }
+- { lemma: Zeug, pos: noun, gender: n, hints: { visual: "📦🗃️", mono: "📦🗃️ = Sachen", native: "coisas, troço" } }
+- { lemma: Schluss, pos: noun, gender: m, plural: Schlüsse, hints: { visual: "🔚", mono: "🔚 = das Ende", native: "fim, conclusão (Schluss machen = terminar)" } }
+- { lemma: Hut, pos: noun, gender: m, plural: Hüte, hints: { visual: "🎩", mono: "🎩", native: "chapéu" } }
+- { lemma: Mantel, pos: noun, gender: m, plural: Mäntel, hints: { visual: "🧥", mono: "🧥", native: "casaco, sobretudo" } }
+- { lemma: Handschuh, pos: noun, gender: m, plural: Handschuhe, hints: { visual: "🧤", mono: "🧤", native: "luva" } }
+- { lemma: Zustand, pos: noun, gender: m, plural: Zustände, hints: { visual: "🩺📋", mono: "🩺📋", native: "estado, condição" } }
+- { lemma: Verhalten, pos: noun, gender: n, hints: { visual: "🧍❓", mono: "🧍❓", native: "comportamento" } }
+- { lemma: Ermittlung, pos: noun, gender: f, plural: Ermittlungen, hints: { visual: "🕵️🔍", mono: "🕵️🔍", native: "investigação" } }
+- { lemma: Wahnsinn, pos: noun, gender: m, hints: { visual: "🤯", mono: "🤯", native: "loucura" } }
+- { lemma: Scherz, pos: noun, gender: m, plural: Scherze, hints: { visual: "😜", mono: "😜", native: "brincadeira, piada" } }
+- { lemma: Großvater, pos: noun, gender: m, plural: Großväter, hints: { visual: "👴", mono: "👴 der Vater von meinem Vater", native: "avô" } }
+- { lemma: Opa, pos: noun, gender: m, plural: Opas, hints: { visual: "👴", mono: "👴 = Großvater", native: "vovô" } }
+- { lemma: Befehl, pos: noun, gender: m, plural: Befehle, hints: { visual: "☝️📢", mono: "☝️📢", native: "ordem" } }
+- { lemma: Akte, pos: noun, gender: f, plural: Akten, hints: { visual: "📁", mono: "📁", native: "dossiê, processo, arquivo (pasta)" } }
+- { lemma: Archiv, pos: noun, gender: n, plural: Archive, cognate_en: true, hints: { visual: "🗄️", mono: "🗄️", native: "arquivo (instituição)" } }
+- { lemma: Rente, pos: noun, gender: f, plural: Renten, hints: { visual: "👴💶", mono: "👴💶", native: "aposentadoria" } }
+- { lemma: Rentner, pos: noun, gender: m, plural: Rentner, hints: { visual: "👴🏖️", mono: "👴🏖️", native: "aposentado" } }
+- { lemma: Erklärung, pos: noun, gender: f, plural: Erklärungen, hints: { visual: "🗣️📝", mono: "🗣️📝", native: "explicação, declaração" } }
+- { lemma: Kette, pos: noun, gender: f, plural: Ketten, hints: { visual: "📿", mono: "📿", native: "corrente, colar" } }
+- { lemma: Schmuck, pos: noun, gender: m, hints: { visual: "💍📿", mono: "💍📿", native: "joias" } }
+- { lemma: Strafe, pos: noun, gender: f, plural: Strafen, hints: { visual: "⚖️⛓️", mono: "⚖️⛓️", native: "pena, castigo, multa" } }
+- { lemma: Unterlage, pos: noun, gender: f, plural: Unterlagen, hints: { visual: "📑", mono: "📑", native: "documento (Unterlagen = documentos)" } }
+- { lemma: Schreibtisch, pos: noun, gender: m, plural: Schreibtische, hints: { visual: "🖋️🪑", mono: "🖋️🪑", native: "escrivaninha" } }
+- { lemma: Schublade, pos: noun, gender: f, plural: Schubladen, hints: { visual: "🗃️", mono: "🗃️", native: "gaveta" } }
+- { lemma: Dachboden, pos: noun, gender: m, plural: Dachböden, hints: { visual: "🏠⬆️📦", mono: "🏠⬆️📦", native: "sótão" } }
+- { lemma: Staub, pos: noun, gender: m, hints: { visual: "🌫️", mono: "🌫️", native: "poeira" } }
+- { lemma: Brille, pos: noun, gender: f, plural: Brillen, hints: { visual: "👓", mono: "👓", native: "óculos" } }
+- { lemma: Notiz, pos: noun, gender: f, plural: Notizen, hints: { visual: "🗒️", mono: "🗒️", native: "anotação" } }
+- { lemma: Gedächtnis, pos: noun, gender: n, hints: { visual: "🧠💭", mono: "🧠💭", native: "memória" } }
+- { lemma: Träne, pos: noun, gender: f, plural: Tränen, hints: { visual: "😢💧", mono: "😢💧", native: "lágrima" } }
+- { lemma: Studentin, pos: noun, gender: f, plural: Studentinnen, hints: { visual: "👩‍🎓", mono: "👩‍🎓", native: "estudante (universitária)" } }
+- { lemma: Studium, pos: noun, gender: n, hints: { visual: "🎓📚", mono: "🎓📚", native: "estudos (universitários), curso" } }
+- { lemma: Bibliothek, pos: noun, gender: f, plural: Bibliotheken, hints: { visual: "🏛️📚", mono: "🏛️📚", native: "biblioteca" } }
+- { lemma: Eifersucht, pos: noun, gender: f, hints: { visual: "😠💔", mono: "😠💔", native: "ciúme" } }
+- { lemma: Fingerabdruck, pos: noun, gender: m, plural: Fingerabdrücke, hints: { visual: "👆🔍", mono: "👆🔍", native: "impressão digital" } }
+- { lemma: Witwe, pos: noun, gender: f, plural: Witwen, hints: { visual: "👵🖤", mono: "👵🖤", native: "viúva" } }
+- { lemma: Haufen, pos: noun, gender: m, plural: Haufen, hints: { visual: "📚📚📚", mono: "📚📚📚 = viel", native: "monte, pilha" } }
+- { lemma: Achtung, pos: noun, gender: f, hints: { visual: "⚠️", mono: "⚠️", native: "atenção! cuidado!" } }
+- { lemma: Mitarbeiter, pos: noun, gender: m, plural: Mitarbeiter, forms: [Mitarbeiterin], hints: { visual: "👥💼", mono: "👥💼 = Kollege", native: "funcionário, colaborador" } }
+- { lemma: Labor, pos: noun, gender: n, plural: Labore, hints: { visual: "🔬🧪", mono: "🔬🧪", native: "laboratório" } }
+- { lemma: Kneipe, pos: noun, gender: f, plural: Kneipen, hints: { visual: "🍺🪑", mono: "🍺🪑", native: "bar, boteco" } }
+- { lemma: Kino, pos: noun, gender: n, plural: Kinos, hints: { visual: "🎬🍿", mono: "🎬🍿", native: "cinema" } }
+- { lemma: vierzig, pos: num, hints: { visual: "4️⃣0️⃣", mono: "40", native: "quarenta" } }
+- { lemma: töten, pos: verb, conj: weak, hints: { visual: "💀", mono: "💀", native: "matar" } }
+- { lemma: umbringen, pos: verb, auto: false, separable: { prefix: um, base: bringen }, forms: [umbringen, umgebracht, umzubringen, umbringt, umbrachte], hints: { visual: "🔪💀", mono: "🔪💀 = töten", native: "matar, assassinar" } }
+- { lemma: erschießen, pos: verb, conj: strong, forms: [erschießt, { f: erschossen, g: [perfekt_haben] }, { f: erschoss, g: [praeteritum] }], hints: { visual: "🔫💀", mono: "🔫💀", native: "matar a tiros" } }
+- { lemma: fassen, pos: verb, conj: weak, hints: { visual: "🤲🦹", mono: "🤲🦹", native: "pegar, prender (o culpado)" } }
+- { lemma: entkommen, pos: verb, conj: strong, forms: [entkommst, entkommt, { f: entkam, g: [praeteritum] }, { f: entkamen, g: [praeteritum] }], hints: { visual: "🏃💨", mono: "🏃💨", native: "escapar" } }
+- { lemma: verfolgen, pos: verb, conj: weak, hints: { visual: "🏃‍♂️➡️🏃", mono: "🏃‍♂️➡️🏃", native: "perseguir, seguir" } }
+- { lemma: herausfinden, pos: verb, auto: false, separable: { prefix: heraus, base: finden }, forms: [herausfinden, herausgefunden, herauszufinden, herausfindet, herausfand], hints: { visual: "🔍💡", mono: "🔍💡", native: "descobrir" } }
+- { lemma: entdecken, pos: verb, conj: weak, hints: { visual: "🔍✨", mono: "🔍✨", native: "descobrir, encontrar" } }
+- { lemma: gestehen, pos: verb, conj: strong, forms: [gestehst, gesteht, { f: gestanden, g: [perfekt_haben] }, { f: gestand, g: [praeteritum] }], hints: { visual: "🙇🗣️", mono: "🙇🗣️", native: "confessar" } }
+- { lemma: erwischen, pos: verb, conj: weak, hints: { visual: "🫳🦹", mono: "🫳🦹", native: "pegar (em flagrante)" } }
+- { lemma: aufgeben, pos: verb, auto: false, separable: { prefix: auf, base: geben }, forms: [aufgeben, aufgegeben, aufzugeben, aufgibt, aufgab], hints: { visual: "🏳️", mono: "🏳️", native: "desistir" } }
+- { lemma: verlangen, pos: verb, conj: weak, hints: { visual: "☝️📢", mono: "☝️📢", native: "exigir" } }
+- { lemma: hinterlassen, pos: verb, conj: strong, forms: [hinterlässt, { f: hinterließ, g: [praeteritum] }], hints: { visual: "👋📦", mono: "👋📦", native: "deixar (para trás)" } }
+- { lemma: überprüfen, pos: verb, conj: weak, hints: { visual: "✅🔍", mono: "✅🔍", native: "verificar, checar" } }
+- { lemma: ermitteln, pos: verb, conj: weak, hints: { visual: "🕵️", mono: "🕵️", native: "investigar" } }
+- { lemma: verschweigen, pos: verb, conj: strong, forms: [verschweigst, verschweigt, { f: verschwiegen, g: [perfekt_haben] }, { f: verschwieg, g: [praeteritum] }], hints: { visual: "🤐📦", mono: "🤐📦", native: "esconder, não contar" } }
+- { lemma: zittern, pos: verb, conj: weak, hints: { visual: "🥶🫨", mono: "🥶🫨", native: "tremer" } }
+- { lemma: bestrafen, pos: verb, conj: weak, hints: { visual: "⚖️👉", mono: "⚖️👉", native: "punir" } }
+- { lemma: tot, pos: adj, hints: { visual: "💀", mono: "💀", native: "morto" } }
+- { lemma: verdächtig, pos: adj, hints: { visual: "🤨", mono: "🤨", native: "suspeito" } }
+- { lemma: wach, pos: adj, hints: { visual: "👀☀️", mono: "👀☀️", native: "acordado, desperto" } }
+- { lemma: furchtbar, pos: adj, hints: { visual: "😱", mono: "😱 = schrecklich", native: "terrível" } }
+- { lemma: lächerlich, pos: adj, hints: { visual: "🙄😂", mono: "🙄😂", native: "ridículo" } }
+- { lemma: betrunken, pos: adj, hints: { visual: "🍺🥴", mono: "🍺🥴", native: "bêbado" } }
+- { lemma: ernsthaft, pos: adj, hints: { visual: "😐❗", mono: "😐❗ = ernst", native: "sério, a sério" } }
+- { lemma: dringend, pos: adj, hints: { visual: "⏰❗", mono: "⏰❗", native: "urgente" } }
+- { lemma: normalerweise, pos: adv, hints: { visual: "🔁", mono: "🔁", native: "normalmente" } }
+- { lemma: mindestens, pos: adv, hints: { visual: "≥", mono: "≥", native: "pelo menos" } }
+- { lemma: ähnlich, pos: adj, hints: { visual: "🍎≈🍏", mono: "🍎≈🍏", native: "parecido, semelhante" } }
+- { lemma: anscheinend, pos: adv, hints: { visual: "👀🤔", mono: "👀🤔", native: "aparentemente" } }
+- { lemma: vorhin, pos: adv, hints: { visual: "⏪🕐", mono: "⏪🕐", native: "há pouco" } }
+- { lemma: nachher, pos: adv, hints: { visual: "⏩🕐", mono: "⏩🕐 = später", native: "depois, mais tarde" } }
+- { lemma: diesmal, pos: adv, hints: { visual: "👉1️⃣", mono: "👉1️⃣ = dieses Mal", native: "desta vez" } }
+- { lemma: längst, pos: adv, hints: { visual: "⏳⏳", mono: "⏳⏳", native: "há muito tempo, faz tempo" } }
+- { lemma: nachts, pos: adv, hints: { visual: "🌙", mono: "🌙 in der Nacht", native: "à noite, de madrugada" } }
+- { lemma: morgens, pos: adv, hints: { visual: "🌅", mono: "🌅 am Morgen", native: "de manhã" } }
+- { lemma: spannend, pos: adj, hints: { visual: "😮📖", mono: "😮📖", native: "emocionante, cheio de suspense" } }
+- { lemma: geheim, pos: adj, hints: { visual: "🤫", mono: "🤫", native: "secreto" } }
+- { lemma: eifersüchtig, pos: adj, hints: { visual: "😠💔", mono: "😠💔", native: "ciumento" } }

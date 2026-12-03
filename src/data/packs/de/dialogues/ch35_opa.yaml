@@ -1,0 +1,27 @@
+id: ch35_opa
+start: hallo
+fallback: "Wie bitte? Sprechen Sie lauter, junge Frau. Meine Ohren sind nicht mehr so gut."
+nodes:
+  hallo:
+    npc: "Guten Tag! Sie sind also die Freundin von @Jonas. Er sagt, Sie sehen gern Krimis?"
+    options:
+      - { say: "Ja, wir sehen jeden Sonntag den @Tatort. Sie waren wirklich Kommissar?", next: arbeit }
+      - { say: "Ein bisschen. Wie war Ihre Arbeit als Kommissar?", next: arbeit }
+  arbeit:
+    npc: "Fast vierzig Jahre war ich bei der Polizei. Normalerweise war die Arbeit langweilig: viel Papier, viele Akten."
+    options:
+      - { say: "@Jonas hat von einem Fall aus dem Jahr 1978 erzählt. Was ist passiert?", next: fall }
+      - { say: "Gab es einen Fall, den Sie nie vergessen?", next: fall }
+  fall:
+    npc: "Eine junge Studentin, @Marta. Man hat ihre Leiche im @Rosental gefunden. Alle sagten: ein Unfall. Aber es war Mord."
+    options:
+      - { say: "Und haben Sie den Täter gefasst?", next: befehl }
+      - { say: "Warum haben Sie den Mörder nicht gefunden?", next: befehl }
+  befehl:
+    npc: "Nach zwei Wochen kam ein Befehl von oben: Die Ermittlung ist zu Ende. Ich durfte nicht weiter ermitteln."
+    options:
+      - { say: "Das ist furchtbar. Vielleicht können wir zusammen die Wahrheit herausfinden.", next: ende }
+      - { say: "Haben Sie die Akte noch? Wir wollen helfen.", next: ende }
+  ende:
+    npc: "Die Akte liegt auf dem Dachboden. Vielleicht sehen junge Augen mehr als alte."
+    end: true
