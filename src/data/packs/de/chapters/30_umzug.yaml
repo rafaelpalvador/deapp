@@ -1,0 +1,189 @@
+id: de_b2_ch30
+cefr: B2
+title: Jonas zieht um
+new_lemmas: [Umzug, Möbel, Kiste, Regal, Stuhl, Teppich, Spiegel, Kissen, Vorhang, Badezimmer, Schlafzimmer, Wohnzimmer, Flur, Dusche, Herd, Waschmaschine, Erdgeschoss, Aufzug, Vermieter, Nebenkosten, Kosten, Vertrag, Quadratmeter, Raum, Mitte, Ordnung, Strom, Lärm, Werkzeug, Nagel, Schraube, umziehen, aufbauen, abbauen, bohren, schieben, heben, hängen, einpacken, auspacken, putzen, leihen, aufpassen, breit, schmal, eng, niedrig, sauber, schmutzig, günstig, gemütlich, darum, davon, dafür, darüber, daran, eben, irgendwie, irgendwo, irgendwann, überall, sowieso, besonders, völlig, genauso, Transporter, Durst, Pflanze, schwitzen, Messer, Gabel, Löffel, Flasche, Herbst, Kraft, Loch, Mittagessen, Nachbarin, Stockwerk, Vermieterin, backen, benutzen, draußen, ein paar, erkennen, fehlen, herzlich, kaum, klopfen, lächeln, nachdenken, recht haben, schwarz, sechzig, stimmen, streichen, verlieren, vierte, woher, wunderbar, zu viert, zweite, überraschen, Großmutter, Zufall, seine, ihre]
+scenes:
+  - id: nachricht
+    image: ch30/nachricht.webp
+    paragraphs:
+      - "Ein Sonntag im Herbst. @Jonas ruft an. „@Ana, ich muss dir etwas erzählen: Ich ziehe um! Ich habe eine neue Wohnung gefunden.“ – „Wirklich? Toll! Warum ziehst du um? Deine Wohnung ist doch schön.“"
+      - "„Schön, ja, aber zu klein und zu laut. Unter mir ist eine Bar, und jede Nacht gibt es Lärm bis drei Uhr. Ich kann kaum schlafen. Darum ziehe ich um. Die neue Wohnung ist ruhig, und sie hat zwei Zimmer: ein Schlafzimmer und ein Wohnzimmer.“"
+      - "„Wie viele Quadratmeter hat sie?“ – „Sechzig Quadratmeter. Meine alte Wohnung hat nur dreißig Quadratmeter. Die neue Wohnung ist also viel größer! Außerdem hat sie einen Balkon.“ – „Und die Miete? Ist sie teuer?“"
+      - "„Die Miete ist nicht so teuer, wie du denkst. Sie ist ziemlich günstig für @Leipzig: 550 Euro, mit Nebenkosten. Die Nebenkosten sind für Wasser, Heizung und den Müll. Nur den Strom bezahle ich extra.“ – „Das ist wirklich günstig.“"
+      - "„Ja, und ich habe den Vertrag schon unterschrieben. Der Vermieter ist ein alter Mann, sehr freundlich. Er wohnt im Erdgeschoss, und ich wohne im vierten Stock.“ – „Im vierten Stock? Gibt es einen Aufzug?“ – „Nein. Leider gibt es keinen Aufzug.“"
+      - "„Oh! Und wann ist der Umzug?“ – „Am nächsten Samstag. Und darum rufe ich an … Kannst du mir helfen? Ich brauche jede Hand.“ – „Natürlich helfe ich dir. Du hast mir auch immer geholfen. Mein Arm ist wieder stark. Ich kann wieder Kisten tragen.“"
+    next: suche
+
+  - id: suche
+    image: ch30/suche.webp
+    paragraphs:
+      - "„Wie hast du die Wohnung gefunden?“, frage ich. „Das ist eine lange Geschichte“, sagt @Jonas. „Ich habe drei Monate gesucht. Ich habe 12 Wohnungen besucht. Viele waren zu teuer, zu klein oder zu dunkel.“ – „Erzähl!“"
+      - "„Die erste Wohnung war im Erdgeschoss, direkt an einer großen Straße. Sie war günstig, aber dunkel, und es gab viel Lärm von den Autos. Die Decke war sehr niedrig. Ich bin groß, und ich konnte kaum stehen. Die Decke war wirklich so niedrig, dass ich mit dem Kopf an die Lampe gekommen bin.“"
+      - "„Die zweite Wohnung war schön und hell, im vierten Stock. Aber die Küche war so eng und schmal, dass nur eine Person in der Küche stehen konnte. Es gab keinen Herd, nur einen kleinen Tisch. Und das Badezimmer hatte keine Dusche, nur eine Toilette. Die Dusche war im Keller, für alle im Haus.“ – „Im Keller? Wirklich?“ – „Wirklich.“"
+      - "„Eine andere Wohnung war perfekt: groß, hell, ruhig, mit Balkon. Aber die Miete war 900 Euro, ohne Nebenkosten und ohne Strom. Mit allen Kosten fast 1100 Euro. Das ist zu viel für mich. Die Vermieterin war sehr nett, aber sie wollte nur Leute mit viel Geld.“"
+      - "„Und dann?“ – „Dann habe ich lange darüber nachgedacht. Vielleicht ist @Leipzig zu teuer für mich, habe ich gedacht. Vielleicht muss ich irgendwo anders wohnen, irgendwo weit weg vom Zentrum. Aber das wollte ich eigentlich nicht.“"
+      - "„Und wie hast du dann die Wohnung gefunden?“ – „Irgendwie durch Zufall. Meine Kollegin wohnt in dem Haus. Sie hat mir gesagt: Im vierten Stock ist eine Wohnung frei, sechzig Quadratmeter, und die Miete ist günstig. Ich habe sofort den Vermieter angerufen.“"
+      - "„Woher kennt deine Kollegin den Vermieter?“ – „Sie wohnt seit zehn Jahren im Haus. Sie kennt alle. Der Vermieter mag die Familie von meiner Kollegin. Darum hat er mich sofort eingeladen. Ich bin am nächsten Tag zu ihm gegangen, und ich habe sofort gewusst: Das ist meine Wohnung.“"
+      - "„Gab es keine anderen Leute, die die Wohnung wollten?“ – „Doch, viele. Aber der Vermieter hat lange mit mir gesprochen. Über meine Arbeit, über meine Familie, über Bücher. Am Ende hat er gesagt: Sie lesen viel, also sind Sie ruhig. Ich gebe Ihnen die Wohnung. Und am nächsten Tag habe ich den Vertrag unterschrieben.“"
+      - "„Das stimmt ja auch“, sage ich. „Du bist ruhig. Nur deine Bücher sind laut, wenn man sie tragen muss.“ @Jonas lacht. „Davon wusste er nichts. Daran habe ich nicht gedacht, als ich die Wohnung im vierten Stock genommen habe.“"
+    next: packen
+
+  - id: packen
+    image: ch30/packen.webp
+    paragraphs:
+      - "Am Donnerstag gehe ich zu @Jonas, um beim Packen zu helfen. Die Wohnung ist völlig voll: Überall stehen Kisten. Kisten im Flur, Kisten im Wohnzimmer, Kisten in der Küche. „Woher hast du so viele Kisten?“ – „Aus dem Supermarkt. Die Kisten kosten dort nichts.“"
+      - "Wir packen zuerst die Küche ein. Die Teller packe ich in Papier, damit sie nicht kaputt gehen. Dann die Gläser und die Tassen. Messer, Gabeln und Löffel packe ich in eine kleine Kiste. Auf jede Kiste schreibe ich mit einem Stift: KÜCHE."
+      - "@Jonas packt die Bücher ein. Er hat sehr viele Bücher. Er nimmt jedes Buch aus dem Regal, sieht es an und erzählt mir etwas darüber. „Dieses Buch habe ich als Kind gelesen. Und davon habe ich zwei Bücher, weiß nicht, warum.“"
+      - "„@Jonas, wenn du über jedes Buch sprichst, sind wir im Dezember noch nicht fertig!“ Er lacht. „Du hast recht. Ich packe einfach ein.“ Nach einer Stunde sind die Regale leer. Wir haben 12 Kisten nur mit Büchern. Jede Kiste ist schwer wie ein Stein."
+      - "Dann packen wir das Badezimmer ein. Das ist schnell gemacht. Im Badezimmer gibt es nicht viel: ein Spiegel, ein paar Sachen für die Dusche. Den Spiegel packe ich ganz vorsichtig in eine Decke ein."
+      - "Am Abend sind wir müde. Wir sitzen auf dem Boden zwischen den Kisten und essen Pizza. Es gibt keinen Tisch und keine Stühle mehr, alles ist eingepackt. „Irgendwie gemütlich“, sagt @Jonas. „Wie früher, als Student.“"
+    next: plan
+
+  - id: plan
+    image: ch30/plan.webp
+    paragraphs:
+      - "Beim Essen sprechen wir über den Umzug. „Wie bringen wir die Möbel in die neue Wohnung?“, frage ich. „Ich leihe mir einen Transporter von einem Kollegen. Er leiht mir den Transporter für einen Tag. Dafür bekommt er eine Flasche Wein.“"
+      - "„Und wer hilft noch?“ – „Mein Bruder kommt, und @Murat hat auch gesagt, dass er hilft. Und Herr @Vogel leiht mir sein Werkzeug. Ich habe kein Werkzeug, nur einen Hammer.“ – „Einen Hammer? Für Möbel brauchst du mehr Werkzeug.“"
+      - "„Ich weiß. Das Bett und der Schrank müssen wir abbauen. In der neuen Wohnung müssen wir sie wieder aufbauen. Dafür braucht man viele Schrauben und viel Geduld.“ – „Und viel Pizza“, sage ich. @Jonas lacht."
+      - "„Was nimmst du alles mit?“ – „Fast alles. Das Bett, den Schrank, den Tisch, vier Stühle, das Sofa, die Regale und den Teppich. Und natürlich meine Pflanzen.“ Er zeigt auf zehn Pflanzen am Fenster. „Die Pflanzen nehme ich im Auto mit. Im Transporter gehen sie kaputt.“"
+      - "„Und was ist mit dem alten Sofa? Es ist ziemlich schmutzig.“ – „Ja, das stimmt. Aber es ist so gemütlich! Ich putze es in der neuen Wohnung.“ Ich denke: Das Sofa ist nicht schmutzig, es ist sehr schmutzig. Aber ich sage nichts. Es ist eben sein Sofa."
+    next: samstag
+
+  - id: samstag
+    image: ch30/samstag.webp
+    paragraphs:
+      - "Samstag, 8 Uhr. Der Transporter steht vor dem Haus. Wir sind fünf: @Jonas, sein Bruder @Felix, @Murat, Herr @Vogel und ich. Herr @Vogel bringt eine große Kiste mit Werkzeug mit. „Ohne Werkzeug gibt es keinen Umzug“, sagt er."
+      - "Zuerst bauen @Murat und @Felix das Bett ab. Herr @Vogel baut den Schrank ab. Er weiß genau, welche Schrauben man zuerst nimmt. Alle Schrauben legt er in eine kleine Kiste. „Wenn man eine Schraube verliert, kann man den Schrank nicht wieder aufbauen“, erklärt er."
+      - "Dann beginnt das Tragen. @Jonas wohnt im zweiten Stock. Die Treppe ist eng und schmal. Das Sofa ist breit und schwer. Wir heben das Sofa zu viert. „Langsam! Aufpassen! Die Wand!“, ruft @Felix. Zu spät. Das Sofa ist an der Wand, und an der Wand ist jetzt eine schwarze Linie."
+      - "„Nicht schlimm“, sagt @Jonas. „Das putze ich später.“ Wir heben das Sofa noch einmal und tragen es langsam nach unten. Unten schieben wir es in den Transporter. Alle schwitzen. Es ist erst 9 Uhr, und wir sind schon müde."
+      - "Dann tragen wir die Kisten. Die Kisten mit den Büchern sind sehr schwer. Herr @Vogel hebt eine Kiste und sagt: „Was ist in der Kiste? Steine?“ – „Bücher“, sagt @Jonas. „Das ist eben ein Leben voller Bücher.“ – „Ein schweres Leben“, sagt Herr @Vogel und lacht."
+      - "Um 11 Uhr ist die alte Wohnung leer. Völlig leer. Ich gehe noch einmal durch die Räume: das Wohnzimmer, die Küche, das kleine Badezimmer, der Flur. Ohne Möbel sehen die Räume ganz anders aus, viel größer. @Jonas steht in der Mitte vom Wohnzimmer. „Fünf Jahre habe ich hier gewohnt“, sagt er leise."
+    next: neue_wohnung
+
+  - id: neue_wohnung
+    image: ch30/neue_wohnung.webp
+    paragraphs:
+      - "Die neue Wohnung ist in der @Südvorstadt, nicht weit vom Park. Das Haus ist alt, aber schön. Der Vermieter wartet schon im Erdgeschoss. „Willkommen! Hier sind die Schlüssel. Und bitte aufpassen im Treppenhaus. Die Wände sind frisch gestrichen.“"
+      - "Wir sehen uns an. Frisch gestrichen. Vier Stockwerke ohne Aufzug. Und ein Sofa, das sehr breit ist. „Wir passen auf“, sagt @Jonas. „Versprochen.“ Ich denke an die schwarze Linie an der Wand in der alten Wohnung und sage nichts."
+      - "Das Tragen dauert drei Stunden. Die Treppe ist hier breiter, aber es sind vier Stockwerke. Nach jeder Kiste brauchen wir eine Pause. Wir haben großen Durst und trinken viel Wasser. „Warum gibt es hier keinen Aufzug?“, fragt @Felix. „Weil das Haus sehr alt ist“, sagt der Vermieter. „Damals gab es keine Aufzüge.“"
+      - "Das Sofa kommt zuletzt. Es ist eng, aber es geht, und die Wände bleiben sauber. Oben stellen wir das Sofa in das Wohnzimmer. Alle sitzen auf dem Sofa. Niemand kann mehr stehen. „Das Sofa ist schmutzig, aber es ist das beste Sofa der Welt“, sagt @Felix. Alle lachen."
+      - "Die neue Wohnung ist wirklich schön. Das Wohnzimmer ist groß und hell, mit zwei Fenstern und einem Balkon. Das Schlafzimmer ist kleiner, aber ruhig. Die Küche hat einen neuen Herd, und im Badezimmer gibt es eine große Dusche. Neben der Küche ist sogar Platz für eine Waschmaschine."
+      - "„Und die Waschmaschine?“, frage ich. „Die kaufe ich irgendwann“, sagt @Jonas. „Im Keller gibt es eine Waschmaschine für alle Leute im Haus. Die kann ich sowieso benutzen.“"
+    next: aufbauen
+
+  - id: aufbauen
+    image: ch30/aufbauen.webp
+    paragraphs:
+      - "Nach dem Mittagessen bauen wir die Möbel wieder auf. Herr @Vogel ist der Chef. Er hat die Kiste mit den Schrauben. „Zuerst das Bett“, sagt er. „Nach so einem Tag braucht man ein Bett.“ Das Bett bauen wir in dreißig Minuten auf. Das geht schnell."
+      - "Der Schrank ist schwerer. Wir bauen ihn zwei Mal auf, weil beim ersten Mal eine Tür falsch ist. Herr @Vogel sagt: „Das passiert jedem. Auch mir.“ Beim zweiten Mal ist alles richtig, und die Türen gehen auf und zu."
+      - "Dann bauen wir die Regale auf. @Jonas will die Regale an die Wand im Wohnzimmer stellen. „Wir müssen bohren“, sagt Herr @Vogel. „Sonst fallen die Regale um, wenn die Bücher im Regal stehen.“ Er bohrt zwei Löcher in die Wand und hängt die Regale mit großen Schrauben an die Wand."
+      - "Das Bohren macht viel Lärm. Nach fünf Minuten klopft es an der Tür. Eine Nachbarin steht da, eine Frau mit einem kleinen Baby. „Entschuldigung, mein Baby schläft. Wie lange dauert der Lärm noch?“ – „Nur noch zehn Minuten!“, sagt @Jonas. „Es tut mir leid. Heute ist der Umzug.“"
+      - "Die Nachbarin lächelt. „Gut. Und herzlich willkommen im Haus! Ich wohne genau unter Ihnen.“ @Jonas sagt danke. Nach zehn Minuten ist es wieder ruhig. Wir sind endlich fertig mit den Regalen."
+      - "Zuletzt kommt der Teppich in die Mitte vom Wohnzimmer. Auf den Teppich stellen wir den Tisch und die vier Stühle. Das Sofa steht an der Wand, unter dem Fenster. Jetzt sieht das Wohnzimmer schon fast wie ein Wohnzimmer aus."
+    next: abend
+
+  - id: abend
+    image: ch30/abend.webp
+    paragraphs:
+      - "Am Abend gehen @Murat, @Felix und Herr @Vogel nach Hause. @Jonas gibt jedem ein Bier und sagt danke. Herr @Vogel leiht ihm das Werkzeug noch eine Woche. „Falls noch etwas kaputt ist“, sagt er. „Sie brauchen bestimmt noch einen Hammer und ein paar Nägel für die Bilder.“"
+      - "Ich bleibe noch ein bisschen. Wir packen ein paar Kisten aus. Zuerst die Küche: die Teller, die Gläser, die Messer, die Gabeln und die Löffel. Ich lege alles in den Schrank. @Jonas packt die Bücher aus und stellt sie ins Regal."
+      - "„Jetzt fehlen nur noch die Vorhänge“, sage ich. „Und die Bilder an der Wand. Und ein Spiegel im Badezimmer. Und Kissen für das Sofa.“ – „Das mache ich irgendwann“, sagt @Jonas. „Heute nicht. Heute bin ich völlig fertig.“"
+      - "Wir sitzen auf dem schmutzigen Sofa und sehen aus dem Fenster. Draußen ist es schon dunkel. Unten im Park gehen die Lichter an. Es ist ganz ruhig. Kein Lärm aus einer Bar, keine Musik. „Hör mal“, sagt @Jonas. „Nichts. Ich höre nichts. Das ist wunderbar.“"
+    choices:
+      - text: "Ich helfe @Jonas, noch ein paar Kisten auszupacken."
+        goto: auspacken
+      - text: "Ich gehe nach Hause und schlafe."
+        goto: nach_hause
+
+  - id: auspacken
+    paragraphs:
+      - "Wir packen noch drei Kisten aus. In einer Kiste finden wir alte Fotos von @Jonas als Kind. Wir sehen sie lange an und lachen viel. Spät in der Nacht fahre ich mit dem Fahrrad nach Hause."
+    next: kuchen
+
+  - id: nach_hause
+    paragraphs:
+      - "„Ich gehe jetzt, @Jonas. Morgen kann ich mich nicht bewegen, so müde bin ich.“ Er lacht und bringt mich bis zur Tür. Zu Hause falle ich sofort ins Bett und schlafe zehn Stunden."
+    next: kuchen
+
+  - id: kuchen
+    image: ch30/kuchen.webp
+    paragraphs:
+      - "Am Freitag vor der Party backe ich einen Kuchen für @Jonas. Es ist Herbst, und im Herbst gibt es viele Äpfel. Darum backe ich einen Kuchen mit Äpfeln, wie meine Großmutter. Ich benutze ihr altes Rezept. Meine Mutter hat es mir auf einem Zettel gegeben, bevor ich nach @Deutschland gekommen bin."
+      - "Ich mache die Äpfel mit einem großen Messer klein. Dann nehme ich einen Löffel und eine Gabel und mache den Kuchen. Das dauert lange, und es ist warm in der Küche. Ich schwitze ein bisschen. Mein Arm braucht noch Kraft, aber es geht."
+      - "Dann stelle ich den Kuchen in den Herd. Nach einer Stunde ist er fertig. Die ganze Wohnung ist warm, und überall sind Äpfel. Ich denke an meine Großmutter. Sie hat jeden Sonntag gebacken, und sie hat immer gesagt: Ein Kuchen ist ein Geschenk für das Herz."
+      - "Am Samstag trage ich den Kuchen zu @Jonas. Wieder vier Stockwerke. Oben habe ich großen Durst. „Ich habe den Kuchen selbst gebacken“, sage ich. „Mit dem Rezept von meiner Großmutter.“ – „Du hast für mich gebacken? Danke!“"
+      - "@Jonas holt Teller, Messer, Gabeln und Löffel aus der Küche. Alles ist schon ausgepackt. „Siehst du? Jetzt habe ich alles: Teller, Gläser, Messer, Gabeln, Löffel. Ich bin ein richtiger Mensch mit einer richtigen Wohnung.“ Wir essen den Kuchen zum Mittagessen. Er ist wunderbar."
+      - "„Wie viel Kraft hat dein Arm jetzt?“, fragt @Jonas. „Viel mehr als vor einem Monat. Ich kann wieder Kisten tragen, einen Kuchen backen und Fahrrad fahren. Nur Sofas trage ich nicht mehr“, sage ich. Er lacht. „Das verstehe ich. Ich auch nicht. Nie wieder.“"
+    next: nachbarin
+
+  - id: nachbarin
+    image: ch30/nachbarin.webp
+    paragraphs:
+      - "Nach dem Essen klopft es an der Tür. Es ist die Nachbarin von unten, mit dem Baby. Sie lächelt. „Hallo! Ich wollte nur sagen: Herzlich willkommen noch einmal. Und hier ist etwas für Sie.“ Sie gibt @Jonas eine Flasche Wein und ein Brot mit Salz."
+      - "@Jonas ist überrascht. „Brot und Salz?“ – „Das ist eine alte Sache hier“, erklärt sie. „Wenn jemand in eine neue Wohnung zieht, bringt man Brot und Salz. Dann fehlt in der Wohnung nie etwas zum Essen.“ – „Das ist schön. Danke!“"
+      - "Die Nachbarin sieht sich um. „Oh, Sie haben schon Vorhänge! Und die Regale hängen auch schon.“ Sie sieht die Löcher in der Wand. „Das war also der Lärm am Samstag“, sagt sie und lacht. „Mein Baby hat trotzdem geschlafen. Es schläft eben überall.“"
+      - "„Woher kommen Sie?“, fragt @Jonas. „Aus @Polen. Ich wohne seit fünf Jahren hier. Mein Mann kommt aus @Deutschland.“ Ich erkenne ihr Gesicht. „Waren Sie nicht vor zwei Jahren in einem Kurs für Deutsch?“ Sie sieht mich an. Dann erkennt sie mich auch. „Ja! Sie waren in meinem Kurs! @Ana, richtig?“"
+      - "Was für ein Zufall! Wir haben damals zusammen Deutsch gelernt. Jetzt wohnt sie unter meinem besten Freund. „Die Welt ist klein“, sagt sie. „Besonders @Leipzig.“ Wir lachen. Sie heißt @Agnieszka, und sie war damals die Beste im Kurs."
+      - "Bevor sie geht, sagt @Agnieszka zu @Jonas: „Falls Sie etwas brauchen, klopfen Sie einfach. Werkzeug, Salz, Strom … Ich habe alles.“ – „Strom?“ – „Na ja, wenn bei Ihnen der Strom weg ist, kommen Sie zu mir und trinken einen Tee. Bei mir ist es warm.“"
+      - "Am Abend hängen @Jonas und ich die letzten Bilder auf. Ich halte das Bild, er nimmt einen Hammer und einen Nagel. Der erste Nagel geht in die Wand. Der zweite Nagel fällt auf den Boden, und wir verlieren ihn. Wir suchen zu viert mit den Augen, also wir beide mit vier Augen, aber wir finden den Nagel nicht mehr."
+      - "„Egal“, sagt @Jonas. „Ich habe sowieso noch zwanzig Nägel. Herr @Vogel hat sie mir geliehen. Wie leiht man Nägel? Gibt man sie zurück, wenn man sie schon in der Wand hat?“ Wir lachen beide. Das ist eben @Jonas: Er denkt über alles nach, auch über Nägel."
+      - "Am Ende schieben wir das Sofa noch einmal ein bisschen nach links, in die Mitte von der Wand. Jetzt ist alles in Ordnung. Die Bilder hängen gerade, die Vorhänge sind zu, die Kissen liegen auf dem Sofa. Draußen ist es dunkel. In der Wohnung ist es warm und gemütlich."
+    next: woche
+
+  - id: woche
+    image: ch30/woche.webp
+    paragraphs:
+      - "Eine Woche später lädt @Jonas uns alle zum Essen ein. Ich erkenne die Wohnung kaum. Überall gibt es jetzt Ordnung. An den Fenstern hängen neue Vorhänge, blau und hell. An der Wand im Flur hängt ein großer Spiegel. Auf dem Sofa liegen vier bunte Kissen."
+      - "Und das Sofa? Es ist sauber! „Du hast das Sofa geputzt?“ – „Ja. Drei Stunden. Es war tatsächlich sehr schmutzig, du hattest recht.“ – „Ich habe nichts gesagt!“ – „Nein, aber dein Gesicht hat alles gesagt.“ Ich lache."
+      - "Die Pflanzen stehen auf dem Balkon und im Wohnzimmer. Im Schlafzimmer hängt ein Bild von @Leipzig. Die Bücher stehen in Ordnung in den Regalen, nach Farben. „Nach Farben?“, frage ich. „Ja, das sieht besonders schön aus. Aber jetzt finde ich kein Buch mehr“, sagt @Jonas."
+      - "@Felix kommt mit einem Geschenk: einer Waschmaschine! „Für den Keller musst du immer vier Stockwerke nach unten. Das ist doch nichts“, sagt er. @Jonas ist völlig überrascht. „Wie habt ihr sie nach oben gebracht? Ohne Aufzug?“ – „Mit Herrn @Vogel“, sagt @Felix. „Er hat überall Freunde.“"
+      - "Wir essen am Tisch, alle zusammen. @Murat hat einen Kuchen gebacken. Der Vermieter kommt auch kurz nach oben und bringt eine Flasche Wein. „Ich habe {gehört|hören}, dass hier eine Party ist“, sagt er. „Gibt es ein Problem mit der Wohnung?“ – „Nein“, sagt @Jonas. „Alles ist perfekt.“"
+      - "Später, auf dem Balkon, sagt @Jonas zu mir: „Weißt du, ich habe lange darüber nachgedacht, ob ich umziehen soll. Ein Umzug kostet viel Geld und viel Kraft. Aber ich habe nicht daran gedacht, wie viele Freunde mir helfen. Das war für mich das Wichtigste an diesem Umzug.“"
+      - "„Genauso war es bei mir“, sage ich. „Als ich nach @Leipzig gekommen bin, hatte ich nur einen Koffer. Ich kannte niemand. Und jetzt? Jetzt habe ich Freunde, die mit mir Sofas tragen.“ Wir lachen. Unten im Park gehen die Lichter an, genauso wie am Abend nach dem Umzug."
+    next: spaeter
+
+  - id: spaeter
+    image: ch30/spaeter.webp
+    paragraphs:
+      - "Später am Abend sitzen wir alle im Wohnzimmer. @Felix erzählt vom Umzug: „Das Sofa war wirklich schlimm. Wir waren zu viert, und es war trotzdem zu schwer. Und die Treppe war so schmal! Ich habe so geschwitzt.“ – „Und die schwarze Linie an der Wand!“, sagt @Murat. Alle lachen."
+      - "„Die Linie habe ich geputzt“, sagt @Jonas. „Die Wand ist wieder sauber. Der alte Vermieter hat nichts gesehen.“ – „Und dein Geld vom alten Vermieter? Bekommst du es zurück?“ – „Ich hoffe es. Im Vertrag steht, dass die Wohnung sauber sein muss. Und das ist sie.“"
+      - "Die Vermieterin von @Felix ist ganz anders, erzählt er. „Sie ist sehr genau. Wenn ich nur einen Nagel in die Wand mache, ist sie sauer. Und Löcher? Keine Löcher! Darum habe ich keine Bilder an der Wand. Die Wände sind ganz weiß und leer.“ – „Das ist ja schlimm“, sage ich."
+      - "„Nein, nicht schlimm“, sagt @Felix. „Die Miete ist sehr günstig. Dafür sind die Wände eben leer.“ – „Du hast recht“, sagt @Jonas. „Eine günstige Miete ist wichtiger als Bilder.“ – „Nein, du hast nicht recht!“, sage ich. „Bilder sind sehr wichtig!“ Alle lachen über unseren Streit."
+      - "Dann sprechen wir über Kosten. Strom, Heizung, Wasser, Internet: Alles wird teurer. „Ich benutze im Winter die Heizung nur am Abend“, sagt Herr @Vogel. „Am Tag ziehe ich zwei Jacken an. Das ist billiger.“ @Murat lacht: „Das sagt der Arzt in mir nicht. Ohne Heizung wird man schnell krank.“"
+      - "Herr @Vogel erzählt von seiner ersten Wohnung, vor vielen Jahren. „Ich hatte nur ein Zimmer, sehr niedrig, mit einem kleinen Fenster. Ich hatte keine Dusche und keine Toilette in der Wohnung. Die Toilette war im Treppenhaus, für vier Familien.“ – „Wirklich?“ – „Wirklich. Das war damals ganz normal. Wir hatten wenig, aber wir waren glücklich.“"
+      - "„Und wie war das mit Ihrer Frau?“, fragt @Felix. Herr @Vogel lächelt. „Durch Zufall. Sie hat im Treppenhaus ihren Schlüssel verloren, und ich habe ihn gefunden. So hat alles begonnen. Ein Schlüssel und ein Zufall.“ Wir sind alle ein bisschen überrascht. Herr @Vogel erzählt sonst nie von seiner Frau."
+      - "Es ist spät. Draußen ist es kalt, aber im Wohnzimmer ist es warm. Niemand will nach Hause. @Jonas bringt noch einmal Tee und noch ein bisschen Kuchen. „Habt ihr noch Durst? Hunger? Es fehlt doch nichts?“ – „Nein“, sagt @Murat. „Hier fehlt nichts. Die Wohnung ist wunderbar.“"
+      - "„Ich möchte etwas sagen“, sagt @Jonas. Er steht auf. „Danke an alle. Ohne meine Freunde war der Umzug zu schwer für mich. Ich habe lange daran gedacht, wie ich danke sagen kann. Und dann habe ich gedacht: Ich koche einfach jeden Monat für alle. Hier, in meiner neuen Küche.“ Alle rufen: „Ja!“ „Das ist eine wunderbare Idee“, sage ich."
+      - "Um 23 Uhr gehen wir nach Hause. Auf der Treppe sagt @Felix: „Irgendwie ist das jetzt auch ein bisschen unsere Wohnung. Wir haben alles zusammen aufgebaut.“ Genauso ist es, denke ich. Eine Wohnung ist nur eine Wohnung. Aber mit Freunden ist sie viel mehr. Und davon gibt es nie genug."
+      - "Unten im Park ist es dunkel und ruhig. Ich schiebe mein Fahrrad neben @Felix. Wir sprechen über alles und nichts, besonders über das Sofa. „Weißt du“, sagt er, „sowieso ziehe ich nie wieder um. Nie. Wenn ich umziehe, gebe ich vorher das Sofa weg.“ Ich lache. Das stimmt: Das Sofa war wirklich sehr schwer. Und trotzdem war es ein schöner Tag."
+    next: eltern
+
+  - id: eltern
+    image: ch30/eltern.webp
+    paragraphs:
+      - "Am Sonntag nach dem Umzug kommen die Eltern von @Jonas aus @Dresden. Ich bin auch eingeladen, zum Mittagessen. Seine Mutter ist klein und sehr freundlich. Sein Vater ist groß und sagt nicht viel. Seine Eltern bringen viele Sachen mit: Teller, einen Topf, eine Lampe und natürlich einen Kuchen."
+      - "„Herzlich willkommen“, sagt @Jonas, „in meiner neuen Wohnung!“ Seine Mutter geht durch alle Räume. Sie sieht alles: das Wohnzimmer, das Schlafzimmer, die Küche, das Badezimmer. „Sechzig Quadratmeter? Für dich allein? Das ist ja viel größer als die alte Wohnung!“"
+      - "Dann sieht sie die Wände. „Die Wände sind frisch gestrichen. Hat das der Vermieter gemacht?“ – „Ja, vor dem Umzug hat er alles gestrichen. Ich musste nichts streichen.“ – „Das ist gut“, sagt sein Vater. „In meiner ersten Wohnung musste ich alles selbst streichen. Drei Wochen hat das gedauert.“"
+      - "Beim Mittagessen erzählt seine Mutter von ihrer Arbeit. Sie ist Lehrerin, wie ich. Ihre Schule ist in einer kleinen Stadt bei @Dresden, und ihre Klasse hat nur 12 Kinder. „Ich habe @Jonas viel von Ihnen erzählt“, sage ich. „Wirklich?“, sagt sie und lacht. „Ihr Deutsch ist sehr gut, @Ana!“"
+      - "Nach dem Mittagessen gehen wir zusammen in den Park. Sein Vater sagt zu mir: „@Jonas hat manchmal keine Ordnung. Aber er hat ein gutes Herz. Und er hat gute Freunde. Das sehe ich.“ Ich freue mich, dass er das sagt."
+      - "Am Abend fahren seine Eltern nach Hause. Seine Mutter gibt mir die Hand. „Danke, dass Sie meinem Sohn geholfen haben. Herzlich willkommen in unserer Familie, @Ana. Besuchen Sie uns einmal in @Dresden!“ Ich bin sehr froh. Was sie sagt, ist wie ein Geschenk."
+    next: ende
+
+  - id: ende
+    image: ch30/ende.webp
+    paragraphs:
+      - "Zu Hause sehe ich mich in meiner Wohnung um. Sie ist klein, nur ein Raum mit einer Küche und einem Badezimmer. Aber sie ist gemütlich. Und Frau @Weber ist eine gute Vermieterin."
+      - "Ich denke über die Kosten nach. Meine Miete ist 420 Euro, mit Nebenkosten. Das ist günstig. Wenn ich umziehe, ist die Miete bestimmt höher. Und ich müsste alle meine Sachen packen und einpacken und wieder auspacken. Nein, danke. Nicht jetzt."
+      - "Aber irgendwann möchte ich auch eine Wohnung mit einem Balkon und einem großen Wohnzimmer haben. Mit einem Regal voller Bücher und vielen Pflanzen. Irgendwann. Irgendwo in @Leipzig."
+      - "Bevor ich schlafe, schreibe ich @Jonas eine Nachricht: „Danke für den schönen Tag. Deine Wohnung ist wunderbar, und deine Eltern sind sehr nett. Ich finde, dass deine Mutter recht hat: Die Wohnung ist groß genug für zwei.“ Er antwortet sofort: „Für zwei? Willst du auch hier wohnen? Dann brauche ich noch ein Regal für deine Bücher!“ Ich lache. „Nein, danke. Ich habe genug von Kisten. Für dieses Jahr ist es genug.“"
+      - "Dann mache ich das Licht aus. Durch das Fenster sehe ich die Lichter im Hof. Mein Zimmer ist klein, aber es ist mein Zimmer. Hier habe ich vor zwei Jahren meinen Koffer ausgepackt, mit Angst und mit Hoffnung. Heute ist die Angst weg. Die Hoffnung ist noch da. Und jetzt habe ich viele Freunde. Freunde, die mit mir lachen, mit mir essen und mit mir Kisten tragen. Was will man mehr?"
+      - "Am Montag erzähle ich meiner Chefin vom Umzug. „Sie haben am Samstag Möbel getragen? Mit Ihrem Arm?“ – „Ja. Der Arm ist wieder stark. Herr @Schmitt hat gute Arbeit gemacht.“ Sie lacht. „Dann haben Sie ja jetzt zwei Stellen: Lehrerin und Möbel tragen!“ – „Nein, danke“, sage ich. „Eine Stelle ist genug. Und mit Büchern arbeite ich lieber als mit Kisten. Obwohl … in den Kisten waren ja auch Bücher. Sehr viele Bücher.“ Wir lachen beide, und dann beginnt der Kurs. Heute lernen wir Wörter für die Wohnung: Möbel, Regal, Schrank, Teppich, Vorhang, Spiegel und Kissen. Ich habe viele Geschichten vom Wochenende, und alle Leute im Kurs wollen sie hören, auch die Geschichte vom Sofa."
+voice_mission:
+  npc: vermieter
+  goal_pt: "Você está vendo um apartamento para alugar. Pergunte ao proprietário o tamanho, o aluguel e as despesas, quantos cômodos há e se há elevador e máquina de lavar."
+  success_criteria:
+    - any_lemma: [Miete, Nebenkosten, Kosten, kosten, Euro]
+    - any_lemma: [Quadratmeter, Zimmer, Raum, Schlafzimmer, Wohnzimmer, Badezimmer, Küche]
+    - any_lemma: [Aufzug, Waschmaschine, Balkon, Stock]
+  max_turns: 10
+  offline_dialogue: ch30_vermieter

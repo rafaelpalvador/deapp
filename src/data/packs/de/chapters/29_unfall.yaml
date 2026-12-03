@@ -1,0 +1,214 @@
+id: de_b2_ch29
+cefr: B2
+title: Der Unfall
+new_lemmas: [Unfall, Körper, Bein, Fuß, Rücken, Bauch, Zahn, Knie, Hals, Ohr, Mund, Knochen, Schmerz, Gesundheit, Rezept, Gips, Pflaster, Krankenwagen, Notaufnahme, Wartezimmer, Pflegerin, Versicherung, Krankenkasse, Untersuchung, Ergebnis, Röntgenbild, Luft, Fahrerin, Gefahr, Pech, Hoffnung, Decke, Handy, Übung, gute Besserung, Bescheid, verletzen, bewegen, untersuchen, atmen, bremsen, spüren, beruhigen, wehtun, absagen, gar nicht, schauen, krankschreiben, brechen, tragen, schlimm, tief, langsam, vorsichtig, gelb, obwohl, trotzdem, außerdem, sondern, falls, sobald, damals, bisher, inzwischen, tatsächlich, wenigstens, ungefähr, Lehrer, Tafel, zum Beispiel, dauern, Boden, Bruch, Geduld, Schrank, Tasche, Topf, Stift, Gott, na ja, bunt, dünn, schwach, linke, rechte, dreimal, zwanzig, dreißig, welcher, malen, rutschen, reichen, dürfen, ziehen, anziehen, steigen, aussteigen, waschen, werfen, wegwerfen, einsteigen]
+scenes:
+  - id: regen
+    image: ch29/regen.webp
+    paragraphs:
+      - "Dienstag, 7:40 Uhr. Es regnet. Obwohl es regnet, fahre ich mit dem Fahrrad zur Arbeit. Mit dem Bus brauche ich eine Stunde, mit dem Fahrrad nur zwanzig Minuten. Ich trage meinen Helm und eine gelbe Jacke. So sehen mich die Autos gut."
+      - "Die Straße ist nass, und ich fahre langsam und vorsichtig. Ich weiß: Bei Regen ist das Fahrrad eine Gefahr. Trotzdem fahre ich gern. Die Luft ist frisch, und ich bin schnell bei der Arbeit."
+      - "An der Ampel ist das Licht gelb. Ich bremse. Da kommt von rechts ein Auto. Die Fahrerin sieht mich nicht. Ich bremse noch einmal, aber die Straße ist zu nass. Das Fahrrad rutscht, und ich falle auf die Straße."
+    next: unfall
+
+  - id: unfall
+    image: ch29/unfall.webp
+    paragraphs:
+      - "Ein Unfall! Ich liege auf dem Boden. Zuerst spüre ich nichts. Dann spüre ich den Schmerz: im Arm, im Knie, im Rücken. Der linke Arm tut sehr weh. Ich kann ihn nicht bewegen."
+      - "Die Fahrerin steigt aus dem Auto. Sie ist ganz weiß im Gesicht. „Oh Gott! Haben Sie sich verletzt? Es tut mir leid! Ich habe Sie nicht gesehen!“ – „Mein Arm … Ich kann ihn nicht bewegen.“"
+      - "„Bleiben Sie liegen! Bewegen Sie sich nicht! Ich rufe sofort einen Krankenwagen.“ Sie ruft mit dem Handy an. Andere Leute kommen. Ein Mann gibt mir eine Decke, weil ich nass bin."
+      - "Die Fahrerin sitzt neben mir auf der Straße. „Der Krankenwagen kommt in zehn Minuten. Atmen Sie ruhig. Tief atmen.“ Ich atme tief. Langsam beruhige ich mich ein bisschen."
+      - "„Wenigstens haben Sie einen Helm getragen“, sagt der Mann mit der Decke. Das ist wahr. Mein Kopf tut nicht weh. Ohne Helm war der Unfall vielleicht viel schlimmer."
+    next: krankenwagen
+
+  - id: krankenwagen
+    image: ch29/krankenwagen.webp
+    paragraphs:
+      - "Nach ungefähr zehn Minuten ist der Krankenwagen da. Ein Mann und eine Frau kommen zu mir. „Guten Morgen. Wie heißen Sie? Wissen Sie, welcher Tag heute ist?“ – „@Ana. Heute ist Dienstag.“ – „Sehr gut.“"
+      - "„Wo tut es weh?“ – „Der linke Arm tut sehr weh. Das Knie auch, und ein bisschen der Rücken.“ – „Können Sie die Finger bewegen?“ Ich bewege die Finger, langsam. Es tut weh, aber es geht."
+      - "„Und die Beine? Die Füße?“ Ich bewege die Beine und die Füße. Das linke Knie tut weh, aber das rechte Bein ist ganz normal. „Gut. Atmen Sie bitte einmal tief. Tut das weh?“ – „Nein, Atmen tut nicht weh.“"
+      - "„Der Arm ist vielleicht gebrochen“, sagt die Frau. „Wir fahren Sie in die Notaufnahme. Dort macht man ein Röntgenbild.“ Sie legen mich in den Krankenwagen. Die Fahrerin vom Auto gibt mir eine Nummer. „Falls Sie etwas brauchen, rufen Sie mich an. Und die Versicherung bezahlt alles.“"
+      - "Im Krankenwagen denke ich an die Arbeit. Ich muss meiner Chefin Bescheid sagen! Mit einer Hand schreibe ich ihr eine Nachricht auf dem Handy: „Ich hatte einen Unfall. Ich komme heute nicht. Ich sage Ihnen später Bescheid.“"
+    next: notaufnahme
+
+  - id: notaufnahme
+    image: ch29/notaufnahme.webp
+    paragraphs:
+      - "Die Notaufnahme ist voll. Eine Pflegerin kommt zu mir. „Haben Sie Ihre Karte von der Krankenkasse?“ Zum Glück ist die Karte in meiner Tasche. „Gut. Bitte warten Sie im Wartezimmer. Die Ärztin kommt bald.“"
+      - "Im Wartezimmer sitzen viele Leute. Ein alter Mann hält sich den Bauch. Ein Kind weint, weil ein Zahn wehtut. Eine Frau hat Blut an der Hand. Ein junger Mann hat ein Pflaster am Ohr und eins am Hals. Alle warten."
+      - "Ich warte ungefähr zwei Stunden. Inzwischen schreibe ich eine Nachricht an @Jonas: „Ich hatte einen Unfall mit dem Fahrrad. Ich bin in der Notaufnahme. Nichts Schlimmes, glaube ich.“ Sofort kommt die Antwort: „Was?! Ich komme!“"
+      - "Inzwischen antwortet auch meine Chefin: „Oh nein! Gute Besserung, @Ana! Ich sage den Kurs heute ab. Denken Sie nur an Ihre Gesundheit.“ Ich bin froh. Ich habe eine gute Chefin."
+      - "Die Pflegerin kommt wieder. „Frau @Ana? Kommen Sie bitte. Jetzt ist die Untersuchung.“"
+    next: aerztin
+
+  - id: aerztin
+    image: ch29/aerztin.webp
+    paragraphs:
+      - "Die Ärztin ist jung und sehr ruhig. Sie untersucht zuerst den Kopf, die Augen und den Mund. Dann untersucht sie den Rücken und das Knie. „Das Knie ist nicht schlimm. Ein Pflaster reicht. Aber der Arm … Wir machen ein Röntgenbild.“"
+      - "Nach dem Röntgenbild warte ich wieder. Dann kommt die Ärztin mit dem Ergebnis. „Das Ergebnis ist klar. Hier, sehen Sie? Der Knochen ist gebrochen. Aber es ist kein schlimmer Bruch.“ Ich sehe das Röntgenbild. Ich sehe einen Knochen, und eine kleine Linie im Knochen."
+      - "„Was heißt das?“ – „Sie bekommen einen Gips. Den Gips tragen Sie sechs Wochen. Danach machen Sie Übungen, damit der Arm wieder stark wird.“ Sechs Wochen! Ich habe so viel Arbeit."
+      - "„Und die Arbeit? Ich bin Lehrerin.“ – „Ich schreibe Sie zwei Wochen krank. Sie brauchen Ruhe. Sobald der Schmerz weniger ist, können Sie wieder arbeiten. Aber nicht Fahrrad fahren!“"
+      - "„Haben Sie Schmerzen?“ – „Ja, ziemlich.“ – „Ich gebe Ihnen ein Rezept für ein Medikament gegen die Schmerzen. Nehmen Sie es dreimal am Tag, nach dem Essen. Die Apotheke ist gleich hier im Krankenhaus.“"
+      - "Die Pflegerin macht den Gips. Er ist weiß und schwer. „Bewegen Sie den Arm nicht“, sagt sie. „Und falls der Arm im Gips sehr wehtut, kommen Sie sofort wieder in die Notaufnahme.“"
+    next: jonas
+
+  - id: jonas
+    image: ch29/jonas.webp
+    paragraphs:
+      - "Vor der Notaufnahme wartet @Jonas. „@Ana! Wie geht es dir?“ Er sieht den Gips. „Oh nein. Ist der Arm gebrochen?“ – „Ja. Sechs Wochen Gips. Und zwei Wochen bin ich krankgeschrieben.“"
+      - "„Was für ein Pech!“ – „Ja, Pech. Aber ich hatte auch Glück. Ich habe einen Helm getragen. Der Kopf ist ganz normal. Nur der Arm, das Knie und ein bisschen der Rücken.“"
+      - "Wir gehen zur Apotheke. Ich gebe der Frau das Rezept. Sie gibt mir das Medikament und erklärt: „Dreimal am Tag, nach dem Essen. Und viel Wasser trinken.“ Dann fahren wir mit einem Taxi nach Hause."
+      - "Im Taxi frage ich @Jonas: „Hast du heute keine Arbeit?“ – „Doch. Aber ich habe meinem Chef Bescheid gesagt. Ich arbeite heute von zu Hause. Du bist wichtiger.“ Ich bin sehr froh, dass ich @Jonas habe."
+    choices:
+      - text: "Ich frage @Jonas, ob er noch ein bisschen bleibt."
+        goto: bleiben
+      - text: "Ich sage @Jonas, dass er jetzt arbeiten muss."
+        goto: allein
+
+  - id: bleiben
+    paragraphs:
+      - "„Bleibst du noch ein bisschen?“ – „Klar.“ @Jonas kocht Tee, und wir sehen zusammen einen Film. Mit einer Hand esse ich Schokolade. Nach dem Film schlafe ich auf dem Sofa ein."
+    next: nachbarn
+
+  - id: allein
+    paragraphs:
+      - "„Danke, @Jonas. Aber jetzt musst du arbeiten. Ich schlafe ein bisschen.“ – „Gut. Aber ruf mich an, wenn du etwas brauchst!“ Ich lege mich aufs Sofa, unter eine warme Decke, und schlafe sofort ein."
+    next: nachbarn
+
+  - id: nachbarn
+    image: ch29/nachbarn.webp
+    paragraphs:
+      - "Am Abend klingelt es. Vor der Tür steht Frau @Yilmaz mit einem großen Topf. „@Murat hat mir alles erzählt. Hier ist eine Suppe für Sie. Gute Besserung!“ Hinter ihr stehen @Elif und @Emre."
+      - "@Emre sieht den Gips mit großen Augen an. „Darf ich etwas auf den Gips schreiben?“ – „Klar!“ Er schreibt mit einem roten Stift: „@EMRE“. Dann malt @Elif eine Sonne und eine gelbe Blume. Jetzt ist der Gips nicht mehr weiß, sondern bunt."
+      - "Später kommt auch @Murat. Er ist Arzt, und er sieht sich den Arm an. „Die Ärztin hat alles richtig gemacht. Das ist kein schlimmer Bruch. Sie brauchen jetzt Ruhe, viel Wasser und Geduld.“"
+      - "„Darf ich den Arm ein bisschen bewegen?“ – „Die Finger ja, den Arm nicht. Bewegen Sie die Finger jeden Tag, langsam. Das ist gut für den Körper. Und tragen Sie nichts Schweres.“"
+      - "Auch Frau @Weber kommt, mit Kuchen. „So ein Pech! Wie ist das passiert?“ Ich erzähle von der nassen Straße, der gelben Ampel und dem Auto. „Na ja“, sagt sie, „wenigstens hatten Sie einen Helm. Damals, als ich jung war, hat niemand einen Helm getragen.“"
+    next: fahrerin
+
+  - id: fahrerin
+    image: ch29/fahrerin.webp
+    paragraphs:
+      - "Am Donnerstag klingelt es. Vor der Tür steht die Fahrerin vom Unfall, mit Blumen und Schokolade. „Guten Tag. Ich bin Frau @Krause. Erinnern Sie sich an mich? Ich bin die Fahrerin von dem Auto.“ – „Ja, natürlich! Kommen Sie in die Wohnung.“"
+      - "Frau @Krause sitzt auf dem Sofa. Sie ist nervös. „Wie geht es Ihnen? Ist der Arm gebrochen?“ – „Ja, aber es ist kein schlimmer Bruch. Sechs Wochen Gips. Der Knochen braucht Zeit und Geduld.“"
+      - "„Es tut mir leid. Ich hatte an dem Morgen keine Zeit, und ich bin zu schnell gefahren. Die Ampel war gelb, und ich dachte: Das geht noch. Ich habe nicht gebremst. Das war falsch. Dann habe ich Sie gesehen, aber es war zu spät.“"
+      - "„Ich habe auch gebremst“, sage ich. „Aber die Straße war nass, und das Fahrrad ist gerutscht. Dann lag ich auf dem Boden.“ – „Oh Gott. Ich sehe das jede Nacht vor mir. Ich schlafe schlecht seit dem Unfall.“"
+      - "„Bitte machen Sie sich keine Sorgen. Ich habe keine Schmerzen mehr, nur noch ein bisschen. Und Sie haben mir sofort geholfen. Sie haben den Krankenwagen gerufen. Das war sehr gut.“ Frau @Krause sieht ein bisschen froher aus."
+      - "„Meine Versicherung ruft Sie bald an“, sagt sie. „Die Versicherung bezahlt alles: das Krankenhaus, das Medikament und ein neues Fahrrad, falls Ihr Fahrrad kaputt ist.“ – „Das Fahrrad ist nicht so schlimm kaputt. Aber danke.“"
+      - "Bevor sie geht, sagt sie: „Ich fahre jetzt viel langsamer und vorsichtiger. Bei Gelb bremse ich immer. Ein Unfall ist eine große Gefahr, für alle. Das habe ich jetzt verstanden.“ – „Das ist gut. Dann hatte der Unfall wenigstens etwas Gutes.“"
+    next: einkaufen
+
+  - id: einkaufen
+    image: ch29/einkaufen.webp
+    paragraphs:
+      - "Am Samstag muss ich einkaufen. Mit einer Hand ist das nicht leicht. Zuerst muss ich mich anziehen. Ich ziehe eine große Jacke an, weil der Gips sehr groß ist. Die Jacke ziehe ich nur über die rechte Schulter."
+      - "Dann die Schuhe. Ich ziehe Schuhe an, die ich mit einer Hand anziehen kann. Dann nehme ich meine Tasche. Die Tasche trage ich nur mit der rechten Hand. Der linke Arm ist im Gips."
+      - "Ich steige in den Bus. Einsteigen ist leicht, aber der Bus fährt sofort los. Ich falle fast auf den Boden! Ein Mann steht auf und gibt mir den Platz. „Bitte, sitzen Sie hier.“ Am Bahnhof steige ich aus. Aussteigen ist auch nicht leicht."
+      - "Im Supermarkt kaufe ich nur wenig: Brot, Käse, Äpfel und eine Suppe. Mehr kann ich nicht tragen. Eine Frau im Supermarkt hilft mir. Sie legt alles in meine Tasche. „Gute Besserung!“, sagt sie. Alle sagen mir „Gute Besserung“. Das ist nett."
+      - "Zu Hause steige ich langsam die Treppe hoch. In der Küche stelle ich alles in den Schrank. Das Brot lege ich in den Schrank, den Tee auch. Dann koche ich die Suppe in einem kleinen Topf. Mit einer Hand dauert alles sehr lang."
+      - "Danach muss ich den Topf waschen. Mit einer Hand ist auch Waschen schwer. Und Haare waschen? Das ist sehr schwer. Die Haare wasche ich nur mit der rechten Hand, und es dauert dreißig Minuten."
+      - "Am Abend bringe ich den Müll nach unten. Ich werfe das Papier ins Papier und das Plastik ins Plastik. Werfen kann ich zum Glück auch mit einer Hand. Frau @Weber sieht mich. „@Ana! Mit einem Arm werfen Sie den Müll weg? Das kann ich doch für Sie machen!“ – „Danke, Frau @Weber, aber das geht schon.“ Ich werfe den letzten Müll weg und lache. Mit einer Hand ist das Leben langsamer, aber es geht. Man muss nur ein bisschen mehr Zeit und ein bisschen mehr Geduld haben. Und manchmal braucht man auch nette Nachbarn, die einem helfen."
+    next: kontrolle
+
+  - id: kontrolle
+    image: ch29/kontrolle.webp
+    paragraphs:
+      - "Nach einer Woche gehe ich zur Kontrolle zu einem Arzt nicht weit von meiner Wohnung. Im Wartezimmer warte ich nur zwanzig Minuten. Das Wartezimmer ist ruhig und hell, nicht so voll wie die Notaufnahme."
+      - "Der Arzt untersucht den Arm noch einmal. Er untersucht auch die Finger und die Schulter. „Können Sie die Finger bewegen? Spüren Sie die Finger gut?“ – „Ja, ich spüre alles.“ – „Gut. Wir machen noch ein Röntgenbild.“"
+      - "Nach dem Röntgenbild sagt er: „Das Ergebnis ist gut. Der Knochen ist schon fast wieder gut. Der Bruch ist klein, und alles ist an der richtigen Stelle.“ Ein gutes Ergebnis! Ich bin froh."
+      - "Dann sieht er das Knie an. Das Pflaster ist noch da. Er nimmt das Pflaster weg. „Das sieht gut aus. Sie brauchen kein Pflaster mehr.“ Auch der Rücken tut nicht mehr weh. Nur der Arm braucht noch Zeit."
+      - "„Haben Sie noch Schmerzen?“ – „Nur am Abend, ein bisschen.“ – „Dann brauchen Sie das Medikament nicht mehr jeden Tag. Nehmen Sie es nur, falls der Schmerz stark ist. Ich gebe Ihnen kein neues Rezept.“"
+      - "Am Ende gebe ich ihm meine Karte von der Krankenkasse. „Die Krankenkasse bezahlt die Untersuchung“, sagt die Frau am Tisch. In @Brasilien musste ich damals für eine Untersuchung viel Geld bezahlen. Hier bezahlt die Krankenkasse fast alles. Das finde ich sehr gut."
+      - "Auf dem Weg nach Hause denke ich: Gesundheit ist das Wichtigste. Ohne Gesundheit ist alles schwer. Mit Gesundheit kann man fast alles machen. Ich möchte in Zukunft mehr für meine Gesundheit tun."
+    next: kurs
+
+  - id: kurs
+    image: ch29/kurs.webp
+    paragraphs:
+      - "Nach zwei Wochen bin ich nicht mehr krankgeschrieben. Ich gehe wieder zur Arbeit. Obwohl der Arm noch im Gips ist, kann ich arbeiten. Sprechen kann ich ja mit einer Hand!"
+      - "Die Leute im Kurs sind froh, dass ich wieder da bin. „Frau @Ana! Was ist passiert?“ Ich erzähle die Geschichte auf Deutsch, langsam und einfach. Das ist eine gute Übung für alle: Sie lernen viele neue Wörter, zum Beispiel Unfall, Gips, Knochen und Krankenwagen."
+      - "Eine Frau aus @Spanien fragt: „Welcher Arm ist gebrochen? Der linke oder der rechte?“ – „Der linke. Zum Glück! Mit der rechten Hand kann ich noch schreiben.“ Ich nehme einen Stift und schreibe die neuen Wörter an die Tafel."
+      - "Dann machen wir eine Übung: Jeder malt einen Körper an die Tafel und schreibt die Wörter an den Körper: Kopf, Hals, Schulter, Arm, Bauch, Rücken, Bein, Knie, Fuß. Die Leute malen mit bunten Stiften. Am Ende ist die Tafel voll mit bunten Körpern. Wir lachen viel."
+      - "Ein Mann aus @Syrien malt einen sehr dünnen Körper mit einem großen Mund und großen Ohren. „Das ist der Lehrer!“, sagt er. Alle lachen. Ich lache auch: „Na ja, der Mund ist richtig. Lehrer sprechen viel.“"
+      - "Nach dem Kurs schreiben alle etwas auf meinen Gips: „Gute Besserung!“, „Werden Sie schnell gesund!“ Jeder schreibt auf Deutsch, und viele schreiben auch in einer anderen Sprache. Inzwischen ist der Gips voll mit Sprachen aus der ganzen Welt."
+      - "Meine Chefin sagt: „Sie haben den Kurs nicht abgesagt, obwohl Sie einen Gips haben. Das finde ich toll.“ – „Ich habe nur zwei Wochen abgesagt. Außerdem ist zu Hause allein auch langweilig.“"
+    next: abend
+
+  - id: abend
+    image: ch29/abend.webp
+    paragraphs:
+      - "Am Freitag liege ich am Abend auf dem Sofa unter einer warmen Decke. Der Hals tut ein bisschen weh, weil ich so viel im Kurs gesprochen habe. Ich trinke Tee und schaue eine Serie. Das Handy liegt neben mir auf der Decke."
+      - "Das Handy klingelt. Es ist @Carla, meine Schwester. „@Ana! @Mama hat gesagt, du hattest einen Unfall? Oh Gott! Bist du verletzt?“ – „Ein bisschen. Der Arm ist gebrochen, aber sonst bin ich gar nicht verletzt. Und @Mama weiß es? Ich habe ihr noch nichts erzählt!“"
+      - "„Na ja, @Jonas hat mir eine Nachricht geschrieben, und ich habe es @Mama gesagt.“ – „@Carla! Jetzt macht sie sich Sorgen!“ – „Keine Angst. Ich habe ihr gesagt, dass es nicht schlimm ist. Außerdem hat sie dich ja nicht angerufen.“ Na ja, das ist richtig."
+      - "„Wie ist es mit dem Gips?“, fragt @Carla. „Welche Sachen sind schwer?“ – „Viele Sachen. Zum Beispiel eine Jacke anziehen. Oder in den Bus einsteigen und wieder aussteigen. Oder einen Topf waschen. Alles dauert sehr lang.“"
+      - "„Und was machst du den ganzen Abend?“ – „Ich schaue Serien auf Deutsch. Das ist gar nicht schlecht für mein Deutsch. Zum Beispiel lerne ich viele Wörter, die man im Kurs nicht lernt.“ @Carla lacht. „Du lernst sogar mit einem Arm im Gips.“"
+      - "Nach dem Telefon schaue ich die Serie weiter. Aber nach einer Stunde bin ich müde. Ich ziehe die Decke bis zum Hals und schlafe auf dem Sofa ein. Das Handy rutscht vom Sofa auf den Boden. Ich höre es gar nicht."
+      - "Am Morgen sehe ich das Handy auf dem Boden. Zum Glück ist es nicht kaputt. Ich lache: Diese Woche ist alles gerutscht. Zuerst das Fahrrad, dann das Handy. Aber ich habe die Hoffnung, dass nächste Woche nichts mehr rutscht."
+    next: emre
+
+  - id: emre
+    image: ch29/emre.webp
+    paragraphs:
+      - "An einem Abend klingelt es wieder. Es ist @Emre, und er hält die Hand vor den Mund. „@Ana! Schau mal!“ Er macht den Mund auf. Da ist kein Zahn mehr! „Mein erster Zahn ist weg! Ich bin jetzt groß!“"
+      - "„Oh! Tut es weh?“ – „Nein, gar nicht. Nur ein bisschen Blut am Anfang. Aber @Papa sagt, das ist normal. Er ist Arzt, er weiß alles über Zähne und Knochen.“ @Emre ist sehr stolz auf den Vater."
+      - "„Und wo ist der Zahn jetzt?“ – „Im Schrank, in einem kleinen Glas. @Elif sagt, ich soll den Zahn wegwerfen. Aber ich werfe ihn nicht weg! Den Zahn will ich haben.“ Ich lache. „Richtig. So einen Zahn wirft man nicht weg.“"
+      - "Dann sieht @Emre meinen Gips. „Und dein Arm? Ist der Knochen noch kaputt?“ – „Ein bisschen. Aber er wird jeden Tag besser. Das braucht Geduld.“ – „Was ist Geduld?“ – „Geduld ist: Man wartet, und man ist trotzdem ruhig.“"
+      - "@Emre sagt einen Moment nichts. „Ich habe keine Geduld“, sagt er. „Ich will sofort groß sein.“ – „Das kenne ich“, sage ich. „Ich will auch sofort wieder Fahrrad fahren. Aber der Arm braucht Zeit. Und du auch. Du wirst groß, Zahn für Zahn.“"
+      - "Am Ende zeigt er mir noch sein Ohr. „Hier hatte ich auch mal Blut. Da bin ich vom Bett gefallen.“ – „Hast du dich verletzt?“ – „Nur ein bisschen. @Mama hat ein Pflaster auf das Ohr gemacht.“ Ich sehe: Bei Kindern ist ein Unfall oft schnell vergessen."
+    next: wochen
+
+  - id: wochen
+    image: ch29/wochen.webp
+    paragraphs:
+      - "Die ersten Tage sind schwer. Alles geht langsam: Kochen, Haare waschen, Schuhe anziehen. Mit einer Hand ist das ganze Leben anders. Eine Jacke anziehen? Sehr schwer. Schuhe anziehen? Noch schwerer. Trotzdem lerne ich jeden Tag ein bisschen mehr."
+      - "Außerdem habe ich plötzlich viel Zeit. Ich lese Bücher auf Deutsch und sehe Serien auf Deutsch. Bisher hatte ich nie Zeit für Serien. Jetzt sehe ich jeden Abend eine Serie, und ich verstehe tatsächlich fast alles."
+      - "Nach zwei Wochen gehe ich wieder zur Arbeit, mit dem Bus. Die Leute im Kurs schreiben auch etwas auf den Gips. Bisher haben ungefähr dreißig Menschen auf meinen Gips geschrieben. Er ist wie ein Buch."
+      - "Nach sechs Wochen ist der Gips weg. Der Arm ist dünn und schwach. Ich muss jeden Tag Übungen machen. Die Übungen sind langsam und manchmal tun sie weh. Aber jeden Tag kann ich den Arm ein bisschen mehr bewegen."
+    next: physio
+
+  - id: physio
+    image: ch29/physio.webp
+    paragraphs:
+      - "Für die Übungen gehe ich jeden Montag und jeden Donnerstag zu Herrn @Schmitt. Er arbeitet mit dem Körper: mit Armen, Beinen, Rücken und Schultern. „Ihr Arm ist jetzt schwach“, sagt er. „Das ist normal nach sechs Wochen Gips. Aber mit Übungen wird er wieder stark.“"
+      - "Die erste Übung ist einfach: Ich bewege die Finger, zwanzig Mal. Dann bewege ich die Hand, langsam nach oben und nach unten, dreißig Mal. Das ist nicht schwer, aber ich spüre den Arm. Er ist schwach und tut ein bisschen weh."
+      - "„Atmen Sie tief“, sagt Herr @Schmitt. „Viele Leute atmen nicht, wenn etwas wehtut. Aber der Körper braucht Luft. Tief in den Bauch atmen, dann ist der Schmerz weniger.“ Ich atme tief. Tatsächlich: Mit Luft im Bauch tut es weniger weh."
+      - "Dann nehme ich ein kleines Glas Wasser in die linke Hand und trage es durch das Zimmer. Ein Glas! Vor dem Unfall war das nichts. Jetzt ist es schwer. „Das reicht für heute“, sagt Herr @Schmitt. „Dreimal am Tag machen Sie die Übungen zu Hause. Zwanzig Minuten reichen.“"
+      - "Zu Hause mache ich die Übungen dreimal am Tag, vor dem Frühstück, nach dem Essen um 13 Uhr und am Abend. Ich bewege die Finger, die Hand und den Arm. Ich spüre jeden Tag: Der Arm ist ein bisschen weniger schwach, ein bisschen weniger dünn."
+      - "Nach drei Wochen sagt Herr @Schmitt: „Sehr gut! Sie haben viel geübt. Ihr Arm ist fast wieder normal.“ – „Darf ich wieder Fahrrad fahren?“ – „In zwei Wochen dürfen Sie wieder fahren. Aber fahren Sie langsam, und tragen Sie immer einen Helm.“"
+    next: fahrrad
+
+  - id: fahrrad
+    image: ch29/fahrrad.webp
+    paragraphs:
+      - "Zwei Wochen später ist es so weit. @Jonas kommt am Sonntag mit dem Fahrrad. „Heute fährst du wieder!“ Ich bin ein bisschen nervös. Seit dem Unfall bin ich nicht mehr gefahren."
+      - "Ich ziehe die gelbe Jacke an und den Helm. Mein Fahrrad steht im Hof. Es hat jetzt eine neue Lampe, weil die alte Lampe beim Unfall kaputt war. Die Versicherung von Frau @Krause hat alles bezahlt."
+      - "Zuerst fahren wir in den Park. Dort gibt es keine Autos und keine Gefahr. Ich fahre sehr langsam. Der Arm ist noch nicht so stark, aber ich spüre keinen Schmerz. „Gut!“, ruft @Jonas. „Siehst du? Du kannst es noch!“"
+      - "Im Park spielen Kinder mit einem Ball. Ein Junge wirft den Ball sehr weit, und der Ball kommt zu uns. Ich halte an und nehme den Ball. „Kannst du ihn werfen?“, fragt @Jonas. Ich werfe den Ball mit dem linken Arm zurück. Nicht weit, aber ich kann es! Vor sechs Wochen konnte ich nicht einmal ein Glas tragen."
+      - "Dann fahren wir durch die Stadt. An einer Ampel ist das Licht gelb. Ich bremse sofort. @Jonas lacht: „Du bist jetzt sehr vorsichtig!“ – „Ja. Bei Gelb bremse ich immer. Und bei Regen fahre ich nicht mehr, sondern nehme den Bus.“"
+      - "Eine Stunde später sitzen wir in einem Café. Ich trinke einen Kaffee und beruhige mich. „Wie war es?“, fragt @Jonas. „Am Anfang hatte ich Angst“, sage ich. „Aber dann war es wie früher. Sobald ich gefahren bin, war die Angst weg.“"
+      - "„Weißt du was?“, sagt @Jonas. „Damals, als ich ein Kind war, hatte ich auch einen Unfall. Ich bin vom Fahrrad gefallen und habe mir einen Zahn gebrochen.“ Er zeigt mir den Zahn im Mund. „Siehst du? Der Zahn ist nicht ganz normal.“"
+      - "„Und bist du danach trotzdem wieder gefahren?“ – „Klar. Sobald der Zahn wieder gut war. Ich hatte nur Angst vor dem Arzt, nicht vor dem Fahrrad.“ Wir lachen beide."
+      - "Auf dem Weg nach Hause sehe ich einen Lehrer mit vielen Kindern auf Fahrrädern. Alle tragen Helme. Der Lehrer ruft: „Langsam! Vorsichtig! Bei Gelb bremsen!“ Ich lache. Das ist ein guter Lehrer."
+    next: ende
+
+  - id: ende
+    image: ch29/ende.webp
+    paragraphs:
+      - "Am Sonntag rufe ich meine Mutter an. Bisher habe ich ihr nichts von dem Unfall gesagt, weil sie sich immer Sorgen macht. Aber jetzt ist der Gips weg, und ich erzähle ihr alles."
+      - "„Ein Unfall? Der Arm war gebrochen? Und du sagst mir nichts?!“ – „@Mama, beruhige dich. Es ist nicht schlimm. Jetzt ist alles wieder gut. Ich wollte nicht, dass du dir Sorgen machst.“"
+      - "Meine Mutter atmet tief. „Gut. Aber in Zukunft sagst du mir sofort Bescheid. Versprochen?“ – „Versprochen.“ – „Und fahr vorsichtig! Bei Regen nimmst du den Bus.“ Ich lache. „Ja, @Mama.“"
+      - "Ich denke an die letzten Wochen. Ein Unfall, eine Notaufnahme, ein Gips. Aber auch eine Fahrerin, die sofort geholfen hat, gute Nachbarn, ein guter Freund und eine gute Chefin. Ich hatte Pech, aber ich hatte tatsächlich auch viel Glück. Und jetzt fahre ich wieder Fahrrad."
+      - "Am Montag fahre ich zum ersten Mal wieder mit dem Fahrrad zur Arbeit. Es ist kalt, aber es regnet nicht. Vor dem Haus steht der Bus. Viele Leute steigen ein. Früher bin ich auch jeden Tag in diesen Bus eingestiegen, mit dem Gips. Heute nicht. Heute nehme ich nicht den Bus, sondern das Fahrrad."
+      - "Ich fahre langsam und vorsichtig. An der Ampel, wo der Unfall war, ist das Licht gelb. Ich bremse und warte. Ich bin ein bisschen nervös. Dann ist das Licht grün, und ich fahre weiter. Alles ist gut."
+      - "Bei der Arbeit sieht meine Chefin das Fahrrad. „Sie fahren wieder? Toll! Aber bitte vorsichtig.“ – „Natürlich. Ich fahre nicht schnell, sondern langsam. Und ich trage immer einen Helm.“"
+      - "Am Abend suche ich etwas im Schrank. Ich finde den alten Gips mit den vielen Namen und Sprachen. Soll ich ihn wegwerfen? Ich halte ihn lange in der Hand. Nein. Ich werfe ihn nicht weg. Ich lege ihn wieder in den Schrank. Er erzählt von einer schweren Zeit, aber auch von vielen netten Menschen."
+      - "Dann schreibe ich in mein Buch: „Nach dem Unfall hatte ich wenig Hoffnung. Sechs Wochen Gips, Schmerzen, alles langsam. Aber jeden Tag war es ein bisschen besser. Die Hoffnung war mit jedem Tag größer. Und heute? Heute bin ich wieder auf dem Fahrrad.“"
+      - "Später ruft @Jonas an. „Und? Wie war der erste Tag mit dem Fahrrad?“ – „Sehr gut. Ich war vorsichtig, und alles war normal. An der Ampel war ich ein bisschen nervös, aber dann ging es.“ – „Toll! Ich wusste es. Weißt du, was wir am Samstag machen? Wir fahren zusammen an den See. Das sind ungefähr zwei Stunden mit dem Fahrrad.“ – „Zwei Stunden? Mit meinem Arm?“ – „Langsam, mit vielen Pausen. Und am See essen wir ein Eis.“ Ich lache. „Gut. Aber nur, wenn es nicht regnet! Bei Regen fahre ich nicht mehr, das habe ich @Mama versprochen. Und was meine Mutter sagt, ist fast immer richtig, das weißt du ja.“ – „Versprochen. Bei Regen bleiben wir zu Hause und schauen eine Serie.“"
+voice_mission:
+  npc: aerztin
+  goal_pt: "Você está no pronto-socorro. Conte à médica o que aconteceu, onde dói e se consegue mexer o braço, a perna e os dedos."
+  success_criteria:
+    - any_lemma: [Unfall, Fahrrad, fallen, Auto]
+    - any_lemma: [Arm, Bein, Knie, Rücken, Kopf, Fuß, Schmerz, wehtun]
+    - any_lemma: [bewegen, können]
+  max_turns: 10
+  offline_dialogue: ch29_aerztin

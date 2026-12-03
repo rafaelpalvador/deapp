@@ -19,6 +19,36 @@ function dativePlural(plural: string): string | null {
   return /[ns]$/.test(plural) ? null : `${plural}n`;
 }
 
+const INSEPARABLE = /^(be|ge|er|ver|zer|ent|emp|miss|hinter|über|unter|wider)(?=[a-zäöü])/;
+
+function verbStem(inf: string): string {
+  if (/[^e]n$/.test(inf) && /(el|er)n$/.test(inf)) return inf.slice(0, -1); // sammeln → sammel
+  return inf.replace(/e?n$/, '');
+}
+
+/** Formas de um verbo fraco (regular); para separáveis, só as que levam o prefixo. */
+export function weakVerbForms(lemma: string, sep?: { prefix: string; base: string }): string[] {
+  const inf = sep ? sep.base : lemma;
+  const stem = verbStem(inf);
+  const elEr = /(el|er)n$/.test(inf);
+  const ie = /ieren$/.test(inf);
+  const needsE = /([td]|[^aeioulrhmn][mn])$/.test(stem) && !elEr; // arbeit-e-t, rechn-e-t
+  const t = needsE ? 'et' : 't';
+  const sibilant = /(s|ß|z|x)$/.test(stem);
+  const part = (ie || INSEPARABLE.test(inf) ? '' : 'ge') + stem + t;
+  if (sep) {
+    // formas juntas, usadas em oração subordinada ("…, dass er das Projekt vorstellt")
+    const [ich, du, er, , pret, pretN] = weakVerbForms(inf);
+    return [sep.prefix + part, `${sep.prefix}zu${inf}`, ...[ich, du, er, pret, pretN].map((f) => sep.prefix + f)];
+  }
+  const ich = /eln$/.test(inf) ? stem.replace(/el$/, 'l') + 'e' : stem + 'e'; // sammle, aber verbessere
+  const pret = stem + (needsE ? 'ete' : 'te');
+  return [
+    ich, stem + (sibilant ? 't' : needsE ? 'est' : 'st'), stem + t,
+    part, pret, pret + 'n', pret + 'st', stem + (needsE ? 'e' : ''),
+  ];
+}
+
 /** Gera as formas de um lema: o próprio lema, formas automáticas e as listadas. */
 export function expandForms(src: LexEntrySource): LexForm[] {
   const out = new Map<string, Set<string>>();
@@ -29,13 +59,22 @@ export function expandForms(src: LexEntrySource): LexForm[] {
     out.set(f, set);
   };
 
-  if (src.pos !== 'chunk') add(src.lemma);
+  // lemmaForm: false — o lema não aparece como forma no texto (ex.: gefallen ≠ particípio de fallen)
+  if (src.pos !== 'chunk' && src.lemmaForm !== false) add(src.lemma);
 
   if (src.auto !== false) {
     if (src.pos === 'noun' && src.plural) {
       add(src.plural);
       const dp = dativePlural(src.plural);
       if (dp) add(dp);
+    }
+    if (src.pos === 'verb' && src.conj === 'weak') {
+      weakVerbForms(src.lemma, src.separable).forEach((f) => add(f));
+    }
+    if (src.pos === 'verb' && src.conj === 'strong' && !src.separable) {
+      const stem = verbStem(src.lemma);
+      add(stem + 'e');
+      add(stem + (/[td]$/.test(stem) ? 'et' : 't'));
     }
     if (src.pos === 'adj') {
       const stem = src.lemma.endsWith('e') ? src.lemma.slice(0, -1) : src.lemma;

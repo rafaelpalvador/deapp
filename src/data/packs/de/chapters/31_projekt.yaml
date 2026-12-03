@@ -1,0 +1,193 @@
+id: de_b2_ch31
+cefr: B2
+title: Das Projekt
+new_lemmas: [Besprechung, Erfolg, Angebot, Verantwortung, Entscheidung, Meinung, Ziel, Teil, Bildschirm, Anruf, Überstunde, Feierabend, Urlaub, Beruf, Leiterin, Schüler, Schülerin, Teilnehmer, Unterricht, bewerben, entscheiden, schlagen, vorschlagen, lösen, melden, erreichen, erhalten, sparen, erledigen, vorbereiten, verbessern, stressig, anstrengend, fleißig, faul, möglich, unmöglich, nötig, trotz, statt, wegen, außer, innerhalb, gegenüber, entweder, weder, seitdem, allerdings, zwar, deswegen, bereits, zunächst, Mut, Zweifel, Hausaufgabe, Volkshochschule, unterrichten, nämlich, eher, schließlich, wohl, darauf, Neuigkeit, vielen Dank, schaffen, deutsch, Ding, Flug, Freizeit, Glückwunsch, Nachmittag, Vorteil, Bäckerei, hoffentlich, dagegen, gemeinsam, dankbar, einverstanden, streng, verschieden, fangen, anfangen, annehmen, vorstellen, weitermachen, planen, buchen, telefonieren, verschieben, wechseln, zählen, überleben, erfahren, Koch, zwölf, elf, halb, zweimal, Fahrer, setzen]
+scenes:
+  - id: angebot
+    image: ch31/angebot.webp
+    paragraphs:
+      - "Montag, 16 Uhr. Nach dem Unterricht ruft mich Frau @Brandt in ihr Büro. Frau @Brandt ist die Leiterin von unserer Sprachschule. Sie ist streng, aber fair. „Setzen Sie sich, @Ana. Ich habe eine Neuigkeit für Sie. Und ein Angebot.“"
+      - "„Ein Angebot?“ – „Ja. Wir haben ein neues Projekt, zusammen mit der Volkshochschule. Das Projekt heißt Deutsch für den Beruf. Die Teilnehmer sind Menschen aus vielen Ländern. Sie haben in ihrer Heimat einen Beruf gelernt, zum Beispiel Arzt, Lehrerin oder Ingenieur. Hier brauchen sie Deutsch für die Arbeit.“"
+      - "„Das ist ein sehr gutes Projekt“, sage ich. „Und was ist das Angebot?“ – „Ich möchte, dass Sie die Leiterin von diesem Projekt sind. Sie kennen die Situation. Sie sind selbst nach @Deutschland gekommen und haben Deutsch gelernt. Ich glaube, das ist ein großer Vorteil.“"
+      - "Ich bin überrascht. Leiterin von einem Projekt? Bisher habe ich nur unterrichtet. „Was heißt das genau?“, frage ich. „Sie unterrichten weiter, aber weniger. Außerdem planen Sie den Unterricht für alle Kurse im Projekt, Sie sprechen mit der Volkshochschule, und Sie haben die Verantwortung für zwölf Lehrerinnen und Lehrer.“"
+      - "„Zwölf Lehrer? Das ist viel Verantwortung.“ – „Ja. Und deswegen bekommen Sie auch mehr Geld. Allerdings gibt es auch mehr Arbeit. Am Anfang machen Sie bestimmt Überstunden. Und im Sommer ist der Start, also können Sie im Juli keinen Urlaub machen.“"
+      - "Im Juli? Ich wollte im Juli nach @Brasilien fliegen! Meine Familie wartet seit einem Jahr auf mich. „Wann brauchen Sie meine Entscheidung?“, frage ich. „Innerhalb von einer Woche“, sagt Frau @Brandt. „Denken Sie in Ruhe nach. Ich weiß, dass das eine große Entscheidung ist.“"
+    next: zweifel
+
+  - id: zweifel
+    image: ch31/zweifel.webp
+    paragraphs:
+      - "Auf dem Weg nach Hause denke ich nur an das Angebot. Ich habe viele Zweifel. Bin ich gut genug für so viel Verantwortung? Ich bin keine Deutsche. Mein Deutsch ist zwar gut, aber nicht perfekt. Was sagen die anderen Lehrer, wenn eine Frau aus @Brasilien ihre Leiterin ist?"
+      - "Und dann der Urlaub. Seit zwei Jahren habe ich meine Familie nicht gesehen. Meine Mutter zählt schon die Tage bis Juli. Wenn ich das Angebot annehme, muss ich den Urlaub verschieben, vielleicht bis Dezember. Das ist eine schwere Entscheidung."
+      - "Aber es gibt auch gute Gründe für das Projekt. Mehr Geld: Dann kann ich sparen, vielleicht für eine neue Wohnung. Mehr Erfahrung: Das ist gut für meine Zukunft. Und das Ziel von dem Projekt ist mir wichtig. Ich weiß, wie schwer es ist, in einem anderen Land neu anzufangen."
+      - "Zu Hause mache ich eine Liste. Auf der linken Seite schreibe ich: Was spricht für das Projekt? Auf der rechten Seite: Was spricht dagegen? Links: Geld, Erfahrung, ein wichtiges Ziel, eine neue Aufgabe. Rechts: Stress, Überstunden, kein Urlaub im Juli, viel Verantwortung, meine Zweifel."
+      - "Die Liste hilft nicht viel. Beide Seiten sind ungefähr gleich lang. Ich sitze lange vor dem Bildschirm und sehe die Liste an. Dann mache ich den Computer aus. Heute treffe ich keine Entscheidung mehr."
+    next: meinungen
+
+  - id: meinungen
+    image: ch31/meinungen.webp
+    paragraphs:
+      - "Am Dienstag frage ich @Jonas nach seiner Meinung. Wir sitzen in unserem Café. „Was ist deine Meinung? Soll ich das Angebot annehmen?“ – „Natürlich!“, sagt er sofort. „Das ist eine große Chance. Du bist perfekt für das Projekt.“"
+      - "„Aber ich habe Zweifel. Bin ich gut genug?“ – „@Ana, du hast in zwei Jahren eine neue Sprache gelernt, eine Arbeit gefunden, einen Unfall überlebt und mir beim Umzug ein Sofa getragen. Du schaffst alles.“ Ich muss lachen. „Das mit dem Sofa ist kein guter Grund.“ – „Doch! Das ist der beste Grund.“"
+      - "„Und der Urlaub? Meine Mutter wartet auf mich.“ @Jonas denkt einen Moment. „Kannst du nicht statt im Juli im Dezember fliegen? Im Dezember ist in @Brasilien Sommer. Dann hast du zweimal Sommer in einem Jahr. Das ist doch eher ein Vorteil.“ Er hat recht. Daran habe ich nicht gedacht."
+      - "Am Mittwoch frage ich @Murat nach seiner Meinung. Er ist Arzt und hat auch in einem anderen Land neu angefangen. „Als ich nach @Deutschland gekommen bin, musste ich zunächst alle Prüfungen noch einmal machen. Das war sehr anstrengend. Aber heute bin ich froh. Man muss Mut haben. Ohne Mut gibt es keinen Erfolg.“"
+      - "„Und hatten Sie keine Zweifel?“ – „Doch, natürlich. Jeden Tag. Aber Zweifel sind normal. Wer keine Zweifel hat, denkt nicht nach. Wichtig ist nur, dass man trotz der Zweifel weitermacht.“ Trotz der Zweifel. Das finde ich gut. Ich schreibe es auf meine Liste."
+    next: mutter
+
+  - id: mutter
+    image: ch31/mutter.webp
+    paragraphs:
+      - "Am Donnerstag rufe ich meine Mutter an. Diesen Anruf habe ich lange verschoben, weil ich Angst habe, was sie sagt. „@Mama, ich habe eine Neuigkeit. Ich habe ein Angebot bekommen. Ich soll die Leiterin von einem neuen Projekt sein.“"
+      - "„Leiterin? Meine Tochter? Das ist ja wunderbar!“ – „Ja, aber … wenn ich das Angebot annehme, kann ich im Juli nicht kommen. Vielleicht erst im Dezember.“ Am Telefon ist es still. Dann sagt meine Mutter leise: „Im Dezember? Das ist noch so lange.“"
+      - "„Ich weiß, @Mama. Es tut mir leid. Deswegen habe ich noch nicht entschieden. Ich wollte zuerst mit dir sprechen.“ – „@Ana, hör mal. Ich vermisse dich sehr. Aber ich bin deine Mutter, und ich möchte, dass du glücklich bist. Wenn das Projekt wichtig für dich ist, dann nimm das Angebot an.“"
+      - "„Wirklich?“ – „Wirklich. Weißt du, als ich jung war, hatte ich auch ein Angebot: eine Arbeit in @São @Paulo. Ich hatte Angst, und ich habe nein gesagt. Seitdem denke ich manchmal: Was war wohl passiert, wenn ich ja gesagt hätte? Ich will nicht, dass du auch so denkst.“"
+      - "Das wusste ich nicht. Meine Mutter hat mir nie davon erzählt. „Danke, @Mama“, sage ich. „Vielen Dank.“ – „Und im Dezember machen wir ein großes Fest. Mit der ganzen Familie. Und du bringst mir Schokolade aus @Deutschland mit, versprochen?“ Ich lache. „Versprochen.“"
+    next: entscheidung
+
+  - id: entscheidung
+    image: ch31/entscheidung.webp
+    paragraphs:
+      - "Am Freitag gehe ich zu Frau @Brandt. „Ich habe mich entschieden“, sage ich. „Ich nehme das Angebot an.“ Frau @Brandt lächelt. Sie lächelt sonst fast nie. „Das freut mich sehr, @Ana. Ich wusste, dass Sie ja sagen.“"
+      - "„Ich habe allerdings eine Bitte“, sage ich. „Ich möchte im Dezember drei Wochen Urlaub machen, statt im Juli. Ist das möglich?“ Frau @Brandt sieht in ihren Kalender. „Im Dezember … Ja, das ist möglich. Nach dem Start vom Projekt ist das kein Problem.“"
+      - "„Dann noch eine Frage. Was ist das Ziel von dem Projekt? Ich meine, was müssen die Teilnehmer am Ende können?“ – „Das Ziel ist die große Prüfung für den Beruf. Nach einem Jahr sollen die Teilnehmer die Prüfung machen. Und dann sollen sie innerhalb von sechs Monaten eine Arbeit finden.“"
+      - "„Innerhalb von sechs Monaten? Das ist ein großes Ziel.“ – „Ja. Aber ich glaube, mit Ihnen ist es möglich. Zunächst müssen Sie den Unterricht planen. Bis Ende Mai brauche ich einen Plan für alle Kurse. Und im Juni gibt es eine Besprechung mit der Volkshochschule. Dort stellen Sie das Projekt vor.“"
+      - "Ich gehe aus dem Büro, und mein Herz schlägt schnell. Jetzt bin ich Leiterin. Ich habe Angst, aber ich bin auch stolz. Am Abend schreibe ich @Jonas eine Nachricht: „Ich habe ja gesagt!“ Seine Antwort kommt sofort: „Ich wusste es! Glückwunsch, Frau Leiterin!“"
+    next: arbeit
+
+  - id: arbeit
+    image: ch31/arbeit.webp
+    paragraphs:
+      - "Die nächsten Wochen sind sehr stressig. Ich arbeite jeden Tag bis spät am Abend. Am Morgen unterrichte ich, am Nachmittag plane ich das Projekt. Ich mache viele Überstunden. Einen richtigen Feierabend gibt es nicht mehr. Auch zu Hause sitze ich vor dem Bildschirm."
+      - "Ich muss viele Dinge erledigen. Ich muss Bücher für die Kurse finden, Räume planen und mit den Lehrern sprechen. Jeden Tag bekomme ich zwanzig oder dreißig E-Mails. Ich erledige eine E-Mail, und schon kommen zwei neue E-Mails. Manchmal habe ich das Gefühl, dass ich nie fertig bin."
+      - "Die Lehrer sind sehr verschieden. Viele sind fleißig und helfen mir gern. Aber ein Lehrer, Herr @Krüger, ist eher faul. Er macht nur das Nötige, nicht mehr. Wenn ich ihn um etwas bitte, sagt er: „Das ist nicht nötig“ oder „Das ist unmöglich“. Mit ihm ist alles anstrengend."
+      - "An einem Tag sagt er in der Besprechung: „Warum machen wir das so? Das alte System war besser.“ Alle sehen mich an. Ich bin nervös, aber ich bleibe ruhig. „Das alte System war gut. Aber unsere Teilnehmer brauchen Deutsch für den Beruf, nicht nur für den Alltag. Deswegen müssen wir den Unterricht verbessern.“"
+      - "Nach der Besprechung kommt eine Lehrerin zu mir, Frau @Hahn. „Das haben Sie gut gemacht“, sagt sie. „Herr @Krüger ist schwierig, mit allen. Nicht nur mit Ihnen. Machen Sie sich keine Sorgen.“ Ich bin ihr sehr dankbar. Ich fühle mich nicht mehr so allein."
+      - "Am Wochenende bin ich völlig müde. Ich schlafe bis elf Uhr. Am Nachmittag kommt @Jonas mit Kuchen. „Du arbeitest zu viel“, sagt er. „Du siehst müde aus.“ – „Ich weiß. Aber das ist nur am Anfang. Nach dem Start wird es besser.“ Er sieht mich an. „Hoffentlich. Ich vermisse dich nämlich.“"
+    next: problem
+
+  - id: problem
+    image: ch31/problem.webp
+    paragraphs:
+      - "Zwei Wochen vor der Besprechung mit der Volkshochschule gibt es ein großes Problem. Die Volkshochschule hat nicht genug Räume für alle Kurse. Wir brauchen sechs Räume, aber sie haben nur vier. Ich muss eine Lösung finden, und zwar schnell."
+      - "Ich telefoniere den ganzen Tag. Ich versuche, die Leiterin von der Volkshochschule zu erreichen, aber ich erreiche sie nicht. Sie ist in einer Besprechung, dann beim Mittagessen, dann wieder in einer Besprechung. Am Ende schreibe ich ihr eine E-Mail."
+      - "Am Abend erhalte ich eine Antwort: „Leider haben wir wirklich nur vier Räume. Haben Sie einen Vorschlag?“ Einen Vorschlag? Ich denke lange nach. Dann habe ich eine Idee. Unsere Sprachschule hat am Abend zwei freie Räume. Die Volkshochschule ist direkt gegenüber. Die Teilnehmer müssen nur über die Straße gehen."
+      - "Am nächsten Tag schlage ich meine Lösung vor. Ich schlage vor, dass vier Kurse in der Volkshochschule sind und zwei Kurse bei uns, gegenüber. Die Leiterin von der Volkshochschule ist sofort einverstanden. „Das ist eine sehr gute Lösung“, schreibt sie. „Danke für Ihren Vorschlag.“"
+      - "Ich bin sehr froh. Das erste große Problem ist gelöst. Frau @Brandt sagt: „Sie haben das Problem selbst gelöst, ohne mich zu fragen. Das ist genau das, was eine Leiterin tun muss.“ Ein schönes Gefühl. Vielleicht bin ich doch gut genug für diese Arbeit."
+    next: praesentation
+
+  - id: praesentation
+    image: ch31/praesentation.webp
+    paragraphs:
+      - "Dann kommt der Tag der Besprechung mit der Volkshochschule. Ich muss das Projekt vor zwanzig Menschen vorstellen. Ich habe die Präsentation lange vorbereitet. Ich habe sie zweimal vor dem Spiegel geübt und einmal vor @Jonas. @Jonas hat gesagt: „Sehr gut. Nur ein bisschen langsamer sprechen.“"
+      - "Ich stehe vor den Leuten. Mein Herz schlägt schnell. Dann beginne ich. Ich erkläre das Ziel von dem Projekt, die Kurse, die Bücher und die Prüfung. Ich zeige Fotos und Zahlen auf dem Bildschirm. Ich spreche langsam, wie @Jonas gesagt hat."
+      - "In der Mitte der Präsentation geht der Bildschirm aus. Kein Bild mehr! Alle sehen mich an. Zunächst weiß ich nicht, was ich tun soll. Dann lache ich und sage: „Das ist ein Test. Jetzt zeige ich Ihnen, wie gut mein Deutsch ohne Bilder ist.“ Alle lachen, und ich spreche einfach weiter, ohne Bildschirm."
+      - "Nach fünf Minuten funktioniert der Bildschirm wieder. Aber ich brauche ihn nicht mehr. Am Ende gibt es viele Fragen. Ein Mann fragt: „Warum glauben Sie, dass die Teilnehmer innerhalb von einem Jahr das Ziel erreichen?“ – „Weil ich es selbst erreicht habe“, sage ich. „In weniger als zwei Jahren. Und unsere Teilnehmer haben einen großen Vorteil: Sie haben ein Ziel. Sie wollen in ihrem Beruf arbeiten.“"
+      - "Nach der Präsentation kommt die Leiterin von der Volkshochschule zu mir. „Das war wunderbar. Besonders der Moment mit dem Bildschirm“, sagt sie und lacht. „Ich freue mich sehr auf die Arbeit mit Ihnen.“ Frau @Brandt sagt nichts, aber sie lächelt schon wieder. Zweimal in einem Monat."
+    next: start
+
+  - id: start
+    image: ch31/start.webp
+    paragraphs:
+      - "Im Juli beginnt das Projekt. Am ersten Tag sind alle Teilnehmer da: sechzig Menschen aus zwanzig Ländern. Es gibt Ärzte, Ingenieure, Lehrerinnen, einen Fahrer und einen Koch. Sie sind alle sehr fleißig. Viele haben bereits ein bisschen Deutsch gelernt, aber für den Beruf ist es noch nicht genug."
+      - "Ich unterrichte selbst eine Gruppe. In meiner Gruppe ist eine Frau aus @Syrien, Frau @Haddad. Sie war in ihrer Heimat Ärztin. Hier hat sie noch keine Arbeit, wegen der Sprache. „Mein Ziel ist, dass ich wieder als Ärztin arbeite“, sagt sie. „Deswegen bin ich hier.“"
+      - "Ich erzähle von @Murat. „Mein Nachbar ist auch Arzt. Er kommt aus der @Türkei. Er hat hier alle Prüfungen noch einmal gemacht. Heute arbeitet er im Krankenhaus.“ Frau @Haddad sieht mich an. „Wirklich? Dann ist es möglich.“ – „Ja, es ist möglich. Es ist anstrengend, aber es ist möglich.“"
+      - "Die Teilnehmer bekommen jeden Tag Hausaufgaben. Am Anfang sind sie überrascht: so viele Hausaufgaben! Aber dann machen sie alles. Frau @Haddad macht sogar mehr Hausaufgaben, als nötig ist. Sie sagt: „Ich habe keine Zeit zu verlieren.“"
+      - "Ein Mann aus @Afghanistan, Herr @Rahimi, ist anders. Er kommt oft zu spät, und er macht die Hausaufgaben nicht. Zuerst denke ich, dass er faul ist. Aber dann erzählt er mir, dass er in der Nacht arbeitet, in einer Bäckerei. Er arbeitet von zwei Uhr bis acht Uhr, und dann kommt er in den Kurs. Er ist nicht faul. Er ist müde."
+      - "Ich spreche mit Frau @Brandt. Gemeinsam finden wir eine Lösung: Herr @Rahimi kann in einen Kurs am Nachmittag wechseln. Dann kann er nach der Arbeit schlafen und am Nachmittag lernen. Ein paar Tage später sagt er: „Danke. Jetzt kann ich wirklich lernen.“ Ich bin sehr froh, dass ich nicht sofort schlecht über ihn gedacht habe."
+    choices:
+      - text: "Ich bleibe nach dem Kurs und helfe Frau @Haddad mit den Wörtern für Ärzte."
+        goto: haddad
+      - text: "Ich gehe pünktlich nach Hause und mache Feierabend."
+        goto: feierabend
+
+  - id: haddad
+    paragraphs:
+      - "Nach dem Kurs bleibe ich eine Stunde mit Frau @Haddad. Wir lernen Wörter für das Krankenhaus: Patient, Untersuchung, Röntgenbild, Rezept. Viele Wörter kenne ich selbst seit meinem Unfall. „Ein Unfall war also auch zu etwas gut“, sagt sie, und wir lachen."
+    next: herbst
+
+  - id: feierabend
+    paragraphs:
+      - "Heute mache ich pünktlich Feierabend. Ich fahre mit dem Fahrrad an den See und sitze eine Stunde in der Sonne. Ohne E-Mails, ohne Bildschirm. @Murat hat recht: Wer nie Pause macht, wird krank."
+    next: herbst
+
+  - id: herbst
+    image: ch31/herbst.webp
+    paragraphs:
+      - "Nach dem Sommer kommt Frau @Haddad nach dem Kurs zu mir. „Ich habe eine Neuigkeit“, sagt sie. „Ein Krankenhaus sucht eine Ärztin. Soll ich mich bewerben? Mein Deutsch ist allerdings noch nicht perfekt.“ – „Natürlich sollen Sie sich bewerben“, sage ich. „Sie haben bereits so viel geschafft.“"
+      - "Gemeinsam schreiben wir einen Brief an das Krankenhaus. Sie erzählt von ihrem Beruf, von ihrer Erfahrung in @Syrien und von ihrem Ziel. Ich verbessere nur ein paar kleine Dinge. Nachdem wir den Brief geschrieben haben, schickt sie ihn sofort. Dann bewirbt sie sich noch bei einem anderen Krankenhaus."
+      - "Dann warten wir. Eine Woche, zwei Wochen. Kein Krankenhaus meldet sich. Frau @Haddad ist traurig. „Vielleicht ist mein Deutsch zu schlecht.“ – „Warten Sie. Hoffentlich meldet sich bald ein Krankenhaus. Und wenn nicht, schreiben wir weiter. Wir machen weiter, bis es funktioniert.“"
+      - "Nach drei Wochen erhält sie einen Anruf. Das Krankenhaus möchte mit ihr sprechen. Frau @Haddad ist sehr nervös. Gemeinsam haben wir das Gespräch vorbereitet. Ich spiele die Chefin vom Krankenhaus, und sie antwortet auf meine Fragen. Wir üben zweimal, dann noch einmal."
+      - "Nach dem Gespräch ruft sie mich an. „Sie nehmen mich! Ich fange im neuen Jahr an!“ Ich rufe so laut „Herzlichen Glückwunsch!“, dass die Kollegen im Büro lachen. Nach dem Anruf sitze ich eine Minute still. Das ist der beste Moment im ganzen Projekt."
+      - "Am nächsten Tag erzählt sie es im Kurs. Alle freuen sich mit ihr. Der Koch bringt einen Kuchen mit, und Herr @Rahimi bringt Brötchen. Wir machen eine kleine Pause und feiern zusammen. Frau @Haddad sagt: „Ohne diesen Kurs hätte ich es nicht geschafft. Danke an alle.“ Dann sieht sie mich an, und wir sind beide sehr glücklich."
+    next: krueger
+
+  - id: krueger
+    image: ch31/krueger.webp
+    paragraphs:
+      - "Im Herbst gibt es wieder ein Problem mit Herrn @Krüger. Er kommt zweimal zu spät zum Unterricht, und einmal kommt er gar nicht. Er meldet sich nicht, er telefoniert nicht, er schreibt keine Nachricht. Seine Teilnehmer warten eine halbe Stunde, dann gehen sie nach Hause."
+      - "Ich muss mit ihm sprechen. Das ist für mich nicht leicht. Ich bin nicht gern streng. Aber ich habe die Verantwortung für das Projekt. Ich bitte ihn in mein Büro. „Bitte, setzen Sie sich, Herr @Krüger.“ Er setzt sich und sieht auf den Boden."
+      - "„Herr @Krüger, so geht es nicht weiter. Entweder Sie kommen pünktlich, oder ich muss mit Frau @Brandt sprechen.“ Er sagt lange nichts. Dann erzählt er: Seine Frau ist krank, seit einem halben Jahr. Er schläft kaum. Wegen seiner Frau muss er oft ins Krankenhaus."
+      - "Jetzt verstehe ich ihn besser. Er ist weder faul noch böse. Er ist müde und hat Sorgen. „Warum haben Sie nichts gesagt?“ – „Ich wollte nicht, dass alle es wissen.“ Gemeinsam suchen wir eine Lösung. Er unterrichtet statt am Morgen am Nachmittag, und Frau @Hahn hilft ihm bei den Hausaufgaben."
+      - "Er ist einverstanden. „Vielen Dank“, sagt er leise. „Das ist sehr nett von Ihnen.“ Seitdem ist Herr @Krüger anders. Er ist pünktlich und schlägt sogar Dinge vor, wie wir den Unterricht verbessern können. Darauf war ich wohl nicht vorbereitet. Schließlich sind wir fast Freunde."
+    next: schule
+
+  - id: schule
+    image: ch31/schule.webp
+    paragraphs:
+      - "Ein paar Wochen später hat @Emre eine Bitte. In seiner Schule gibt es eine Woche über andere Länder. Jeder Schüler und jede Schülerin soll einen Gast in die Klasse bringen. „Kannst du kommen und von @Brasilien erzählen?“, fragt er. Wie kann ich nein sagen?"
+      - "Die Klasse hat 25 Schüler. Die Lehrerin ist streng, aber die Schüler mögen sie. Als ich komme, setzen sich alle sofort. Nur ein Schüler steht noch am Fenster. Die Lehrerin sieht ihn an, und er setzt sich schnell. Ich muss lachen. So war es in meiner Schule auch."
+      - "Ich erzähle von meiner Heimat, vom Meer, vom Essen und vom Fußball. Dann dürfen die Schüler fragen. Alle melden sich, außer @Emre. Er ist zu stolz. Eine Schülerin fragt: „Gibt es in @Brasilien Schnee?“ – „Fast nie.“ Alle sind enttäuscht, außer @Emre. Er weiß es schon."
+      - "Eine andere Schülerin fragt: „Warum sind Sie nach @Deutschland gekommen?“ Das ist eine schwere Frage. „Ich wollte etwas Neues erfahren. Und ich wollte die deutsche Sprache lernen. Am Anfang war das sehr schwer. Heute bin ich Lehrerin für Deutsch.“ Die Schülerin ist überrascht. „Deutsch ist doch unmöglich!“ – „Nein. Schwer, aber nicht unmöglich.“"
+      - "Am Ende spielen wir ein Spiel aus @Brasilien. Ich werfe einen Ball, und die Schüler müssen ihn fangen. Wer den Ball fängt, lernt ein Wort auf Portugiesisch. @Emre fängt den Ball dreimal. Außer ihm schafft das niemand. Jetzt ist er sehr stolz auf seine Nachbarin."
+    next: rahimi
+
+  - id: rahimi
+    image: ch31/rahimi.webp
+    paragraphs:
+      - "An einem Montag bringt Herr @Rahimi Brötchen aus seiner Bäckerei mit. Für alle! „Am Morgen haben wir in der Bäckerei immer zu viele Brötchen“, sagt er. Seitdem bringt er jeden Montag Brötchen mit. Die Teilnehmer sind ihm sehr dankbar."
+      - "Beim Frühstück erzählen die Teilnehmer von ihren Berufen. Einer war Koch in einem großen Hotel. Ein anderer war Fahrer, er ist zwölf Jahre lang Bus gefahren. Eine Frau war Ärztin. Alle haben verschiedene Ziele. Der Koch möchte ein Restaurant öffnen. Der Fahrer möchte wieder einen Bus fahren, hier in @Deutschland."
+      - "Herr @Rahimi erzählt, dass er in @Afghanistan Lehrer war. „Ich habe Kinder unterrichtet. Hier backe ich Brot. Das ist zwar auch eine gute Arbeit, aber ich möchte wieder unterrichten.“ Er spart jeden Monat ein bisschen Geld. Er möchte später wieder als Lehrer arbeiten."
+      - "Ich bin überrascht. Ich wusste nichts davon. Wie viele Dinge weiß ich wohl nicht über meine Teilnehmer? Nach dem Frühstück schlage ich vor, dass jeder Teilnehmer seinen Beruf im Kurs vorstellt. Alle sind einverstanden. Der Koch fängt an."
+      - "Die Präsentationen werden ein wichtiger Teil vom Kurs. Jeden Freitag stellt ein Teilnehmer seinen Beruf vor. Der Fahrer erklärt die Regeln auf der Straße. Der Koch kocht mit uns eine Suppe. Und Herr @Rahimi unterrichtet eine Stunde über seine Heimat, auf Deutsch. Er ist sehr nervös, aber er schafft es."
+      - "Nach seiner Stunde sagen alle: „Sehr gut!“ Herr @Rahimi wird rot, aber er lächelt. „Das war das erste Mal seit vier Jahren“, sagt er leise. „Ich habe fast vergessen, wie schön das ist.“ Ich verstehe ihn gut. Ich weiß noch, wie es war, als ich in @Deutschland zum ersten Mal vor einer Klasse stand. Man hat Angst, aber dann ist man glücklich. Ich glaube, Herr @Rahimi wird wieder ein sehr guter Lehrer. Er hat Geduld, er erklärt gut, und er mag Menschen. Das kann man nicht lernen."
+    next: jonas
+
+  - id: jonas
+    image: ch31/jonas.webp
+    paragraphs:
+      - "Nicht alles ist leicht in diesen Monaten. Ich habe kaum Freizeit, und @Jonas sehe ich nur am Wochenende. An einem Freitag ruft er an: „Wollen wir heute Abend essen gehen? Ich habe einen Tisch für acht Uhr gebucht.“ Ich sehe auf meine Liste. Noch elf E-Mails. Ich habe weder Hunger noch Zeit. „Können wir das verschieben? Heute ist es so stressig.“"
+      - "Am Telefon ist es still. Dann sagt @Jonas: „@Ana, das passiert jetzt jede Woche. Ich habe nichts dagegen, dass du viel arbeitest. Ich bin stolz auf dich. Aber ich bin auch ein Teil von deinem Leben, oder? So können wir nicht weitermachen.“ Hoffentlich ist er nicht böse, denke ich. Er hat ja recht. Ich telefoniere mehr mit der Volkshochschule als mit ihm."
+      - "Nachdem wir gesprochen haben, sitze ich eine Minute still. Dann mache ich den Computer aus. Die E-Mails können warten. Heute ist Feierabend. Ich nehme mein Fahrrad und fahre zum Restaurant. Es ist ein deutsches Restaurant, gegenüber vom Park, eher klein und sehr gemütlich. @Jonas sitzt allein am Tisch. „Du bist ja doch gekommen!“ – „Ja. Die Arbeit ist wichtig, aber du bist wichtiger.“"
+      - "Beim Essen sprechen wir lange. Wir sind verschieden: Er macht pünktlich Feierabend, ich arbeite gern bis spät. Aber wir lösen das Problem gemeinsam. Wir entscheiden: Der Freitag ist nur für uns. Keine E-Mails, kein Telefon. „Einverstanden?“, fragt er. „Einverstanden. Und vielen Dank, dass du so lange gewartet hast.“ Dann wechseln wir das Thema und reden über den Urlaub."
+      - "Nachdem wir gegessen haben, gehen wir zu Fuß nach Hause. Es ist kalt, aber das macht nichts. „Weißt du“, sagt @Jonas, „heute habe ich etwas erfahren. Du bist nämlich nicht nur fleißig, sondern auch sehr müde.“ Ich lache. „Das weiß ich schon lange. Aber ich lerne. Schließlich bin ich Lehrerin.“"
+      - "Am Montag erhalte ich eine E-Mail von Frau @Brandt. Wegen einem neuen Kurs soll ich am Samstag arbeiten. Früher hätte ich sofort ja gesagt. Jetzt antworte ich: „Am Samstag geht es leider nicht. Können wir den Termin auf Montag verschieben?“ Frau @Brandt ist einverstanden. Es ist also möglich, man muss nur fragen. Darauf bin ich ein bisschen stolz. Und @Jonas bin ich sehr dankbar. Ein Teilnehmer möchte auch in den neuen Kurs wechseln. Er ist nämlich auch am Samstag nicht frei."
+    next: ende
+
+  - id: ende
+    image: ch31/ende.webp
+    paragraphs:
+      - "Nach drei Monaten gibt es den ersten Test. Fast alle Teilnehmer haben gute Noten. Frau @Haddad hat die beste Note in meiner Gruppe. Auch Herr @Rahimi hat eine gute Note, seitdem er im Kurs am Nachmittag ist. Frau @Brandt sagt: „Das Projekt ist ein Erfolg.“"
+      - "Ich bin stolz, aber auch müde. Die letzten Monate waren anstrengend. Ich habe kaum Freizeit gehabt, ich habe wenig geschlafen, und ich habe viele Überstunden gemacht. Trotz der Arbeit bin ich froh über meine Entscheidung. Ich habe in diesen Monaten mehr gelernt als in zwei Jahren vorher."
+      - "Am Abend rufe ich meine Mutter an. „@Mama, das Projekt ist ein Erfolg! Und im Dezember komme ich. Ich habe den Flug bereits gebucht.“ Meine Mutter ruft so laut, dass @Carla ins Zimmer kommt. „Sie kommt! Sie kommt im Dezember!“"
+      - "Nach dem Telefon sitze ich auf meinem Sofa und denke an das letzte halbe Jahr. Zuerst die Zweifel, dann die Entscheidung, dann die Arbeit, die Probleme und die Lösungen. Jeder Teil war wichtig. Ohne die Zweifel hätte ich nicht so gut nachgedacht. Ohne Mut hätte ich die Entscheidung nicht getroffen."
+      - "Entweder man versucht etwas, oder man erfährt nie, ob es möglich ist. Das hat mir meine Mutter am Telefon gesagt, und ich glaube, sie hat recht. Weder Angst noch Zweifel dürfen die Entscheidung allein treffen. Darauf bin ich heute ein bisschen stolz: Ich habe trotz der Angst ja gesagt."
+    next: dezember
+
+  - id: dezember
+    image: ch31/dezember.webp
+    paragraphs:
+      - "Im Dezember ist es endlich so weit. Mein Flug geht am Samstag um elf Uhr. Ich habe für meine Familie viele Dinge gekauft: Schokolade für meine Mutter, ein Buch für @Carla und einen Kalender mit Fotos von @Leipzig für meinen Vater. Ich habe dafür lange gespart."
+      - "Den Flug habe ich schon im Sommer gebucht, wegen dem Geld. Im Dezember sind die Flüge nach @Brasilien sehr teuer. Entweder bucht man früh, oder man bezahlt viel Geld. @Jonas wollte zuerst mitkommen, aber wegen seiner Arbeit geht es nicht. Schließlich hat er gesagt: „Ich habe nichts dagegen, dass du allein fliegst. Nächstes Jahr komme ich mit, und dann zeigst du mir alles.“"
+      - "Am Freitag mache ich früh Feierabend. Ich erledige die letzten E-Mails, dann sage ich allen Tschüss. Frau @Brandt gibt mir die Hand. „Schönen Urlaub, @Ana. Sie haben ihn wirklich verdient.“ Herr @Krüger sagt: „Melden Sie sich mal aus @Brasilien!“"
+      - "Am Samstag bringt mich @Jonas zum Flughafen. Wir sind zwei Stunden vor dem Flug da, also viel zu früh. Wir trinken einen Kaffee. Er wirft mir eine Schokolade über den Tisch, und ich fange sie. Mein Herz schlägt ein bisschen schneller. Wir zählen die Tage: drei Wochen Urlaub. „Das ist lang“, sagt @Jonas. „Ich zähle jeden Tag.“ – „Ruf mich jeden Tag an. Ein Anruf am Tag, versprochen?“ – „Versprochen.“"
+      - "Der Flug dauert zwölf Stunden. Neben mir sitzt eine alte Frau. Sie fliegt zum ersten Mal und hat Angst. Ich erzähle ihr von meinem Unfall: „Ich habe einen Unfall mit dem Fahrrad überlebt. Dann überleben wir auch diesen Flug.“ Sie lacht. Nach einer halben Stunde schläft sie."
+      - "Am Flughafen in @Brasilien wartet meine ganze Familie. Meine Mutter weint, @Carla lacht, und mein Vater ruft: „Herzlichen Glückwunsch, Frau Leiterin!“ Ich bin zu Hause. Drei Wochen ohne E-Mails, ohne Überstunden, ohne Bildschirm. Nur Freizeit, Familie und Sonne. Und das ist nicht stressig, sondern wunderbar."
+voice_mission:
+  npc: leiterin
+  goal_pt: "Frau Brandt, a diretora, oferece a você a coordenação de um projeto. Pergunte sobre o objetivo, a responsabilidade e as horas extras, diga sua opinião e peça para tirar férias em dezembro em vez de julho."
+  success_criteria:
+    - any_lemma: [Projekt, Ziel, Verantwortung, Angebot]
+    - any_lemma: [Urlaub, Dezember, Juli, statt]
+    - any_lemma: [Meinung, glauben, denken, Entscheidung, entscheiden]
+  max_turns: 10
+  offline_dialogue: ch31_leiterin

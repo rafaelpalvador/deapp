@@ -1,0 +1,27 @@
+id: ch32_pfleger
+start: hallo
+fallback: "Wie bitte? Sagen Sie das bitte nochmal."
+nodes:
+  hallo:
+    npc: "Ach, Sie sind es. Was wollen Sie? Wollen Sie mich wieder einen Dieb nennen?"
+    options:
+      - { say: "Nein. Ich möchte mich entschuldigen. Es tut mir leid.", next: leid }
+      - { say: "Es war mein Fehler. Es tut mir leid.", next: leid }
+  leid:
+    npc: "Oh. Das hat noch niemand gesagt. Danke."
+    options:
+      - { say: "Bitte sagen Sie mir die Wahrheit. Was ist mit den Paketen?", next: wahrheit }
+      - { say: "Was ist das Geheimnis von den Paketen?", next: wahrheit }
+  wahrheit:
+    npc: "Frau @Lorenz vergisst viele Dinge. Sie glaubt, dass die Pakete für sie sind. Sie stiehlt nicht. Sie ist krank."
+    options:
+      - { say: "Das wusste ich nicht. Und Sie bringen die Pakete zurück?", next: zurueck }
+      - { say: "Oh nein. Und Sie wollten sie schützen?", next: zurueck }
+  zurueck:
+    npc: "Ja. Ich bringe die Pakete zurück in den Flur. Aber allein ist das schwer. Ich arbeite in der Nacht."
+    options:
+      - { say: "Kann ich helfen? Ich kann Frau @Lorenz jede Woche besuchen.", next: ende }
+      - { say: "Ich möchte mich auch um sie kümmern. Was kann ich tun?", next: ende }
+  ende:
+    npc: "Das ist sehr nett. Kommen Sie am Donnerstag. Sie trinkt gern Tee."
+    end: true

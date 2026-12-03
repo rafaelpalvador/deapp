@@ -1,0 +1,177 @@
+id: de_b2_ch32
+cefr: B2
+title: Das Geheimnis im Haus
+new_lemmas: [Geheimnis, Spur, Wahrheit, Beweis, Ahnung, Fall, Ort, Blick, Richtung, Gedanke, Augenblick, Schuld, Ärger, Typ, Stück, Rest, Menge, Art, Sinn, Traum, Liebe, Onkel, Tante, Sicherheit, Briefkasten, Hausmeister, Katze, Kamera, Pfleger, Vorsicht, Unsinn, Zeichen, Weile, Sekunde, Stimme, Erinnerung, euch, euer, nun, na, ach, gar, überhaupt, je, etwa, bloß, irgendwas, hierher, drüben, hinten, raus, rein, runter, vorbei, niemals, jemals, nochmal, solange, ständig, vermutlich, einige, solche, meisten, einzige, wieso, selber, verstecken, lügen, verschwinden, verlassen, vertrauen, erwarten, bitten, lieben, laufen, kümmern, ändern, nennen, scheinen, klingen, kriegen, verkaufen, geschehen, wünschen, beweisen, schützen, fürchten, beobachten, sterben, zurückbringen, aufhören, seltsam, komisch, dumm, verrückt, lustig, hart, unglaublich, großartig, schrecklich, wütend, besorgt, schuldig, unschuldig, misstrauisch, verheiratet, Adresse, Detektiv, Krankheit, Tod, Lied, Respekt, führen, unterwegs, verzeihen, zufrieden, interessieren, mutig, Post, Mitternacht]
+scenes:
+  - id: pakete
+    image: ch32/pakete.webp
+    paragraphs:
+      - "Seit einigen Wochen geschieht in unserem Haus etwas Seltsames. Pakete verschwinden. Der Mann von der Post stellt die Pakete unten in den Flur, neben die Briefkästen, und am Abend sind sie weg. Zuerst verschwindet ein Paket von Herrn @Vogel, dann eins von Frau @Yilmaz, dann zwei von Herrn @Kaya."
+      - "Und nun ist auch mein Paket verschwunden. Meine Mutter hat mir ein Buch aus @Brasilien geschickt, ein Buch von meinem Onkel. Mein Onkel schreibt Geschichten, und das ist sein erstes Buch. Ich habe drei Wochen auf das Paket gewartet. Im Internet steht: Das Paket ist im Flur. Aber im Flur ist nichts."
+      - "Ich klingle bei Frau @Weber. Sie ist die Vermieterin und wohnt im Erdgeschoss. Sie ist wütend. „Schon wieder? Das sind jetzt fünf Pakete in drei Wochen! Das ist ja unglaublich. In diesem Haus hat es so etwas niemals gegeben. Niemals! Seit dreißig Jahren wohne ich hier.“"
+      - "„Haben Sie eine Ahnung, wer das ist?“, frage ich. Frau @Weber sieht nach oben, in Richtung Treppe. Dann sagt sie leise: „Ich habe eine Ahnung, ja. Aber ich habe keinen Beweis. Ohne Beweis kann ich nichts sagen.“ Ihr Blick ist sehr ernst. Ich bekomme ein komisches Gefühl."
+      - "„Wen meinen Sie?“ – „Den jungen Mann im vierten Stock. Er wohnt erst seit zwei Monaten hier. Er kommt ständig spät in der Nacht nach Hause und geht am Morgen wieder. Was macht so ein Typ in der Nacht? Ich bin vielleicht alt, aber nicht dumm.“"
+    next: verdacht
+
+  - id: verdacht
+    image: ch32/verdacht.webp
+    paragraphs:
+      - "Ich kenne den jungen Mann nur vom Sehen. Er heißt @Lukas, steht auf seinem Briefkasten. Er hat lange Haare und trägt immer eine schwarze Jacke. Wenn wir uns auf der Treppe treffen, sagt er kurz „Hallo“ und läuft weiter. Er scheint nicht sehr freundlich zu sein. Aber ist er deswegen ein Dieb?"
+      - "Am Abend erzähle ich @Jonas die Geschichte. Er lacht. „Lange Haare und eine schwarze Jacke? Dann bin ich auch ein Dieb. Ich habe auch eine schwarze Jacke.“ – „Das ist nicht lustig“, sage ich. „Mein Buch ist weg. Das Buch von meinem Onkel. Es war ein Geschenk.“"
+      - "„Entschuldigung, du hast recht. Das ist wirklich schlecht.“ Er denkt nach. „Aber Frau @Weber hat keinen Beweis, oder? Bloß ein Gefühl. Gefühle sind keine Beweise. Vielleicht ist es jemand von draußen. Ist die Tür zur Straße in der Nacht offen?“ Daran habe ich nicht gedacht. Die Tür zur Straße ist oft offen, das stimmt."
+      - "In der Nacht kann ich nicht schlafen. Ich habe einen seltsamen Traum: Ich laufe durch ein großes Haus mit vielen Türen. Hinter jeder Tür liegt ein Paket. Aber wenn ich ein Paket öffne, ist es leer. Am Ende steht ein Mann mit einer schwarzen Jacke vor mir. Ich sehe sein Gesicht nicht."
+      - "Am Morgen denke ich an den Traum. Wieso träume ich von dem jungen Mann? Ich kenne ihn ja gar nicht. Vermutlich sind das die Gedanken von Frau @Weber, nicht meine. Ich will niemanden ohne Beweis schuldig nennen. Aber ein kleiner Zweifel bleibt."
+    next: meinungen
+
+  - id: meinungen
+    image: ch32/meinungen.webp
+    paragraphs:
+      - "In den nächsten Tagen frage ich einige Nachbarn nach @Lukas. Ich will mir selber ein Bild machen. Zuerst frage ich Herrn @Vogel. Er wohnt auch im vierten Stock, direkt gegenüber. „@Lukas? Das ist ein netter Typ“, sagt er. „Ein bisschen still, aber nett. Wieso fragst du?“"
+      - "Ich erzähle ihm von den Paketen und von Frau @Weber. Herr @Vogel lacht. „Frau @Weber ist bei allen jungen Leuten misstrauisch. Als ich hierher gekommen bin, war sie auch misstrauisch. Sie hat gedacht, dass ich nur Ärger mache, wegen meiner Gitarre. Das ist doch Unsinn. Ich mache keinen Ärger. Ich mache Musik.“"
+      - "„Und hast du je gesehen, dass er etwas Seltsames macht?“, frage ich. Herr @Vogel denkt eine Weile nach. „Nein, nie. Er kommt spät nach Hause, das stimmt. Aber das klingt für mich nicht komisch. Vielleicht arbeitet er in der Nacht. Es gibt viele Berufe, in denen man in der Nacht arbeitet. Hast du je daran gedacht?“ Nein, daran habe ich nicht gedacht."
+      - "Dann frage ich Frau @Yilmaz. Bei ihr ist gerade ihre Tante aus der @Türkei zu Besuch. Die Tante spricht kein Deutsch, aber sie scheint alles zu verstehen. Frau @Yilmaz sagt: „Ich kenne ihn kaum. Aber einmal, als @Emre einen Unfall mit dem Fahrrad hatte, war @Lukas gerade da. Er hat sich sofort um das Knie gekümmert, wie ein Arzt. Das fand ich interessant.“"
+      - "Die Tante sagt etwas in ihrer Sprache, und Frau @Yilmaz erklärt: „Meine Tante sagt: Die Haare sagen nichts über das Herz.“ Ich muss lachen. Die Tante hat recht. Aber ich habe immer noch keine Ahnung, wer die Pakete nimmt. Das alles macht keinen Sinn. Wer stiehlt Pakete und lässt einige Pakete im Flur liegen?"
+      - "Am Abend repariert der Hausmeister das Licht im Flur. Ich frage ihn, ob er irgendwas gesehen hat. „Nein“, sagt er. „Ich bin bloß zweimal in der Woche hier. Aber eins kann ich Ihnen sagen: Die Tür zur Straße ist kaputt. Jeder kann hier rein und raus. Das ist ein Problem für die Sicherheit. Ich habe es Frau @Weber schon oft gesagt, aber sie hört nicht.“"
+    next: detektive
+
+  - id: detektive
+    image: ch32/detektive.webp
+    paragraphs:
+      - "Am Nachmittag klingelt @Emre an meiner Tür. „@Ana! Ich habe {gehört|hören}, dass dein Paket weg ist. Das ist ein Fall für Detektive! Wollen wir den Fall gemeinsam lösen?“ Seine Augen sind ganz groß. Ich muss lachen. „Na gut, Herr Detektiv. Wo fangen wir an?“"
+      - "„Zuerst suchen wir Spuren“, sagt @Emre ernst. Wir gehen runter in den Flur. Wir sehen uns die Briefkästen an, die Treppe, die Tür zum Keller. Hinten im Flur, neben der Tür zum Hof, findet @Emre etwas: ein kleines Stück Papier. Es ist ein Rest von einem Paket, mit einem Teil von einer Adresse."
+      - "„Eine Spur!“, ruft @Emre. Auf dem Stück Papier steht nur: „…straße 12, 04277 @Leipzig“. Das ist unsere Adresse. Aber der Name fehlt. „Das ist kein großer Beweis“, sage ich. „Aber es ist ein Anfang. Der Dieb hat das Paket hier hinten geöffnet, nicht draußen auf der Straße. Das ist der Ort.“ Die Spur führt also in den Hof. Die Katze von Frau @Lorenz interessiert sich sehr für das Stück Papier."
+      - "Dann hören wir eine Stimme auf der Treppe. Es ist Frau @Lorenz aus dem ersten Stock. Sie ist über 80 Jahre alt und lebt allein. Sie kommt langsam die Treppe runter, mit ihrer Katze auf dem Arm. „Na, ihr zwei? Was macht ihr denn hier unten?“ – „Wir suchen einen Dieb!“, sagt @Emre stolz."
+      - "„Einen Dieb? Ach nein!“ Frau @Lorenz sieht ihre Katze an. „In diesem Haus? Das ist ja schrecklich.“ Sie sieht besorgt aus. Dann lächelt sie @Emre an. „Pass gut auf, junger Mann. Und Vorsicht auf der Treppe!“ Sie geht mit ihrer Katze in den Hof."
+    next: kamera
+
+  - id: kamera
+    image: ch32/kamera.webp
+    paragraphs:
+      - "Am Samstag gibt es ein Treffen im Hof. Fast alle Nachbarn sind da. Frau @Weber spricht zuerst. „Wir haben ein Problem mit der Sicherheit in unserem Haus. Fünf Pakete sind verschwunden. So geht es nicht weiter. Ich habe die Polizei angerufen.“"
+      - "„Und? Was hat die Polizei gesagt?“, fragt Herr @Kaya. – „Bloß, dass sie ohne Beweis nichts machen kann. Wir sollen besser aufpassen.“ Frau @Weber ist wütend. „Besser aufpassen! Das sagen die mir! Ich passe seit dreißig Jahren auf.“"
+      - "Herr @Vogel hat eine Idee. „Wir können eine Kamera in den Flur hängen. Dann sehen wir, wer die Pakete nimmt.“ Herr @Kaya ist dagegen. „Eine Kamera im Flur? Dann beobachten wir uns alle selber. Das finde ich nicht gut. Ich möchte nicht, dass jemand sieht, wann ich nach Hause komme.“"
+      - "Die Nachbarn sprechen eine Weile. Die meisten sind gegen eine Kamera. Schließlich schlägt Frau @Yilmaz eine andere Lösung vor: „Wir bitten den Mann, die Pakete nicht mehr in den Flur zu stellen. Der Mann von der Post soll sie einem Nachbarn geben, der zu Hause ist. Dann sind die Pakete sicher.“"
+      - "Alle sind einverstanden. Der Hausmeister soll außerdem ein Zeichen an die Tür zur Straße hängen: „Bitte die Tür immer schließen!“ Frau @Weber ist nicht ganz zufrieden. „Gut. Aber ich beobachte den jungen Mann im vierten Stock trotzdem.“ Ich sehe mich um. @Lukas ist nicht beim Treffen. Er ist der einzige Nachbar, der nicht da ist."
+      - "„Sehen Sie?“, sagt Frau @Weber leise zu mir. „Er kommt nicht einmal zum Treffen. Er weiß, warum.“ Ich sage nichts. Aber in meinem Kopf ist ein Gedanke, den ich nicht will: Vielleicht hat sie ja recht."
+    next: polizei
+
+  - id: polizei
+    image: ch32/polizei.webp
+    paragraphs:
+      - "Zwei Tage nach dem Treffen steht ein Polizist im Flur. Frau @Weber hat die Polizei nochmal angerufen. Der Polizist ist jung und sehr freundlich. „Guten Tag. Was ist geschehen? Sie haben Ärger mit Paketen, habe ich {gehört|hören}?“ Frau @Weber erzählt alles: die Pakete, die Spur, den jungen Mann im vierten Stock. „Das muss aufhören!“, sagt sie."
+      - "Der Polizist sagt einen Augenblick nichts. Dann fragt er: „Haben Sie überhaupt einen Beweis? Können Sie beweisen, dass der junge Mann die Pakete nimmt? Haben Sie ihn gesehen?“ – „Nein“, sagt Frau @Weber. „Aber ich habe so ein Gefühl.“ – Das ist unglaublich für sie. „Ein Gefühl kann man leider nicht beweisen“, sagt der Polizist. „Ohne Beweis ist niemand schuldig.“"
+      - "„Was sollen wir denn machen?“, fragt Frau @Weber. Sie ist sehr besorgt. „Sollen wir warten, bis das ganze Haus leer ist?“ Der Polizist bleibt ruhig. „Ich verstehe, dass Sie Angst haben. Aber erwarten Sie nicht zu viel. Solche Fälle gibt es leider oft. Oft sind es Leute von draußen. Sie kommen hierher, sehen eine offene Tür und gehen rein und raus, wie sie wollen. Haben Sie hier jemals jemanden gesehen, den Sie nicht kennen?“"
+      - "Da kommt Herr @Kaya aus seiner Wohnung. Er wohnt direkt drüben, auf der anderen Seite vom Flur. „Ja, ich habe vor einer Woche einen Mann gesehen“, sagt er. „Er war lange bei den Briefkästen und hat die Adressen gelesen. Dann ist er in Richtung Hof gelaufen. Die Tür dort hinten führt in den Hof. Ich fand das komisch, aber ich habe nichts gesagt.“ Der Polizist interessiert sich sofort dafür."
+      - "„Wie war der Mann?“ – „Groß, etwa 40 Jahre alt, ein Typ mit einer blauen Jacke. Er hatte eine Menge Zettel in der Hand. Vermutlich wollte er irgendwas verkaufen.“ Der Polizist sagt: „Das klingt interessant. Aber es kann auch ein ganz normaler Mann sein. Viele Leute verkaufen Dinge an der Tür. Haben Sie ihn je wieder gesehen?“ – „Nein“, sagt Herr @Kaya. „Nie wieder.“"
+      - "Bevor der Polizist geht, sagt er: „Vorsicht mit Namen. Sagen Sie nicht, dass jemand ein Dieb ist, wenn Sie es nicht beweisen können. Das kann großen Ärger geben. Und hängen Sie ein Zeichen an die Tür zur Straße: Bitte immer schließen. Das ist das Wichtigste.“ Frau @Weber ist nicht zufrieden. „Dann kriegen wir also keine Hilfe von der Polizei?“ – „Sie kriegen Hilfe, wenn Sie einen Beweis haben“, sagt er. „Rufen Sie an, wenn irgendwas Neues passiert.“"
+      - "Nachdem er gegangen ist, steht Frau @Weber noch eine Weile drüben an der Tür. „Ein Mann mit einer blauen Jacke“, sagt sie. „Unsinn. Das hat keinen Sinn. Ich weiß, wer es ist.“ Ich sage nichts. Aber das Geheimnis wird für mich immer größer. Und wenn sie nicht recht hat? Dann hat ein unschuldiger Mann bald große Probleme. Ich fürchte, dass es bald Ärger gibt. Ich habe eine Ahnung, dass Frau @Weber nicht lange wartet."
+    next: nacht
+
+  - id: nacht
+    image: ch32/nacht.webp
+    paragraphs:
+      - "Drei Tage später komme ich spät von einem Treffen mit Kollegen nach Hause. Es ist fast Mitternacht. Im Treppenhaus ist es dunkel. Da höre ich Schritte auf der Treppe über mir. Ich bleibe stehen und mache kein Licht."
+      - "Ich sehe nach oben. Im ersten Stock steht @Lukas, mit seiner schwarzen Jacke. Er hat ein Paket in der Hand. Er sieht nach links und nach rechts, als ob er nicht gesehen werden will. Für eine Sekunde denke ich, dass er mich sieht. Dann klopft er ganz leise an die Tür von Frau @Lorenz. Die Tür geht auf, und er geht mit dem Paket rein."
+      - "Mein Herz schlägt schnell. Ein Paket? Um Mitternacht? Bei Frau @Lorenz? Was macht er da? Ich stehe eine Weile auf der Treppe und warte. Nach etwa zehn Minuten kommt er wieder raus, ohne das Paket. Er läuft die Treppe hoch, in Richtung von seiner Wohnung. Dann höre ich seine Tür."
+      - "Ich gehe langsam in meine Wohnung. Ich habe so viele Gedanken. Hat Frau @Weber also doch recht? Ist @Lukas der Dieb? Aber warum bringt er dann ein Paket zu Frau @Lorenz? Versteckt er die Pakete bei ihr? Eine alte Frau, die allein lebt, ist ein guter Ort, um Dinge zu verstecken. Niemand erwartet dort etwas."
+      - "Oder vielleicht hat er Frau @Lorenz etwas verkauft? Oder er stiehlt auch bei ihr? Der Gedanke ist schrecklich. Ich fürchte, dass Frau @Lorenz in Gefahr ist. Sie ist so freundlich und so allein. Wer schützt sie? In dieser Nacht schlafe ich fast gar nicht."
+    next: streit
+
+  - id: streit
+    image: ch32/streit.webp
+    paragraphs:
+      - "Am nächsten Morgen erzähle ich Frau @Weber, was ich gesehen habe. Das ist ein Fehler. Sie wird sofort laut. „Ich wusste es! Ich habe es euch allen gesagt!“ Bevor ich etwas sagen kann, läuft sie schon die Treppe hoch, in den vierten Stock. Ich laufe hinter ihr die Treppe hoch."
+      - "Frau @Weber klopft laut an die Tür von @Lukas. Er macht auf. Er sieht sehr müde aus. „Junger Mann“, sagt Frau @Weber, „ich weiß, was Sie in der Nacht machen. Frau @Ana hat Sie gesehen. Sie bringen Pakete zu Frau @Lorenz. Wo sind die anderen Pakete? Wo verstecken Sie sie?“"
+      - "@Lukas sieht erst Frau @Weber an, dann mich. Sein Blick ist hart. „Ach, so ist das. Sie haben mich beobachtet.“ Er wird wütend. „Ich habe nichts gestohlen! Gar nichts! Sie haben überhaupt keine Ahnung, was ich mache.“ – „Dann sagen Sie uns die Wahrheit!“, ruft Frau @Weber."
+      - "„Die Wahrheit? Die interessiert Sie doch gar nicht. Sie haben schon entschieden, dass ich der Dieb bin. Seit ich hier wohne, sehen Sie mich so an. Wegen meiner Haare? Wegen meiner Jacke?“ Er macht die Tür zu. Nicht laut, sondern ganz ruhig. Das ist fast schlimmer."
+      - "Frau @Weber und ich stehen allein im Treppenhaus. „Sehen Sie? Er lügt“, sagt Frau @Weber. „Ein Unschuldiger ist nicht so wütend.“ Aber ich bin nicht mehr so sicher. Vielleicht ist ein Unschuldiger gerade dann wütend. Ich habe ein schlechtes Gefühl. Ich fürchte, ich habe einen großen Fehler gemacht."
+    choices:
+      - text: "Ich klopfe noch einmal bei @Lukas und will mit ihm reden."
+        goto: tuer
+      - text: "Ich gehe direkt zu Frau @Lorenz und frage sie selber."
+        goto: lorenz
+
+  - id: tuer
+    paragraphs:
+      - "Ich klopfe noch einmal. Lange passiert nichts. Dann sagt @Lukas hinter der Tür: „Lassen Sie mich in Ruhe. Fragen Sie doch Frau @Lorenz, wenn Sie die Wahrheit wissen wollen.“ Ich verstehe nicht, was er sagen will, aber ich gehe runter in den ersten Stock."
+    next: lorenz
+
+  - id: lorenz
+    image: ch32/lorenz.webp
+    paragraphs:
+      - "Ich klingle bei Frau @Lorenz. Sie macht auf, mit der Katze auf dem Arm. „Ach, die junge Frau aus @Brasilien! Kommen Sie rein, kommen Sie rein. Möchten Sie einen Tee?“ Ich gehe in die Wohnung, und dann bleibe ich stehen. Ich kann nicht glauben, was ich sehe. Das ist ja verrückt!"
+      - "Im Wohnzimmer steht eine Menge Pakete. Zehn, vielleicht zwölf Pakete, auf dem Boden, auf dem Sofa, auf dem Tisch. Einige sind offen, die meisten sind noch zu. Und auf dem Tisch liegt ein Buch. Mein Buch! Das Buch von meinem Onkel, mit seinem Namen auf dem Buch."
+      - "„Frau @Lorenz“, sage ich vorsichtig, „woher haben Sie diese Pakete?“ Sie lächelt. „Die sind für mich. Mein Mann schickt mir ständig Pakete. Er ist ein guter Mann, mein @Heinz. Er weiß, dass ich allein bin.“ Ich sehe auf ein Foto an der Wand. Ein junges Paar, verheiratet, vor einer Kirche."
+      - "„Ihr Mann?“, frage ich leise. – „Ja. Er kommt bald nach Hause. Er ist nur kurz unterwegs.“ Dann sieht sie das Foto an, und ihr Blick ändert sich. Für einen Augenblick ist sie still. „Nein … Das stimmt nicht. Mein @Heinz ist doch gestorben. Vor sechs Jahren. Wieso vergesse ich das immer?“"
+      - "In diesem Moment geht die Tür auf. @Lukas steht in der Tür. Er sieht mich an, dann die Pakete, dann Frau @Lorenz. Er sagt nichts. Er geht zu ihr, nimmt ihre Hand und sagt mit einer sehr freundlichen Stimme: „Alles gut, Frau @Lorenz. Ich bin da. Setzen Sie sich, ich mache Ihnen einen Tee.“"
+    next: wahrheit
+
+  - id: wahrheit
+    image: ch32/wahrheit.webp
+    paragraphs:
+      - "Später sitzen @Lukas und ich in der Küche von Frau @Lorenz. Er hat überhaupt nichts gestohlen, das ist mir jetzt klar. Frau @Lorenz schläft auf dem Sofa, die Katze auf ihren Beinen. @Lukas erklärt mir alles. Er ist Pfleger. Er arbeitet in der Nacht in einem Krankenhaus. Deswegen kommt er so spät nach Hause."
+      - "„Frau @Lorenz vergisst viele Dinge“, sagt er. „Seit einem Jahr wird es schlimmer. Manchmal glaubt sie, dass ihr Mann noch lebt und ihr Pakete schickt. Dann geht sie runter in den Flur und nimmt die Pakete mit. Sie weiß nicht, dass sie nicht für sie sind. Sie stiehlt nicht. Sie ist krank.“"
+      - "„Und Sie?“, frage ich. „Was haben Sie in der Nacht mit dem Paket gemacht?“ – „Ich lüge nicht, das verspreche ich Ihnen. Es klingt verrückt, aber es ist die Wahrheit.“ Er sieht mich ernst an. – „Ich habe vor drei Wochen verstanden, was passiert. Seitdem versuche ich, die Pakete zurückzubringen. Ich nehme sie aus ihrer Wohnung und bringe sie zurück in den Flur. Aber manchmal nimmt sie die Pakete gleich nochmal. Und in der Nacht habe ich ihr ein Paket zurückgebracht, das wirklich für sie war. Von ihrer Apotheke.“"
+      - "„Aber wieso haben Sie nichts gesagt? Beim Treffen im Hof?“ @Lukas sieht zu Frau @Lorenz. „Weil ich sie schützen wollte. Die Nachbarn sprechen gern. Ich wollte nicht, dass alle sagen: Die alte Frau @Lorenz ist verrückt, sie stiehlt. Sie hat ihr ganzes Leben in diesem Haus gewohnt. Sie verdient Respekt.“"
+      - "Ich fühle mich schlecht. Ich habe ihm nicht vertraut, bloß wegen seiner Jacke, seiner Haare und einem Gefühl. „Es tut mir leid, @Lukas“, sage ich. „Ich habe schlecht über Sie gedacht. Das war dumm von mir.“ Er sieht mich eine Sekunde an, dann lächelt er zum ersten Mal. „Schon gut. Sie sind nicht die einzige. Aber Sie sind die einzige, die sich entschuldigt.“"
+    next: weber
+
+  - id: weber
+    image: ch32/weber.webp
+    paragraphs:
+      - "Am Abend gehen @Lukas und ich zusammen zu Frau @Weber. Ich erkläre ihr alles. Zuerst glaubt sie mir nicht. „Frau @Lorenz? Unsere Frau @Lorenz? Das ist doch Unsinn! Lügen Sie nicht für ihn!“ Aber dann erzählt @Lukas von der Krankheit, und Frau @Weber wird sehr still. Sie setzt sich auf einen Stuhl."
+      - "„Ich kenne Frau @Lorenz seit dreißig Jahren“, sagt sie leise. „Wir haben zusammen Kaffee getrunken, jeden Sonntag. Nach dem Tod von ihrem Mann bin ich nicht mehr so oft zu ihr gegangen. Ich hatte immer so viel zu tun. Ich hatte gar keine Ahnung, dass sie krank ist. Sie hat nie etwas gesagt. Hat sie jemals etwas gesagt? Ich weiß es nicht.“ Ihre Augen sind nass."
+      - "Dann steht sie auf und gibt @Lukas die Hand. „Junger Mann, ich war schrecklich zu Ihnen. Ich habe Sie einen Dieb genannt, ohne Beweis. Das ist meine Schuld. Es tut mir leid. Ich hoffe, Sie können mir das verzeihen.“ @Lukas nimmt ihre Hand. „Das kann ich. Wenn Sie mir jetzt helfen.“"
+      - "„Bei was?“ – „Frau @Lorenz braucht Hilfe. Ich kann mich nicht allein um sie kümmern. Ich arbeite in der Nacht und schlafe am Tag. Ihr Sohn lebt in @Hamburg und kommt nur einmal im Monat. Sie braucht Nachbarn, die sie besuchen, die mit ihr sprechen, die mit ihr einkaufen gehen.“"
+      - "Frau @Weber sagt sofort: „Das mache ich. Am Sonntag trinken wir wieder Kaffee, wie früher. Das verspreche ich.“ Sie sieht mich an. „Und Sie, Frau @Ana? Machen Sie auch mit?“ – „Natürlich“, sage ich. Ich bin froh. Aus einem schlechten Tag ist vielleicht doch etwas Gutes geworden."
+    next: sohn
+
+  - id: sohn
+    image: ch32/sohn.webp
+    paragraphs:
+      - "Am nächsten Tag ruft @Lukas den Sohn von Frau @Lorenz an. Ich sitze neben ihm. Der Sohn lebt in @Hamburg. Seine Stimme klingt sofort sehr besorgt. „Ich wusste, dass meine Mutter manchmal Dinge vergisst“, sagt er am Telefon. „Aber ich hatte keine Ahnung, dass es so schlimm ist. Wieso hat mir niemand etwas gesagt?“"
+      - "„Sie wollte nicht, dass Sie sich Sorgen machen“, sagt @Lukas. „Sie hat mich gebeten, nichts zu sagen. Aber das war falsch. Ich bin Pfleger, und als Pfleger weiß ich: Mit dieser Krankheit braucht sie mehr Hilfe. Ohne Hilfe ist sie nicht sicher.“ Der Sohn ist eine Weile still. Dann sagt er: „Ich komme am Wochenende.“"
+      - "Am Samstag kommt der Sohn aus @Hamburg hierher. Er ist etwa 50 Jahre alt und sieht sehr müde aus. Er war die ganze Nacht im Zug unterwegs. Frau @Lorenz freut sich sehr. „Mein Sohn!“, ruft sie. Für einen Augenblick ist sie ganz klar. Sie weiß genau, wer er ist, wie alt er ist und wo er wohnt."
+      - "Wir sprechen lange über die Sicherheit von Frau @Lorenz. Der Sohn will sie nicht in ein anderes Haus bringen. „Solange es geht, soll sie hier bleiben“, sagt er. „Das ist ihr Ort. Hier hat sie mit meinem Vater gelebt. Seit dem Tod von meinem Vater verlässt sie die Wohnung kaum. Sie waren 50 Jahre verheiratet. Seit mein Vater gestorben ist, sind ihre Erinnerungen das Wichtigste für sie. Wenn sie dieses Haus verlassen muss, verliert sie alles.“"
+      - "Wir machen einen Plan. Ein Pfleger soll jeden Morgen kommen. Er hilft ihr und bringt ihr die Tabletten. Am Abend kommt @Lukas, wenn er Zeit hat. Und die Nachbarn kümmern sich um den Rest: Kaffee trinken, sprechen, einkaufen. Der Sohn ist sehr dankbar. „Ihr seid großartig“, sagt er. „Ich weiß nicht, was ich ohne euch machen würde. Danke für eure Hilfe. Das ist eine sehr schöne Art, Nachbarn zu sein.“ Er ist jetzt viel zufriedener als am Morgen."
+      - "Bevor er wieder fährt, gibt der Sohn mir die Hand. „Meine Mutter hat mir von Ihnen erzählt. Die junge Frau aus @Brasilien, die so lustig spricht.“ Ich lache. „Lustig? Hoffentlich heißt das nicht dumm.“ – „Nein“, sagt er. „Bei meiner Mutter ist lustig das beste Wort. Mein Vater war auch lustig. Sie hat ihn sehr geliebt.“"
+    next: hilfe
+
+  - id: hilfe
+    image: ch32/hilfe.webp
+    paragraphs:
+      - "Am Wochenende gibt es nochmal ein Treffen im Hof. Dieses Mal ist @Lukas da, und er erzählt den Nachbarn die ganze Geschichte. Am Ende sind alle still. Dann sagt Herr @Kaya: „Ach, die arme Frau. Und wir haben schlecht über euch gedacht. Na ja, nicht über euch beide. Aber über den jungen Mann.“ Alle sehen auf den Boden."
+      - "Die Nachbarn machen einen Plan. @Lukas bittet alle, ehrlich zu sagen, wann sie Zeit haben. Jeden Tag kommt jemand bei Frau @Lorenz vorbei. Der Hausmeister repariert endlich die Tür zur Straße, und Herr @Kaya hängt ein neues Zeichen an seine Tür: „Pakete bitte hier!“ Am Montag Herr @Vogel, am Dienstag Frau @Yilmaz, am Mittwoch Herr @Kaya, am Donnerstag ich, und am Sonntag Frau @Weber. Die Pakete bringt der Mann von der Post nun zu Herrn @Kaya, im Erdgeschoss. Er ist ständig zu Hause. Wir anderen sind oft unterwegs."
+      - "Und die Pakete in der Wohnung von Frau @Lorenz? @Lukas und ich bringen sie zurück. Wir klingeln an jeder Tür. „Hier ist euer Paket. Entschuldigung, es ist eine lange Geschichte.“ Die meisten Nachbarn sind einfach froh. Solche Nachbarn sind ein Glück. Niemand ist wütend. Herr @Vogel bekommt sein Paket zurück, holt seine Gitarre und spielt sofort ein Lied für Frau @Lorenz."
+      - "Ich kriege mein Buch zurück. Das Buch von meinem Onkel. Auf der ersten Seite hat er geschrieben: „Für @Ana, die mutigste Frau in der Familie. Mit Liebe, dein Onkel @Pedro.“ Ich muss lächeln. Mutig? Ich habe einen unschuldigen Mann für einen Dieb gehalten. Das war nicht mutig. Aber ich habe mich entschuldigt. Vielleicht ist das auch eine Art von Mut."
+      - "@Emre ist ein bisschen enttäuscht. „Also gibt es gar keinen Dieb?“ – „Nein“, sage ich. „Es gibt keinen Dieb. Aber du hast die erste Spur gefunden. Ohne dich hätte ich das Geheimnis vermutlich nie verstanden.“ Er ist sofort wieder stolz. „Der Fall ist gelöst!“, ruft er. „Ich bin der beste Detektiv in @Leipzig!“"
+    next: fest
+
+  - id: fest
+    image: ch32/fest.webp
+    paragraphs:
+      - "Im Juni macht Frau @Weber ein Fest im Hof. Die Sonne scheint, und es ist warm. Das ist ihre Idee, und sie nennt es „Fest der Nachbarn“. Jeder bringt etwas mit, es gibt eine Menge Essen: Herr @Kaya bringt Tee, Frau @Yilmaz und ihre Tante bringen Essen aus der @Türkei, ich mache einen Kuchen aus @Brasilien, und @Lukas bringt Pizza. „Ich kann gar nicht kochen“, sagt er. „Aber ich kann sehr gut Pizza kaufen.“ „Na, wie ist die Pizza?“, fragt er. Sie ist großartig, und am Ende will jeder den Rest haben."
+      - "Frau @Lorenz sitzt in der Mitte, mit ihrer Katze. Sie sieht sehr glücklich aus. Herr @Vogel holt seine Gitarre und spielt ein altes Lied. Frau @Lorenz kennt das Lied. Sie singt leise, aber mit einer klaren Stimme, und sie kennt jedes Wort. „Das war unser Lied“, sagt sie danach. „Das Lied von mir und @Heinz. Wir haben immer getanzt, wenn wir es {gehört|hören} haben.“"
+      - "Dann steht Frau @Weber auf. Sie hat ein Glas in der Hand. „Ich will etwas sagen. Ich habe in diesem Jahr einen Fehler gemacht. Ich war misstrauisch und habe einen jungen Mann einen Dieb genannt, ohne es beweisen zu können. Ich habe einen Unschuldigen schuldig genannt. Das war meine Schuld. Ich hätte dir vertrauen sollen. Ich habe gelernt: Zuerst muss man die Wahrheit kennen, dann kann man reden. Danke, @Lukas, dass du uns verziehen hast. Ich bitte dich noch einmal um Entschuldigung. Und das hier ist euer Fest, nicht nur meine Idee.“ Alle sehen @Lukas an. Er wird ein bisschen rot."
+      - "Später sitze ich mit @Lukas auf der Bank im Hof. „Darf ich dich etwas fragen?“, sage ich. „Wieso bist du Pfleger geworden?“ Er sieht eine Sekunde zu Frau @Lorenz. „Meine Oma war auch so krank. Ich war damals 16. Niemand in meiner Familie wusste, was man tun soll. Wir hatten alle Angst. Damals habe ich mir gewünscht, dass uns jemand hilft. Jetzt bin ich selber dieser Jemand.“ – „Hast du jemals daran gedacht, mit der Arbeit aufzuhören?“"
+      - "„Das ist schön“, sage ich. „Aber auch hart, oder?“ – „Manchmal ist es hart. Manchmal will ich aufhören. Aber dann sehe ich, wie Frau @Lorenz lacht, und dann will ich nicht mehr aufhören. Man kann die Krankheit nicht ändern. Aber man kann ändern, wie man mit den Menschen spricht. Mit Respekt und mit Liebe.“"
+      - "Das Fest geht bis Mitternacht. Um Mitternacht spielt Herr @Vogel ein letztes Lied. Frau @Lorenz schläft auf ihrem Stuhl, mit der Katze. Frau @Weber und @Lukas bringen sie vorsichtig nach oben. „Vorsicht, die Treppe!“, ruft Herr @Vogel von drüben. Dann ist das Fest vorbei. Ich wünsche allen eine gute Nacht. Ich bleibe noch eine Weile im Hof und sehe auf die Fenster von unserem Haus. Unglaublich, was in einem Haus alles geschehen kann."
+    next: ende
+
+  - id: ende
+    image: ch32/ende.webp
+    paragraphs:
+      - "Jeden Donnerstag besuche ich nun Frau @Lorenz. Wir trinken Tee, und sie erzählt mir von früher. An einigen Tagen erinnert sie sich an alles, an anderen Tagen an fast nichts. Aber ihre Erinnerungen an @Heinz sind immer klar. Sie haben sich beim Tanzen getroffen, vor sechzig Jahren."
+      - "„Er war ein lustiger Mann“, sagt sie und lacht. „Und er hat mich geliebt. Jeden Tag hat er es mir gesagt. Das war Liebe. Wir waren 50 Jahre verheiratet. Nach seinem Tod war das Haus so leer. Als er gestorben ist, wollte ich das Haus verlassen. Aber dann dachte ich: Hier sind meine Erinnerungen. Hier will ich bleiben, solange es geht.“ Ihre Katze kommt zu ihr. „Und meine Katze will das auch.“"
+      - "Einmal fragt sie mich: „Haben Sie je einen Mann so geliebt? So ganz?“ Ich denke an @Jonas. „Ich glaube schon“, sage ich. Sie lächelt. „Dann sagen Sie es ihm. Jeden Tag. Man weiß nie, wie viel Zeit man hat.“ An diesem Abend rufe ich @Jonas an und sage es ihm. Er ist überrascht. „Ist irgendwas passiert?“ – „Nein“, sage ich. „Ich wollte es nur sagen.“"
+      - "Ich habe in diesen Wochen viel gelernt. Nicht nur neue Wörter, sondern auch etwas über mich selber. Ich habe mich zu schnell von einem Gefühl führen lassen. Ich habe einen Menschen wegen seiner Jacke für schlecht gehalten. Das will ich niemals mehr tun. Ich will den Menschen mehr vertrauen und mit allen mit Respekt sprechen. Und wenn ich einen Fehler mache, will ich mutig sein und es sagen. Das war auch meine Schuld. Ein Geheimnis ist oft ganz anders, als man erwartet. Das ist keine gute Art, Menschen zu sehen. Jetzt hat die Geschichte für mich einen Sinn."
+      - "@Lukas und ich sind inzwischen Freunde. Manchmal trinken wir am Sonntag alle zusammen Kaffee bei Frau @Lorenz. Frau @Weber bringt immer einen großartigen Kuchen mit und sagt jedes Mal: „Junger Mann, essen Sie noch ein Stück. Sie sind zu dünn.“ Und @Lukas isst noch ein Stück. Er hat uns wohl verziehen. Ich wünsche mir, dass es mehr solche Nachbarn gibt. Solange es Menschen wie @Lukas gibt, die andere schützen, ist ein Haus mehr als ein Haus. Die Zeit mit den Paketen ist vorbei. Aber das, was ich gelernt habe, bleibt."
+voice_mission:
+  npc: pfleger
+  goal_pt: "Você desconfiou do vizinho Lukas sem provas. Peça desculpas, pergunte a verdade sobre os pacotes e sobre a senhora Lorenz, e ofereça ajuda para cuidar dela."
+  success_criteria:
+    - any_lemma: [entschuldigen, Entschuldigung, Schuld, Fehler]
+    - any_lemma: [Paket, Wahrheit, Geheimnis, Frau]
+    - any_lemma: [helfen, kümmern, Hilfe, besuchen]
+  max_turns: 10
+  offline_dialogue: ch32_pfleger

@@ -1,0 +1,9 @@
+id: m31_projekt
+after: de_b2_ch31
+lemmas: [Projekt, Überstunde, Feierabend, Erfolg, Entscheidung, Urlaub]
+paragraphs:
+  - "@Jonas fragt: „Und? Machst du heute pünktlich Feierabend?“ – „Ja! Keine Überstunden heute.“"
+  - "„Und das Projekt?“ – „Ein Erfolg. Die Entscheidung war richtig.“"
+  - "„Und im Dezember?“ – „Im Dezember mache ich Urlaub. Drei Wochen @Brasilien!“"
+  - "„Und Frau @Haddad?“ – „Sie arbeitet im neuen Jahr wieder als Ärztin. Im Krankenhaus!“ – „Wirklich? Das ist wunderbar.“"
+  - "„Und Herr @Krüger?“ – „Er ist jetzt pünktlich. Wir sind fast Freunde.“ @Jonas lacht. „Du schaffst wirklich alles.“"

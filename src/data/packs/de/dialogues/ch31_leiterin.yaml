@@ -1,0 +1,32 @@
+id: ch31_leiterin
+start: hallo
+fallback: "Wie bitte? Sagen Sie das bitte noch einmal."
+nodes:
+  hallo:
+    npc: "@Ana, ich habe ein Angebot für Sie. Möchten Sie die Leiterin von unserem neuen Projekt sein?"
+    options:
+      - { say: "Das ist eine Überraschung! Was ist das Ziel von dem Projekt?", next: ziel }
+      - { say: "Danke für das Angebot. Was ist das Ziel?", next: ziel }
+  ziel:
+    npc: "Das Ziel ist Deutsch für den Beruf. Nach einem Jahr machen die Teilnehmer eine große Prüfung."
+    options:
+      - { say: "Und wie viel Verantwortung habe ich?", next: verantwortung }
+      - { say: "Was muss ich als Leiterin machen?", next: verantwortung }
+  verantwortung:
+    npc: "Sie planen den Unterricht und haben die Verantwortung für zwölf Lehrer. Am Anfang machen Sie bestimmt Überstunden."
+    options:
+      - { say: "Ich glaube, das ist möglich. Aber ich habe eine Frage zum Urlaub.", next: urlaub }
+      - { say: "Meine Meinung ist: Das Projekt ist sehr wichtig. Aber was ist mit dem Urlaub?", next: urlaub }
+  urlaub:
+    npc: "Im Juli ist der Start. Im Juli können Sie leider keinen Urlaub machen."
+    options:
+      - { say: "Kann ich statt im Juli im Dezember Urlaub machen?", next: dezember }
+      - { say: "Ist Urlaub im Dezember möglich, statt im Juli?", next: dezember }
+  dezember:
+    npc: "Im Dezember ist das kein Problem. Also, wie ist Ihre Entscheidung?"
+    options:
+      - { say: "Ich habe mich entschieden. Ich nehme das Angebot an.", next: ende }
+      - { say: "Ja, ich mache es gern.", next: ende }
+  ende:
+    npc: "Wunderbar! Das freut mich sehr. Wir beginnen am Montag."
+    end: true

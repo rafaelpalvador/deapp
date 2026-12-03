@@ -1,0 +1,7 @@
+id: m30_umzug
+after: de_b2_ch30
+lemmas: [Umzug, Kiste, Möbel, aufbauen, Miete, gemütlich]
+paragraphs:
+  - "Frau @Weber fragt: „War der Umzug schwer?“ – „Sehr schwer! Viele Kisten, viele Möbel und keinen Aufzug.“"
+  - "„Und die neue Wohnung? Ist die Miete hoch?“ – „Nein, die Miete ist günstig. Und die Wohnung ist sehr gemütlich.“"
+  - "„Wer hat die Möbel aufgebaut?“ – „Herr @Vogel! Er hat das Werkzeug gebracht.“ Frau @Weber lacht: „Natürlich. Herr @Vogel kann alles.“"

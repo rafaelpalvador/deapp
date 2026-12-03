@@ -1,0 +1,27 @@
+id: ch33_lena
+start: hallo
+fallback: "Wie bitte? Ich bin so nervös, sag das nochmal!"
+nodes:
+  hallo:
+    npc: "@Ana! Ich habe eine wunderbare Nachricht: @Felix und ich heiraten!"
+    options:
+      - { say: "Herzlichen Glückwunsch! Das ist ja wunderbar!", next: frage }
+      - { say: "Was? Das ist eine große Freude! Glückwunsch!", next: frage }
+  frage:
+    npc: "Danke! Er hat mich im Wald gefragt. Er hatte den Ring die ganze Zeit in der Jacke."
+    options:
+      - { say: "Wie süß! Und wann ist die Hochzeit?", next: wann }
+      - { say: "Das ist so schön. Wann ist die Feier?", next: wann }
+  wann:
+    npc: "Im Juni, im Dorf von seinen Eltern. Und ich habe eine Frage: Willst du meine Trauzeugin sein?"
+    options:
+      - { say: "Ja, natürlich! Das ist eine große Ehre.", next: kleid }
+      - { say: "Gern! Ich bin sehr gern deine Trauzeugin.", next: kleid }
+  kleid:
+    npc: "Toll! Dann brauche ich deine Hilfe. Ich habe noch kein Kleid."
+    options:
+      - { say: "Wir suchen zusammen ein Kleid in @Leipzig.", next: ende }
+      - { say: "Komm nach @Leipzig, dann finden wir ein wunderschönes Kleid.", next: ende }
+  ende:
+    npc: "Du bist die beste Freundin der Welt. Bis bald!"
+    end: true

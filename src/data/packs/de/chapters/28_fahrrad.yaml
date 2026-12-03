@@ -47,7 +47,7 @@ scenes:
   - id: jonas
     image: ch28/jonas.webp
     paragraphs:
-      - "@Jonas denkt kurz nach. „Hör mal, ich habe zwei Fahrräder. Ich brauche wahrscheinlich nur eins. Eins ist genug für mich. Ich lasse dir mein altes Fahrrad, bis dein Fahrrad zurück ist.“ – „Echt? Das ist sehr nett, @Jonas!“"
+      - "@Jonas sagt kurz nichts. „Hör mal, ich habe zwei Fahrräder. Ich brauche wahrscheinlich nur eins. Eins ist genug für mich. Ich lasse dir mein altes Fahrrad, bis dein Fahrrad zurück ist.“ – „Echt? Das ist sehr nett, @Jonas!“"
       - "„Kein Problem. Aber es ist nicht schön, und es ist sogar sehr alt.“ Ich lache: „Das ist mir egal. Ein Fahrrad ist ein Fahrrad.“"
     choices:
       - text: "Ich nehme das Fahrrad von @Jonas gern."

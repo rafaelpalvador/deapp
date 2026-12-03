@@ -1,0 +1,32 @@
+id: ch29_aerztin
+start: hallo
+fallback: "Entschuldigung, das habe ich nicht verstanden. Noch einmal, bitte."
+nodes:
+  hallo:
+    npc: "Guten Tag. Ich bin Frau @Lang, die Ärztin. Was ist passiert?"
+    options:
+      - { say: "Ich hatte einen Unfall mit dem Fahrrad.", next: wie }
+      - { say: "Ein Auto ist gekommen, und ich bin vom Fahrrad gefallen.", next: wie }
+  wie:
+    npc: "Das tut mir leid. Wo tut es weh?"
+    options:
+      - { say: "Der linke Arm tut sehr weh.", next: bewegen }
+      - { say: "Mein Arm und mein Knie tun weh.", next: bewegen }
+  bewegen:
+    npc: "Können Sie die Finger bewegen?"
+    options:
+      - { say: "Ja, ich kann die Finger bewegen, aber langsam.", next: beine }
+      - { say: "Die Finger kann ich bewegen, aber den Arm nicht.", next: beine }
+  beine:
+    npc: "Und die Beine? Haben Sie Schmerzen im Rücken?"
+    options:
+      - { say: "Die Beine sind gut. Der Rücken tut ein bisschen weh.", next: helm }
+      - { say: "Nur das Knie tut weh. Der Rücken ist gut.", next: helm }
+  helm:
+    npc: "Haben Sie einen Helm getragen?"
+    options:
+      - { say: "Ja, ich trage immer einen Helm.", next: ende }
+      - { say: "Ja. Der Kopf tut nicht weh.", next: ende }
+  ende:
+    npc: "Sehr gut. Wir machen jetzt ein Röntgenbild. Bleiben Sie ruhig, das ist bestimmt nicht schlimm."
+    end: true

@@ -1,0 +1,170 @@
+id: de_b2_ch33
+cefr: B2
+title: Die Hochzeit
+new_lemmas: [gefallen, meinen, Ehe, Ehemann, Ehefrau, Braut, Bräutigam, Ring, Kleid, Anzug, Beziehung, Liebling, Schatz, Kuss, Trauzeugin, Feier, Freude, Vergnügen, Witz, Schicksal, Vergangenheit, Möglichkeit, Gelegenheit, Unterschied, Punkt, Rolle, Weise, Beispiel, Seele, Wunder, Himmel, Gold, Million, Preis, Wert, Standesamt, Dorf, Wald, Pferd, Gegend, Torte, Sekt, Hälfte, Quatsch, Verzeihung, Abendessen, bedeuten, danken, verbringen, unterhalten, beenden, schätzen, verpassen, besorgen, drehen, rennen, schreien, leiden, schwören, wetten, verraten, stecken, hassen, küssen, gehören, verliebt, schwanger, witzig, süß, hübsch, wunderschön, zufällig, entfernt, nah, persönlich, ewig, beschäftigt, bekannt, blöd, übrig, weitere, offensichtlich, offenbar, übrigens, jedenfalls, unbedingt, zumindest, mitten, entlang, manche, dasselbe, worüber, worum, wofür, wozu, worauf, daher, zuvor, davor, miteinander, indem, Geschäft, Idiot, Ehre, Feld, Stern, Tanz, Tier, Wagen, umarmen, zuhören, besprechen, ärgern, gleichzeitig, unglücklich, Laune, Spaziergang, März, April]
+scenes:
+  - id: anruf
+    image: ch33/anruf.webp
+    paragraphs:
+      - "An einem Sonntag im März ruft @Lena an. Ich habe lange nichts von ihr {gehört|hören}. Sie lebt wieder in @Polen, und wir schreiben uns nur manchmal. Aber heute klingt ihre Stimme ganz anders. Sie lacht, bevor sie überhaupt etwas sagt. „@Ana! Bist du gerade beschäftigt? Ich muss dir unbedingt etwas sagen.“"
+      - "„Nein, ich bin nicht beschäftigt. Was ist los?“ – „Was glaubst du?“ Ich habe keine Ahnung. „Du hast eine neue Arbeit?“ – „Nein! Besser! @Felix und ich heiraten! Im Juni! Er hat mich gestern gefragt, mitten im Wald, auf einem Spaziergang. Er hatte den Ring die ganze Zeit in der Jacke stecken.“"
+      - "Ich bin so überrascht, dass ich eine Sekunde nichts sagen kann. @Felix ist der Bruder von @Jonas. Die beiden kennen sich erst seit einem Jahr. Wie offensichtlich das jetzt ist! Bei jedem Besuch in @Leipzig hat @Lena nur von @Felix gesprochen. „Herzlichen Glückwunsch!“, rufe ich endlich. „Das ist ja wunderbar! Wie hat er dich gefragt? Erzähl alles!“"
+      - "Sie erzählt. Sie waren im Wald, nicht weit von dem Dorf, wo die Eltern von @Felix wohnen. Es war ein wunderschöner Tag, der Himmel war ganz blau. Plötzlich ist @Felix stehen geblieben, hat den Ring aus der Jacke genommen und gefragt: „Willst du mich heiraten?“ – „Und dann?“ – „Dann habe ich ja gesagt und geweint. Und er auch.“"
+      - "„Und jetzt habe ich eine Frage an dich“, sagt @Lena. „Willst du meine Trauzeugin sein? Du bist meine beste Freundin in @Deutschland. Ohne dich hätte ich @Felix nie getroffen.“ Ich muss nicht lange nachdenken. „Ja! Natürlich will ich deine Trauzeugin sein! Das ist eine große Ehre.“ Wir sprechen noch eine Stunde, und am Ende tut mir der Arm weh."
+    next: vergangenheit
+
+  - id: vergangenheit
+    image: ch33/vergangenheit.webp
+    paragraphs:
+      - "Nach dem Anruf denke ich an die Vergangenheit. Wie haben sich @Lena und @Felix eigentlich getroffen? Das war vor einem Jahr, und es war ein Zufall. @Lena war zu Besuch bei mir in @Leipzig. An einem Abend wollten wir mit @Jonas essen gehen. Aber @Jonas hat zufällig auch seinen Bruder eingeladen, weil @Felix an diesem Tag Geburtstag hatte."
+      - "Ich erinnere mich genau an den Abend. @Felix und @Lena haben sich sofort miteinander unterhalten. Sie haben über Musik gesprochen, über Bücher, über das Reisen. Worüber sie nicht gesprochen haben, weiß ich nicht. @Jonas und ich haben eigentlich nur zugehört. Nach dem Essen hat @Jonas gesagt: „Ich wette mit dir: Die zwei sehen sich wieder.“"
+      - "Er hatte recht. Seit diesem Abend im März haben sie eine Beziehung über zwei Länder. Seitdem fährt @Felix fast jedes Wochenende nach @Polen, oder @Lena kommt nach @Deutschland. @Warschau ist sehr weit von @Leipzig entfernt. Aber die beiden sagen: Der weite Weg ist kein Problem, wenn man verliebt ist. Für die Liebe ist kein Weg zu weit."
+      - "Ist das Schicksal? Ich weiß es nicht. Wenn @Jonas seinen Bruder nicht eingeladen hätte, hätten sich die beiden nie getroffen. Manche Leute glauben an das Schicksal, manche nicht. Ich glaube zumindest, dass man eine Gelegenheit erkennen muss, wenn sie kommt. @Lena und @Felix haben ihre Gelegenheit nicht verpasst."
+      - "Am Abend rufe ich @Jonas an. „Weißt du es schon?“ – „Natürlich“, sagt er. „@Felix hat es mir schon am Freitag verraten. Er wollte wissen, ob mir der Ring gefällt. Ich musste schwören, dass ich nichts sage. Daher konnte ich dir nichts erzählen.“ – „Du hast es zwei Tage gewusst und nichts gesagt?“ – „Ein Bruder verrät nichts“, sagt er stolz."
+    next: kleid
+
+  - id: kleid
+    image: ch33/kleid.webp
+    paragraphs:
+      - "Im April kommt @Lena für eine Woche nach @Leipzig. Sie braucht ein Kleid. „In @Warschau habe ich nichts gefunden“, sagt sie. „Die Kleider waren entweder zu teuer oder zu langweilig.“ Wir gehen zusammen in die Stadt. Das erste Geschäft ist sehr groß und sehr schön. Ein Kleid kostet dort fast 3000 Euro. „Das ist der Preis von einem Auto!“, sagt @Lena."
+      - "Im zweiten Geschäft zeigt man @Lena zehn Kleider. Manche sind zu lang, manche zu kurz, und eins ist zu eng. Sie dreht sich vor dem Spiegel und fragt jedes Mal: „Wie gefällt dir das?“ Ich sage jedes Mal: „Hübsch!“ Am Ende lacht sie. „Du sagst immer dasselbe! Hilf mir doch!“ – „Aber sie sind wirklich alle hübsch“, sage ich. „Du bist eine hübsche Braut.“"
+      - "Dann, im nächsten Geschäft, findet sie es. Ein einfaches, helles Kleid, ohne viel Gold. Als sie wieder vor mir steht, sage ich nichts. Ich muss es nicht sagen. Sie sieht wunderschön aus. Sie dreht sich langsam vor dem Spiegel. „Das ist es“, sagt sie leise. „Das ist mein Kleid.“ Der Preis ist hoch, aber nicht verrückt."
+      - "Danach besorgen wir den Rest: Schuhe, eine kleine Tasche, Blumen für die Haare und weitere kleine Dinge. Am Abend sind wir beide müde. Wir sitzen in einem Café, und @Lena erzählt von ihrer Familie. „Meine Mutter weint schon seit Wochen. Sie sagt, dass sie die Hälfte von ihrem Herzen verliert.“ – „Aber sie gewinnt einen Sohn“, sage ich. @Lena lächelt. „Genau das habe ich ihr auch gesagt.“"
+      - "Am letzten Abend gehen wir mit @Jonas und @Felix essen, zu viert. @Felix trägt einen neuen Anzug, nur um ihn uns zu zeigen. Er dreht sich vor uns. „Und? Wie gefällt euch der Anzug?“ @Jonas lacht. „Du siehst aus wie ein Bräutigam.“ – „Ich bin ja auch ein Bräutigam!“ Wir lachen alle. Es ist ein wunderschöner Abend."
+    next: rede
+
+  - id: rede
+    image: ch33/rede.webp
+    paragraphs:
+      - "Als Trauzeugin habe ich eine wichtige Rolle: Ich muss auf der Feier eine Rede halten. Auf Deutsch! Vor fast 100 Gästen! Wenn ich daran denke, bekomme ich Angst. Ich habe schon viele Präsentationen gemacht, aber eine Rede auf einer Hochzeit ist etwas anderes. Sie muss persönlich sein, ein bisschen witzig und sehr ehrlich."
+      - "Ich schreibe die Rede fünf Mal. Die erste ist zu lang, die zweite zu kurz. Die nächste ist zu traurig, und noch eine ist zu blöd. Ich zeige @Jonas die letzte. Er liest sie und sagt: „Gut. Aber ein Punkt fehlt. Du sprichst nur über die Vergangenheit. Wie haben sie sich getroffen, was haben sie zusammen gemacht. Aber worum geht es bei einer Hochzeit? Um die Zukunft.“"
+      - "„Was meinst du genau?“ – „Ich meine: Sag etwas darüber, was eine Ehe bedeutet. Was bedeutet es für dich, wenn zwei Menschen zusammen ihr Leben verbringen wollen?“ Ich denke lange darüber nach. Was bedeutet Ehe für mich? Ich weiß es nicht genau. Ich war noch nie verheiratet."
+      - "„Und ein Witz fehlt“, sagt @Jonas. „Jede Rede braucht zumindest einen Witz. Zum Beispiel über @Felix. Er hat übrigens Angst vor Pferden. Das weiß fast niemand.“ – „Wirklich? Ist das wahr?“ – „Ja, wirklich. Als Kind ist er einmal von einem Pferd gefallen. Seitdem hasst er Pferde.“ Ich lache. Das ist ein gutes Beispiel für einen Witz. Aber ist es nicht zu persönlich?"
+      - "Am Ende schreibe ich eine neue Rede. Mit einem Witz, mit der Vergangenheit und mit der Zukunft. Ich übe sie jeden Abend vor dem Spiegel. Nach einer Woche kann ich sie fast ohne Papier. @Jonas hört sie sich an und sagt: „Perfekt. Aber sprich langsam. Wenn du nervös bist, redest du zu schnell.“ Das weiß ich. Das sagt er mir seit drei Jahren."
+    next: vorbereitung
+
+  - id: vorbereitung
+    image: ch33/vorbereitung.webp
+    paragraphs:
+      - "Seit April plane ich mit @Lena die Hochzeit. In der Woche vor der Hochzeit bin ich sehr beschäftigt. Ich muss meine Arbeit beenden, bevor ich fahre. Und ich muss weitere Dinge für @Lena besorgen: Blumen für die Haare, kleine Geschenke für die Gäste und ein Buch, in das alle Gäste etwas schreiben. Daher schlafe ich in dieser Woche sehr wenig. Am Mittwoch beende ich endlich meinen letzten Kurs. Worauf warte ich noch?"
+      - "Zuvor muss ich aber noch etwas machen: Ich brauche ein Kleid für mich. Die Trauzeugin spielt eine wichtige Rolle, und alle sehen sie an. Ich gehe in dasselbe Geschäft wie @Lena. Die Frau im Geschäft erkennt mich. „Ach, Sie sind die Trauzeugin! Ihre Freundin war sehr hübsch in ihrem Kleid.“ Ich kaufe ein blaues Kleid. Es ist nicht teuer, aber hübsch."
+      - "Am Donnerstag ruft @Lena an. Sie ist nervös. „Ich muss dich unbedingt etwas fragen. Ich kann nicht schlafen. Was ist, wenn ich etwas Wichtiges vergesse? Was ist, wenn @Felix nicht mehr will?“ – „Quatsch“, sage ich. „@Felix ist so verliebt in dich. Das ist bekannt, im ganzen Dorf.“ Sie lacht. „Ja, das stimmt. Seine Mutter hat es allen erzählt.“"
+      - "„Weißt du, worauf ich mich am meisten freue?“, fragt @Lena. „Worauf?“ – „Auf den Tanz mit meinem Vater. Davor habe ich am meisten Angst, und gleichzeitig freue ich mich am meisten darauf. Mein Vater tanzt nämlich sehr schlecht. Er weiß das. Er leidet schon jetzt.“ Ich lache. „Dann leiden wir alle mit ihm.“"
+      - "„Und wozu brauchst du mich eigentlich noch?“, frage ich. „Du hast doch alles geplant.“ – „Das ist doch bekannt: Eine Trauzeugin hält die Hand von der Braut, wenn sie Angst hat. Dafür brauche ich dich.“ – „Und wofür noch? Zum Beispiel?“ – „Für die Rede natürlich. Und damit mir jemand sagt, dass alles gut wird. Darum geht es. Worum sonst?“"
+      - "„Alles wird gut“, sage ich. „Du wirst eine wunderschöne Braut sein, und @Felix wird sehr glücklich sein.“ – „Danke“, sagt sie leise. „Für alles. Ich weiß nicht, wie ich dir danken soll.“ – „Indem du glücklich bist“, sage ich. „Das ist genug. Es ist eine Ehre für mich. Und ein großes Vergnügen.“"
+    next: dorf
+
+  - id: dorf
+    image: ch33/dorf.webp
+    paragraphs:
+      - "Die Hochzeit ist im Juni, in dem Dorf, wo die Eltern von @Jonas und @Felix wohnen. Das Dorf liegt nicht weit von @Dresden, in einer sehr schönen Gegend. Es gibt Wälder, Felder und einen kleinen Fluss. Wir fahren am Freitag mit dem Auto. Die Straße geht lange den Fluss entlang. Überall sind grüne Felder und Tiere: Hunde, Katzen und Pferde."
+      - "„Sieh mal, Pferde!“, sage ich zu @Jonas, nur um ihn zu ärgern, und wir müssen beide lachen. Wir denken an den Witz für meine Rede. „Pass auf, dass @Felix morgen nicht zu nah an die Pferde kommt“, sagt @Jonas. „Sonst rennt er weg, mitten in der Hochzeit.“ – „Dann muss die Braut allein heiraten“, sage ich."
+      - "Das Dorf ist klein: eine Kirche, eine Bäckerei, ein Restaurant und vielleicht 100 Häuser. Jeder kennt jeden. Hier ist @Felix sehr bekannt. Als wir ankommen, stehen schon die Nachbarn vor den Häusern und rufen „Hallo!“. „Die wissen alle, dass morgen eine Hochzeit ist“, sagt @Jonas. „Hier ist eine Hochzeit etwas ganz Großes. Das ganze Dorf feiert mit.“"
+      - "Die Familie von @Lena kommt am Abend aus @Polen. Ihre Mutter, ihr Vater, ihre Oma und ihr Bruder @Piotr. Die Oma ist über 90 Jahre alt und spricht kein Wort Deutsch. Aber sie umarmt mich und sagt etwas in ihrer Sprache. @Lena erklärt: „Sie sagt, dass du eine gute Seele hast.“ Ich bin so glücklich, dass ich fast weine."
+      - "Beim Abendessen sitzen die beiden Familien zum ersten Mal zusammen. Am Anfang ist es ein bisschen still. Die Eltern von @Felix sprechen die Sprache von @Polen nicht, die Eltern von @Lena nur wenig Deutsch. Aber dann holt der Vater von @Lena eine Flasche aus @Polen, und der Vater von @Felix holt eine Flasche Wein. Nach einer Stunde unterhalten sich alle, mit Händen und Füßen. Alle haben gute Laune. Es wird ein sehr lustiges Abendessen."
+    next: streit
+
+  - id: streit
+    image: ch33/streit.webp
+    paragraphs:
+      - "Später am Abend passiert etwas Blödes. Ich bin in der Küche und höre laute Stimmen im Garten. @Lena und @Felix streiten. @Lena schreit fast. „Du hast es mir versprochen! Du hast geschworen, dass du es niemandem erzählst!“ – „Aber es ist doch meine Familie! Und es ist doch schön, dass du schwanger bist!“, ruft @Felix. „Du bist so ein Idiot!“, schreit @Lena. Dann rennt @Lena ins Haus und an mir vorbei, die Treppe hoch."
+      - "Ich weiß nicht, was ich tun soll. Soll ich zu @Lena gehen? Soll ich mit @Felix sprechen? @Felix steht allein im Garten und sieht sehr unglücklich aus. Es ist offensichtlich, dass er leidet. Ich höre @Lena oben in ihrem Zimmer weinen. Der Abend vor der Hochzeit! Das darf nicht wahr sein."
+    choices:
+      - text: "Ich gehe nach oben zu @Lena."
+        goto: lena
+      - text: "Ich gehe in den Garten zu @Felix."
+        goto: felix
+
+  - id: lena
+    paragraphs:
+      - "Ich klopfe an die Tür. @Lena sitzt auf dem Bett, mit roten Augen. „Was ist passiert?“, frage ich. Sie sagt lange nichts. Dann: „Ich bin schwanger, @Ana. Seit drei Monaten. Wir wollten es erst nach der Hochzeit sagen. Aber @Felix hat es heute seiner Mutter verraten. Und jetzt weiß es die ganze Familie. Sogar die Nachbarn!“"
+      - "Ich nehme sie in den Arm. „Schwanger! @Lena, das ist doch eine wunderbare Nachricht!“ – „Ja, schon. Aber es war unser Geheimnis. Ich wollte es meiner Mutter selbst sagen. Persönlich. Nicht so.“ Ich verstehe sie. „Rede mit ihm“, sage ich. „Er hat es nicht böse gemeint. Er ist einfach zu glücklich. Er kann kein Geheimnis für sich haben.“"
+    next: versoehnung
+
+  - id: felix
+    paragraphs:
+      - "Ich gehe in den Garten. @Felix sitzt auf einer Bank und sieht in den Himmel. „Ich bin so ein Idiot“, sagt er. „@Lena ist schwanger. Seit drei Monaten. Es war unser Geheimnis. Aber heute war meine Mutter so glücklich, und da habe ich es ihr einfach erzählt. Und sie hat es sofort allen anderen erzählt. Auch der Familie von @Lena.“"
+      - "„Schwanger! Das ist doch eine wunderbare Nachricht!“, sage ich. – „Ja. Aber @Lena wollte es ihrer Mutter selbst sagen. Persönlich. Jetzt hat sie es von meiner Mutter {gehört|hören}.“ Er sieht unglücklich aus. „Rede mit ihr“, sage ich. „Sag ihr: Es tut mir leid. Du hast es nicht böse gemeint. Du warst einfach zu glücklich.“"
+    next: versoehnung
+
+  - id: versoehnung
+    image: ch33/versoehnung.webp
+    paragraphs:
+      - "Eine halbe Stunde später stehen @Lena und @Felix zusammen im Garten. Ich sehe sie vom Fenster aus. @Felix spricht lange, @Lena hört zu. Dann nimmt er ihre Hände. Ich höre nicht, was er sagt, aber ich sehe, dass @Lena lächelt. Am Ende gibt sie ihm einen Kuss. Ich bin so froh, dass ich fast laut schreie."
+      - "Später erzählt mir @Lena, was er gesagt hat. „Er hat gesagt: Verzeihung. Ich war ein Idiot. Ich war einfach so glücklich, dass ich es der ganzen Welt sagen wollte. Aber morgen bin ich dein Ehemann, und ein Ehemann verrät keine Geheimnisse mehr. Das schwöre ich.“ Sie lacht. „Wie kann ich da noch böse sein?“"
+      - "Dann geht @Lena zu ihrer Mutter. Die beiden sprechen lange miteinander, in ihrer Sprache. Ich verstehe kein Wort, aber ich sehe, wie die Mutter weint und lacht, gleichzeitig. Am Ende sagt die Oma etwas, und alle lachen. @Lena übersetzt: „Die Oma sagt: Endlich! Sie wollte schon immer noch ein Baby in der Familie. Und sie sagt, dass sie das schon lange gewusst hat. Eine Oma weiß so etwas.“ Dann sieht die Oma mich an und sagt noch etwas. @Lena lacht: „Sie sagt: Die Trauzeugin hat eine gute Seele.“"
+      - "Spät in der Nacht sitze ich mit @Jonas auf der Bank im Garten. Der Himmel ist voller Sterne. „Was für ein Tag“, sagt er. „Zuerst ein Streit, dann ein Baby. Morgen eine Hochzeit. Mein Bruder wird Ehemann und Vater. In einem Jahr!“ – „Und du wirst Onkel“, sage ich. Er lacht. „Onkel @Jonas. Das klingt gut.“"
+    next: hochzeit
+
+  - id: hochzeit
+    image: ch33/hochzeit.webp
+    paragraphs:
+      - "Am Samstag ist der große Tag. Am Morgen sind alle nervös. @Felix kann seinen Anzug nicht finden, @Lena kann ihre Schuhe nicht finden, und der Vater von @Lena kann den Weg zum Standesamt nicht finden. „Verzeihung, wo ist das Standesamt?“, fragt er eine Frau auf der Straße. Fast verpassen wir den Termin. Am Tag davor hatte er doch alles geplant! Das Standesamt ist im nächsten Dorf, zehn Minuten entfernt. Wir fahren mit fünf Autos."
+      - "Das Standesamt ist ein altes, kleines Haus mit Blumen vor den Fenstern. Im Haus ist nur Platz für dreißig Personen. Die Braut kommt mit ihrem Vater. Als @Felix seine Braut in dem hellen Kleid sieht, wird er ganz still. Ich sehe, wie seine Augen nass werden. Auch @Jonas neben mir hat nasse Augen."
+      - "Die Frau vom Standesamt hat das zuvor schon oft gemacht. Sie spricht über die Ehe. Sie sagt: „Eine Ehe ist wie ein Garten. Man muss jeden Tag etwas dafür tun. Man muss den anderen schätzen, ihm zuhören und ihm verzeihen.“ Dann fragt sie @Felix: „Wollen Sie @Lena zur Ehefrau nehmen?“ – „Ja, ich will.“ Dann fragt sie @Lena: „Wollen Sie @Felix zum Ehemann nehmen?“ – „Ja, ich will.“"
+      - "@Jonas gibt seinem Bruder die Ringe. Die Ringe sind aus Gold, ganz einfach, ohne Steine. @Felix steckt @Lena den Ring an den Finger, dann steckt @Lena ihm seinen Ring an. „Sie dürfen die Braut jetzt küssen“, sagt die Frau vom Standesamt. @Felix küsst @Lena, und alle rufen und lachen. Jetzt sind sie Mann und Frau."
+      - "Als wir aus dem Standesamt kommen, wartet das halbe Dorf auf der Straße. Die Leute werfen Blumen. Ein Kind ruft: „Wie süß!“ Kinder rennen zu dem Paar. Ein Mann spielt Musik. Und vor dem Standesamt steht ein alter Wagen mit zwei großen Pferden. Das ist ein Geschenk von den Eltern. @Felix wird ganz still. @Jonas sieht mich an. Wir müssen so lachen, dass wir nicht mehr sprechen können."
+      - "Aber @Felix ist mutig. Er steigt in den Wagen, neben seine Ehefrau. „Für dich“, sagt er zu @Lena, „mache ich sogar das.“ Die Pferde laufen los, und @Felix hält sich auf dem ganzen Weg fest. @Lena lacht und lacht. „Das ist der beste Beweis für Liebe“, ruft sie uns zu. „Er hasst Pferde, und er fährt trotzdem mit!“"
+    next: feier
+
+  - id: feier
+    image: ch33/feier.webp
+    paragraphs:
+      - "Die Feier ist am Abend im Restaurant vom Dorf. Es gibt ein großes Abendessen, eine große Torte mit Blumen und viel Sekt. Fast 100 Gäste sind da: die Familie, Freunde und das halbe Dorf. Die Musik ist laut, und die Tische sind voller Blumen. Alle haben sehr gute Laune. Der Koch sagt: „Es ist mir ein Vergnügen, für so eine Hochzeit zu kochen.“"
+      - "Dann kommt mein Moment. Ich stehe auf und nehme ein Glas Sekt. Mein Herz schlägt schnell. Ich denke an @Jonas: Langsam sprechen. Ich beginne: „Liebe @Lena, lieber @Felix, liebe Familien und Gäste. Ich bin @Ana, die Trauzeugin. Heute spiele ich eine wichtige Rolle. Ich komme aus @Brasilien, also verzeihen Sie mir bitte meine Fehler auf Deutsch.“ Die Leute lachen freundlich. Das hilft."
+      - "„Vor einem Jahr hat sich das Leben von @Lena und @Felix zufällig geändert, an einem ganz normalen Abend, in einem ganz normalen Restaurant. Manche sagen, das war Zufall. Ich glaube, das war Schicksal. Aber sie haben die Gelegenheit nicht verpasst. Und ein bisschen auch mein Freund @Jonas, der seinen Bruder eingeladen hat. @Jonas, ich möchte dir dafür danken. Ohne dich wäre heute keine Hochzeit.“ Alle sehen @Jonas an, und er wird rot."
+      - "„Ich habe lange darüber nachgedacht, was eine Ehe bedeutet. Ich bin nicht verheiratet, also weiß ich nicht viel darüber. Aber ich glaube, eine Ehe bedeutet: Man sucht nicht den perfekten Menschen. Man findet einen Menschen, mit dem man sein Leben verbringen will, mit allen Unterschieden. Jeder liebt auf seine Weise. @Lena plant alles, @Felix plant nichts. @Lena liebt Pferde, und @Felix … na ja, das haben wir heute alle gesehen.“ Jetzt lacht der ganze Raum."
+      - "„Ihr habt mir gezeigt, dass Liebe keinen Weg zu weit findet. Ein weiter Weg, zwei Länder, zwei Sprachen. Aber ihr habt eine gemeinsame Sprache gefunden. Ich wünsche euch, dass ihr diese Sprache nie verliert. Ich wünsche euch viel Freude, viel Geduld und ein Leben voller kleiner Wunder. Und das erste Wunder kommt ja schon bald.“ @Lena legt die Hand auf ihren Bauch und lächelt. „Auf @Lena und @Felix!“"
+      - "Alle stehen auf und trinken. Dann beende ich meine Rede, und ich setze mich. Meine Hände sind kalt. Ich bin gleichzeitig müde und glücklich, und ich weine fast vor Freude. @Lena kommt zu mir und umarmt mich lange. „Danke“, sagt sie. „Das war die beste Rede, die ich je {gehört|hören} habe.“ – „Du hast ja noch nicht viele {gehört|hören}“, sage ich. „Das ist egal“, sagt sie. „Es war die beste.“"
+    next: nacht
+
+  - id: nacht
+    image: ch33/nacht.webp
+    paragraphs:
+      - "Danach wird getanzt. Zuerst tanzen @Lena und @Felix allein, einen langsamen Tanz. Dann tanzen alle. Die Oma von @Lena tanzt mit dem Vater von @Felix, der Bruder von @Lena tanzt mit der Mutter von @Felix. Sogar der Mann mit den Pferden tanzt. Es ist ein großes Vergnügen, die Leute zu beobachten."
+      - "@Jonas holt mich zum Tanzen. Wir tanzen nicht gut, aber das ist egal. Wir drehen uns, wir lachen, wir machen alles falsch. „Weißt du“, sagt er mitten im Tanz, „deine Rede war wunderbar. Du hast etwas über die Ehe gesagt, das ich nicht vergesse: Man findet einen Menschen, mit dem man sein Leben verbringen will.“"
+      - "Wir gehen nach draußen. Die Nacht ist warm, und der Himmel ist klar und voller Sterne. Wir gehen langsam den Weg entlang, bis zum Wald. Von dort hören wir noch leise die Musik. @Jonas bleibt stehen. „@Ana, darf ich dich etwas fragen?“ Mein Herz schlägt plötzlich sehr schnell. Er wird doch nicht … „Ja?“"
+      - "„Wollen wir zusammen wohnen?“ Ich muss lachen, vor Freude und auch ein bisschen vor Überraschung. „Ich dachte für eine Sekunde, du fragst etwas anderes!“ Er lacht auch. „Eins nach dem anderen. Erst zusammen wohnen. Den Rest besprechen wir später. Ich habe ja jetzt eine große Wohnung.“ – „Ja“, sage ich. „Ja, das will ich.“"
+      - "Er gibt mir einen Kuss. Ich bin so verliebt, dass meine Seele ganz ruhig wird. Es ist ein Wunder, denke ich. Vor drei Jahren kannte ich hier niemanden. Dann gehen wir zurück zur Feier, Hand in Hand. Die Party geht bis drei Uhr in der Nacht. Am Ende ist nur noch ein kleines Stück Torte übrig, und das essen @Jonas und ich zusammen, mit einer Gabel. „Auf uns, mein Schatz“, sagt er. „Auf uns, mein Liebling“, sage ich."
+    next: morgen
+
+  - id: morgen
+    image: ch33/morgen.webp
+    paragraphs:
+      - "Am Sonntag gibt es ein spätes Frühstück im Garten. Alle sind müde, aber alle haben gute Laune. Von der Torte ist nichts mehr übrig, aber vom Sekt ist noch die Hälfte übrig. Der Vater von @Lena sagt: „Ich habe gestern zu viel Sekt getrunken. Das war ein Fehler. Aber ein schöner Fehler.“"
+      - "Die Braut und der Bräutigam von gestern sitzen ganz nah zusammen. Sie sind offenbar sehr glücklich. Der Unterschied zu gestern: Heute sind sie verheiratet. Immer wieder gibt @Felix seiner Ehefrau einen Kuss. „Meine Ehefrau“, sagt er und lacht. „Das klingt noch so komisch.“ – „Das bleibt jetzt für ewig“, sagt @Lena. – „Ewig ist eine lange Zeit“, sagt @Felix. „Gut, dass wir uns lieben.“ Die beiden sind so süß, dass @Piotr lieber in den Himmel sieht."
+      - "Die Mutter von @Lena kommt zu mir. Ihr Deutsch ist nicht perfekt, aber sie will mir unbedingt danken. „Verzeihung, mein Deutsch ist nicht gut“, sagt sie zuerst. „Ich danke Ihnen“, sagt sie langsam. „Für die Rede. Und weil Sie @Lena in @Deutschland geholfen haben. Sie war am Anfang so allein. Jetzt hat sie hier eine Familie.“ Ich bin sehr froh. Es ist eine Ehre für mich, dass sie das sagt."
+      - "Danach will die Oma einen Spaziergang machen. @Piotr und ich gehen mit ihr, ganz langsam, den Weg am Feld entlang. Zufällig steht ein Pferd direkt am Weg. Die Oma zeigt auf die Tiere auf dem Feld und erzählt etwas. @Piotr übersetzt: „Sie sagt, dass sie früher auch in einem Dorf gelebt hat, mit Pferden, Hunden und vielen anderen Tieren. Sie sagt, dass diese Gegend sie an ihre Heimat erinnert.“"
+      - "@Piotr ist sehr witzig. Auf dem Spaziergang erzählt er Witze über seine Schwester, über @Polen und über die Deutschen. Manche Witze verstehe ich nicht, aber ich lache trotzdem. Wir unterhalten uns gut. „Worüber lachst du?“, fragt er. „Keine Ahnung“, sage ich ehrlich. „Aber du lachst so schön, dass ich auch lachen muss.“ Die Oma lacht auch. Sie versteht kein Wort, aber das ist egal."
+      - "Später besprechen die beiden Familien, wann sie sich das nächste Mal treffen. Die Eltern von @Felix wollen im März nach @Warschau fahren, die Eltern von @Lena im April nach @Dresden. Und wenn das Baby kommt, treffen sich alle wieder, in @Leipzig. „Das Baby {gehört|gehören} uns allen“, sagt die Oma, und @Piotr übersetzt. Alle lachen. Jedenfalls ist es kein Abschied für lange. Dann ist es Zeit, die Sachen zu packen."
+    next: ende
+
+  - id: ende
+    image: ch33/ende.webp
+    paragraphs:
+      - "Am Sonntag fahren alle nach Hause. Die Familie von @Lena fährt zurück nach @Polen, wir fahren zurück nach @Leipzig. Zum Abschied umarmt mich die Oma noch einmal und sagt etwas in ihrer Sprache. Dieses Mal übersetzt @Piotr: „Sie sagt: Du bist die nächste. Sie weiß so etwas.“ Alle lachen, und @Jonas wird schon wieder rot."
+      - "Im Auto ist es lange still. Niemand ist unglücklich, nur müde. Ich denke an die letzten Tage. An die Ringe, an das Kleid, an die Pferde, an meine Rede. An den Streit und an das gute Ende vom Streit. Eine Hochzeit ist offenbar nicht nur ein Fest. Ich sehe aus dem Fenster in den Himmel. Keine Sterne, nur Sonne. Sie ist ein Versprechen. Und ein Versprechen ist nur so viel wert, wie man dafür tut."
+      - "„Wozu heiraten die Leute eigentlich?“, frage ich @Jonas plötzlich. „Man kann doch auch ohne Ring zusammen sein.“ Er denkt eine Weile nach. „Ich glaube, es ist ein Zeichen. Man sagt vor allen Menschen: Diese Person {gehört|gehören} zu mir, und ich gehöre zu ihr. Wofür? Für die schlechten Tage, an denen man leidet. Auf diese Weise ist es eine gute Möglichkeit, sich zu helfen. An den guten Tagen braucht man kein Versprechen.“"
+      - "Ich finde, das ist eine gute Antwort. Für die schlechten Tage. Daran denke ich noch lange. Jedenfalls weiß ich jetzt eins: Wenn ich einmal heirate, dann ohne Pferde. Das sage ich @Jonas. Er lacht so laut, dass er fast nicht mehr fahren kann. „Darauf kannst du wetten, Schatz“, sagt er. „Keine Pferde. Das schwöre ich dir.“"
+    next: plaene
+
+  - id: plaene
+    image: ch33/plaene.webp
+    paragraphs:
+      - "Zurück in @Leipzig sprechen @Jonas und ich jeden Abend miteinander über unsere Pläne. Es gibt viel zu besprechen. Worum geht es eigentlich? Wozu brauchen wir zwei Wohnungen? Wofür bezahlen wir zweimal Miete? Zusammen wohnen ist eine große Entscheidung. Es gibt viele Möglichkeiten: Ich ziehe zu ihm, er zieht zu mir, oder wir suchen zusammen eine neue Wohnung. „Welche Möglichkeit ist die beste?“, fragt @Jonas. „Keine Ahnung“, sage ich. „Jede Möglichkeit hat Vorteile.“"
+      - "Wir machen eine Liste, wie damals bei meiner Entscheidung für das Projekt. Punkt eins: der Preis. Meine Wohnung ist billiger, aber seine ist größer. Punkt zwei: der Weg zur Arbeit. Punkt drei: Platz für zwei Menschen mit vielen Büchern. Weitere Punkte: die Gegend, die Nachbarn, die Ruhe. Seine Wohnung gewinnt bei fast allen Punkten, wie zuvor bei der Liste für das Projekt. Daher ist die Entscheidung eigentlich klar. „Und meine Nachbarn?“, frage ich. „Frau @Lorenz, Herr @Vogel, @Lukas? Ich will sie nicht einfach verlassen.“"
+      - "„Das verstehe ich“, sagt @Jonas. „Aber du kannst sie besuchen, so oft du willst. Es ist nicht weit entfernt, es ist ganz nah, nur zwanzig Minuten mit dem Fahrrad. Jedenfalls ist es nicht weit. Du kannst zum Beispiel jeden Donnerstag zu Frau @Lorenz fahren, wie bisher.“ Er hat recht. Das ist ein gutes Beispiel. Man verliert keine Freunde, indem man umzieht. Man verliert sie nur, indem man sie vergisst."
+      - "Jede Beziehung hat Unterschiede, und auch zwischen uns gibt es einige. Wir wollen nicht immer dasselbe. Die Hälfte von meinen Sachen sind Bücher, und ich mag es, wenn alles an seinem Platz ist. @Jonas lässt alles liegen: Jacken, Bücher, Teller. Ein Beispiel: Ich stehe früh auf, er schläft gern lang. Ich höre beim Kochen laute Musik, er hasst laute Musik am Morgen. „Werden wir uns ständig streiten?“, frage ich besorgt. „Quatsch“, sagt @Jonas. „Wir finden einen Weg. Auf unsere Weise.“"
+      - "Ich rufe meine Mutter an und erzähle es ihr. „Zusammen wohnen? Ohne Hochzeit?“ Meine Mutter hat da offenbar eine andere Meinung. Sie klingt ein bisschen unglücklich. „Zu meiner Zeit hat man zuerst geheiratet, und erst danach hat man zusammen gewohnt.“ – „@Mama, die Zeiten sind anders. Das ist eine moderne Beziehung.“ – „Modern, modern. Dieses Wort höre ich jetzt ständig.“ Aber dann lacht sie. „Na gut. Das Wichtigste ist, dass er gut zu dir ist. Ist er gut zu dir?“ – „Ja, @Mama. Sehr gut.“"
+      - "@Carla schreibt mir sofort eine Nachricht: „Zusammen wohnen! Und wann ist die Hochzeit? Ich wette, im nächsten Jahr!“ Ich antworte: „Quatsch! Eins nach dem anderen.“ Aber ich muss lächeln. @Jonas sieht auf mein Handy. „Was schreibt sie?“ – „Nichts. Quatsch von Schwestern.“ – „Quatsch über mich?“ – „Natürlich. Worüber sonst? Es ist offensichtlich, dass sie mich nur ärgern will. Blöde Schwester.“ – „Wie süß“, sagt @Jonas. „Was meint sie mit nächstes Jahr?“ – „Übrigens nichts.“"
+      - "Am Abend sitzen wir auf seinem Sofa. „Weißt du, was ich an dir schätze?“, fragt @Jonas. „Du machst immer weiter, auch wenn es schwer ist. Und du bist witzig.“ Ich denke nach. „Und ich schätze an dir, dass du mich immer zum Lachen bringst. Das ist mehr wert als eine Million Euro.“ – „Eine Million? Zwei Millionen“, sagt er. Ich küsse ihn. „Du bist ein Idiot.“ – „Ja. Aber dein Idiot. Und dein Schatz. Für ewig.“ – „Danke, mein Liebling. Du bist Gold wert.“ Übrigens müssen wir jetzt Kisten besorgen und einen großen Wagen für den Umzug. Aber davor trinken wir noch einen Tee."
+      - "Zwei Monate später ziehe ich zu @Jonas. Aber das ist eine andere Geschichte. Im Dezember bekommen @Lena und @Felix eine kleine Tochter. Sie heißt @Zofia. Kein Onkel auf der Welt ist so stolz wie @Jonas. Er hat schon ein kleines Pferd für sie gekauft, nur um seinen Bruder zu ärgern. Und mein Liebling sagt jeden Tag: „Eine Million Euro ist sie wert. Zumindest.“"
+voice_mission:
+  npc: lena
+  goal_pt: "Sua amiga Lena vai se casar e quer que você seja a madrinha. Dê os parabéns, pergunte como foi o pedido, diga que aceita ser madrinha e pergunte sobre o vestido e a festa."
+  success_criteria:
+    - any_lemma: [Glückwunsch, wunderbar, Freude]
+    - any_lemma: [Trauzeugin, Ehre, gern, natürlich]
+    - any_lemma: [Kleid, Feier, Hochzeit, Fest, Ring]
+  max_turns: 10
+  offline_dialogue: ch33_lena
