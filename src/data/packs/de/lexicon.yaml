@@ -1031,7 +1031,7 @@
   separable: { prefix: an, base: rufen }
   grammar: [trennbare_verben]
   forms: [{ f: angerufen, g: [perfekt_haben] }]
-  hints: { visual: "📞", mono: "📞 Ich nehme das Telefon und rufe @Jonas an.", native: "telefonar, ligar" }
+  hints: { visual: "📞", mono: "📞 Ich rufe @Jonas mit dem Telefon an.", native: "telefonar, ligar" }
 - lemma: reden
   pos: verb
   grammar: [praesens_regular]
@@ -1521,3 +1521,107 @@
 - { lemma: riechen, pos: verb, conj: strong, forms: [riechst, riecht, { f: gerochen, g: [perfekt_haben] }, { f: roch, g: [praeteritum] }], hints: { visual: "👃", mono: "👃", native: "cheirar" } }
 - { lemma: schneiden, pos: verb, conj: strong, forms: [schneidest, { f: geschnitten, g: [perfekt_haben] }, { f: schnitt, g: [praeteritum] }], hints: { visual: "🔪🍎", mono: "🔪", native: "cortar" } }
 - { lemma: hingehen, pos: verb, separable: { prefix: hin, base: gehen }, forms: [hingegangen, hinzugehen], hints: { visual: "🚶➡️📍", mono: "🚶➡️📍", native: "ir lá" } }
+# --- Kapitel 31: Das Projekt (Arbeit, Entscheidungen, Präpositionen mit Genitiv)
+- { lemma: Besprechung, pos: noun, gender: f, plural: Besprechungen, hints: { visual: "👥💬📋", mono: "👥💬", native: "reunião" } }
+- { lemma: Projekt, pos: noun, gender: n, plural: Projekte, cognate_en: true, hints: { visual: "📋🚀", mono: "📋🚀", native: "projeto" } }
+- { lemma: Erfolg, pos: noun, gender: m, plural: Erfolge, hints: { visual: "🏆", mono: "🏆", native: "sucesso" } }
+- { lemma: Angebot, pos: noun, gender: n, plural: Angebote, hints: { visual: "🤝📄", mono: "🤝📄", native: "oferta, proposta" } }
+- { lemma: Verantwortung, pos: noun, gender: f, hints: { visual: "🎒⚖️", mono: "🎒⚖️", native: "responsabilidade" } }
+- { lemma: Entscheidung, pos: noun, gender: f, plural: Entscheidungen, hints: { visual: "🔀✅", mono: "🔀✅", native: "decisão" } }
+- { lemma: Meinung, pos: noun, gender: f, plural: Meinungen, hints: { visual: "💭🗣️", mono: "💭 Was denkst du? Was ist deine Meinung?", native: "opinião" } }
+- { lemma: Ziel, pos: noun, gender: n, plural: Ziele, hints: { visual: "🎯", mono: "🎯", native: "objetivo, meta" } }
+- { lemma: Teil, pos: noun, gender: m, plural: Teile, hints: { visual: "🧩", mono: "🧩", native: "parte" } }
+- { lemma: Gruppe, pos: noun, gender: f, plural: Gruppen, cognate_en: true, hints: { visual: "👥", mono: "👥", native: "grupo" } }
+- { lemma: Präsentation, pos: noun, gender: f, plural: Präsentationen, cognate_en: true, hints: { visual: "📊🧑‍🏫", mono: "📊", native: "apresentação" } }
+- { lemma: E-Mail, pos: noun, gender: f, plural: E-Mails, cognate_en: true, hints: { visual: "📧", mono: "📧", native: "e-mail" } }
+- { lemma: Bildschirm, pos: noun, gender: m, plural: Bildschirme, hints: { visual: "🖥️", mono: "🖥️", native: "tela" } }
+- { lemma: Anruf, pos: noun, gender: m, plural: Anrufe, hints: { visual: "📞", mono: "📞", native: "ligação, telefonema" } }
+- { lemma: Überstunde, pos: noun, gender: f, plural: Überstunden, hints: { visual: "🕗➕", mono: "🕗➕", native: "hora extra" } }
+- { lemma: Feierabend, pos: noun, gender: m, hints: { visual: "🏁🍺", mono: "🏁 Die Arbeit ist fertig für heute.", native: "fim do expediente" } }
+- { lemma: Urlaub, pos: noun, gender: m, plural: Urlaube, hints: { visual: "🏖️", mono: "🏖️", native: "férias" } }
+- { lemma: Stress, pos: noun, gender: m, cognate_en: true, hints: { visual: "😵‍💫", mono: "😵‍💫", native: "estresse" } }
+- { lemma: Beruf, pos: noun, gender: m, plural: Berufe, hints: { visual: "👩‍🏫👨‍⚕️", mono: "👩‍🏫 Lehrerin, 👨‍⚕️ Arzt: Das sind Berufe.", native: "profissão" } }
+- { lemma: Leiterin, pos: noun, gender: f, plural: Leiterinnen, hints: { visual: "👩‍💼", mono: "👩‍💼", native: "diretora, coordenadora" } }
+- { lemma: Schüler, pos: noun, gender: m, plural: Schüler, hints: { visual: "🧑‍🎓", mono: "🧑‍🎓", native: "aluno" } }
+- { lemma: Schülerin, pos: noun, gender: f, plural: Schülerinnen, hints: { visual: "👩‍🎓", mono: "👩‍🎓", native: "aluna" } }
+- { lemma: Teilnehmer, pos: noun, gender: m, plural: Teilnehmer, hints: { visual: "🙋‍♂️👥", mono: "🙋‍♂️👥", native: "participante" } }
+- { lemma: Unterricht, pos: noun, gender: m, hints: { visual: "🧑‍🏫📚", mono: "🧑‍🏫📚", native: "aula, ensino" } }
+- { lemma: Thema, pos: noun, gender: n, plural: Themen, cognate_en: true, hints: { visual: "🏷️", mono: "🏷️", native: "tema, assunto" } }
+- { lemma: Note, pos: noun, gender: f, plural: Noten, cognate_en: true, hints: { visual: "🅰️1️⃣", mono: "1️⃣ = sehr gut", native: "nota" } }
+- { lemma: bewerben, pos: verb, conj: strong, forms: [bewirbst, bewirbt, { f: beworben, g: [perfekt_haben] }, { f: bewarb, g: [praeteritum] }], hints: { visual: "📄✉️", mono: "📄✉️", native: "candidatar-se" } }
+- { lemma: entscheiden, pos: verb, conj: strong, forms: [entscheidest, { f: entschieden, g: [perfekt_haben] }, { f: entschied, g: [praeteritum] }], hints: { visual: "🔀✅", mono: "🔀✅", native: "decidir" } }
+- { lemma: schlagen, pos: verb, conj: strong, forms: [schlägst, schlägt, { f: geschlagen, g: [perfekt_haben] }, { f: schlug, g: [praeteritum] }], hints: { visual: "👊", mono: "👊", native: "bater" } }
+- { lemma: vorschlagen, pos: verb, separable: { prefix: vor, base: schlagen }, forms: [vorgeschlagen, vorzuschlagen], hints: { visual: "💡🗣️", mono: "💡🗣️", native: "sugerir, propor" } }
+- { lemma: lösen, pos: verb, conj: weak, hints: { visual: "🧩", mono: "🧩", native: "resolver" } }
+- { lemma: melden, pos: verb, conj: weak, hints: { visual: "📣🙋", mono: "📣", native: "avisar, informar (sich melden = dar notícias)" } }
+- { lemma: erreichen, pos: verb, conj: weak, hints: { visual: "🎯✅", mono: "🎯", native: "alcançar; conseguir falar com" } }
+- { lemma: erhalten, pos: verb, conj: strong, forms: [erhältst, erhält, { f: erhalten, g: [perfekt_haben] }, { f: erhielt, g: [praeteritum] }], hints: { visual: "📩", mono: "📩 = bekommen", native: "receber" } }
+- { lemma: sparen, pos: verb, conj: weak, hints: { visual: "🐷💶", mono: "🐷💶", native: "economizar, poupar" } }
+- { lemma: erledigen, pos: verb, conj: weak, hints: { visual: "✅📋", mono: "✅📋", native: "resolver, dar conta de" } }
+- { lemma: bereiten, pos: verb, conj: weak, hints: { visual: "🛠️", mono: "🛠️", native: "preparar; causar" } }
+- { lemma: vorbereiten, pos: verb, conj: weak, separable: { prefix: vor, base: bereiten }, hints: { visual: "📝🔜", mono: "📝🔜", native: "preparar" } }
+- { lemma: verbessern, pos: verb, conj: weak, hints: { visual: "📈", mono: "📈", native: "melhorar" } }
+- { lemma: stressig, pos: adj, hints: { visual: "😵‍💫", mono: "😵‍💫", native: "estressante" } }
+- { lemma: anstrengend, pos: adj, hints: { visual: "😮‍💨", mono: "😮‍💨", native: "cansativo" } }
+- { lemma: fleißig, pos: adj, hints: { visual: "🐝", mono: "🐝", native: "esforçado, trabalhador" } }
+- { lemma: faul, pos: adj, hints: { visual: "🦥", mono: "🦥 Nicht fleißig.", native: "preguiçoso" } }
+- { lemma: möglich, pos: adj, hints: { visual: "✅❓", mono: "✅❓", native: "possível" } }
+- { lemma: unmöglich, pos: adj, hints: { visual: "🚫", mono: "🚫 Nicht möglich.", native: "impossível" } }
+- { lemma: nötig, pos: adj, hints: { visual: "❗", mono: "❗", native: "necessário" } }
+- { lemma: trotz, pos: prep, hints: { visual: "💪↔️", mono: "💪", native: "apesar de" } }
+- { lemma: statt, pos: prep, hints: { visual: "🔁", mono: "🔁", native: "em vez de" } }
+- { lemma: wegen, pos: prep, hints: { visual: "➡️❓", mono: "➡️", native: "por causa de" } }
+- { lemma: außer, pos: prep, hints: { visual: "➖", mono: "➖ Alle, außer @Jonas: @Jonas nicht.", native: "exceto, além de" } }
+- { lemma: innerhalb, pos: prep, hints: { visual: "⏳⬇️", mono: "⏳", native: "dentro de (tempo, lugar)" } }
+- { lemma: gegenüber, pos: prep, hints: { visual: "🏠↔️🏠", mono: "🏠↔️🏠", native: "em frente a" } }
+- { lemma: entweder, pos: conj, hints: { visual: "1️⃣/2️⃣", mono: "1️⃣/2️⃣ entweder … oder", native: "ou (entweder … oder = ou … ou)" } }
+- { lemma: weder, pos: conj, hints: { visual: "🚫🚫", mono: "🚫🚫 weder … noch", native: "nem (weder … noch = nem … nem)" } }
+- { lemma: seitdem, pos: adv, hints: { visual: "⏮️➡️", mono: "⏮️➡️", native: "desde então" } }
+- { lemma: allerdings, pos: adv, hints: { visual: "⚠️👍", mono: "⚠️", native: "no entanto, porém" } }
+- { lemma: zwar, pos: adv, hints: { visual: "✅…⚠️", mono: "✅ zwar … aber", native: "é verdade que (zwar … aber)" } }
+- { lemma: deswegen, pos: adv, hints: { visual: "➡️❗", mono: "➡️ = deshalb", native: "por isso" } }
+- { lemma: bereits, pos: adv, hints: { visual: "✅⏮️", mono: "✅ = schon", native: "já" } }
+- { lemma: zunächst, pos: adv, hints: { visual: "1️⃣", mono: "1️⃣ = zuerst", native: "primeiro, inicialmente" } }
+- { lemma: Mut, pos: noun, gender: m, hints: { visual: "🦁", mono: "🦁", native: "coragem" } }
+- { lemma: Zweifel, pos: noun, gender: m, plural: Zweifel, hints: { visual: "🤔❓", mono: "🤔❓", native: "dúvida" } }
+- { lemma: Chance, pos: noun, gender: f, plural: Chancen, cognate_en: true, hints: { visual: "🍀🚪", mono: "🍀🚪", native: "chance, oportunidade" } }
+- { lemma: Ding, pos: noun, gender: n, plural: Dinge, hints: { visual: "📦❓", mono: "📦 = Sache", native: "coisa" } }
+- { lemma: Flug, pos: noun, gender: m, plural: Flüge, hints: { visual: "✈️", mono: "✈️", native: "voo" } }
+- { lemma: Freizeit, pos: noun, gender: f, hints: { visual: "🎮🌳", mono: "🎮 Zeit ohne Arbeit.", native: "tempo livre" } }
+- { lemma: Glückwunsch, pos: noun, gender: m, plural: Glückwünsche, hints: { visual: "🎉", mono: "🎉", native: "parabéns" } }
+- { lemma: Ingenieur, pos: noun, gender: m, plural: Ingenieure, cognate_en: true, hints: { visual: "👷📐", mono: "👷📐", native: "engenheiro" } }
+- { lemma: Mai, pos: noun, gender: m, cognate_en: true, hints: { visual: "🌸", mono: "🌸", native: "maio" } }
+- { lemma: Juni, pos: noun, gender: m, cognate_en: true, hints: { visual: "☀️", mono: "☀️", native: "junho" } }
+- { lemma: Juli, pos: noun, gender: m, cognate_en: true, hints: { visual: "🏖️", mono: "🏖️", native: "julho" } }
+- { lemma: Kalender, pos: noun, gender: m, plural: Kalender, cognate_en: true, hints: { visual: "📅", mono: "📅", native: "calendário, agenda" } }
+- { lemma: Koch, pos: noun, gender: m, plural: Köche, hints: { visual: "👨‍🍳", mono: "👨‍🍳", native: "cozinheiro" } }
+- { lemma: Liste, pos: noun, gender: f, plural: Listen, cognate_en: true, hints: { visual: "📝", mono: "📝", native: "lista" } }
+- { lemma: Nachmittag, pos: noun, gender: m, plural: Nachmittage, hints: { visual: "🕒☀️", mono: "🕒 Zwischen 13 und 18 Uhr.", native: "tarde" } }
+- { lemma: Situation, pos: noun, gender: f, plural: Situationen, cognate_en: true, hints: { visual: "🧭", mono: "🧭", native: "situação" } }
+- { lemma: Start, pos: noun, gender: m, cognate_en: true, hints: { visual: "🏁", mono: "🏁", native: "início, largada" } }
+- { lemma: System, pos: noun, gender: n, plural: Systeme, cognate_en: true, hints: { visual: "⚙️", mono: "⚙️", native: "sistema" } }
+- { lemma: Test, pos: noun, gender: m, plural: Tests, cognate_en: true, hints: { visual: "📝", mono: "📝", native: "teste" } }
+- { lemma: Vorteil, pos: noun, gender: m, plural: Vorteile, hints: { visual: "➕👍", mono: "➕👍", native: "vantagem" } }
+- { lemma: Bäckerei, pos: noun, gender: f, plural: Bäckereien, hints: { visual: "🥖🏪", mono: "🥖 Hier kauft man Brot.", native: "padaria" } }
+- { lemma: hoffentlich, pos: adv, hints: { visual: "🤞", mono: "🤞", native: "tomara, espero que" } }
+- { lemma: dagegen, pos: adv, hints: { visual: "👎", mono: "👎", native: "contra (isso)" } }
+- { lemma: gemeinsam, pos: adj, hints: { visual: "🤝", mono: "🤝 = zusammen", native: "juntos, em conjunto" } }
+- { lemma: dankbar, pos: adj, hints: { visual: "🙏", mono: "🙏", native: "grato" } }
+- { lemma: einverstanden, pos: adj, hints: { visual: "👌", mono: "👌 = Ja, gut so.", native: "de acordo" } }
+- { lemma: still, pos: adj, cognate_en: true, hints: { visual: "🤫", mono: "🤫 = ruhig", native: "quieto, em silêncio" } }
+- { lemma: streng, pos: adj, hints: { visual: "🧐", mono: "🧐", native: "rigoroso, severo" } }
+- { lemma: fair, pos: adj, cognate_en: true, hints: { visual: "⚖️", mono: "⚖️", native: "justo" } }
+- { lemma: verschieden, pos: adj, hints: { visual: "🔴🟢🔵", mono: "🔴🟢🔵 = anders, nicht gleich", native: "diferente(s)" } }
+- { lemma: fangen, pos: verb, conj: strong, forms: [fängst, fängt, { f: gefangen, g: [perfekt_haben] }, { f: fing, g: [praeteritum] }], hints: { visual: "🤾", mono: "🤾", native: "pegar (no ar)" } }
+- { lemma: anfangen, pos: verb, separable: { prefix: an, base: fangen }, forms: [angefangen, anzufangen], hints: { visual: "🏁", mono: "🏁 = beginnen", native: "começar" } }
+- { lemma: annehmen, pos: verb, separable: { prefix: an, base: nehmen }, forms: [angenommen, anzunehmen, annehme, annimmt], hints: { visual: "🤝✅", mono: "🤝✅", native: "aceitar" } }
+- { lemma: vorstellen, pos: verb, conj: weak, separable: { prefix: vor, base: stellen }, hints: { visual: "🙋📊", mono: "🙋📊", native: "apresentar" } }
+- { lemma: weitermachen, pos: verb, conj: weak, separable: { prefix: weiter, base: machen }, forms: [weitermache, weitermacht], hints: { visual: "➡️➡️", mono: "➡️➡️", native: "continuar" } }
+- { lemma: planen, pos: verb, conj: weak, hints: { visual: "🗓️", mono: "🗓️", native: "planejar" } }
+- { lemma: buchen, pos: verb, conj: weak, hints: { visual: "🎫✅", mono: "🎫", native: "reservar (voo, hotel)" } }
+- { lemma: telefonieren, pos: verb, conj: weak, hints: { visual: "📞", mono: "📞", native: "telefonar" } }
+- { lemma: verschieben, pos: verb, conj: strong, forms: [verschiebst, verschiebt, { f: verschoben, g: [perfekt_haben] }, { f: verschob, g: [praeteritum] }], hints: { visual: "📅➡️📅", mono: "📅➡️📅", native: "adiar" } }
+- { lemma: wechseln, pos: verb, conj: weak, hints: { visual: "🔁", mono: "🔁", native: "trocar, mudar" } }
+- { lemma: zählen, pos: verb, conj: weak, hints: { visual: "🔢", mono: "🔢 eins, zwei, drei …", native: "contar" } }
+- { lemma: überleben, pos: verb, conj: weak, hints: { visual: "💪❤️", mono: "💪", native: "sobreviver" } }
+- { lemma: erfahren, pos: verb, conj: strong, forms: [erfährst, erfährt, { f: erfahren, g: [perfekt_haben] }, { f: erfuhr, g: [praeteritum] }], hints: { visual: "👂💡", mono: "👂💡", native: "ficar sabendo; experiente" } }

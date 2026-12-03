@@ -20,7 +20,7 @@ describe('conjugação automática de verbos fracos', () => {
     expect(weakVerbForms('sammeln').slice(0, 4)).toEqual(['sammle', 'sammelst', 'sammelt', 'gesammelt']);
   });
   it('separável', () => {
-    expect(weakVerbForms('aufmachen', { prefix: 'auf', base: 'machen' })).toEqual(['aufgemacht', 'aufzumachen']);
+    expect(weakVerbForms('aufmachen', { prefix: 'auf', base: 'machen' })).toEqual(['aufgemacht', 'aufzumachen', 'aufmache', 'aufmachst', 'aufmacht', 'aufmachte', 'aufmachten']);
   });
   it('rechnen e öffnen', () => {
     expect(weakVerbForms('öffnen').slice(0, 3)).toEqual(['öffne', 'öffnest', 'öffnet']);
@@ -30,5 +30,14 @@ describe('conjugação automática de verbos fracos', () => {
 describe('consoantes duplas', () => {
   it('stimmen não leva -e-', () => {
     expect(weakVerbForms('stimmen').slice(0, 3)).toEqual(['stimme', 'stimmst', 'stimmt']);
+  });
+});
+
+describe('-ern', () => {
+  it('verbessern', () => {
+    expect(weakVerbForms('verbessern').slice(0, 4)).toEqual(['verbessere', 'verbesserst', 'verbessert', 'verbessert']);
+  });
+  it('vorbereiten (separável sobre verbo com be-)', () => {
+    expect(weakVerbForms('vorbereiten', { prefix: 'vor', base: 'bereiten' })).toEqual(['vorbereitet', 'vorzubereiten', 'vorbereite', 'vorbereitest', 'vorbereitet', 'vorbereitete', 'vorbereiteten']);
   });
 });

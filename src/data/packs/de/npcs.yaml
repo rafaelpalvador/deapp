@@ -58,3 +58,6 @@
   name: Herr Schulze
   voice: m
   persona: "Proprietário idoso, 75 anos, mora no térreo. Simpático e um pouco surdo; responde sobre tamanho, aluguel, despesas, andar, elevador e lavanderia."
+- id: leiterin
+  name: Frau Brandt
+  persona: "Diretora da escola de idiomas, 55 anos, exigente mas justa. Oferece à Ana a coordenação de um projeto; fala de objetivos, responsabilidade, horas extras e férias, e espera uma decisão clara."

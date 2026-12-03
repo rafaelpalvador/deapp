@@ -36,8 +36,12 @@ export function weakVerbForms(lemma: string, sep?: { prefix: string; base: strin
   const t = needsE ? 'et' : 't';
   const sibilant = /(s|ß|z|x)$/.test(stem);
   const part = (ie || INSEPARABLE.test(inf) ? '' : 'ge') + stem + t;
-  if (sep) return [sep.prefix + part, `${sep.prefix}zu${inf}`];
-  const ich = elEr ? stem.replace(/e([lr])$/, '$1') + 'e' : stem + 'e';
+  if (sep) {
+    // formas juntas, usadas em oração subordinada ("…, dass er das Projekt vorstellt")
+    const [ich, du, er, , pret, pretN] = weakVerbForms(inf);
+    return [sep.prefix + part, `${sep.prefix}zu${inf}`, ...[ich, du, er, pret, pretN].map((f) => sep.prefix + f)];
+  }
+  const ich = /eln$/.test(inf) ? stem.replace(/el$/, 'l') + 'e' : stem + 'e'; // sammle, aber verbessere
   const pret = stem + (needsE ? 'ete' : 'te');
   return [
     ich, stem + (sibilant ? 't' : needsE ? 'est' : 'st'), stem + t,
