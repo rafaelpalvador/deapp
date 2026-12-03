@@ -126,7 +126,7 @@
   forms: [habe, hast, hat, habt, { f: gehabt, g: [perfekt_haben] }, { f: hatte, g: [praeteritum_sein_haben] }, { f: hattest, g: [praeteritum_sein_haben] }, { f: hatten, g: [praeteritum_sein_haben] }, { f: hattet, g: [praeteritum_sein_haben] }, { f: hätte, g: [konjunktiv2] }, { f: hättest, g: [konjunktiv2] }, { f: hätten, g: [konjunktiv2] }, hab]
   hints: { visual: "🤲🔑", mono: "🤲🔑 Ich habe einen Schlüssel.", native: "ter" }
 - { lemma: es gibt, pos: chunk, pattern: [es, gibt], variants: [[gibt, es]], hints: { visual: "👉📦", mono: "🏪 Es gibt hier Brot und Käse.", native: "há, tem (existe)" } }
-- { lemma: Herr, pos: noun, gender: m, plural: Herren, forms: [Herrn], auto: false, hints: { visual: "👨‍🦱", mono: "👩 Frau @Weber, 👨‍🦱 Herr @Kaya", native: "senhor (Sr.)" } }
+- { lemma: Herr, pos: noun, gender: m, plural: Herren, forms: [Herrn, Herren], auto: false, hints: { visual: "👨‍🦱", mono: "👩 Frau @Weber, 👨‍🦱 Herr @Kaya", native: "senhor (Sr.)" } }
 - { lemma: Brot, pos: noun, gender: n, plural: Brote, hints: { visual: "🍞", mono: "🍞 das Brot", native: "pão" } }
 - { lemma: Käse, pos: noun, gender: m, hints: { visual: "🧀", mono: "🧀 der Käse", native: "queijo" } }
 - { lemma: Ei, pos: noun, gender: n, plural: Eier, hints: { visual: "🥚", mono: "🥚 ein Ei, 🥚🥚🥚 Eier", native: "ovo" } }
@@ -1180,7 +1180,7 @@
 - { lemma: bevor, pos: conj, hints: { visual: "⏪", mono: "⏪ Ich trinke Kaffee, bevor ich zur Arbeit gehe.", native: "antes de (que)" } }
 - { lemma: während, pos: conj, hints: { visual: "⏸️↔️", mono: "⏸️ Ich höre Musik, während ich koche.", native: "enquanto, durante" } }
 - { lemma: Polizei, pos: noun, gender: f, cognate_en: true, hints: { visual: "🚓", mono: "🚓", native: "polícia" } }
-- { lemma: Polizist, pos: noun, gender: m, auto: false, forms: [Polizist, Polizisten], hints: { visual: "👮", mono: "👮 Er arbeitet bei der Polizei.", native: "policial" } }
+- { lemma: Polizist, pos: noun, gender: m, auto: false, forms: [Polizist, Polizisten, Polizistin, Polizistinnen], hints: { visual: "👮", mono: "👮 Er arbeitet bei der Polizei.", native: "policial" } }
 - { lemma: Geschichte, pos: noun, gender: f, plural: Geschichten, hints: { visual: "📖", mono: "📖 Ich erzähle dir, was passiert ist: Das ist eine lange Geschichte.", native: "história" } }
 - { lemma: Grund, pos: noun, gender: m, plural: Gründe, hints: { visual: "❓➡️💡", mono: "❓ Warum? Was ist der Grund?", native: "motivo, razão" } }
 - { lemma: Sorge, pos: noun, gender: f, plural: Sorgen, hints: { visual: "😟", mono: "😟 Ich denke immer an das Problem: Ich mache mir Sorgen.", native: "preocupação" } }
@@ -2282,3 +2282,87 @@
 - { lemma: fressen, pos: verb, conj: strong, forms: [frisst, { f: gefressen, g: [perfekt_haben] }, { f: fraß, g: [praeteritum] }], hints: { visual: "🐄🌱", mono: "🐄🌱", native: "comer (animais)" } }
 - { lemma: kühl, pos: adj, hints: { visual: "🌬️", mono: "🌬️ = ein bisschen kalt", native: "fresco, frio" } }
 - { lemma: klug, pos: adj, hints: { visual: "🧠✨", mono: "🧠✨", native: "inteligente, sensato" } }
+
+# --- Kapitel 38 (Der Drehtag)
+- { lemma: Szene, pos: noun, gender: f, plural: Szenen, cognate_en: true, hints: { visual: "🎬", mono: "🎬", native: "cena" } }
+- { lemma: Schauspieler, pos: noun, gender: m, plural: Schauspieler, forms: [Schauspielerin, Schauspielerinnen], hints: { visual: "🎭", mono: "🎭", native: "ator" } }
+- { lemma: Regisseur, pos: noun, gender: m, plural: Regisseure, forms: [Regisseurin], hints: { visual: "🎬🗣️", mono: "🎬🗣️", native: "diretor (de cinema/teatro)" } }
+- { lemma: Bühne, pos: noun, gender: f, plural: Bühnen, hints: { visual: "🎭🪵", mono: "🎭🪵", native: "palco" } }
+- { lemma: Publikum, pos: noun, gender: n, hints: { visual: "👥👏", mono: "👥👏", native: "público, plateia" } }
+- { lemma: Star, pos: noun, gender: m, plural: Stars, cognate_en: true, hints: { visual: "🌟🎬", mono: "🌟🎬", native: "estrela, astro" } }
+- { lemma: Theater, pos: noun, gender: n, plural: Theater, cognate_en: true, hints: { visual: "🎭🏛️", mono: "🎭🏛️", native: "teatro" } }
+- { lemma: Show, pos: noun, gender: f, plural: Shows, cognate_en: true, hints: { visual: "📺🎤", mono: "📺🎤", native: "show, programa" } }
+- { lemma: Sendung, pos: noun, gender: f, plural: Sendungen, hints: { visual: "📺", mono: "📺", native: "programa (de TV/rádio)" } }
+- { lemma: Kunst, pos: noun, gender: f, plural: Künste, hints: { visual: "🎨", mono: "🎨", native: "arte" } }
+- { lemma: Kostüm, pos: noun, gender: n, plural: Kostüme, hints: { visual: "👗🎭", mono: "👗🎭", native: "figurino, fantasia" } }
+- { lemma: Maske, pos: noun, gender: f, plural: Masken, hints: { visual: "🎭💄", mono: "🎭💄", native: "máscara; maquiagem (no set)" } }
+- { lemma: Probe, pos: noun, gender: f, plural: Proben, hints: { visual: "🎭🔁", mono: "🎭🔁", native: "ensaio; prova" } }
+- { lemma: Drehtag, pos: noun, gender: m, plural: Drehtage, hints: { visual: "🎥📅", mono: "🎥📅", native: "dia de filmagem" } }
+- { lemma: Autogramm, pos: noun, gender: n, plural: Autogramme, hints: { visual: "✍️🌟", mono: "✍️🌟", native: "autógrafo" } }
+- { lemma: Fan, pos: noun, gender: m, plural: Fans, cognate_en: true, hints: { visual: "😍📣", mono: "😍📣", native: "fã" } }
+- { lemma: Applaus, pos: noun, gender: m, hints: { visual: "👏👏", mono: "👏👏", native: "aplauso" } }
+- { lemma: klatschen, pos: verb, conj: weak, hints: { visual: "👏", mono: "👏", native: "bater palmas" } }
+- { lemma: Premiere, pos: noun, gender: f, plural: Premieren, hints: { visual: "🎬🎉", mono: "🎬🎉", native: "estreia" } }
+- { lemma: Mikrofon, pos: noun, gender: n, plural: Mikrofone, cognate_en: true, hints: { visual: "🎤", mono: "🎤", native: "microfone" } }
+- { lemma: Ton, pos: noun, gender: m, plural: Töne, hints: { visual: "🔊", mono: "🔊", native: "som, tom" } }
+- { lemma: Effekt, pos: noun, gender: m, plural: Effekte, cognate_en: true, hints: { visual: "✨💥", mono: "✨💥", native: "efeito" } }
+- { lemma: Explosion, pos: noun, gender: f, plural: Explosionen, cognate_en: true, hints: { visual: "💥", mono: "💥", native: "explosão" } }
+- { lemma: Bombe, pos: noun, gender: f, plural: Bomben, hints: { visual: "💣", mono: "💣", native: "bomba" } }
+- { lemma: Aufnahme, pos: noun, gender: f, plural: Aufnahmen, hints: { visual: "🎥🔴", mono: "🎥🔴", native: "gravação, tomada" } }
+- { lemma: aufnehmen, pos: verb, auto: false, separable: { prefix: auf, base: nehmen }, forms: [aufnehmen, aufgenommen, aufzunehmen, aufnimmt, aufnahm, aufnahmen], hints: { visual: "🎥🔴", mono: "🎥🔴", native: "gravar; acolher" } }
+- { lemma: Zeitpunkt, pos: noun, gender: m, plural: Zeitpunkte, hints: { visual: "🕐📍", mono: "🕐📍", native: "momento (certo)" } }
+- { lemma: Wut, pos: noun, gender: f, hints: { visual: "😡", mono: "😡", native: "raiva" } }
+- { lemma: Stimmung, pos: noun, gender: f, plural: Stimmungen, hints: { visual: "🙂☁️", mono: "🙂☁️", native: "clima, humor, ambiente" } }
+- { lemma: genießen, pos: verb, conj: strong, forms: [genießt, { f: genossen, g: [perfekt_haben] }, { f: genoss, g: [praeteritum] }], hints: { visual: "😌☕", mono: "😌☕", native: "aproveitar, curtir" } }
+- { lemma: ungeduldig, pos: adj, hints: { visual: "⏳😤", mono: "⏳😤", native: "impaciente" } }
+- { lemma: wiederholen, pos: verb, auto: false, forms: [wiederholen, wiederhole, wiederholst, wiederholt, wiederholte, wiederholten], hints: { visual: "🔁", mono: "🔁 = noch einmal machen", native: "repetir" } }
+- { lemma: Statist, pos: noun, gender: m, plural: Statisten, forms: [Statistin], hints: { visual: "🧍🎬", mono: "🧍🎬", native: "figurante" } }
+- { lemma: Drehbuch, pos: noun, gender: n, plural: Drehbücher, hints: { visual: "📜🎬", mono: "📜🎬", native: "roteiro" } }
+- { lemma: Zuschauer, pos: noun, gender: m, plural: Zuschauer, forms: [Zuschauerin], hints: { visual: "👀📺", mono: "👀📺", native: "espectador" } }
+- { lemma: Wohnwagen, pos: noun, gender: m, plural: Wohnwagen, hints: { visual: "🚐", mono: "🚐", native: "trailer, motorhome" } }
+- { lemma: Schminke, pos: noun, gender: f, hints: { visual: "💄", mono: "💄", native: "maquiagem" } }
+- { lemma: schminken, pos: verb, conj: weak, hints: { visual: "💄🪞", mono: "💄🪞", native: "maquiar" } }
+- { lemma: Perücke, pos: noun, gender: f, plural: Perücken, hints: { visual: "👱‍♀️🎭", mono: "👱‍♀️🎭", native: "peruca" } }
+- { lemma: Bart, pos: noun, gender: m, plural: Bärte, hints: { visual: "🧔", mono: "🧔", native: "barba" } }
+- { lemma: Mütze, pos: noun, gender: f, plural: Mützen, hints: { visual: "🧢", mono: "🧢", native: "gorro, boné" } }
+- { lemma: Uniform, pos: noun, gender: f, plural: Uniformen, cognate_en: true, hints: { visual: "👮👔", mono: "👮👔", native: "uniforme" } }
+- { lemma: Assistent, pos: noun, gender: m, plural: Assistenten, forms: [Assistentin], hints: { visual: "📋🙋", mono: "📋🙋", native: "assistente" } }
+- { lemma: auswendig, pos: adv, hints: { visual: "🧠📜", mono: "🧠📜", native: "de cor" } }
+- { lemma: Humor, pos: noun, gender: m, cognate_en: true, hints: { visual: "😄", mono: "😄", native: "humor" } }
+- { lemma: irre, pos: adj, hints: { visual: "🤪", mono: "🤪 = verrückt", native: "louco; incrível" } }
+- { lemma: wahnsinnig, pos: adj, hints: { visual: "🤯", mono: "🤯 = sehr, sehr", native: "louco; extremamente" } }
+- { lemma: super, pos: adv, hints: { visual: "👍👍", mono: "👍👍 = sehr gut", native: "ótimo, super" } }
+- { lemma: genial, pos: adj, hints: { visual: "💡🌟", mono: "💡🌟", native: "genial" } }
+- { lemma: fantastisch, pos: adj, cognate_en: true, hints: { visual: "🤩", mono: "🤩", native: "fantástico" } }
+- { lemma: Neid, pos: noun, gender: m, hints: { visual: "😒💚", mono: "😒💚", native: "inveja" } }
+- { lemma: neidisch, pos: adj, hints: { visual: "😒💚", mono: "😒💚", native: "invejoso, com inveja" } }
+- { lemma: Ruhm, pos: noun, gender: m, hints: { visual: "🌟🏆", mono: "🌟🏆", native: "fama, glória" } }
+- { lemma: Interview, pos: noun, gender: n, plural: Interviews, cognate_en: true, hints: { visual: "🎤🗣️", mono: "🎤🗣️", native: "entrevista" } }
+- { lemma: Journalist, pos: noun, gender: m, plural: Journalisten, forms: [Journalistin], hints: { visual: "📰🎤", mono: "📰🎤", native: "jornalista" } }
+- { lemma: fotografieren, pos: verb, conj: weak, hints: { visual: "📸", mono: "📸", native: "fotografar" } }
+- { lemma: Kleidung, pos: noun, gender: f, hints: { visual: "👕👖", mono: "👕👖", native: "roupa(s)" } }
+- { lemma: Hemd, pos: noun, gender: n, plural: Hemden, hints: { visual: "👔", mono: "👔", native: "camisa" } }
+- { lemma: Eingang, pos: noun, gender: m, plural: Eingänge, hints: { visual: "🚪➡️", mono: "🚪➡️", native: "entrada" } }
+- { lemma: Ausgang, pos: noun, gender: m, plural: Ausgänge, hints: { visual: "🚪⬅️", mono: "🚪⬅️", native: "saída" } }
+- { lemma: Halle, pos: noun, gender: f, plural: Hallen, hints: { visual: "🏟️", mono: "🏟️", native: "salão, galpão" } }
+- { lemma: Saal, pos: noun, gender: m, plural: Säle, hints: { visual: "🏛️🪑", mono: "🏛️🪑", native: "sala grande, salão" } }
+- { lemma: beeilen, pos: verb, conj: weak, hints: { visual: "🏃💨", mono: "🏃💨 = schnell machen", native: "apressar-se" } }
+- { lemma: Klappe, pos: noun, gender: f, plural: Klappen, hints: { visual: "🎬", mono: "🎬", native: "claquete; tampa; (gíria) boca" } }
+- { lemma: Mist, pos: noun, gender: m, hints: { visual: "💩😖", mono: "💩😖", native: "droga! porcaria" } }
+- { lemma: Dame, pos: noun, gender: f, plural: Damen, hints: { visual: "👩‍🦳🎩", mono: "👩‍🦳🎩 = Frau", native: "senhora, dama" } }
+- { lemma: Stirn, pos: noun, gender: f, hints: { visual: "🙂⬆️", mono: "🙂⬆️", native: "testa" } }
+- { lemma: stolpern, pos: verb, conj: weak, hints: { visual: "🦶💥", mono: "🦶💥", native: "tropeçar" } }
+- { lemma: Hauptrolle, pos: noun, gender: f, plural: Hauptrollen, hints: { visual: "🌟🎭", mono: "🌟🎭", native: "papel principal" } }
+- { lemma: Scheinwerfer, pos: noun, gender: m, plural: Scheinwerfer, hints: { visual: "💡🎬", mono: "💡🎬", native: "refletor, holofote; farol" } }
+- { lemma: Kabel, pos: noun, gender: n, plural: Kabel, hints: { visual: "🔌", mono: "🔌", native: "cabo, fio" } }
+- { lemma: Lippe, pos: noun, gender: f, plural: Lippen, hints: { visual: "👄", mono: "👄", native: "lábio" } }
+- { lemma: Gegenteil, pos: noun, gender: n, hints: { visual: "↔️", mono: "↔️ groß ↔ klein", native: "contrário, oposto" } }
+- { lemma: überlegen, pos: verb, conj: weak, hints: { visual: "🤔", mono: "🤔 = nachdenken", native: "pensar bem, refletir" } }
+- { lemma: gegenseitig, pos: adj, hints: { visual: "🔄🤝", mono: "🔄🤝", native: "mútuo, um ao outro" } }
+- { lemma: ebenso, pos: adv, hints: { visual: "🟰", mono: "🟰", native: "do mesmo modo, igualmente" } }
+- { lemma: Hintergrund, pos: noun, gender: m, plural: Hintergründe, hints: { visual: "🖼️⬅️", mono: "🖼️⬅️", native: "fundo, segundo plano" } }
+- { lemma: Leinwand, pos: noun, gender: f, plural: Leinwände, hints: { visual: "🎞️⬜", mono: "🎞️⬜", native: "tela (de cinema)" } }
+- { lemma: Hose, pos: noun, gender: f, plural: Hosen, hints: { visual: "👖", mono: "👖", native: "calça" } }
+- { lemma: Rauch, pos: noun, gender: m, hints: { visual: "💨🔥", mono: "💨🔥", native: "fumaça" } }
+- { lemma: flüstern, pos: verb, conj: weak, hints: { visual: "🤫🗣️", mono: "🤫🗣️ = ganz leise sprechen", native: "sussurrar" } }
+- { lemma: fünfzig, pos: num, hints: { visual: "5️⃣0️⃣", mono: "50", native: "cinquenta" } }

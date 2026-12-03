@@ -76,3 +76,6 @@
   name: Herr Petzold
   voice: m
   persona: "Agricultor da Suíça Saxônica, 65 anos, barba grisalha, calmo e prático. Conhece cada trilha da região. Faz perguntas curtas e objetivas (onde, quantos, ferido?) e age rápido; respeita a natureza e dá bronca carinhosa em quem ignora avisos de tempestade."
+- id: schauspielerin
+  name: Katrin Berger
+  persona: "Atriz famosa, 48 anos, faz a comissária do Tatort há dez anos. Simpática, bem-humorada e sem estrelismo; começou no teatro e adora falar de palco, público e do trabalho invisível da equipe. Ri dos erros dos figurantes."
