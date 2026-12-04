@@ -722,7 +722,9 @@ Novos NPCs (`npcs.yaml`): Frau Krüger, Herr Vogel, Frau Lindner, Herr Schmidt (
 
 ---
 
-## 18. Arco B2: "Zwei Jahre in Leipzig" (planejamento)
+## 18. Arco B2: "Zu Hause in Leipzig" (planejamento)
+
+> O plano abaixo cobre os capítulos 21–24. O arco cresceu até o capítulo 56 e passou a cobrir seis anos de Ana em Leipzig (até a prova B2, o casamento e a viagem a Recife); por isso o subtítulo na tela inicial mudou de *Zwei Jahre in Leipzig* para *Zu Hause in Leipzig*.
 
 No segundo ano, Ana trabalha como tradutora na escola Lingua, visita o Brasil no verão e se prepara para a prova B2. O B2 segue `CEFR.B2`: até 40 lemas novos por capítulo, cobertura ≥ 97%, orações de até 30 palavras, missões de 8 a 14 turnos, sem dicas iniciais. Com cobertura de 97%, cada caminho precisa de cerca de 1.000 palavras para 25–30 lemas novos.
 

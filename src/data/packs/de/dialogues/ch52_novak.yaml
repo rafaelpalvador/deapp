@@ -20,7 +20,7 @@ nodes:
   woerter:
     npc: "Nein, das ist österreichisches Hochdeutsch. Wir sagen Semmel für Brötchen, Marille für Aprikose und Palatschinken für Pfannkuchen."
     options:
-      - { say: "Das ist schön! Ich lerne gern neue Wörter.", next: ende }
+      - { say: "Das ist schön! Ich bin glücklich, wenn ich neue Wörter lerne.", next: ende }
       - { say: "Und der Dialekt ist noch ganz anders, oder?", next: ende }
   ende:
     npc: "Genau. Deutsch ist eine große Familie mit vielen Kindern. Viel Spaß in @Wien!"

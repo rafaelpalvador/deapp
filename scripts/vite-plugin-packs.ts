@@ -29,7 +29,9 @@ export function packsPlugin(root = 'src/data/packs'): Plugin {
         out[pack.id] = pack;
         this.addWatchFile(resolve(dir));
       }
-      return `export default ${JSON.stringify(out)};`;
+      // JSON.parse de uma string é bem mais rápido de analisar que um objeto literal
+      // deste tamanho (~12 MB): o app abre mais depressa no celular.
+      return `export default JSON.parse(${JSON.stringify(JSON.stringify(out))});`;
     },
     handleHotUpdate(ctx) {
       if (ctx.file.includes(resolve(root)) && ctx.file.endsWith('.yaml')) {

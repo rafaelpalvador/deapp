@@ -6,7 +6,7 @@ nodes:
     npc: "Frau @Ana! Sie haben heute als Zeugin ausgesagt. Wie war es für Sie?"
     options:
       - { say: "Ich war sehr nervös. Der Verteidiger hat viele Fragen gestellt.", next: verteidiger }
-      - { say: "Schwer. Aber ich habe nur gesagt, was ich gesehen habe.", next: verteidiger }
+      - { say: "Schwer. Aber vor Gericht habe ich nur gesagt, was ich gesehen habe.", next: verteidiger }
   verteidiger:
     npc: "Sie waren ehrlich und korrekt. Das ist das Wichtigste vor Gericht. Kennen Sie das Urteil schon?"
     options:

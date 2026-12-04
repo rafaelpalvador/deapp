@@ -20,7 +20,7 @@ nodes:
   zweifel:
     npc: "Und wie haben Sie gemerkt, dass es ein Betrug ist?"
     options:
-      - { say: "Ich habe den echten Enkel auf seiner eigenen Nummer angerufen.", next: ende }
+      - { say: "Ich habe den echten Enkel angerufen. Dann haben wir die Polizei gerufen.", next: ende }
       - { say: "Ich hatte eine Meldung in der Zeitung gelesen. Dann habe ich den echten Enkel angerufen.", next: ende }
   ende:
     npc: "Sehr klug. Sie haben genau richtig gehandelt. Mit Ihrer Hilfe stellen wir dem Boten eine Falle."
