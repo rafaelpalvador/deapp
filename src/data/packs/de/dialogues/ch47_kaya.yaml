@@ -15,7 +15,7 @@ nodes:
   mia:
     npc: "Ja. Und @Mia ist mitten in der Pubertät. Ich weiß nicht, wie sie damit umgeht."
     options:
-      - { say: "Sie braucht jetzt viel Rücksicht. Und Eltern, die nicht vor ihr streiten.", next: hilfe }
+      - { say: "Ihre Tochter braucht jetzt viel Rücksicht. Und Eltern, die nicht vor ihr streiten.", next: hilfe }
       - { say: "Vielleicht hilft ein Therapeut, für die ganze Familie.", next: hilfe }
   hilfe:
     npc: "Sie haben recht. Wir müssen einen Kompromiss finden. Für @Mia."

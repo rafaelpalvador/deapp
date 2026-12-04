@@ -10,7 +10,7 @@ nodes:
   warum:
     npc: "Als Arzt sehe ich jeden Tag, was falsch läuft. Ich will nicht nur reden, ich will etwas ändern."
     options:
-      - { say: "Was steht in Ihrem Programm?", next: programm }
+      - { say: "Was steht in Ihrem Programm? Etwas für Bildung oder Wohnungen?", next: programm }
       - { say: "Was wollen Sie für den Stadtteil tun?", next: programm }
   programm:
     npc: "Mehr bezahlbare Wohnungen gegen die Wohnungsnot, mehr Plätze in der Kita und mehr Radwege."

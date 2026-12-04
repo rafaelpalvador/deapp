@@ -20,7 +20,7 @@ nodes:
   lieber:
     npc: "Im Theater bekommt man den Applaus sofort. Beim Film sehen dich Millionen. Jedes hat seine Kunst. Und wie finden Sie den Drehtag?"
     options:
-      - { say: "Fantastisch! Aber sieben Aufnahmen für eine Szene, das ist viel Arbeit.", next: ende }
+      - { say: "Fantastisch! Ich habe nur Kaffee gebracht, aber sieben Aufnahmen für eine Szene, das ist viel Arbeit.", next: ende }
       - { say: "Sehr spannend. Ich habe gesehen, wie viele Menschen hinter einem Film stehen.", next: ende }
   ende:
     npc: "Genau. Hinter jedem Star stehen hundert Menschen. Heute sind Sie einer von ihnen!"

@@ -16,7 +16,7 @@ const ARCS: Partial<Record<Cefr, string>> = {
   A1: 'Fünf Tage in Leipzig',
   A2: 'Drei Monate in Leipzig',
   B1: 'Ein Jahr in Leipzig',
-  B2: 'Zwei Jahre in Leipzig',
+  B2: 'Zu Hause in Leipzig',
 };
 
 export function Home({ onOpen, onMission, onStats, onSettings, onReview }: Props) {
