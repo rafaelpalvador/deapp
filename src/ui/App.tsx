@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import { App as CapApp } from '@capacitor/app';
 import { Capacitor } from '@capacitor/core';
 import { GameProvider, useGame } from './game';
-import { Home } from './Home';
 import { Logo } from './Icons';
 import { knownAfter } from '../engine';
 import { Micro, MICRO_COOLDOWN, MICRO_MIN_QUEUE, microQueue } from './Micro';
@@ -11,9 +10,16 @@ import { Reader } from './Reader';
 import { Review } from './Review';
 import { Settings } from './Settings';
 import { Stats } from './Stats';
+import { Practice } from './Practice';
+import { Story } from './Story';
+import { TabBar, type Tab } from './Tabs';
+import { Today } from './Today';
+import { useDaily } from './useDaily';
+import { You } from './You';
+import type { Chapter } from '../engine';
 
 type Screen =
-  | { name: 'home' }
+  | { name: 'home'; tab: Tab }
   | { name: 'reader'; chapterId: string }
   | { name: 'mission'; chapterId: string }
   | { name: 'micro'; chapterId: string }
@@ -29,7 +35,11 @@ export function App() {
 
 function Router() {
   const game = useGame();
-  const [screen, setScreen] = useState<Screen>({ name: 'home' });
+  const [screen, setScreen] = useState<Screen>({ name: 'home', tab: 'today' });
+  const daily = useDaily();
+  /** Aba para onde voltar ao sair de uma tela. */
+  const lastTab = useRef<Tab>('today');
+  if (screen.name === 'home') lastTab.current = screen.tab;
   const screenRef = useRef(screen);
   screenRef.current = screen;
 
@@ -37,8 +47,10 @@ function Router() {
   useEffect(() => {
     if (!Capacitor.isNativePlatform()) return;
     const handle = CapApp.addListener('backButton', () => {
-      if (screenRef.current.name === 'home') void CapApp.exitApp();
-      else setScreen({ name: 'home' });
+      const cur = screenRef.current;
+      if (cur.name === 'home' && cur.tab === 'today') void CapApp.exitApp();
+      else if (cur.name === 'home') setScreen({ name: 'home', tab: 'today' });
+      else setScreen({ name: 'home', tab: lastTab.current });
     });
     return () => void handle.then((h) => h.remove());
   }, []);
@@ -51,7 +63,16 @@ function Router() {
     );
   }
 
-  const home = () => setScreen({ name: 'home' });
+  const home = () => setScreen({ name: 'home', tab: lastTab.current });
+  const open = (ch: Chapter) => {
+    // microcena de reciclagem antes de começar um capítulo novo (SPEC §10)
+    const fresh = ch.index > 0 && !game.isCompleted(ch) && game.progress.current?.chapterId !== ch.id;
+    const cooled = Date.now() - (game.settings.microLast ?? 0) > MICRO_COOLDOWN;
+    const queue = fresh && cooled ? microQueue(game.memories.values(), knownAfter(game.pack, ch.index - 1, game.profile)) : [];
+    setScreen(queue.length >= MICRO_MIN_QUEUE ? { name: 'micro', chapterId: ch.id } : { name: 'reader', chapterId: ch.id });
+  };
+  const mission = (ch: Chapter) => setScreen({ name: 'mission', chapterId: ch.id });
+  const review = () => setScreen({ name: 'review' });
   switch (screen.name) {
     case 'reader': {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
@@ -71,21 +92,23 @@ function Router() {
       return <Settings onBack={home} />;
     case 'review':
       return <Review onBack={home} />;
-    default:
+    default: {
+      const tab = screen.tab;
+      const setTab = (t: Tab) => {
+        setScreen({ name: 'home', tab: t });
+        window.scrollTo(0, 0);
+      };
       return (
-        <Home
-          onOpen={(ch) => {
-            // microcena de reciclagem antes de começar um capítulo novo (SPEC §10)
-            const fresh = ch.index > 0 && !game.isCompleted(ch) && game.progress.current?.chapterId !== ch.id;
-            const cooled = Date.now() - (game.settings.microLast ?? 0) > MICRO_COOLDOWN;
-            const queue = fresh && cooled ? microQueue(game.memories.values(), knownAfter(game.pack, ch.index - 1, game.profile)) : [];
-            setScreen(queue.length >= MICRO_MIN_QUEUE ? { name: 'micro', chapterId: ch.id } : { name: 'reader', chapterId: ch.id });
-          }}
-          onMission={(ch) => setScreen({ name: 'mission', chapterId: ch.id })}
-          onStats={() => setScreen({ name: 'stats' })}
-          onSettings={() => setScreen({ name: 'settings' })}
-          onReview={() => setScreen({ name: 'review' })}
-        />
+        <>
+          {tab === 'today' && <Today onOpen={open} onMission={mission} onReview={review} />}
+          {tab === 'story' && <Story onOpen={open} onMission={mission} />}
+          {tab === 'practice' && (
+            <Practice onReview={review} onMission={mission} onMicro={(ch) => setScreen({ name: 'micro', chapterId: ch.id })} />
+          )}
+          {tab === 'you' && <You onStats={() => setScreen({ name: 'stats' })} onSettings={() => setScreen({ name: 'settings' })} />}
+          <TabBar tab={tab} onTab={setTab} badge={{ today: daily.plan.steps.length > 0 && !daily.plan.complete && tab !== 'today' }} />
+        </>
       );
+    }
   }
 }

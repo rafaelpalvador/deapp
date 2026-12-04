@@ -10,5 +10,7 @@ export default defineConfig({
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],
+    // os testes que compilam e lintam o pacote inteiro passam de 5 s em máquina carregada
+    testTimeout: 20000,
   },
 });

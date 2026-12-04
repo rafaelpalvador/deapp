@@ -16,3 +16,4 @@ export * from './progress/review';
 export * from './progress/reading';
 export * from './mission/mission';
 export * from './progress/metrics';
+export * from './progress/daily';

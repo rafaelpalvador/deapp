@@ -32,7 +32,7 @@ export interface LogRow {
   ts: number;
   pack: string;
   chapter: string;
-  type: 'hint' | 'scene_done' | 'chapter_done' | 'mission_done' | 'snapshot';
+  type: 'hint' | 'scene_done' | 'chapter_done' | 'mission_done' | 'snapshot' | 'review';
   lemma?: string;
   level?: number;
   ctx?: string;

@@ -1,7 +1,7 @@
 import { deriveState, recycleQueue, retention, stateCounts, type LexState } from '../engine';
 import { useGame } from './game';
 import { IconBack } from './Icons';
-import { STATE_STYLE, StateBar } from './Home';
+import { STATE_STYLE, StateBar } from './StateBar';
 import { Metrics } from './Metrics';
 
 export function Stats({ onBack }: { onBack(): void }) {

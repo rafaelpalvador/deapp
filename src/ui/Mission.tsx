@@ -418,7 +418,7 @@ export function Mission({ chapter, onExit }: Props) {
 
           <div className="mt-auto grid grid-cols-2 gap-2.5 pt-2">
             <button className="btn-ghost" onClick={restart}>Tentar de novo</button>
-            <button className="btn-primary" onClick={onExit}>Voltar ao início</button>
+            <button className="btn-primary" onClick={onExit}>Voltar</button>
           </div>
         </main>
       </div>

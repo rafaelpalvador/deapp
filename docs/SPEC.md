@@ -634,6 +634,29 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - Testes: toda cena gera SVG válido e estável; todo cenário funciona em qualquer hora/clima; as correções só usam chaves e tokens válidos.
 - Leitor: o botão flutuante "Ouvir tudo" não cobre mais o botão "Weiter" no fim da cena.
 
+### Fase 25: Abas e sessão diária guiada
+
+Início do redesign "Wortweg 2.0". O conteúdo já era forte; faltava o ciclo diário em volta dele (prática espaçada e intercalada, constância, metas visíveis).
+
+- **Quatro abas** fixas embaixo: **Hoje**, **História**, **Praticar**, **Você**. Voltar de uma tela leva à aba de origem; no Android, o botão voltar leva a Hoje e, de Hoje, fecha o app.
+- **Hoje**: a sessão do dia, montada pelo motor (`engine/progress/daily.ts`, puro): 1) revisar os cartões vencidos (até a meta), 2) ler cenas da história (meta de cenas), 3) conversar se houver missão pendente de um capítulo recente (até 3 capítulos para trás). O que já foi feito no dia conta; a meta não encolhe no meio do dia. Anel com o progresso ponderado pelo tempo estimado de cada etapa, semana de segunda a domingo com os dias estudados e sequência de dias. Um botão só: "Começar"/"Continuar sessão" leva à primeira etapa pendente.
+- **História**: capa ilustrada de cada capítulo (primeira ilustração do caminho, desenhada só quando entra na tela), destaque do próximo capítulo e, nos capítulos lidos, quanto do vocabulário novo já é entendido (estado ≥ deduzido).
+- **Praticar**: revisão, microcena de reciclagem (agora também sob demanda) e a lista de conversas (pendentes primeiro).
+- **Você**: números principais, distribuição dos estados, sequência e dias de estudo, metas diárias ajustáveis (cenas: 1/2/3/5; cartões: 10/20/30/50), estatísticas e ajustes.
+- Telemetria: cada cartão revisado vira um registro `review` no log local; cenas, revisões, missões cumpridas e capítulos concluídos contam como dia de estudo.
+
+### Próximas fases do redesign
+
+| Fase | Entrega | Princípio |
+|---|---|---|
+| 26 | **Revisão ativa**: lacuna em frase do livro (digitar), artigo, plural, ouvir e escrever (ditado), reconhecer pelo áudio; tipos misturados; a nota vem do acerto, não da autoavaliação | evocação ativa, dificuldade desejável, intercalação |
+| 27 | **Leitor 2.0**: gênero em cor discreta (der/die/das), modo "ouvir primeiro" (texto escondido até o fim do áudio), 1–2 perguntas de compreensão em alemão no fim da cena, palavra tocada destacada na ilustração | dupla codificação, escuta antes da leitura, verificação de compreensão |
+| 28 | **Padrões**: cada item de `grammar.yaml` vira um cartão descoberto a partir de frases já lidas (exemplos → regra), com exercícios curtos | aprendizado indutivo, foco na forma dentro do significado |
+| 29 | **Produção**: recontar a cena em voz alta ou por escrito, com correção (IA quando houver; senão, checagem de palavras-chave) e "shadowing" frase a frase | hipótese de output, fala com feedback |
+| 30 | **Metas e simulados**: "consigo…" por capítulo (can-do), simulados de fim de arco nas quatro habilidades (Lesen, Hören, Schreiben, Sprechen) no formato Goethe/telc | metas de domínio, prática de recuperação |
+
+Ideias complementares (sem fase ainda): modo mãos livres (áudio contínuo com pausas para repetir), notificação diária no horário escolhido, "palavra perdida" (cartão do que você traduziu na leitura entra na próxima sessão), diário em alemão de 2–3 frases com correção, coleções por tema (Wortfelder) geradas do léxico, modo noturno.
+
 ---
 
 ## 13. Arco do MVP: "Fünf Tage in Leipzig" (A1)
@@ -662,7 +685,7 @@ Cada capítulo: 3 a 5 cenas, 400 a 600 palavras, ≤ 15 lemas novos, 1 a 2 ponto
 
 ---
 
-Onde ver: tela **Seu progresso** (toque no contador da tela inicial). As métricas vêm da telemetria local (`log` no IndexedDB); os estados do grafo ganham uma foto por dia, gravada ao abrir o app.
+Onde ver: aba **Você** → Estatísticas detalhadas. As métricas vêm da telemetria local (`log` no IndexedDB); os estados do grafo ganham uma foto por dia, gravada ao abrir o app.
 
 ### 14.1 Calibração de `cefr.ts`
 

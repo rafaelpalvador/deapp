@@ -1,5 +1,5 @@
 // Ponte entre as cenas do pacote e o gerador: devolve a imagem pronta (data URL), com cache.
-import type { Scene } from '../engine/types';
+import type { Chapter, Scene } from '../engine/types';
 import { renderSceneArt, svgDataUrl } from './index';
 import { artKey, inferArtSpec } from './infer';
 
@@ -15,4 +15,14 @@ export function sceneArtUrl(scene: Scene): string | null {
     cache.set(key, url);
   }
   return url;
+}
+
+/** Capa do capítulo: a primeira ilustração do caminho (cena inicial primeiro). */
+export function chapterCoverUrl(chapter: Chapter): string | null {
+  const start = chapter.scenes.find((s) => s.id === chapter.start);
+  for (const sc of [...(start ? [start] : []), ...chapter.scenes]) {
+    const url = sceneArtUrl(sc);
+    if (url) return url;
+  }
+  return null;
 }
