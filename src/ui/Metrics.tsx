@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { computeMetrics, type Metrics as M, type Snapshot } from '../engine';
 import { db } from '../storage/db';
 import { PACK_ID, useGame } from './game';
-import { STATE_STYLE } from './Home';
+import { STATE_STYLE } from './StateBar';
 
 const pct = (x: number | null) => (x === null ? '—' : `${Math.round(x * 100)}%`);
 const KEYS = ['seen', 'deduced', 'spoken', 'mastered'] as const;

@@ -72,6 +72,11 @@ button:disabled {
   padding-bottom: calc(var(--sab) + 1.5rem);
 }
 
+/* Telas com a barra de abas embaixo. */
+@utility pad-tabs {
+  padding-bottom: calc(var(--sab) + 6rem);
+}
+
 @utility card {
   @apply rounded-2xl border border-line bg-card shadow-[0_1px_2px_rgba(31,27,22,0.04)];
 }

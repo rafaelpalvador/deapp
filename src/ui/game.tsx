@@ -3,10 +3,11 @@ import packs from 'virtual:packs';
 import {
   applyEvent, lexiconFromPack, newMemory, sceneEvents, stateCounts,
   type Chapter, type CompiledPack, type HintLevel, type ItemMemory, type Lexicon, type MemoryEvent, type Profile,
-  type Scene, type StoryState,
+  type ActivityLog, type ReviewGrade, type Scene, type StoryState,
 } from '../engine';
+import { ACTIVE_TYPES, dayKey } from '../engine';
 import { loadAIConfig, saveAIConfig, type AIConfig } from '../ai/config';
-import { db, type ProgressRow } from '../storage/db';
+import { db, type LogRow, type ProgressRow } from '../storage/db';
 import { setVoiceChoice } from '../voice/tts';
 
 export const PACK_ID = 'de';
@@ -20,7 +21,16 @@ export interface Settings {
   voice?: string;
   /** Última vez que a microcena foi oferecida (lida ou pulada). */
   microLast?: number;
+  /** Meta diária de cenas lidas. */
+  dailyScenes?: number;
+  /** Meta diária de cartões revisados. */
+  dailyReviews?: number;
 }
+
+export const DEFAULT_DAILY_SCENES = 2;
+export const DEFAULT_DAILY_REVIEWS = 20;
+/** Quantos dias de atividade ficam na memória (sequência e semana). */
+const ACTIVITY_DAYS = 60;
 
 const DEFAULT_SETTINGS: Settings = { slow: false, english: true };
 
@@ -33,6 +43,8 @@ interface Game {
   settings: Settings;
   profile: Profile;
   ai: AIConfig | null;
+  /** Atividade recente (cenas, revisões, missões), para a sessão diária. */
+  activity: ActivityLog[];
   isUnlocked(ch: Chapter): boolean;
   isCompleted(ch: Chapter): boolean;
   /** Registra a leitura de uma cena (passagens e dicas) na memória. */
@@ -49,6 +61,8 @@ interface Game {
   /** Fim da missão: registra no log e, se cumprida, no progresso. */
   completeMission(chapter: Chapter, success: boolean, data?: Record<string, number | string>): Promise<void>;
   isMissionDone(ch: Chapter): boolean;
+  /** Registra um cartão revisado (memória + log). */
+  review(lemma: string, grade: ReviewGrade): Promise<void>;
   reload(): Promise<void>;
 }
 
@@ -82,18 +96,22 @@ export function GameProvider({ children }: { children: ReactNode }) {
   const [progress, setProgress] = useState<ProgressRow>(emptyProgress);
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);
   const [ai, setAI] = useState<AIConfig | null>(null);
+  const [activity, setActivity] = useState<ActivityLog[]>([]);
   const memRef = useRef(memories);
   memRef.current = memories;
 
   useEffect(() => setVoiceChoice(settings.voice), [settings.voice]);
 
   const reload = useCallback(async () => {
-    const [rows, prog, sets, aiConfig] = await Promise.all([
+    const since = Date.now() - ACTIVITY_DAYS * 24 * 60 * 60 * 1000;
+    const [rows, prog, sets, aiConfig, recent] = await Promise.all([
       db.memories.where('pack').equals(PACK_ID).toArray(),
       db.progress.get(PACK_ID),
       db.settings.get('settings'),
       loadAIConfig(),
+      db.log.where('ts').above(since).filter((l) => ACTIVE_TYPES.has(l.type)).toArray(),
     ]);
+    setActivity(recent.map(({ ts, type, chapter }) => ({ ts, type, chapter })));
     setAI(aiConfig);
     setMemories(new Map(rows.map((r) => [r.mem.id, r.mem])));
     await dailySnapshot(rows.map((r) => r.mem));
@@ -105,6 +123,12 @@ export function GameProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     void reload();
   }, [reload]);
+
+  /** Grava no log e já conta para a sessão do dia. */
+  const track = useCallback(async (row: Omit<LogRow, 'pack'>) => {
+    setActivity((a) => [...a, { ts: row.ts, type: row.type, chapter: row.chapter }]);
+    await db.log.add({ pack: PACK_ID, ...row });
+  }, []);
 
   const saveProgress = useCallback(async (p: ProgressRow) => {
     setProgress(p);
@@ -120,6 +144,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
     settings,
     profile: settings.english ? 'en' : 'base',
     ai,
+    activity,
 
     isMissionDone: (ch) => !!progress.missions?.includes(ch.id),
     isCompleted: (ch) => progress.completed.includes(ch.id),
@@ -136,7 +161,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
       }
       setMemories(next);
       await db.memories.bulkPut(changed.map((mem) => ({ key: `${PACK_ID}:${mem.id}`, pack: PACK_ID, mem })));
-      await db.log.add({ ts: now, pack: PACK_ID, chapter: chapter.id, type: 'scene_done', ctx: scene.id });
+      await track({ ts: now, chapter: chapter.id, type: 'scene_done', ctx: scene.id });
     },
 
     async applyHint(lemma, level, ctx) {
@@ -161,7 +186,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
         flags: story.flags,
         affinity: story.affinity,
       });
-      await db.log.add({ ts: Date.now(), pack: PACK_ID, chapter: chapter.id, type: 'chapter_done' });
+      await track({ ts: Date.now(), chapter: chapter.id, type: 'chapter_done' });
     },
 
     async updateSettings(patch) {
@@ -186,10 +211,21 @@ export function GameProvider({ children }: { children: ReactNode }) {
     },
 
     async completeMission(chapter, success, data) {
-      await db.log.add({ ts: Date.now(), pack: PACK_ID, chapter: chapter.id, type: 'mission_done', level: success ? 1 : 0, ...(data ? { data } : {}) });
+      const row = { ts: Date.now(), chapter: chapter.id, type: 'mission_done', level: success ? 1 : 0, ...(data ? { data } : {}) } as const;
+      // só missão cumprida conta para o dia
+      if (success) await track(row);
+      else await db.log.add({ pack: PACK_ID, ...row });
       if (success && !progress.missions?.includes(chapter.id)) {
         await saveProgress({ ...progress, missions: [...(progress.missions ?? []), chapter.id] });
       }
+    },
+
+    async review(lemma, grade) {
+      const now = Date.now();
+      const m = applyEvent(memRef.current.get(lemma) ?? newMemory(lemma), { type: 'review', grade, ctx: `review/${dayKey(now)}` }, now);
+      setMemories(new Map(memRef.current).set(lemma, m));
+      await db.memories.put({ key: `${PACK_ID}:${lemma}`, pack: PACK_ID, mem: m });
+      await track({ ts: now, chapter: '', type: 'review', lemma, level: grade });
     },
 
     reload,

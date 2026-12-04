@@ -57,6 +57,22 @@ export const IconCards = (p: P) => (
 );
 export const IconSparkle = (p: P) => <I {...p}><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z" /></I>;
 
+export const IconSun = (p: P) => (
+  <I {...p}><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></I>
+);
+export const IconUser = (p: P) => (
+  <I {...p}><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></I>
+);
+export const IconTarget = (p: P) => (
+  <I {...p}><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1" fill="currentColor" /></I>
+);
+export const IconFlame = (p: P) => (
+  <I {...p}><path d="M12 22c4 0 7-2.7 7-6.8 0-4.2-3.4-6.4-4.4-10.2-2.3 1.6-3.4 3.6-3.4 6-1-.8-1.7-2-1.8-3.4C7.2 9.4 5 12 5 15.2 5 19.3 8 22 12 22z" /></I>
+);
+export const IconRepeat = (p: P) => (
+  <I {...p}><path d="M17 2l4 4-4 4" /><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4" /><path d="M21 13v2a3 3 0 0 1-3 3H3" /></I>
+);
+
 /** Marca do Wortweg: um W em forma de estrada que chega a um ponto (o destino). */
 export function Logo({ size = 36, className = '' }: { size?: number; className?: string }) {
   const road = 'M84 168 C 112 168 120 200 132 252 L 160 360 C 166 384 194 384 202 360 L 240 236 C 246 214 266 214 272 236 L 310 360 C 318 384 346 384 352 360 L 384 236';

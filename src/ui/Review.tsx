@@ -56,7 +56,7 @@ export function Review({ onBack }: { onBack(): void }) {
 
   async function grade(g: ReviewGrade) {
     if (!lemma) return;
-    await game.applyEvents([{ lemma, event: { type: 'review', grade: g, ctx: `review/${new Date().toISOString().slice(0, 10)}` } }]);
+    await game.review(lemma, g);
     setDone((d) => [...d, g]);
     setShown(false);
     setI((x) => x + 1);
@@ -92,7 +92,7 @@ export function Review({ onBack }: { onBack(): void }) {
                 ? `${done.filter((g) => g >= 2).length} de ${done.length} lembradas. Cada palavra volta quando a memória dela estiver para cair.`
                 : 'As palavras voltam aqui quando a lembrança delas cai (curva do esquecimento) ou quando deram trabalho na leitura.'}
             </p>
-            <button className="btn-primary mt-2" onClick={onBack}>Voltar ao início</button>
+            <button className="btn-primary mt-2" onClick={onBack}>Voltar</button>
           </div>
         ) : (
           <>

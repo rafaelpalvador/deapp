@@ -50,7 +50,7 @@ export function ChapterEnd({ chapter, stats, onExit, onMission }: { chapter: Cha
         </section>
       )}
 
-      <button className="btn-ghost mt-auto" onClick={onExit}>Voltar ao início</button>
+      <button className="btn-ghost mt-auto" onClick={onExit}>Voltar</button>
     </div>
   );
 }

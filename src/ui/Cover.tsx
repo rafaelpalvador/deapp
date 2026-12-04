@@ -1,0 +1,28 @@
+import { useEffect, useRef, useState } from 'react';
+import { chapterCoverUrl } from '../art/scene';
+import type { Chapter } from '../engine';
+
+/** Capa ilustrada do capítulo. Só desenha quando entra na tela (a lista tem dezenas). */
+export function Cover({ chapter, className = '', dim = false }: { chapter: Chapter; className?: string; dim?: boolean }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [url, setUrl] = useState<string | null>(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        setUrl(chapterCoverUrl(chapter));
+        io.disconnect();
+      }
+    }, { rootMargin: '300px' });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [chapter]);
+
+  return (
+    <div ref={ref} className={`overflow-hidden bg-line/50 ${className}`}>
+      {url && <img src={url} alt="" className={`h-full w-full object-cover ${dim ? 'opacity-45 grayscale' : ''}`} />}
+    </div>
+  );
+}
