@@ -625,6 +625,15 @@ Cada fase termina com **critério de pronto verificável**. Só passamos para a 
 - O capítulo 55 passou a se chamar *Unsere Hochzeit*, para não repetir o título do capítulo 33.
 - Resultado: 1.442 → 755 lemas sem nenhuma ocorrência depois do capítulo de origem.
 
+### Fase 24: Ilustrações procedurais
+
+- Nenhuma cena tinha imagem: o campo `image` existia nos capítulos, mas não havia arquivos. Em vez de gerar ou encomendar ~460 imagens, as ilustrações agora são **desenhadas em código** (SVG) em `src/art/` — TypeScript puro, sem DOM, determinístico (mesma cena = mesma imagem).
+- Estrutura: `core.ts` (RNG com semente, cores, montagem do SVG), `parts.ts` (céu, sol/lua, nuvens, morros, prédios, árvores, pessoas, clima), `props.ts` (objetos: bolo, flores, celular, bicicleta, ambulância, barco…), `settings.ts` (46 cenários: rua de Leipzig, praça, estação, parque, montanha com pilares de arenito, costa, lago, aldeia, castelo, mercado, prefeitura, maratona, aeroporto, avião, Recife, sertão, Viena, observatório, fábrica; interiores de casa, cozinha, quarto, café, escritório, sala de aula, hospital, repartição, tribunal, igreja, Gewandhaus, palco, laboratório, galeria, trem, escada do prédio, festa no celeiro, baile, sótão, escrivaninha, oficina, biblioteca, restaurante).
+- Cada cena tem uma especificação: cenário, hora (manhã/dia/fim de tarde/noite), clima (limpo/nublado/chuva/neve/tempestade/neblina), estação, número de pessoas e objetos. `infer.ts` deduz tudo do nome da imagem e dos lemas da cena; `scenes.ts` guarda as correções manuais, numa notação curta (`"coast dusk fog n=2 +lighthouse"`). Todas as 462 cenas foram revisadas numa folha de contato.
+- Paleta quente do app (papel, verde da marca, âmbar), luz e névoa por hora do dia, espelhamento aleatório para variar cenas parecidas. A imagem aparece no topo de cada cena no leitor (`<img>` com data URL, em cache).
+- Testes: toda cena gera SVG válido e estável; todo cenário funciona em qualquer hora/clima; as correções só usam chaves e tokens válidos.
+- Leitor: o botão flutuante "Ouvir tudo" não cobre mais o botão "Weiter" no fim da cena.
+
 ---
 
 ## 13. Arco do MVP: "Fünf Tage in Leipzig" (A1)
@@ -675,7 +684,7 @@ Os parâmetros do A1 ficam como estão até haver dados de uso real (pelo menos 
 | Alemão gerado com erros e você ainda não consegue revisar | revisão por segundo modelo + lista de revisão; prioridade para frases simples; corrigir com o tempo |
 | LLM desobedece o nível | `lintGenerated` + regeneração + fallback pré-escrito |
 | STT normaliza os erros | modo digitado; Caderno de Campo honesto sobre o que avalia |
-| Produção de imagens cara ou inconsistente | MVP com uma imagem por cena + emojis nas dicas; hotspots depois |
+| Produção de imagens cara ou inconsistente | Ilustrações procedurais em SVG (`src/art/`, Fase 24): custo zero, estilo único, sem arquivos |
 | Conteúdo vira gargalo | `draft-chapter.ts` desde a Fase 4; capítulos curtos |
 | Projeto cresce demais | só o arco A1 de 5 capítulos até validar a métrica da §14 |
 

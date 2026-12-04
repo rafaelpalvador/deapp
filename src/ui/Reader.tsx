@@ -3,6 +3,7 @@ import {
   advance, CEFR, choose, renderText, startChapter,
   type Chapter, type HintLevel, type Paragraph, type Sentence, type StoryState,
 } from '../engine';
+import { sceneArtUrl } from '../art/scene';
 import { tts } from '../voice/tts';
 import { ChapterEnd, type SessionStats } from './ChapterEnd';
 import { useGame } from './game';
@@ -210,11 +211,21 @@ export function Reader({ chapter, onExit, onMission }: Props) {
         </button>
       </header>
 
-      <main className={`reader w-full flex-1 px-4 pt-5 sm:px-8 ${selected ? 'pb-72' : 'pad-bottom'}`}>
+      <main className={`reader w-full flex-1 px-4 pt-5 sm:px-8 ${selected ? 'pb-72' : 'pb-[calc(var(--sab)+6rem)]'}`}>
         {story.history.map((sceneId) => {
           const scene = chapter.scenes.find((s) => s.id === sceneId)!;
           return (
             <section key={sceneId} className="mb-6">
+              {(() => {
+                const art = sceneArtUrl(scene);
+                return art ? (
+                  <img
+                    src={art}
+                    alt=""
+                    className="mb-6 aspect-[2/1] w-full rounded-2xl bg-line/40 object-cover shadow-[0_1px_0_rgba(0,0,0,0.04),0_8px_24px_-12px_rgba(31,27,22,0.35)]"
+                  />
+                ) : null;
+              })()}
               {scene.paragraphs.map((p) => {
                 const on = !playingAll && playing?.pid === p.id;
                 return (
