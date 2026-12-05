@@ -35,13 +35,16 @@ export function AISettings() {
   }
 
   return (
-    <section className="card flex flex-col gap-3 p-4">
-      <h2 className="font-semibold">IA da conversa</h2>
-      <p className="text-xs text-muted">
-        Usada nas missões de voz e digitadas. A chave fica só neste aparelho e não entra no backup.
-      </p>
+    <section className="card flex flex-col gap-3.5 p-5">
+      <div>
+        <div className="eyebrow">Diálogos livres</div>
+        <h2 className="mt-0.5 font-serif text-lg font-semibold text-ink">IA da conversa</h2>
+        <p className="mt-0.5 text-xs leading-relaxed text-muted">
+          Usada nas missões de voz e digitadas. A chave fica apenas neste aparelho e não entra no backup.
+        </p>
+      </div>
 
-      <label className="flex flex-col gap-1 text-sm">
+      <label className="flex flex-col gap-1.5 text-xs font-medium text-ink-soft">
         Provedor
         <select
           className="field"
@@ -50,25 +53,25 @@ export function AISettings() {
         >
           {PROVIDERS.map((x) => <option key={x.id} value={x.id}>{x.label}</option>)}
         </select>
-        {p.note && <span className="text-xs text-emerald-700">{p.note}</span>}
+        {p.note && <span className="font-normal text-brand">{p.note}</span>}
       </label>
 
       {!p.noKey && (
-        <label className="flex flex-col gap-1 text-sm">
+        <label className="flex flex-col gap-1.5 text-xs font-medium text-ink-soft">
           Chave de API
           <input
             type="password"
             autoComplete="off"
-            className="field font-mono"
+            className="field font-mono text-sm"
             value={c.apiKey}
             onChange={(e) => update({ apiKey: e.target.value })}
-            placeholder="cole a chave aqui"
+            placeholder="Cole a chave aqui"
           />
         </label>
       )}
 
       {p.editableBase && (
-        <label className="flex flex-col gap-1 text-sm">
+        <label className="flex flex-col gap-1.5 text-xs font-medium text-ink-soft">
           URL base (OpenAI-compatível)
           <input
             className="field font-mono text-xs"
@@ -79,19 +82,19 @@ export function AISettings() {
         </label>
       )}
 
-      <label className="flex flex-col gap-1 text-sm">
+      <label className="flex flex-col gap-1.5 text-xs font-medium text-ink-soft">
         Modelo
         <input
           list="ai-models"
           className="field font-mono text-xs"
           value={c.model}
           onChange={(e) => update({ model: e.target.value })}
-          placeholder={p.defaultModel || 'nome do modelo'}
+          placeholder={p.defaultModel || 'Nome do modelo'}
         />
         <datalist id="ai-models">{models.map((m) => <option key={m} value={m} />)}</datalist>
       </label>
 
-      <div className="flex flex-wrap gap-2">
+      <div className="flex flex-wrap gap-2 pt-1">
         <button
           disabled={busy}
           className="btn-ghost"
@@ -115,12 +118,21 @@ export function AISettings() {
           Testar
         </button>
       </div>
-      {status && <p className="text-sm text-muted">{status}</p>}
+      {status && <p className="text-xs text-muted">{status}</p>}
 
-      <label className="flex items-center justify-between gap-4 text-sm">
-        <span>Modo depuração (mostra tentativas rejeitadas pelo linter)</span>
-        <input type="checkbox" className="h-5 w-5 accent-[#12574d]" checked={c.debug} onChange={(e) => update({ debug: e.target.checked })} />
-      </label>
+      <div className="flex items-center justify-between gap-4 border-t border-line/80 pt-3">
+        <span className="text-xs leading-snug text-ink-soft">Modo depuração (mostra tentativas rejeitadas pelo linter)</span>
+        <button
+          type="button"
+          role="switch"
+          aria-checked={c.debug}
+          aria-label="Modo depuração"
+          onClick={() => update({ debug: !c.debug })}
+          className="switch"
+        >
+          <span className="switch-thumb" />
+        </button>
+      </div>
     </section>
   );
 }

@@ -1,4 +1,4 @@
-// Ícones de traço (24×24), no lugar dos emojis: mesmo peso e alinhamento em qualquer aparelho.
+// Ícones de traço (24×24), peso óptico consistente (1.75) e marca editorial Wortweg.
 import type { ReactNode, SVGProps } from 'react';
 
 type P = SVGProps<SVGSVGElement> & { size?: number };
@@ -7,7 +7,7 @@ function I({ size = 20, children, ...rest }: P & { children: ReactNode }) {
   return (
     <svg
       width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
-      strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...rest}
+      strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...rest}
     >
       {children}
     </svg>
@@ -28,7 +28,7 @@ export const IconSettings = (p: P) => (
     <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" />
   </I>
 );
-export const IconPlay = (p: P) => <I {...p}><path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="none" /></I>;
+export const IconPlay = (p: P) => <I {...p}><path d="M7.5 5v14l11.5-7z" fill="currentColor" stroke="none" /></I>;
 export const IconSpeaker = (p: P) => (
   <I {...p}><path d="M11 5L6 9H3v6h3l5 4z" /><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" /></I>
 );
@@ -73,15 +73,41 @@ export const IconRepeat = (p: P) => (
   <I {...p}><path d="M17 2l4 4-4 4" /><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4" /><path d="M21 13v2a3 3 0 0 1-3 3H3" /></I>
 );
 
-/** Marca do Wortweg: um W em forma de estrada que chega a um ponto (o destino). */
+/** Selo editorial Wortweg: monograma W em dobra de livro sob o marco ocre. */
 export function Logo({ size = 36, className = '' }: { size?: number; className?: string }) {
-  const road = 'M84 168 C 112 168 120 200 132 252 L 160 360 C 166 384 194 384 202 360 L 240 236 C 246 214 266 214 272 236 L 310 360 C 318 384 346 384 352 360 L 384 236';
   return (
     <svg width={size} height={size} viewBox="0 0 512 512" className={className} aria-hidden="true">
-      <rect width="512" height="512" rx="116" fill="#12574d" />
-      <path d={road} fill="none" stroke="#f6efe2" strokeWidth="44" strokeLinecap="round" strokeLinejoin="round" />
-      <path d={road} fill="none" stroke="#12574d" strokeWidth="6" strokeLinecap="round" strokeDasharray="2 26" />
-      <circle cx="404" cy="168" r="40" fill="#f2a93b" />
+      <defs>
+        <linearGradient id="ww-seal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#195348" />
+          <stop offset="100%" stopColor="#103831" />
+        </linearGradient>
+      </defs>
+      <rect width="512" height="512" rx="116" fill="url(#ww-seal)" />
+      <rect x="26" y="26" width="460" height="460" rx="92" fill="none" stroke="#f5f0e6" strokeOpacity="0.16" strokeWidth="3" />
+      <path d="M256 96 L282 122 L256 148 L230 122 Z" fill="#d48834" />
+      <path
+        d="M114 184 L174 352 L256 220 L338 352 L398 184"
+        fill="none"
+        stroke="#f5f0e6"
+        strokeWidth="40"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <line x1="176" y1="408" x2="336" y2="408" stroke="#f5f0e6" strokeOpacity="0.32" strokeWidth="8" strokeLinecap="round" />
     </svg>
+  );
+}
+
+/** Assinatura tipográfica compacta para cabeçalhos e telas de abertura. */
+export function Wordmark({ size = 24, subtitle }: { size?: number; subtitle?: string }) {
+  return (
+    <span className="inline-flex items-center gap-2.5">
+      <Logo size={size} className="shrink-0 shadow-sm" />
+      <span className="flex flex-col leading-none">
+        <span className="font-serif text-[1.05rem] font-semibold tracking-[-0.025em] text-ink">Wortweg</span>
+        {subtitle && <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.16em] text-muted">{subtitle}</span>}
+      </span>
+    </span>
   );
 }

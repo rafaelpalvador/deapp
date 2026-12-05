@@ -19,15 +19,15 @@ export function TokenText({ sentences, prefix, selectedKey, underline, highlight
   return (
     <>
       {sentences.map((s, si) => (
-        <span key={si} className={highlightSentence === si ? 'rounded bg-brand-50' : ''}>
+        <span key={si} className={highlightSentence === si ? 'rounded-md bg-brand-50/95 px-0.5' : ''}>
           {s.tokens.map((t, ti) => {
             const space = t.ws ? ' ' : '';
             if (t.k !== 'w' || !t.l) return <span key={ti}>{t.s}{space}</span>;
             const key = `${prefix}:${si}:${ti}`;
             const lemma = t.l;
             const cls = [
-              selectedKey === key ? 'bg-amber-200' : '',
-              underline?.(lemma, key) ? 'underline decoration-dotted decoration-amber-500 underline-offset-4' : '',
+              selectedKey === key ? 'rounded bg-sun/25 px-0.5 text-ink' : 'hover:bg-paper-deep/70',
+              underline?.(lemma, key) ? 'underline decoration-dotted decoration-sun/80 decoration-[1.5px] underline-offset-[5px]' : '',
             ].join(' ');
             return (
               <span key={ti}>

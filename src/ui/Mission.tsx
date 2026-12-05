@@ -44,6 +44,7 @@ export function Mission({ chapter, onExit }: Props) {
   const names = useMemo(() => missionNames(game.pack), [game.pack]);
   const aiOk = aiReady(game.ai);
   const rate = CEFR[chapter.cefr].ttsRate * (game.settings.slow ? 0.75 : 1);
+  const npcInitial = npc.name.replace(/^(Herr|Frau) /, '').slice(0, 1);
 
   const [phase, setPhase] = useState<'intro' | 'talk' | 'summary'>('intro');
   const [mode, setMode] = useState<Mode>(aiOk ? 'text' : 'offline');
@@ -325,50 +326,65 @@ export function Mission({ chapter, onExit }: Props) {
 
   const header = (
     <header className="topbar">
-      <button className="icon-btn" onClick={() => { abort.current?.abort(); void tts().stop(); onExit(); }} aria-label="Voltar"><IconBack size={22} /></button>
+      <button className="icon-btn" onClick={() => { abort.current?.abort(); void tts().stop(); onExit(); }} aria-label="Voltar"><IconBack size={21} /></button>
       <div className="min-w-0 flex-1">
-        <div className="eyebrow">Missão · Kapitel {chapter.index + 1}</div>
-        <h1 className="truncate font-serif text-lg font-semibold leading-tight">{npc.name}</h1>
+        <div className="eyebrow">Conversa · Kapitel {String(chapter.index + 1).padStart(2, '0')}</div>
+        <h1 className="truncate font-serif text-[1.05rem] font-semibold leading-tight text-ink">{npc.name}</h1>
       </div>
       {phase === 'talk' && (
-        <span className="chip text-muted tabular-nums" aria-label="Turnos">{Math.min(playerTurns, mission.max_turns)}/{mission.max_turns}</span>
+        <span className="rounded-lg border border-line bg-card px-2.5 py-1 text-xs font-semibold tabular-nums text-muted" aria-label="Turnos">
+          {Math.min(playerTurns, mission.max_turns)}/{mission.max_turns}
+        </span>
       )}
     </header>
   );
 
   if (phase === 'intro') {
     return (
-      <div className="screen">
+      <div className="screen page-in">
         {header}
-        <main className="pad-bottom flex w-full flex-1 flex-col gap-4 px-4 pt-5 sm:px-6">
-          <section className="card border-sun/50 bg-sun-50 p-5">
-            <div className="eyebrow text-amber-700">Objetivo</div>
-            <p className="mt-1 text-lg leading-snug text-ink">{mission.goal_pt}</p>
-            <div className="mt-3 flex flex-wrap gap-2">
+        <main className="pad-bottom flex w-full flex-1 flex-col gap-5 px-4 pt-6 sm:px-6">
+          <section className="card border-l-[3px] border-l-sun p-5">
+            <div className="flex items-center gap-3">
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand text-base font-serif font-semibold text-[#fcfbf7]">
+                {npcInitial}
+              </span>
+              <div>
+                <div className="eyebrow text-sun-ink">Objetivo da cena</div>
+                <div className="font-serif text-lg font-semibold text-ink">{npc.name}</div>
+              </div>
+            </div>
+            <p className="mt-3.5 text-[1rem] leading-relaxed text-ink">{mission.goal_pt}</p>
+            <div className="mt-4 flex flex-wrap gap-1.5 border-t border-line/80 pt-3.5">
               {mission.starter_hints.map((h, i) => (
-                <span key={i} className="rounded-full bg-card px-3 py-1 font-serif text-sm text-ink/80">{renderText(h)}</span>
+                <span key={i} className="rounded-lg border border-line bg-paper px-2.5 py-1 font-serif text-sm text-ink-soft">
+                  {renderText(h)}
+                </span>
               ))}
             </div>
           </section>
 
-          <div className="eyebrow mt-2 px-1">Como você quer conversar?</div>
-          <div className="flex flex-col gap-2.5">
-            <ModeButton
-              disabled={!aiOk}
-              icon={<IconMic />}
-              title="Falando"
-              text={sttOk ? 'Segure o botão e fale. O reconhecedor corrige artigos sozinho: para treinar gênero e caso, prefira digitar.' : 'Reconhecimento de voz indisponível neste aparelho.'}
-              onClick={() => start('voice')}
-              hidden={!sttOk}
-            />
-            <ModeButton disabled={!aiOk} icon={<IconKeyboard />} title="Digitando" text="Recomendado para treinar gênero, caso e conjugação." onClick={() => start('text')} />
-            {offline && (
-              <ModeButton icon={<IconBook />} title="Offline" text="Diálogo pré-escrito, sem internet: você diz uma das falas sugeridas." onClick={() => start('offline')} />
-            )}
+          <div>
+            <div className="eyebrow mb-2.5 px-1">Como você quer conversar?</div>
+            <div className="panel divide-y divide-line/80">
+              <ModeButton
+                disabled={!aiOk}
+                icon={<IconMic size={19} />}
+                title="Falando"
+                text={sttOk ? 'Segure o botão e fale. O reconhecedor corrige artigos sozinho: para treinar gênero e caso, prefira digitar.' : 'Reconhecimento de voz indisponível neste aparelho.'}
+                onClick={() => start('voice')}
+                hidden={!sttOk}
+              />
+              <ModeButton disabled={!aiOk} icon={<IconKeyboard size={19} />} title="Digitando" text="Recomendado para treinar gênero, caso e conjugação." onClick={() => start('text')} />
+              {offline && (
+                <ModeButton icon={<IconBook size={19} />} title="Offline" text="Diálogo pré-escrito, sem internet: você diz uma das falas sugeridas." onClick={() => start('offline')} />
+              )}
+            </div>
           </div>
+
           {!aiOk && (
-            <p className="px-1 text-sm text-muted">
-              Para conversar livremente com {npc.name}, configure uma IA em Ajustes (o Gemini e o Groq têm cota gratuita).
+            <p className="px-1 text-xs leading-relaxed text-muted">
+              Para conversar livremente com {npc.name}, configure uma IA em Ajustes (Gemini e Groq oferecem cota gratuita).
             </p>
           )}
         </main>
@@ -378,26 +394,33 @@ export function Mission({ chapter, onExit }: Props) {
 
   if (phase === 'summary') {
     return (
-      <div className="screen">
+      <div className="screen page-in">
         {header}
-        <main className="pad-bottom flex w-full flex-1 flex-col gap-4 px-4 pt-5 sm:px-6">
-          <h2 className="font-serif text-2xl font-semibold">Caderno de Campo</h2>
-          <ul className="flex flex-col gap-2">
+        <main className="pad-bottom flex w-full flex-1 flex-col gap-5 px-4 pt-6 sm:px-6">
+          <div className="border-b border-line pb-4">
+            <div className="eyebrow text-brand">Resumo da conversa</div>
+            <h2 className="display-title mt-1 text-[1.85rem] leading-tight">Caderno de Campo</h2>
+          </div>
+
+          <ul className="panel divide-y divide-line/80">
             {mission.success_criteria.map((c, i) => (
-              <li key={i} className={`flex items-center gap-2.5 rounded-xl border px-4 py-2.5 text-sm ${criteria[i] ? 'border-brand/30 bg-brand-50 text-brand' : 'border-line bg-card text-muted'}`}>
-                {criteria[i] ? <IconCheck size={17} /> : <IconClose size={17} />} <span className="text-ink">{describeCriterion(c)}</span>
+              <li key={i} className="flex items-center gap-3 px-4 py-3 text-sm">
+                <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${criteria[i] ? 'bg-brand text-[#fcfbf7]' : 'bg-paper-deep text-faint'}`}>
+                  {criteria[i] ? <IconCheck size={13} strokeWidth={2.4} /> : <IconClose size={13} />}
+                </span>
+                <span className={criteria[i] ? 'font-medium text-ink' : 'text-muted'}>{describeCriterion(c)}</span>
               </li>
             ))}
           </ul>
 
           {summary?.notes === null || !summary ? (
-            <p className="text-faint">Escrevendo anotações…</p>
+            <p className="text-sm text-faint">Escrevendo anotações…</p>
           ) : (
-            <ol className="flex flex-col gap-2.5">
+            <ol className="flex flex-col gap-3">
               {summary.notes.map((n, i) => (
-                <li key={i} className="card p-4">
-                  <p className="text-ink/80">{n.text}</p>
-                  {n.example && <p className="mt-2 font-serif text-lg text-ink">{n.example}</p>}
+                <li key={i} className="card border-l-[3px] border-l-brand/70 p-4">
+                  <p className="text-sm leading-relaxed text-ink-soft">{n.text}</p>
+                  {n.example && <p className="editorial-prose mt-2 text-[1.1rem] text-ink">{n.example}</p>}
                 </li>
               ))}
             </ol>
@@ -405,20 +428,20 @@ export function Mission({ chapter, onExit }: Props) {
 
           {summary && summary.spoken.length > 0 && (
             <section className="card p-4">
-              <h3 className="eyebrow text-brand">Palavras que você disse</h3>
-              <p className="mt-1 font-serif text-ink">{summary.spoken.join(', ')}</p>
+              <h3 className="eyebrow text-brand">Palavras usadas por você</h3>
+              <p className="mt-1.5 font-serif text-[1rem] leading-relaxed text-ink">{summary.spoken.join(', ')}</p>
             </section>
           )}
           {summary && summary.recycled.length > 0 && (
             <section className="card p-4">
-              <h3 className="eyebrow text-amber-700">Voltam nas próximas cenas</h3>
-              <p className="mt-1 font-serif text-ink">{summary.recycled.join(', ')}</p>
+              <h3 className="eyebrow text-sun-ink">Voltam nas próximas cenas</h3>
+              <p className="mt-1.5 font-serif text-[1rem] leading-relaxed text-ink">{summary.recycled.join(', ')}</p>
             </section>
           )}
 
-          <div className="mt-auto grid grid-cols-2 gap-2.5 pt-2">
+          <div className="mt-auto grid grid-cols-2 gap-3 pt-2">
             <button className="btn-ghost" onClick={restart}>Tentar de novo</button>
-            <button className="btn-primary" onClick={onExit}>Voltar</button>
+            <button className="btn-primary" onClick={onExit}>Concluir</button>
           </div>
         </main>
       </div>
@@ -433,64 +456,76 @@ export function Mission({ chapter, onExit }: Props) {
   const debug = !!game.ai?.debug;
 
   return (
-    <div className="screen">
+    <div className="screen page-in">
       {header}
       <main className={`w-full flex-1 px-4 pt-4 sm:px-6 ${selected ? 'pb-72' : 'pb-6'}`}>
-        <div className="no-scrollbar -mx-4 mb-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
+        <div className="no-scrollbar -mx-4 mb-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
           {mission.success_criteria.map((c, i) => (
-            <span key={i} className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs ${criteria[i] ? 'bg-brand-50 text-brand' : 'bg-line/50 text-muted'}`}>
-              {criteria[i] ? <IconCheck size={13} /> : <span className="h-2.5 w-2.5 rounded-full border-[1.5px] border-current" />} {describeCriterion(c)}
+            <span
+              key={i}
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition-colors ${
+                criteria[i]
+                  ? 'border-brand/25 bg-brand-50 text-brand'
+                  : 'border-line bg-card/70 text-muted'
+              }`}
+            >
+              {criteria[i] ? <IconCheck size={13} strokeWidth={2.2} /> : <span className="h-2 w-2 rounded-full border border-current opacity-60" />}
+              {describeCriterion(c)}
             </span>
           ))}
         </div>
 
-        <div className="flex flex-col gap-3">
+        <div className="flex flex-col gap-3.5">
           {lines.map((l) => l.who === 'npc' ? (
-            <div key={l.id} className="flex max-w-[88%] items-end gap-2 self-start">
-              <span className="mb-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand text-[11px] font-semibold text-white">
-                {npc.name.replace(/^(Herr|Frau) /, '').slice(0, 1)}
+            <div key={l.id} className="flex max-w-[90%] items-end gap-2.5 self-start">
+              <span className="mb-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand font-serif text-xs font-semibold text-[#fcfbf7]">
+                {npcInitial}
               </span>
-              <div className="min-w-0 rounded-2xl rounded-bl-md border border-line bg-card px-4 py-3">
+              <div className="min-w-0 rounded-2xl rounded-bl-sm border border-line bg-card px-4 py-3 shadow-[0_1px_2px_rgba(24,22,20,0.04)]">
                 {showTranscript ? (
                   <div className="flex items-start gap-2">
-                  <p className="min-w-0 flex-1 font-serif text-[1.2rem] leading-relaxed text-ink">
-                    {l.sentences.map((s, si) => (
-                      <span key={si}>
-                        {s.tokens.map((t, ti) => {
-                          const space = t.ws ? ' ' : '';
-                          if (t.k !== 'w' || !t.l) return <span key={ti}>{t.s}{space}</span>;
-                          const key = `${l.id}:${si}:${ti}`;
-                          const lemma = t.l;
-                          const cls = [
-                            selected?.key === key ? 'rounded bg-sun/30' : '',
-                            !ctx.known.has(lemma) ? 'underline decoration-dotted decoration-sun decoration-2 underline-offset-[5px]' : '',
-                          ].join(' ');
-                          return (
-                            <span key={ti}>
-                              <Word
-                                text={t.s}
-                                className={cls}
-                                onTap={() => tap(key, lemma, t.s)}
-                                onHoldStart={(x, y) => {
-                                  setHolding({ text: game.pack.lexicon[lemma]?.hints?.native ?? '—', x, y });
-                                  registerHint(lemma, 3);
-                                }}
-                                onHoldEnd={() => setHolding(null)}
-                              />
-                              {space}
-                            </span>
-                          );
-                        })}
-                      </span>
-                    ))}
-                  </p>
-                  <button className="-mr-2 mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-muted hover:bg-line/60" onClick={() => void tts().speak(renderText(l.sentences), { rate, voice })} aria-label="Ouvir esta fala">
-                    <IconSpeaker size={17} />
-                  </button>
+                    <p className="editorial-prose min-w-0 flex-1 text-[1.16rem] leading-relaxed text-ink">
+                      {l.sentences.map((s, si) => (
+                        <span key={si}>
+                          {s.tokens.map((t, ti) => {
+                            const space = t.ws ? ' ' : '';
+                            if (t.k !== 'w' || !t.l) return <span key={ti}>{t.s}{space}</span>;
+                            const key = `${l.id}:${si}:${ti}`;
+                            const lemma = t.l;
+                            const cls = [
+                              selected?.key === key ? 'rounded bg-sun/25 px-0.5' : 'hover:bg-paper-deep/70',
+                              !ctx.known.has(lemma) ? 'underline decoration-dotted decoration-sun/80 decoration-[1.5px] underline-offset-[5px]' : '',
+                            ].join(' ');
+                            return (
+                              <span key={ti}>
+                                <Word
+                                  text={t.s}
+                                  className={cls}
+                                  onTap={() => tap(key, lemma, t.s)}
+                                  onHoldStart={(x, y) => {
+                                    setHolding({ text: game.pack.lexicon[lemma]?.hints?.native ?? '—', x, y });
+                                    registerHint(lemma, 3);
+                                  }}
+                                  onHoldEnd={() => setHolding(null)}
+                                />
+                                {space}
+                              </span>
+                            );
+                          })}
+                        </span>
+                      ))}
+                    </p>
+                    <button
+                      className="-mr-2 mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-faint transition-colors hover:bg-paper-deep/80 hover:text-ink"
+                      onClick={() => void tts().speak(renderText(l.sentences), { rate, voice })}
+                      aria-label="Ouvir esta fala"
+                    >
+                      <IconSpeaker size={16} />
+                    </button>
                   </div>
                 ) : (
                   <button className="flex items-center gap-2 text-muted" onClick={() => void tts().speak(renderText(l.sentences), { rate, voice })}>
-                    <IconSpeaker size={18} /> <span className="tracking-widest">···</span>
+                    <IconSpeaker size={17} /> <span className="tracking-widest">···</span>
                   </button>
                 )}
                 {debug && l.attempts && (
@@ -499,7 +534,7 @@ export function Mission({ chapter, onExit }: Props) {
                     {l.attempts.map((a, i) => (
                       <div key={i} className="mt-1 border-t border-line pt-1">
                         <code className="break-all">{a.raw}</code>
-                        {a.reasons.length > 0 && <div className="text-rose-500">{a.reasons.join(' ')}</div>}
+                        {a.reasons.length > 0 && <div className="text-crimson">{a.reasons.join(' ')}</div>}
                       </div>
                     ))}
                   </details>
@@ -507,26 +542,30 @@ export function Mission({ chapter, onExit }: Props) {
               </div>
             </div>
           ) : (
-            <div key={l.id} className="max-w-[85%] self-end rounded-2xl rounded-br-md bg-brand px-4 py-3 text-white">
+            <div key={l.id} className="max-w-[85%] self-end rounded-2xl rounded-br-sm bg-brand px-4 py-3 text-[#fcfbf7] shadow-xs">
               <div className="flex items-start gap-2">
-                <p className="min-w-0 flex-1 font-serif text-lg leading-snug">{l.text}</p>
-                <button className="-mr-2 flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-white/70 hover:bg-white/10" onClick={() => void tts().speak(l.text, { rate, voice: 'f' })} aria-label="Ouvir">
-                  <IconSpeaker size={16} />
+                <p className="editorial-prose min-w-0 flex-1 text-[1.08rem] leading-snug">{l.text}</p>
+                <button
+                  className="-mr-2 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-white/70 transition-colors hover:bg-white/10"
+                  onClick={() => void tts().speak(l.text, { rate, voice: 'f' })}
+                  aria-label="Ouvir"
+                >
+                  <IconSpeaker size={15} />
                 </button>
               </div>
-              {l.unknown.length > 0 && <p className="mt-1 text-xs text-white/70">Fora do vocabulário: {l.unknown.join(', ')}</p>}
+              {l.unknown.length > 0 && <p className="mt-1 text-xs text-white/75">Fora do vocabulário: {l.unknown.join(', ')}</p>}
             </div>
           ))}
           {thinking && (
-            <div className="ml-9 self-start rounded-2xl border border-line bg-card px-4 py-2" aria-label="pensando">
-              <span className="thinking-dots text-2xl text-faint">···</span>
+            <div className="ml-9 self-start rounded-2xl rounded-bl-sm border border-line bg-card px-4 py-2" aria-label="pensando">
+              <span className="thinking-dots font-serif text-2xl text-faint">···</span>
             </div>
           )}
           {aiError && (
-            <div className="rounded-xl border border-rose-200 bg-rose-50 p-3 text-sm text-rose-800">
+            <div className="rounded-xl border border-crimson/25 bg-crimson-50 p-3 text-sm text-crimson">
               {aiError}
               {mode !== 'offline' && offline && (
-                <button className="ml-2 underline" onClick={switchToOffline}>Mudar para o modo offline</button>
+                <button className="ml-2 font-semibold underline" onClick={switchToOffline}>Mudar para o modo offline</button>
               )}
             </div>
           )}
@@ -535,19 +574,19 @@ export function Mission({ chapter, onExit }: Props) {
       </main>
 
       <footer className="bottombar">
-        <div className="no-scrollbar -mx-4 mb-3 flex gap-2 overflow-x-auto px-4">
+        <div className="no-scrollbar -mx-4 mb-3 flex gap-1.5 overflow-x-auto px-4">
           <ToolButton active={playingConv} onClick={() => (playingConv ? stopConversation() : void playConversation())}>
-            <IconPlay size={13} /> {playingConv ? 'Parar' : 'Ouvir conversa'}
+            <IconPlay size={12} /> {playingConv ? 'Parar' : 'Ouvir conversa'}
           </ToolButton>
-          <ToolButton onClick={slower}><IconSlow size={16} /> Mais devagar</ToolButton>
-          <ToolButton onClick={notUnderstood}><IconHelp size={16} /> Não entendi</ToolButton>
-          <ToolButton active={showTranscript} onClick={() => setShowTranscript(!showTranscript)}><IconText size={16} /> Transcrição</ToolButton>
-          <ToolButton onClick={() => void finish()}><IconFlag size={16} /> Encerrar</ToolButton>
+          <ToolButton onClick={slower}><IconSlow size={14} /> Mais devagar</ToolButton>
+          <ToolButton onClick={notUnderstood}><IconHelp size={14} /> Não entendi</ToolButton>
+          <ToolButton active={showTranscript} onClick={() => setShowTranscript(!showTranscript)}><IconText size={14} /> Transcrição</ToolButton>
+          <ToolButton onClick={() => void finish()}><IconFlag size={14} /> Encerrar</ToolButton>
         </div>
 
         {ended ? (
-          <button className="btn w-full bg-sun text-ink" onClick={() => void finish()}>
-            Ver Caderno de Campo <IconNext size={18} />
+          <button className="btn-ochre w-full" onClick={() => void finish()}>
+            Ver Caderno de Campo <IconNext size={17} />
           </button>
         ) : (
           <>
@@ -556,7 +595,7 @@ export function Mission({ chapter, onExit }: Props) {
                 {suggestions.map((s, i) => (
                   <button
                     key={i}
-                    className="rounded-xl border border-sun/50 bg-card px-3 py-2 text-left font-serif text-[0.95rem] leading-snug active:bg-sun-50"
+                    className="rounded-xl border border-sun/40 bg-card px-3.5 py-2 text-left font-serif text-[0.95rem] leading-snug text-ink transition-colors hover:bg-sun-50/60 active:bg-sun-50"
                     onClick={() => { setInput(s.replace(/…/g, '').trim()); setShowKeyboard(true); }}
                   >
                     {s}
@@ -568,7 +607,7 @@ export function Mission({ chapter, onExit }: Props) {
             {typing && (
               <form className="flex items-center gap-2" onSubmit={(e) => { e.preventDefault(); void submit(input); }}>
                 <input
-                  className="field min-w-0 flex-1 rounded-full px-4 font-serif text-lg"
+                  className="field min-w-0 flex-1 rounded-xl px-4 font-serif text-[1.08rem]"
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   placeholder="Auf Deutsch…"
@@ -576,15 +615,21 @@ export function Mission({ chapter, onExit }: Props) {
                   autoCapitalize="sentences"
                   disabled={thinking}
                 />
-                <button className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand text-white disabled:opacity-30" disabled={thinking || !input.trim()} aria-label="Enviar">
-                  <IconSend />
+                <button
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand text-[#fcfbf7] shadow-xs transition-all duration-150 hover:bg-brand-600 active:scale-95 disabled:opacity-30"
+                  disabled={thinking || !input.trim()}
+                  aria-label="Enviar"
+                >
+                  <IconSend size={18} />
                 </button>
               </form>
             )}
             {(mode === 'voice' || (mode === 'offline' && sttOk)) && (
               <div className="mt-3 flex items-center justify-center gap-4">
                 <button
-                  className={`flex h-16 w-16 select-none items-center justify-center rounded-full text-white shadow-lg transition-transform ${listening ? 'scale-110 bg-rose-600 shadow-rose-600/30' : 'bg-brand shadow-brand/30'} disabled:opacity-40`}
+                  className={`flex h-16 w-16 select-none items-center justify-center rounded-2xl text-[#fcfbf7] shadow-lg transition-transform ${
+                    listening ? 'scale-105 bg-crimson shadow-crimson/30' : 'bg-brand shadow-brand/30'
+                  } disabled:opacity-40`}
                   disabled={thinking}
                   onPointerDown={(e) => { e.preventDefault(); void micDown(); }}
                   onPointerUp={() => void micUp()}
@@ -592,10 +637,10 @@ export function Mission({ chapter, onExit }: Props) {
                   onContextMenu={(e) => e.preventDefault()}
                   aria-label="Segure para falar"
                 >
-                  <IconMic size={28} />
+                  <IconMic size={26} />
                 </button>
                 {mode === 'voice' && !showKeyboard && (
-                  <button className="chip text-muted" onClick={() => setShowKeyboard(true)}><IconKeyboard size={16} /> Digitar</button>
+                  <button className="chip text-muted" onClick={() => setShowKeyboard(true)}><IconKeyboard size={15} /> Digitar</button>
                 )}
               </div>
             )}
@@ -608,7 +653,7 @@ export function Mission({ chapter, onExit }: Props) {
       )}
       {holding && (
         <div
-          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-xl bg-ink px-3 py-2 text-base text-white shadow-lg"
+          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-xl bg-ink px-3.5 py-2 text-sm font-medium text-paper shadow-xl ring-1 ring-white/10"
           style={{ left: holding.x, top: Math.max(8, holding.y - 64) }}
         >
           {holding.text}
@@ -621,13 +666,13 @@ export function Mission({ chapter, onExit }: Props) {
 function ModeButton({ icon, title, text, onClick, disabled, hidden }: { icon: ReactNode; title: string; text: string; onClick(): void; disabled?: boolean; hidden?: boolean }) {
   if (hidden) return null;
   return (
-    <button disabled={disabled} onClick={onClick} className="card flex items-center gap-3.5 p-4 text-left disabled:opacity-40">
-      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand">{icon}</span>
+    <button disabled={disabled} onClick={onClick} className="flex w-full items-center gap-3.5 px-4 py-4 text-left transition-colors hover:bg-paper/55 disabled:opacity-45">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand">{icon}</span>
       <span className="min-w-0 flex-1">
-        <span className="block font-semibold">{title}</span>
-        <span className="block text-sm leading-snug text-muted">{text}</span>
+        <span className="block text-sm font-semibold text-ink">{title}</span>
+        <span className="mt-0.5 block text-xs leading-relaxed text-muted">{text}</span>
       </span>
-      <IconChevron className="shrink-0 text-faint" />
+      <IconChevron size={17} className="shrink-0 text-faint" />
     </button>
   );
 }

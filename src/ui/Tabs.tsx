@@ -9,26 +9,36 @@ const TABS: { id: Tab; label: string; Icon: typeof IconSun }[] = [
   { id: 'you', label: 'Você', Icon: IconUser },
 ];
 
-/** Barra de abas fixa embaixo (navegação principal). */
+/** Barra de abas fixa embaixo — estética editorial limpa com indicador superior sutil. */
 export function TabBar({ tab, onTab, badge }: { tab: Tab; onTab(t: Tab): void; badge?: Partial<Record<Tab, boolean>> }) {
   return (
     <nav
-      className="fixed inset-x-0 bottom-0 z-20 border-t border-line/80 bg-paper/95 backdrop-blur-md"
+      aria-label="Navegação principal"
+      className="fixed inset-x-0 bottom-0 z-20 border-t border-line/90 bg-paper/92 backdrop-blur-xl"
       style={{ paddingBottom: 'var(--sab)', paddingLeft: 'var(--sal)', paddingRight: 'var(--sar)' }}
     >
-      <ul className="mx-auto grid max-w-2xl grid-cols-4">
+      <ul className="mx-auto grid max-w-[42rem] grid-cols-4">
         {TABS.map(({ id, label, Icon }) => {
           const on = tab === id;
           return (
-            <li key={id}>
+            <li key={id} className="relative">
               <button
                 onClick={() => onTab(id)}
                 aria-current={on ? 'page' : undefined}
-                className={`flex w-full flex-col items-center gap-0.5 pb-2 pt-2 text-[11px] font-semibold ${on ? 'text-brand' : 'text-faint'}`}
+                className={`group relative flex w-full flex-col items-center gap-1 pb-2.5 pt-2.5 text-[10.5px] tracking-[0.02em] outline-none transition-colors focus-visible:bg-paper-deep/50 ${
+                  on ? 'font-semibold text-brand' : 'font-medium text-muted hover:text-ink'
+                }`}
               >
-                <span className={`relative flex h-8 w-14 items-center justify-center rounded-full transition-colors ${on ? 'bg-brand-50' : ''}`}>
-                  <Icon size={21} />
-                  {badge?.[id] && <span className="absolute right-3 top-1 h-2 w-2 rounded-full bg-sun ring-2 ring-paper" />}
+                <span
+                  className={`absolute top-0 h-[2px] rounded-b-full bg-brand transition-all duration-200 ${
+                    on ? 'w-8 opacity-100' : 'w-0 opacity-0'
+                  }`}
+                />
+                <span className="relative flex h-6 w-6 items-center justify-center transition-transform duration-150 group-active:scale-90">
+                  <Icon size={20} strokeWidth={on ? 2.1 : 1.65} />
+                  {badge?.[id] && (
+                    <span className="absolute -right-1 -top-0.5 h-2 w-2 rounded-full bg-sun ring-2 ring-paper" />
+                  )}
                 </span>
                 {label}
               </button>

@@ -115,20 +115,29 @@ export function Micro({ next, onDone }: Props) {
 
   if (phase === 'offer') {
     return (
-      <div className="screen gap-5 px-5" style={{ paddingTop: 'calc(var(--sat) + 2.5rem)', paddingBottom: 'calc(var(--sab) + 1.5rem)' }}>
-        <div className="text-xs uppercase tracking-wide text-faint">Antes do capítulo {next.index + 1}</div>
-        <h1 className="font-serif text-2xl font-semibold">Uma cena rápida?</h1>
-        <p className="text-muted">
-          {queue.length} palavras estão pedindo revisão. Uma microcena de 1 minuto com elas ajuda a fixar antes de seguir.
-        </p>
+      <div
+        className="screen page-in gap-5 px-5 sm:px-6"
+        style={{ paddingTop: 'calc(var(--sat) + 2.75rem)', paddingBottom: 'calc(var(--sab) + 1.75rem)' }}
+      >
+        <div className="border-b border-line pb-4">
+          <div className="eyebrow text-sun-ink">Antes do Kapitel {String(next.index + 1).padStart(2, '0')}</div>
+          <h1 className="display-title mt-1.5 text-[1.9rem] leading-tight">Uma cena rápida?</h1>
+          <p className="mt-2 text-sm leading-relaxed text-muted">
+            {queue.length} palavras estão pedindo reforço. Uma microcena de 1 minuto com elas ajuda a fixar antes de seguir a história.
+          </p>
+        </div>
+
         <ul className="flex flex-wrap gap-2">
           {queue.slice(0, 8).map((q) => (
-            <li key={q.id} className="rounded-full border border-sun/50 bg-sun-50 px-3 py-1 font-serif">{q.id}</li>
+            <li key={q.id} className="rounded-lg border border-sun/35 bg-sun-50 px-3 py-1 font-serif text-[1rem] text-ink">
+              {q.id}
+            </li>
           ))}
         </ul>
-        <div className="mt-auto flex gap-3">
-          <button className="btn-ghost flex-1" onClick={() => void finish(false)}>Pular</button>
-          <button className="btn-primary flex-1" onClick={() => void read()}>Ler (1 min)</button>
+
+        <div className="mt-auto grid grid-cols-2 gap-3 pt-4">
+          <button className="btn-ghost" onClick={() => void finish(false)}>Pular</button>
+          <button className="btn-primary" onClick={() => void read()}>Ler (1 min)</button>
         </div>
       </div>
     );
@@ -136,31 +145,31 @@ export function Micro({ next, onDone }: Props) {
 
   if (phase === 'loading') {
     return (
-      <div className="flex min-h-dvh items-center justify-center text-faint">
-        <span className="thinking-dots text-3xl">···</span>
+      <div className="flex min-h-dvh items-center justify-center text-muted">
+        <span className="thinking-dots font-serif text-3xl">···</span>
       </div>
     );
   }
 
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="screen page-in">
       <header className="topbar">
         <div className="min-w-0 flex-1 px-2">
-          <div className="eyebrow">Revisão rápida{source === 'ai' ? ' · gerada' : ''}</div>
-          <h1 className="font-serif text-lg font-semibold leading-tight">Microcena</h1>
+          <div className="eyebrow">Reciclagem rápida{source === 'ai' ? ' · gerada' : ''}</div>
+          <h1 className="font-serif text-[1.05rem] font-semibold leading-tight text-ink">Microcena</h1>
         </div>
       </header>
-      <main className={`reader w-full flex-1 px-4 pt-5 sm:px-8 ${selected ? 'pb-72' : 'pad-bottom'}`}>
+      <main className={`reader w-full flex-1 px-5 pt-7 sm:px-9 ${selected ? 'pb-72' : 'pb-[calc(var(--sab)+7.5rem)]'}`}>
         {paragraphs.map((p) => (
-          <div key={p.id} className="mb-5 flex gap-2.5">
+          <div key={p.id} className="mb-5 flex items-start gap-2.5 sm:gap-3.5">
             <button
-              className="mt-1.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-line/50 text-muted hover:bg-line"
+              className="mt-2 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-faint transition-colors hover:bg-paper-deep/80 hover:text-ink"
               onClick={() => void tts().speak(renderText(p.sentences), { rate })}
               aria-label="Ouvir parágrafo"
             >
-              <IconPlay size={14} className="ml-0.5" />
+              <IconPlay size={12} className="ml-0.5" />
             </button>
-            <p className="min-w-0 flex-1 font-serif text-[1.28rem] leading-[1.75] text-ink sm:text-[1.4rem]">
+            <p className="editorial-prose min-w-0 flex-1 text-[1.26rem] leading-[1.82] text-ink sm:text-[1.36rem]">
               <TokenText
                 sentences={p.sentences}
                 prefix={p.id}
@@ -176,24 +185,29 @@ export function Micro({ next, onDone }: Props) {
             </p>
           </div>
         ))}
-        <button className="btn-primary mt-4 w-full" onClick={() => void finish(true)}>
-          Seguir para o capítulo {next.index + 1} <IconNext size={18} />
+        <button className="btn-primary mt-6 mb-6 w-full" onClick={() => void finish(true)}>
+          Seguir para o Kapitel {String(next.index + 1).padStart(2, '0')} <IconNext size={17} />
         </button>
       </main>
       {!selected && (
-        <div className="pointer-events-none sticky z-10 flex justify-center" style={{ bottom: 'calc(var(--sab) + 1rem)' }}>
+        <div
+          className="pointer-events-none fixed inset-x-0 z-10 flex justify-center"
+          style={{ bottom: 'calc(var(--sab) + 1rem)' }}
+        >
           <button
-            className={`pointer-events-auto btn shadow-lg ${playingAll ? 'bg-ink text-white' : 'bg-brand text-white shadow-brand/25'}`}
+            className={`pointer-events-auto inline-flex min-h-11 items-center gap-2.5 rounded-full px-5 text-xs font-semibold tracking-[0.02em] shadow-[0_10px_28px_-8px_rgba(24,22,20,0.45)] transition-all duration-150 active:scale-95 ${
+              playingAll ? 'bg-brand text-[#fcfbf7]' : 'bg-ink text-paper hover:bg-ink/92'
+            }`}
             onClick={() => (playingAll ? stopAll() : void playAll())}
           >
-            {playingAll ? <><span className="h-2.5 w-2.5 rounded-[2px] bg-white" /> Parar</> : <><IconPlay size={14} /> Ouvir tudo</>}
+            {playingAll ? <><span className="h-2.5 w-2.5 rounded-[2px] bg-[#fcfbf7]" /> Parar narração</> : <><IconPlay size={12} /> Ouvir cena</>}
           </button>
         </div>
       )}
       {selected && <HintPanel selection={selected} onClose={() => setSelected(null)} onSpeak={(t) => void tts().speak(t, { rate })} />}
       {holding && (
         <div
-          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-xl bg-ink px-3 py-2 text-base text-white shadow-lg"
+          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-xl bg-ink px-3.5 py-2 text-sm font-medium text-paper shadow-xl ring-1 ring-white/10"
           style={{ left: holding.x, top: Math.max(8, holding.y - 64) }}
         >
           {holding.text}

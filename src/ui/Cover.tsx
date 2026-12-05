@@ -21,8 +21,14 @@ export function Cover({ chapter, className = '', dim = false }: { chapter: Chapt
   }, [chapter]);
 
   return (
-    <div ref={ref} className={`overflow-hidden bg-line/50 ${className}`}>
-      {url && <img src={url} alt="" className={`h-full w-full object-cover ${dim ? 'opacity-45 grayscale' : ''}`} />}
+    <div ref={ref} className={`overflow-hidden bg-paper-deep ${className}`}>
+      {url && (
+        <img
+          src={url}
+          alt=""
+          className={`h-full w-full object-cover transition-opacity duration-300 ${dim ? 'opacity-40 grayscale-[75%]' : ''}`}
+        />
+      )}
     </div>
   );
 }

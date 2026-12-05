@@ -2,22 +2,39 @@
 @import "@fontsource-variable/literata";
 @import "@fontsource-variable/inter";
 
-/* Identidade: papel quente, tinta escura, verde-petróleo (logo) e âmbar (dicas). */
+/* Identidade "Leipziger Edition": papel algodão quente, tinta tipográfica,
+   Tannengrün (verde-pinheiro profundo) e Ocker (ocre editorial de marca-página). */
 @theme {
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-serif: "Literata Variable", "Noto Serif", Georgia, serif;
 
-  --color-paper: #f7f3ec;
-  --color-card: #fffdf9;
-  --color-ink: #1f1b16;
-  --color-muted: #6f675d;
-  --color-faint: #a39a8e;
-  --color-line: #e7e0d4;
-  --color-brand: #12574d;
-  --color-brand-600: #176b5f;
-  --color-brand-50: #e7f1ee;
-  --color-sun: #f2a93b;
-  --color-sun-50: #fdf3e2;
+  --color-paper: #f4f0e8;
+  --color-paper-deep: #ebe4d7;
+  --color-card: #fcfbf7;
+  --color-ink: #181614;
+  --color-ink-soft: #433e38;
+  --color-muted: #6c645a;
+  --color-faint: #9b9286;
+  --color-line: #e2dacb;
+  --color-line-strong: #cfc5b3;
+
+  --color-brand: #15473e;
+  --color-brand-600: #0f362f;
+  --color-brand-50: #e7f0ec;
+  --color-brand-100: #cde0d7;
+
+  --color-sun: #c97a2b;
+  --color-sun-50: #f7ede0;
+  --color-sun-ink: #8a4d11;
+
+  --color-crimson: #b63b32;
+  --color-crimson-50: #faecea;
+
+  /* Escala sequencial de maestria (mesma família cromática da marca) */
+  --color-m-seen: #c8ded5;
+  --color-m-deduced: #7db19e;
+  --color-m-spoken: #2e7865;
+  --color-m-mastered: #15473e;
 }
 
 /* Áreas seguras: no Android (tela inteira) a barra de status e a de gestos
@@ -30,18 +47,24 @@
 }
 
 html, body {
-  background: var(--color-paper);
+  background-color: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-sans);
   -webkit-tap-highlight-color: transparent;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
   overscroll-behavior-y: none;
 }
 
+/* Textura sutil de papel editorial — elimina a sensação plástica sem pesar na GPU. */
 body {
   padding-left: var(--sal);
   padding-right: var(--sar);
+  background-image:
+    radial-gradient(ellipse 90% 45% at 50% 0%, rgba(255, 253, 248, 0.72), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+  background-attachment: fixed;
 }
 
 button {
@@ -51,60 +74,147 @@ button:disabled {
   cursor: default;
 }
 
-/* Tela: coluna central que respeita as barras do sistema. */
-@utility screen {
-  @apply mx-auto flex min-h-dvh w-full max-w-2xl flex-col;
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--color-brand) 55%, transparent);
+  outline-offset: 2px;
 }
 
-/* Barra de topo fixa com o título da tela. */
+/* Tela: coluna central com proporção confortável para leitura e foco. */
+@utility screen {
+  @apply mx-auto flex min-h-dvh w-full max-w-[42rem] flex-col;
+}
+
+/* Cabeçalho editorial de tela principal. */
+@utility masthead {
+  @apply px-5 pb-3 sm:px-6;
+  padding-top: calc(var(--sat) + 1.15rem);
+}
+
+/* Título display em Literata com eixo óptico ajustado e tracking firme. */
+@utility display-title {
+  font-family: var(--font-serif);
+  font-variation-settings: "opsz" 36;
+  letter-spacing: -0.025em;
+  @apply font-semibold text-ink;
+}
+
+/* Barra de topo fixa nas telas internas. */
 @utility topbar {
-  @apply sticky top-0 z-10 flex items-center gap-2 border-b border-line/80 bg-paper/90 px-3 pb-2 backdrop-blur-md sm:px-5;
-  padding-top: calc(var(--sat) + 0.5rem);
+  @apply sticky top-0 z-10 flex items-center gap-2 border-b border-line/90 bg-paper/90 px-3 pb-2.5 backdrop-blur-xl sm:px-5;
+  padding-top: calc(var(--sat) + 0.55rem);
 }
 
 /* Barra inferior fixa (ações e composer). */
 @utility bottombar {
-  @apply sticky bottom-0 z-10 border-t border-line/80 bg-paper/95 px-4 pt-3 backdrop-blur-md sm:px-5;
+  @apply sticky bottom-0 z-10 border-t border-line/90 bg-paper/94 px-4 pt-3 backdrop-blur-xl sm:px-5;
   padding-bottom: calc(var(--sab) + 0.75rem);
 }
 
 @utility pad-bottom {
-  padding-bottom: calc(var(--sab) + 1.5rem);
+  padding-bottom: calc(var(--sab) + 1.75rem);
 }
 
 /* Telas com a barra de abas embaixo. */
 @utility pad-tabs {
-  padding-bottom: calc(var(--sab) + 6rem);
+  padding-bottom: calc(var(--sab) + 5.75rem);
 }
 
+/* Superfície elevada de papel — borda fina, brilho superior sutil e sombra editorial. */
 @utility card {
-  @apply rounded-2xl border border-line bg-card shadow-[0_1px_2px_rgba(31,27,22,0.04)];
+  @apply rounded-2xl border border-line/95 bg-card;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    0 1px 2px rgba(24, 22, 20, 0.035),
+    0 8px 24px -16px rgba(24, 22, 20, 0.14);
+}
+
+@utility card-interactive {
+  @apply card transition-all duration-200 hover:border-line-strong active:scale-[0.99];
+}
+
+/* Painel agrupado para listas e configurações (evita empilhar cartões repetidos). */
+@utility panel {
+  @apply overflow-hidden rounded-2xl border border-line/95 bg-card;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    0 1px 2px rgba(24, 22, 20, 0.03);
 }
 
 @utility icon-btn {
-  @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-muted transition-colors hover:bg-line/60 active:bg-line;
+  @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-muted transition-all duration-150 hover:bg-paper-deep/80 hover:text-ink active:scale-95;
 }
 
 @utility btn {
-  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 text-sm font-medium transition-colors disabled:opacity-40;
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-5 text-sm font-semibold tracking-[-0.005em] transition-all duration-150 active:scale-[0.985] disabled:opacity-40 disabled:active:scale-100;
 }
+
 @utility btn-primary {
-  @apply btn bg-brand text-white hover:bg-brand-600 active:bg-brand-600;
+  @apply btn bg-brand text-[#fcfbf7] hover:bg-brand-600;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 1px 2px rgba(15, 54, 47, 0.2),
+    0 6px 16px -8px rgba(15, 54, 47, 0.45);
 }
+
+@utility btn-ink {
+  @apply btn bg-ink text-paper hover:bg-ink/90;
+  box-shadow: 0 4px 14px -6px rgba(24, 22, 20, 0.4);
+}
+
+@utility btn-ochre {
+  @apply btn bg-sun text-[#fcfbf7] hover:bg-sun-ink;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 4px 14px -6px rgba(138, 77, 17, 0.42);
+}
+
 @utility btn-ghost {
-  @apply btn border border-line bg-card text-ink hover:bg-paper;
+  @apply btn border border-line-strong/80 bg-card text-ink hover:border-line-strong hover:bg-paper-deep/45;
 }
 
 @utility chip {
-  @apply inline-flex min-h-9 shrink-0 items-center gap-1.5 rounded-full border border-line bg-card px-3.5 text-sm text-ink transition-colors hover:bg-paper;
+  @apply inline-flex min-h-8 shrink-0 items-center gap-1.5 rounded-lg border border-line bg-card/90 px-3 text-xs font-medium text-ink-soft transition-all duration-150 hover:border-line-strong hover:text-ink active:scale-[0.98];
 }
 
 @utility eyebrow {
-  @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-faint;
+  @apply text-[10.5px] font-semibold uppercase tracking-[0.15em] text-muted;
 }
 
 @utility field {
-  @apply w-full rounded-xl border border-line bg-card px-3 py-2.5 text-base outline-none focus:border-brand focus:ring-2 focus:ring-brand/15;
+  @apply w-full rounded-xl border border-line-strong/75 bg-card px-3.5 py-2.5 text-[0.95rem] text-ink outline-none transition-colors placeholder:text-faint focus:border-brand focus:ring-2 focus:ring-brand/15;
+}
+
+/* Interruptor tátil real (substitui checkboxes crus do navegador). */
+.switch {
+  position: relative;
+  display: inline-flex;
+  height: 26px;
+  width: 46px;
+  flex-shrink: 0;
+  align-items: center;
+  border-radius: 9999px;
+  background-color: var(--color-line-strong);
+  transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  padding: 3px;
+}
+.switch[aria-checked="true"] {
+  background-color: var(--color-brand);
+}
+.switch-thumb {
+  display: block;
+  height: 20px;
+  width: 20px;
+  border-radius: 9999px;
+  background-color: var(--color-card);
+  box-shadow: 0 1px 3px rgba(24, 22, 20, 0.22);
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.switch[aria-checked="true"] .switch-thumb {
+  transform: translateX(20px);
 }
 
 /* Faixas roláveis sem barra visível (chips). */
@@ -115,30 +225,49 @@ button:disabled {
   display: none;
 }
 
-/* texto do leitor: sem seleção nem menu de contexto, para o "segurar" funcionar no celular */
+/* Prosa literária do leitor: sem seleção nem menu de contexto, para o "segurar" funcionar no celular. */
 .reader {
   -webkit-user-select: none;
   user-select: none;
   -webkit-touch-callout: none;
 }
 
+.editorial-prose {
+  font-family: var(--font-serif);
+  font-variation-settings: "opsz" 14;
+  hanging-punctuation: first;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
 .word {
   touch-action: manipulation;
+  transition: background-color 120ms ease, color 120ms ease;
 }
 
 /* NPC "pensando" (SPEC §9.2: animação, não carregamento) */
 @keyframes thinking {
-  0%, 100% { opacity: 0.3; }
-  50% { opacity: 1; }
+  0%, 100% { opacity: 0.25; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-2px); }
+}
+.thinking-dot {
+  animation: thinking 1.1s ease-in-out infinite;
 }
 .thinking-dots {
   animation: thinking 1.2s ease-in-out infinite;
 }
 
 @keyframes rise {
-  from { transform: translateY(16px); opacity: 0; }
+  from { transform: translateY(18px); opacity: 0; }
   to { transform: none; opacity: 1; }
 }
 .sheet-in {
-  animation: rise 0.18s ease-out;
+  animation: rise 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes page-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.page-in {
+  animation: page-in 0.2s ease-out;
 }

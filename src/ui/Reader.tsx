@@ -61,6 +61,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   const exited = useMemo(() => new Set(story.history.slice(0, -1)), [story.history]);
   const rate = CEFR[chapter.cefr].ttsRate * (game.settings.slow ? 0.75 : 1);
   const current = chapter.scenes.find((s) => s.id === story.sceneId)!;
+  const readProgress = Math.min(1, story.history.length / Math.max(1, chapter.scenes.length));
 
   useEffect(() => () => {
     playToken.current++;
@@ -164,7 +165,11 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   function renderSentence(sceneId: string, pid: string, s: Sentence, si: number) {
     const isPlaying = playing?.pid === pid && playing.si === si;
     return (
-      <span key={si} id={`s-${pid}-${si}`} className={isPlaying ? 'rounded bg-brand-50 transition-colors' : 'transition-colors'}>
+      <span
+        key={si}
+        id={`s-${pid}-${si}`}
+        className={isPlaying ? 'rounded-md bg-brand-50/95 px-0.5 transition-colors duration-200' : 'transition-colors duration-200'}
+      >
         {s.tokens.map((t, ti) => {
           const space = t.ws ? ' ' : '';
           if (t.k !== 'w' || !t.l) {
@@ -173,8 +178,8 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           const k = occKey(pid, si, ti);
           const lemma = t.l;
           const cls = [
-            selected?.key === k ? 'rounded bg-sun/30' : '',
-            firstOccurrences.has(k) ? 'underline decoration-dotted decoration-sun decoration-2 underline-offset-[5px]' : '',
+            selected?.key === k ? 'rounded bg-sun/25 px-0.5 text-ink' : 'hover:bg-paper-deep/70',
+            firstOccurrences.has(k) ? 'underline decoration-dotted decoration-sun/80 decoration-[1.5px] underline-offset-[5px]' : '',
           ].join(' ');
           return (
             <span key={ti}>
@@ -194,50 +199,61 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   }
 
   return (
-    <div className="screen">
+    <div className="screen page-in">
       <header className="topbar">
-        <button className="icon-btn" onClick={() => { stopAudio(); onExit(); }} aria-label="Voltar"><IconBack size={22} /></button>
+        <button className="icon-btn" onClick={() => { stopAudio(); onExit(); }} aria-label="Voltar"><IconBack size={21} /></button>
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">{chapter.cefr} · Kapitel {chapter.index + 1}</div>
-          <h1 className="truncate font-serif text-lg font-semibold leading-tight">{chapter.title}</h1>
+          <div className="eyebrow">{chapter.cefr} · Kapitel {String(chapter.index + 1).padStart(2, '0')}</div>
+          <h1 className="truncate font-serif text-[1.05rem] font-semibold leading-tight text-ink">{chapter.title}</h1>
         </div>
         <button
           className={`chip ${game.settings.slow ? 'border-brand/40 bg-brand-50 text-brand' : 'text-muted'}`}
           onClick={() => void game.updateSettings({ slow: !game.settings.slow })}
           aria-label="Velocidade da narração"
         >
-          {game.settings.slow ? <IconSlow size={16} /> : <IconSpeaker size={16} />}
-          {game.settings.slow ? '0,75×' : '1×'}
+          {game.settings.slow ? <IconSlow size={15} /> : <IconSpeaker size={15} />}
+          <span className="tabular-nums">{game.settings.slow ? '0,75×' : '1×'}</span>
         </button>
+        {/* Linha fina de progresso de leitura no capítulo */}
+        <div className="pointer-events-none absolute inset-x-0 -bottom-px h-[2px] bg-transparent">
+          <div className="h-full bg-brand transition-[width] duration-500 ease-out" style={{ width: `${readProgress * 100}%` }} />
+        </div>
       </header>
 
-      <main className={`reader w-full flex-1 px-4 pt-5 sm:px-8 ${selected ? 'pb-72' : 'pb-[calc(var(--sab)+6rem)]'}`}>
-        {story.history.map((sceneId) => {
+      <main className={`reader w-full flex-1 px-5 pt-7 sm:px-9 ${selected ? 'pb-72' : 'pb-[calc(var(--sab)+7.5rem)]'}`}>
+        {/* Abertura editorial do capítulo */}
+        <div className="mb-8 border-b border-line pb-5 text-center">
+          <div className="eyebrow text-brand">Kapitel {String(chapter.index + 1).padStart(2, '0')} · {chapter.cefr}</div>
+          <h2 className="display-title mt-1.5 text-[1.85rem] leading-[1.15] sm:text-[2.1rem]">{chapter.title}</h2>
+          <div className="mx-auto mt-3.5 h-[2px] w-8 rounded-full bg-sun/70" />
+        </div>
+
+        {story.history.map((sceneId, idx) => {
           const scene = chapter.scenes.find((s) => s.id === sceneId)!;
+          const art = sceneArtUrl(scene);
           return (
-            <section key={sceneId} className="mb-6">
-              {(() => {
-                const art = sceneArtUrl(scene);
-                return art ? (
-                  <img
-                    src={art}
-                    alt=""
-                    className="mb-6 aspect-[2/1] w-full rounded-2xl bg-line/40 object-cover shadow-[0_1px_0_rgba(0,0,0,0.04),0_8px_24px_-12px_rgba(31,27,22,0.35)]"
-                  />
-                ) : null;
-              })()}
+            <section key={sceneId} className={idx > 0 ? 'mt-9 border-t border-line/70 pt-8' : 'mb-7'}>
+              {art && (
+                <figure className="mb-7 overflow-hidden rounded-2xl ring-1 ring-ink/8 shadow-[0_12px_30px_-18px_rgba(24,22,20,0.4)]">
+                  <img src={art} alt="" className="aspect-[2/1] w-full bg-paper-deep object-cover" />
+                </figure>
+              )}
               {scene.paragraphs.map((p) => {
                 const on = !playingAll && playing?.pid === p.id;
                 return (
-                  <div key={p.id} className="mb-5 flex gap-2.5">
+                  <div key={p.id} className="group mb-5 flex items-start gap-2.5 sm:gap-3.5">
                     <button
-                      className={`mt-1.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-colors ${on ? 'bg-brand text-white' : 'bg-line/50 text-muted hover:bg-line'}`}
+                      className={`mt-2 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg transition-all duration-150 ${
+                        on
+                          ? 'bg-brand text-[#fcfbf7] shadow-xs'
+                          : 'text-faint hover:bg-paper-deep/80 hover:text-ink'
+                      }`}
                       onClick={() => (on ? stopAudio() : void play(p))}
                       aria-label={on ? 'Parar' : 'Ouvir parágrafo'}
                     >
-                      {on ? <span className="h-2.5 w-2.5 rounded-[2px] bg-card" /> : <IconPlay size={14} className="ml-0.5" />}
+                      {on ? <span className="h-2 w-2 rounded-[2px] bg-[#fcfbf7]" /> : <IconPlay size={12} className="ml-0.5" />}
                     </button>
-                    <p className="min-w-0 flex-1 font-serif text-[1.28rem] leading-[1.75] text-ink sm:text-[1.4rem]">
+                    <p className="editorial-prose min-w-0 flex-1 text-[1.26rem] leading-[1.82] text-ink sm:text-[1.36rem]">
                       {p.sentences.map((s, si) => renderSentence(scene.id, p.id, s, si))}
                     </p>
                   </div>
@@ -247,38 +263,50 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           );
         })}
 
-        <div ref={bottomRef} className="mt-4 flex flex-col gap-2.5 pl-0 sm:pl-10">
+        <div ref={bottomRef} className="mt-7 mb-6 flex flex-col gap-2.5 sm:pl-10">
+          {current.choices.length > 0 && (
+            <div className="eyebrow mb-0.5">Sua escolha</div>
+          )}
           {current.choices.length > 0 && current.choices.map((c) => (
             <button
               key={c.id}
               disabled={busy}
-              className="card flex items-center gap-3 border-sun/50 px-4 py-3.5 text-left font-serif text-lg active:bg-sun-50"
+              className="card-interactive group flex items-center gap-3.5 border-l-[3px] border-l-sun px-4 py-3.5 text-left font-serif text-[1.08rem] leading-snug text-ink"
               onClick={() => void step(choose(chapter, story, c.id))}
             >
               <span className="min-w-0 flex-1">{renderText(c.text)}</span>
-              <IconChevron className="shrink-0 text-sun" />
+              <IconChevron size={17} className="shrink-0 text-sun transition-transform duration-150 group-hover:translate-x-0.5" />
             </button>
           ))}
           {current.choices.length === 0 && !story.done && (
             <button disabled={busy} className="btn-primary self-end px-6" onClick={() => void step(advance(chapter, story))}>
-              Weiter <IconNext size={18} />
+              Weiter <IconNext size={17} />
             </button>
           )}
           {story.done && (
-            <button disabled={busy} className="btn self-end bg-sun px-6 text-ink" onClick={() => void finish()}>
-              Ende <IconCheck size={18} />
+            <button disabled={busy} className="btn-ochre self-end px-6" onClick={() => void finish()}>
+              Ende <IconCheck size={17} />
             </button>
           )}
         </div>
       </main>
 
       {!selected && (
-        <div className="pointer-events-none sticky z-10 flex justify-center" style={{ bottom: 'calc(var(--sab) + 1rem)' }}>
+        <div
+          className="pointer-events-none fixed inset-x-0 z-10 flex justify-center"
+          style={{ bottom: 'calc(var(--sab) + 1rem)' }}
+        >
           <button
-            className={`pointer-events-auto btn shadow-lg ${playingAll ? 'bg-ink text-white' : 'bg-brand text-white shadow-brand/25'}`}
+            className={`pointer-events-auto inline-flex min-h-11 items-center gap-2.5 rounded-full px-5 text-xs font-semibold tracking-[0.02em] shadow-[0_10px_28px_-8px_rgba(24,22,20,0.45)] transition-all duration-150 active:scale-95 ${
+              playingAll ? 'bg-brand text-[#fcfbf7]' : 'bg-ink text-paper hover:bg-ink/92'
+            }`}
             onClick={() => (playingAll ? stopAudio() : void playAll())}
           >
-            {playingAll ? <><span className="h-2.5 w-2.5 rounded-[2px] bg-white" /> Parar</> : <><IconPlay size={14} /> Ouvir tudo</>}
+            {playingAll ? (
+              <><span className="h-2.5 w-2.5 rounded-[2px] bg-[#fcfbf7]" /> Parar narração</>
+            ) : (
+              <><IconPlay size={12} /> Ouvir cena</>
+            )}
           </button>
         </div>
       )}
@@ -293,7 +321,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
 
       {holding && (
         <div
-          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-xl bg-ink px-3 py-2 text-base text-white shadow-lg"
+          className="pointer-events-none fixed z-30 -translate-x-1/2 rounded-xl bg-ink px-3.5 py-2 text-sm font-medium text-paper shadow-xl ring-1 ring-white/10"
           style={{ left: holding.x, top: Math.max(8, holding.y - 64) }}
         >
           {holding.text}

@@ -55,10 +55,19 @@ function Router() {
     return () => void handle.then((h) => h.remove());
   }, []);
 
+  const screenKey = screen.name === 'home' ? `home:${screen.tab}` : `${screen.name}:${'chapterId' in screen ? screen.chapterId : ''}`;
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [screenKey]);
+
   if (!game.ready) {
     return (
-      <div className="flex min-h-dvh items-center justify-center">
-        <Logo size={72} className="animate-pulse" />
+      <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6">
+        <Logo size={64} className="shadow-md" />
+        <div className="text-center">
+          <div className="font-serif text-xl font-semibold tracking-[-0.025em] text-ink">Wortweg</div>
+          <div className="mt-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-muted">Leipzig · Deutsch</div>
+        </div>
       </div>
     );
   }
