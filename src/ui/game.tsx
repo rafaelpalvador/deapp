@@ -9,6 +9,7 @@ import { ACTIVE_TYPES, dayKey } from '../engine';
 import { loadAIConfig, saveAIConfig, type AIConfig } from '../ai/config';
 import { db, type LogRow, type ProgressRow } from '../storage/db';
 import { setVoiceChoice } from '../voice/tts';
+import { applyTheme, readCachedTheme, type ThemeMode } from './theme';
 
 export const PACK_ID = 'de';
 
@@ -17,6 +18,8 @@ export interface Settings {
   slow: boolean;
   /** Sabe inglês (cognatos contam como conhecidos). */
   english: boolean;
+  /** Tema visual: 'system' (acompanha o aparelho), 'light' (Papel) ou 'oled' (Noturno OLED). */
+  theme?: ThemeMode;
   /** Motor de voz: 'embedded' (padrão), 'browser' ou 'engine:<pacote do Android>' (ex.: Sherpa). */
   voice?: string;
   /** Última vez que a microcena foi oferecida (lida ou pulada). */
@@ -32,7 +35,7 @@ export const DEFAULT_DAILY_REVIEWS = 20;
 /** Quantos dias de atividade ficam na memória (sequência e semana). */
 const ACTIVITY_DAYS = 60;
 
-const DEFAULT_SETTINGS: Settings = { slow: false, english: true };
+const DEFAULT_SETTINGS: Settings = { slow: false, english: true, theme: readCachedTheme() };
 
 interface Game {
   ready: boolean;
@@ -101,6 +104,16 @@ export function GameProvider({ children }: { children: ReactNode }) {
   memRef.current = memories;
 
   useEffect(() => setVoiceChoice(settings.voice), [settings.voice]);
+
+  useEffect(() => {
+    const mode = settings.theme ?? 'system';
+    applyTheme(mode);
+    if (mode !== 'system' || !window.matchMedia) return;
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = () => applyTheme('system');
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, [settings.theme]);
 
   const reload = useCallback(async () => {
     const since = Date.now() - ACTIVITY_DAYS * 24 * 60 * 60 * 1000;

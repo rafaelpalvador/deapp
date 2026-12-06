@@ -195,8 +195,8 @@ export function Micro({ next, onDone }: Props) {
           style={{ bottom: 'calc(var(--sab) + 1rem)' }}
         >
           <button
-            className={`pointer-events-auto inline-flex min-h-11 items-center gap-2.5 rounded-full px-5 text-xs font-semibold tracking-[0.02em] shadow-[0_10px_28px_-8px_rgba(24,22,20,0.45)] transition-all duration-150 active:scale-95 ${
-              playingAll ? 'bg-brand text-[#fcfbf7]' : 'bg-ink text-paper hover:bg-ink/92'
+            className={`pointer-events-auto inline-flex min-h-11 items-center gap-2.5 rounded-full px-5 text-xs font-semibold tracking-[0.02em] transition-all duration-150 active:scale-95 ${
+              playingAll ? 'bg-brand text-[#fcfbf7] shadow-lg' : 'audio-pill'
             }`}
             onClick={() => (playingAll ? stopAll() : void playAll())}
           >

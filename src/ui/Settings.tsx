@@ -6,11 +6,19 @@ import { openVoiceSettings, tts, voiceError, voiceOptions, type VoiceOption } fr
 import { AISettings } from './AISettings';
 import { useGame } from './game';
 import { IconBack, IconSpeaker } from './Icons';
+import type { ThemeMode } from './theme';
+
+const THEMES: { id: ThemeMode; label: string }[] = [
+  { id: 'system', label: 'Automático' },
+  { id: 'light', label: 'Papel' },
+  { id: 'oled', label: 'OLED' },
+];
 
 export function Settings({ onBack }: { onBack(): void }) {
   const game = useGame();
   const [code, setCode] = useState('');
   const [msg, setMsg] = useState('');
+  const theme = game.settings.theme ?? 'system';
 
   async function doExport() {
     const json = JSON.stringify(await exportBackup());
@@ -52,6 +60,32 @@ export function Settings({ onBack }: { onBack(): void }) {
         </div>
       </header>
       <div className="pad-bottom flex flex-col gap-5 px-4 pt-5 sm:px-6">
+        <section className="card flex flex-col gap-3.5 p-5">
+          <div>
+            <div className="eyebrow">Visual</div>
+            <h2 className="mt-0.5 font-serif text-lg font-semibold text-ink">Aparência</h2>
+            <p className="mt-0.5 text-sm text-muted">Modo noturno em preto puro (#000000) para telas OLED.</p>
+          </div>
+          <div className="grid grid-cols-3 gap-1 rounded-xl bg-paper-deep/90 p-1" role="radiogroup" aria-label="Tema do aplicativo">
+            {THEMES.map((t) => {
+              const active = theme === t.id;
+              return (
+                <button
+                  key={t.id}
+                  role="radio"
+                  aria-checked={active}
+                  onClick={() => void game.updateSettings({ theme: t.id })}
+                  className={`min-h-9 rounded-lg text-sm font-semibold transition-all duration-150 ${
+                    active ? 'bg-card text-brand shadow-xs' : 'text-muted hover:text-ink'
+                  }`}
+                >
+                  {t.label}
+                </button>
+              );
+            })}
+          </div>
+        </section>
+
         <VoiceSettings />
 
         <section className="card flex flex-col gap-3.5 p-5">

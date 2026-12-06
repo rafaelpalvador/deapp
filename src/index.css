@@ -30,11 +30,48 @@
   --color-crimson: #b63b32;
   --color-crimson-50: #faecea;
 
+  --color-masc: #1f5578;
+  --color-masc-50: #e6eef4;
+
   /* Escala sequencial de maestria (mesma família cromática da marca) */
   --color-m-seen: #c8ded5;
   --color-m-deduced: #7db19e;
   --color-m-spoken: #2e7865;
   --color-m-mastered: #15473e;
+}
+
+/* Modo Noturno OLED: preto puro (#000000) com pixels reais apagados, superfícies
+   em carvão profundo, texto em marfim quente (sem ofuscar) e Tannengrün luminoso. */
+[data-theme="oled"] {
+  --color-paper: #000000;
+  --color-paper-deep: #111312;
+  --color-card: #0b0d0c;
+  --color-ink: #ece7de;
+  --color-ink-soft: #c2bbb0;
+  --color-muted: #8e877d;
+  --color-faint: #5e5850;
+  --color-line: #1c201e;
+  --color-line-strong: #2d3330;
+
+  --color-brand: #298672;
+  --color-brand-600: #216f5e;
+  --color-brand-50: #0b231e;
+  --color-brand-100: #13362f;
+
+  --color-sun: #d98c3b;
+  --color-sun-50: #22160a;
+  --color-sun-ink: #efb06a;
+
+  --color-crimson: #e0635a;
+  --color-crimson-50: #24100f;
+
+  --color-masc: #72b3da;
+  --color-masc-50: #0f202c;
+
+  --color-m-seen: #17362f;
+  --color-m-deduced: #22594c;
+  --color-m-spoken: #2e8471;
+  --color-m-mastered: #4bb59d;
 }
 
 /* Áreas seguras: no Android (tela inteira) a barra de status e a de gestos
@@ -57,7 +94,7 @@ html, body {
   overscroll-behavior-y: none;
 }
 
-/* Textura sutil de papel editorial — elimina a sensação plástica sem pesar na GPU. */
+/* Textura sutil de papel editorial no modo claro. */
 body {
   padding-left: var(--sal);
   padding-right: var(--sar);
@@ -65,6 +102,16 @@ body {
     radial-gradient(ellipse 90% 45% at 50% 0%, rgba(255, 253, 248, 0.72), transparent 70%),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
   background-attachment: fixed;
+}
+
+/* No modo OLED o fundo permanece #000000 absoluto para desligar os pixels. */
+[data-theme="oled"] body {
+  background-image: none;
+}
+
+/* Suaviza o brilho de ilustrações claras durante leitura noturna OLED. */
+[data-theme="oled"] .scene-art {
+  filter: brightness(0.86) contrast(1.04);
 }
 
 button {
@@ -132,6 +179,10 @@ textarea:focus-visible {
     0 8px 24px -16px rgba(24, 22, 20, 0.14);
 }
 
+[data-theme="oled"] .card {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045);
+}
+
 @utility card-interactive {
   @apply card transition-all duration-200 hover:border-line-strong active:scale-[0.99];
 }
@@ -142,6 +193,10 @@ textarea:focus-visible {
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.75),
     0 1px 2px rgba(24, 22, 20, 0.03);
+}
+
+[data-theme="oled"] .panel {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
 }
 
 @utility icon-btn {
@@ -160,6 +215,15 @@ textarea:focus-visible {
     0 6px 16px -8px rgba(15, 54, 47, 0.45);
 }
 
+[data-theme="oled"] .btn-primary {
+  background-color: #1c6a59;
+  color: #f4f2ec;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+[data-theme="oled"] .btn-primary:hover {
+  background-color: #217a67;
+}
+
 @utility btn-ink {
   @apply btn bg-ink text-paper hover:bg-ink/90;
   box-shadow: 0 4px 14px -6px rgba(24, 22, 20, 0.4);
@@ -172,8 +236,13 @@ textarea:focus-visible {
     0 4px 14px -6px rgba(138, 77, 17, 0.42);
 }
 
+[data-theme="oled"] .btn-ochre {
+  color: #120b04;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
 @utility btn-ghost {
-  @apply btn border border-line-strong/80 bg-card text-ink hover:border-line-strong hover:bg-paper-deep/45;
+  @apply btn border border-line-strong/80 bg-card text-ink hover:border-line-strong hover:bg-paper-deep/65;
 }
 
 @utility chip {
@@ -186,6 +255,19 @@ textarea:focus-visible {
 
 @utility field {
   @apply w-full rounded-xl border border-line-strong/75 bg-card px-3.5 py-2.5 text-[0.95rem] text-ink outline-none transition-colors placeholder:text-faint focus:border-brand focus:ring-2 focus:ring-brand/15;
+}
+
+/* Pílula de áudio flutuante (tinta escura no claro; carvão elevado com borda fina no OLED). */
+.audio-pill {
+  background-color: #181614;
+  color: #f4f0e8;
+  box-shadow: 0 10px 28px -8px rgba(24, 22, 20, 0.45);
+}
+[data-theme="oled"] .audio-pill {
+  background-color: #141817;
+  color: #ece7de;
+  border: 1px solid #2d3330;
+  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.9);
 }
 
 /* Interruptor tátil real (substitui checkboxes crus do navegador). */
@@ -209,8 +291,8 @@ textarea:focus-visible {
   height: 20px;
   width: 20px;
   border-radius: 9999px;
-  background-color: var(--color-card);
-  box-shadow: 0 1px 3px rgba(24, 22, 20, 0.22);
+  background-color: #fcfbf7;
+  box-shadow: 0 1px 3px rgba(24, 22, 20, 0.28);
   transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .switch[aria-checked="true"] .switch-thumb {

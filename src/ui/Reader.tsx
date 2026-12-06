@@ -9,7 +9,8 @@ import { ChapterEnd, type SessionStats } from './ChapterEnd';
 import { useGame } from './game';
 import { HintPanel, type Selection } from './HintPanel';
 import { Word } from './Word';
-import { IconBack, IconCheck, IconChevron, IconNext, IconPlay, IconSlow, IconSpeaker } from './Icons';
+import { IconBack, IconCheck, IconChevron, IconMoon, IconNext, IconPlay, IconSlow, IconSpeaker, IconSun } from './Icons';
+import { resolveTheme } from './theme';
 
 interface Props {
   chapter: Chapter;
@@ -198,6 +199,8 @@ export function Reader({ chapter, onExit, onMission }: Props) {
     );
   }
 
+  const isOled = resolveTheme(game.settings.theme ?? 'system') === 'oled';
+
   return (
     <div className="screen page-in">
       <header className="topbar">
@@ -206,6 +209,14 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           <div className="eyebrow">{chapter.cefr} · Kapitel {String(chapter.index + 1).padStart(2, '0')}</div>
           <h1 className="truncate font-serif text-[1.05rem] font-semibold leading-tight text-ink">{chapter.title}</h1>
         </div>
+        <button
+          className="icon-btn h-9 w-9"
+          onClick={() => void game.updateSettings({ theme: isOled ? 'light' : 'oled' })}
+          aria-label={isOled ? 'Mudar para modo Papel (claro)' : 'Ativar modo noturno OLED'}
+          title={isOled ? 'Modo Papel' : 'Modo noturno OLED'}
+        >
+          {isOled ? <IconSun size={17} /> : <IconMoon size={17} />}
+        </button>
         <button
           className={`chip ${game.settings.slow ? 'border-brand/40 bg-brand-50 text-brand' : 'text-muted'}`}
           onClick={() => void game.updateSettings({ slow: !game.settings.slow })}
@@ -235,7 +246,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
             <section key={sceneId} className={idx > 0 ? 'mt-9 border-t border-line/70 pt-8' : 'mb-7'}>
               {art && (
                 <figure className="mb-7 overflow-hidden rounded-2xl ring-1 ring-ink/8 shadow-[0_12px_30px_-18px_rgba(24,22,20,0.4)]">
-                  <img src={art} alt="" className="aspect-[2/1] w-full bg-paper-deep object-cover" />
+                  <img src={art} alt="" className="scene-art aspect-[2/1] w-full bg-paper-deep object-cover" />
                 </figure>
               )}
               {scene.paragraphs.map((p) => {
@@ -297,8 +308,8 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           style={{ bottom: 'calc(var(--sab) + 1rem)' }}
         >
           <button
-            className={`pointer-events-auto inline-flex min-h-11 items-center gap-2.5 rounded-full px-5 text-xs font-semibold tracking-[0.02em] shadow-[0_10px_28px_-8px_rgba(24,22,20,0.45)] transition-all duration-150 active:scale-95 ${
-              playingAll ? 'bg-brand text-[#fcfbf7]' : 'bg-ink text-paper hover:bg-ink/92'
+            className={`pointer-events-auto inline-flex min-h-11 items-center gap-2.5 rounded-full px-5 text-xs font-semibold tracking-[0.02em] transition-all duration-150 active:scale-95 ${
+              playingAll ? 'bg-brand text-[#fcfbf7] shadow-lg' : 'audio-pill'
             }`}
             onClick={() => (playingAll ? stopAudio() : void playAll())}
           >

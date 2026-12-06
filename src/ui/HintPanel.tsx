@@ -10,7 +10,7 @@ export interface Selection {
 
 const ARTICLE = { m: 'der', f: 'die', n: 'das' } as const;
 const GENDER_BADGE = {
-  m: 'bg-[#e6eef4] text-[#1f5578]',
+  m: 'bg-masc-50 text-masc',
   f: 'bg-crimson-50 text-crimson',
   n: 'bg-brand-50 text-brand',
 } as const;

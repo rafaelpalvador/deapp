@@ -26,7 +26,7 @@ export function Cover({ chapter, className = '', dim = false }: { chapter: Chapt
         <img
           src={url}
           alt=""
-          className={`h-full w-full object-cover transition-opacity duration-300 ${dim ? 'opacity-40 grayscale-[75%]' : ''}`}
+          className={`scene-art h-full w-full object-cover transition-opacity duration-300 ${dim ? 'opacity-40 grayscale-[75%]' : ''}`}
         />
       )}
     </div>

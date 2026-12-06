@@ -1,7 +1,8 @@
 import type { Chapter, DailyStep } from '../engine';
 import { Cover } from './Cover';
 import { useGame } from './game';
-import { IconBook, IconCards, IconCheck, IconChevron, IconFlame, IconMic, IconNext, Wordmark } from './Icons';
+import { IconBook, IconCards, IconCheck, IconChevron, IconFlame, IconMic, IconMoon, IconNext, IconSun, Wordmark } from './Icons';
+import { resolveTheme } from './theme';
 import { useDaily } from './useDaily';
 
 interface Props {
@@ -28,6 +29,8 @@ export function Today({ onOpen, onMission, onReview }: Props) {
   const left = Math.max(1, Math.round(plan.minutes * (1 - plan.progress)));
   const date = new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
   const pct = Math.round((plan.steps.length ? plan.progress : 1) * 100);
+  const isOled = resolveTheme(game.settings.theme ?? 'system') === 'oled';
+  const toggleTheme = () => void game.updateSettings({ theme: isOled ? 'light' : 'oled' });
 
   const title = !plan.steps.length ? 'Tudo em dia'
     : plan.complete ? 'Sessão concluída'
@@ -41,15 +44,25 @@ export function Today({ onOpen, onMission, onReview }: Props) {
       <header className="masthead">
         <div className="flex items-center justify-between gap-3">
           <Wordmark size={26} />
-          {streak > 0 && (
-            <span
-              className="inline-flex items-center gap-1 rounded-full border border-sun/30 bg-sun-50 px-2.5 py-1 text-xs font-semibold tabular-nums text-sun-ink"
-              title="Dias seguidos de estudo"
+          <div className="flex items-center gap-1.5">
+            {streak > 0 && (
+              <span
+                className="inline-flex items-center gap-1 rounded-full border border-sun/30 bg-sun-50 px-2.5 py-1 text-xs font-semibold tabular-nums text-sun-ink"
+                title="Dias seguidos de estudo"
+              >
+                <IconFlame size={13} className="text-sun" />
+                {streak} {streak === 1 ? 'dia' : 'dias'}
+              </span>
+            )}
+            <button
+              className="icon-btn h-9 w-9"
+              onClick={toggleTheme}
+              aria-label={isOled ? 'Mudar para modo Papel (claro)' : 'Ativar modo noturno OLED'}
+              title={isOled ? 'Modo Papel' : 'Modo noturno OLED'}
             >
-              <IconFlame size={13} className="text-sun" />
-              {streak} {streak === 1 ? 'dia' : 'dias'}
-            </span>
-          )}
+              {isOled ? <IconSun size={18} /> : <IconMoon size={18} />}
+            </button>
+          </div>
         </div>
         <div className="mt-5 border-b border-line pb-4">
           <div className="eyebrow first-letter:uppercase">{date}</div>

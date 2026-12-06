@@ -8,7 +8,7 @@ import { plain } from './HintPanel';
 import { IconBack, IconCheck, IconSpeaker } from './Icons';
 
 const ARTICLE = { m: 'der', f: 'die', n: 'das' } as const;
-const GENDER_TEXT = { m: 'text-[#1f5578]', f: 'text-crimson', n: 'text-brand' } as const;
+const GENDER_TEXT = { m: 'text-masc', f: 'text-crimson', n: 'text-brand' } as const;
 const SESSION = 20;
 
 const GRADES: { grade: ReviewGrade; label: string; cls: string }[] = [

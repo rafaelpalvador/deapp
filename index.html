@@ -9,6 +9,20 @@
     <link rel="icon" type="image/svg+xml" href="./logo.svg" />
     <link rel="icon" href="./icon-192.png" />
     <title>Wortweg — Alemão pela leitura</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('wortweg-theme') || 'system';
+          var dark = t === 'oled' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) {
+            document.documentElement.setAttribute('data-theme', 'oled');
+            document.documentElement.style.colorScheme = 'dark';
+            var m = document.querySelector('meta[name="theme-color"]');
+            if (m) m.setAttribute('content', '#000000');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
