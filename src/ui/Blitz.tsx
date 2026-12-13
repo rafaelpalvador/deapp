@@ -6,6 +6,7 @@ import {
 import { tts } from '../voice/tts';
 import { useGame } from './game';
 import { IconBack, IconCheck, IconFlame, IconNext, IconRepeat, IconSlow, IconSpeaker } from './Icons';
+import { useProgression } from './useProgression';
 
 export type BlitzMode = 'gender' | 'sentence' | 'listening';
 
@@ -456,7 +457,9 @@ function BlitzHeader({ eyebrow, title, idx, total, combo, onBack }: {
 function BlitzSummary({ score, total, bestCombo, onRestart, onBack }: {
   score: number; total: number; bestCombo: number; onRestart(): void; onBack(): void;
 }) {
+  const { progression } = useProgression();
   const pct = total ? Math.round((score / total) * 100) : 0;
+  const earned = score * 10;
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
       <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-50 text-brand">
@@ -466,10 +469,19 @@ function BlitzSummary({ score, total, bestCombo, onRestart, onBack }: {
         <div className="eyebrow text-brand">Rodada concluída</div>
         <h2 className="display-title mt-1 text-3xl tabular-nums">{score} / {total}</h2>
         <p className="mt-1 text-sm text-muted">
-          {pct}% de acerto{bestCombo >= 2 ? ` · melhor combo ${bestCombo}×` : ''}
+          {pct}% de acerto{bestCombo >= 2 ? ` · melhor combo ${bestCombo}×` : ''}{earned > 0 ? ` · +${earned} XP` : ''}
         </p>
       </div>
-      <div className="mt-4 flex w-full max-w-xs flex-col gap-2.5">
+      <div className="card w-full max-w-xs p-3.5 text-left">
+        <div className="flex items-baseline justify-between text-xs">
+          <span className="font-semibold text-ink">Stufe {progression.level} · {progression.rank.titleDe}</span>
+          <span className="tabular-nums text-muted">{progression.xp} XP</span>
+        </div>
+        <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-paper-deep">
+          <div className="h-full rounded-full bg-brand transition-[width] duration-700" style={{ width: `${Math.max(4, progression.levelProgress * 100)}%` }} />
+        </div>
+      </div>
+      <div className="mt-2 flex w-full max-w-xs flex-col gap-2.5">
         <button className="btn-primary w-full" onClick={onRestart}>
           <IconRepeat size={16} /> Nova rodada
         </button>

@@ -7,6 +7,7 @@ import { useGame } from './game';
 import { IconBook, IconCards, IconCheck, IconChevron, IconFlame, IconMic, IconMoon, IconNext, IconSparkle, IconSpeaker, IconSun, Wordmark } from './Icons';
 import { resolveTheme } from './theme';
 import { useDaily } from './useDaily';
+import { useProgression } from './useProgression';
 
 interface Props {
   onOpen(ch: Chapter): void;
@@ -18,10 +19,11 @@ interface Props {
 const WEEKDAYS = ['S', 'T', 'Q', 'Q', 'S', 'S', 'D'];
 const GENDER_TEXT = { m: 'text-masc', f: 'text-crimson', n: 'text-brand' } as const;
 
-/** Aba Hoje: edição do dia com roteiro, Palavra do Dia, Blitz 60s e próxima leitura. */
+/** Aba Hoje: edição do dia com nível (Stufe), roteiro, Palavra do Dia, Blitz 60s e próxima leitura. */
 export function Today({ onOpen, onMission, onReview, onBlitz }: Props) {
   const game = useGame();
   const { plan, next, streak, week } = useDaily();
+  const { progression } = useProgression();
   const chapter = (id?: string) => game.pack.chapters.find((c) => c.id === id);
 
   const run = (s: DailyStep) => {
@@ -88,6 +90,27 @@ export function Today({ onOpen, onMission, onReview, onBlitz }: Props) {
       </header>
 
       <div className="flex flex-col gap-5 px-4 pt-2 sm:px-6">
+        {/* Faixa compacta de Nível (Stufe & XP) */}
+        <section className="card flex items-center gap-3.5 px-4 py-3">
+          <div className="flex h-10 w-10 shrink-0 flex-col items-center justify-center rounded-xl bg-brand text-[#fcfbf7]">
+            <span className="text-[8px] font-bold uppercase tracking-[0.14em] opacity-80">Stufe</span>
+            <span className="font-serif text-base font-semibold leading-none tabular-nums">{progression.level}</span>
+          </div>
+          <div className="min-w-0 flex-1">
+            <div className="flex items-baseline justify-between gap-2 text-xs">
+              <span className="truncate font-semibold text-ink">
+                {progression.rank.titleDe} <span className="font-normal text-muted">· {progression.cefrTag}</span>
+              </span>
+              <span className="shrink-0 tabular-nums text-muted">+{progression.xpNeededForNext} XP</span>
+            </div>
+            <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-paper-deep">
+              <div
+                className="h-full rounded-full bg-brand transition-[width] duration-700 ease-out"
+                style={{ width: `${Math.max(4, progression.levelProgress * 100)}%` }}
+              />
+            </div>
+          </div>
+        </section>
         {/* Bloco editorial da sessão diária */}
         <section className="card p-5">
           <div className="flex items-baseline justify-between gap-3">

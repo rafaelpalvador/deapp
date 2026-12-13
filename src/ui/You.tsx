@@ -1,9 +1,10 @@
 import { useMemo } from 'react';
-import { activeDays, computeStamps, stateCounts } from '../engine';
+import { activeDays, buildActivityHeatmap, computeStamps, stateCounts, type Cefr } from '../engine';
 import { DEFAULT_DAILY_REVIEWS, DEFAULT_DAILY_SCENES, useGame } from './game';
 import { IconChart, IconCheck, IconChevron, IconSettings, Logo } from './Icons';
 import { StateBar } from './StateBar';
 import { useDaily } from './useDaily';
+import { useProgression } from './useProgression';
 
 interface Props {
   onStats(): void;
@@ -13,18 +14,37 @@ interface Props {
 const SCENE_GOALS = [1, 2, 3, 5];
 const REVIEW_GOALS = [10, 20, 30, 50];
 
-/** Aba Você: panorama de domínio, Passaporte de Leipzig (Reisepass), metas e ajustes. */
+const CEFR_RAIL: Partial<Record<Cefr, string>> = {
+  A1: 'bg-brand',
+  A2: 'bg-masc',
+  B1: 'bg-sun',
+  B2: 'bg-crimson',
+};
+
+const HEAT_CELL = [
+  'bg-paper-deep/90',
+  'bg-m-seen',
+  'bg-m-deduced',
+  'bg-m-spoken',
+  'bg-m-mastered',
+] as const;
+
+/** Aba Você: Nível (Stufe & CEFR), Heatmap 42d, panorama, Reisepass e metas. */
 export function You({ onStats, onSettings }: Props) {
   const game = useGame();
   const { streak } = useDaily();
+  const { progression } = useProgression();
+  const now = Date.now();
   const mems = [...game.memories.values()];
-  const counts = stateCounts(mems, Date.now());
+  const counts = stateCounts(mems, now);
   const chapters = game.pack.chapters;
   const read = chapters.filter((c) => game.isCompleted(c)).length;
   const talks = game.progress.missions?.length ?? 0;
   const days = activeDays(game.activity).size;
   const scenes = game.settings.dailyScenes ?? DEFAULT_DAILY_SCENES;
   const reviews = game.settings.dailyReviews ?? DEFAULT_DAILY_REVIEWS;
+
+  const heatmap = useMemo(() => buildActivityHeatmap(game.activity, now, 42), [game.activity, now]);
 
   const stamps = useMemo(() => {
     const levelDone = (lvl: string) => {
@@ -60,7 +80,84 @@ export function You({ onStats, onSettings }: Props) {
       </header>
 
       <div className="flex flex-col gap-5 px-4 pt-2 sm:px-6">
-        {/* Panorama unificado */}
+        {/* Cartão Hero de Nível (Stufe) + Prontidão CEFR */}
+        <section className="card p-5">
+          <div className="flex items-center gap-4">
+            <div className="flex h-16 w-16 shrink-0 flex-col items-center justify-center rounded-2xl bg-brand text-[#fcfbf7] shadow-sm">
+              <span className="text-[9.5px] font-bold uppercase tracking-[0.16em] opacity-80">Stufe</span>
+              <span className="font-serif text-[1.95rem] font-semibold leading-none tabular-nums">{progression.level}</span>
+            </div>
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center gap-2">
+                <span className="truncate font-serif text-xl font-semibold leading-tight text-ink">{progression.rank.titleDe}</span>
+                <span className="shrink-0 rounded-md bg-brand-50 px-2 py-0.5 text-[11px] font-bold tracking-[0.06em] text-brand">
+                  {progression.cefrTag}
+                </span>
+              </div>
+              <div className="mt-0.5 text-xs text-muted">{progression.rank.subtitlePt}</div>
+              <div className="mt-2.5 flex items-baseline justify-between gap-2 text-[11px] tabular-nums">
+                <span className="font-semibold text-ink">{progression.xp} XP</span>
+                <span className="text-muted">faltam {progression.xpNeededForNext} XP para Stufe {progression.level + 1}</span>
+              </div>
+              <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-paper-deep">
+                <div
+                  className="h-full rounded-full bg-brand transition-[width] duration-700 ease-out"
+                  style={{ width: `${Math.max(4, progression.levelProgress * 100)}%` }}
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* 4 linhas CEFR (S1 A1 → S4 B2) */}
+          <div className="mt-5 grid grid-cols-4 gap-2 border-t border-line pt-4">
+            {progression.cefr.map((c) => (
+              <div key={c.level} className="rounded-xl bg-paper/70 px-2.5 py-2">
+                <div className="flex items-baseline justify-between text-[10.5px] font-bold">
+                  <span className="text-ink">{c.level}</span>
+                  <span className="tabular-nums text-muted">{Math.round(c.readiness * 100)}%</span>
+                </div>
+                <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-paper-deep">
+                  <div
+                    className={`h-full rounded-full ${CEFR_RAIL[c.level] ?? 'bg-brand'} transition-all duration-500`}
+                    style={{ width: `${c.readiness * 100}%` }}
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Heatmap de Constância (6 semanas / 42 dias) */}
+        <section className="card p-5">
+          <div className="flex items-baseline justify-between gap-3">
+            <div>
+              <div className="eyebrow">Constância · 6 semanas</div>
+              <h2 className="mt-0.5 font-serif text-lg font-semibold text-ink">
+                {streak > 0 ? `${streak} ${streak === 1 ? 'dia seguido' : 'dias seguidos'}` : 'Comece sua série hoje'}
+              </h2>
+            </div>
+            <span className="text-xs font-medium tabular-nums text-muted">{days} dias ativos</span>
+          </div>
+          <div className="mt-3.5 grid grid-cols-14 gap-1" aria-label="Calendário de atividade dos últimos 42 dias">
+            {heatmap.map((d) => (
+              <span
+                key={d.day}
+                title={`${d.day}: ${d.count} ${d.count === 1 ? 'atividade' : 'atividades'}`}
+                className={`aspect-square rounded-[4px] ${HEAT_CELL[d.intensity]} ${d.today ? 'ring-1.5 ring-sun ring-offset-1 ring-offset-card' : ''}`}
+              />
+            ))}
+          </div>
+          <div className="mt-2.5 flex items-center justify-between text-[10.5px] text-faint">
+            <span>Há 6 semanas</span>
+            <span className="flex items-center gap-1">
+              Menos
+              {HEAT_CELL.map((c, i) => <span key={i} className={`inline-block h-2.5 w-2.5 rounded-[3px] ${c}`} />)}
+              Mais
+            </span>
+          </div>
+        </section>
+
+        {/* Panorama de Vocabulário */}
         <section className="card p-5">
           <div className="grid grid-cols-2 gap-x-5 gap-y-4 sm:grid-cols-4">
             <Figure value={mems.length} label="palavras vistas" />
@@ -69,17 +166,6 @@ export function You({ onStats, onSettings }: Props) {
             <Figure value={talks} label="conversas feitas" />
           </div>
           <StateBar counts={counts} total={mems.length} />
-
-          <div className="mt-4 grid grid-cols-2 divide-x divide-line border-t border-line pt-4">
-            <div className="pr-4">
-              <div className="font-serif text-xl font-semibold tabular-nums text-ink">{streak}</div>
-              <div className="text-xs text-muted">{streak === 1 ? 'dia seguido' : 'dias seguidos'}</div>
-            </div>
-            <div className="pl-4">
-              <div className="font-serif text-xl font-semibold tabular-nums text-ink">{days}</div>
-              <div className="text-xs text-muted">dias ativos (60 d)</div>
-            </div>
-          </div>
         </section>
 
         {/* Passaporte de Leipzig — Carimbos colecionáveis */}
@@ -130,7 +216,7 @@ export function You({ onStats, onSettings }: Props) {
 
         {/* Navegação secundária */}
         <section className="panel divide-y divide-line/80">
-          <Row icon={<IconChart size={19} />} label="Estatísticas detalhadas" hint="Retenção, histórico e vocabulário" onClick={onStats} />
+          <Row icon={<IconChart size={19} />} label="Estatísticas detalhadas" hint="CEFR, gêneros der/die/das, retenção e vocabulário" onClick={onStats} />
           <Row icon={<IconSettings size={19} />} label="Ajustes" hint="Aparência OLED, voz, leitura, IA e backup" onClick={onSettings} />
         </section>
       </div>

@@ -6,6 +6,7 @@ import { Logo } from './Icons';
 import { knownAfter } from '../engine';
 import { Blitz, type BlitzMode } from './Blitz';
 import { Characters } from './Characters';
+import { LevelUpModal } from './LevelUpModal';
 import { Micro, MICRO_COOLDOWN, MICRO_MIN_QUEUE, microQueue } from './Micro';
 import { Mission } from './Mission';
 import { Reader } from './Reader';
@@ -17,6 +18,7 @@ import { Story } from './Story';
 import { TabBar, type Tab } from './Tabs';
 import { Today } from './Today';
 import { useDaily } from './useDaily';
+import { useProgression } from './useProgression';
 import { You } from './You';
 import type { Chapter } from '../engine';
 
@@ -41,6 +43,7 @@ function Router() {
   const game = useGame();
   const [screen, setScreen] = useState<Screen>({ name: 'home', tab: 'today' });
   const daily = useDaily();
+  const { progression, leveledUpTo, dismissLevelUp } = useProgression();
   /** Aba para onde voltar ao sair de uma tela. */
   const lastTab = useRef<Tab>('today');
   if (screen.name === 'home') lastTab.current = screen.tab;
@@ -91,29 +94,31 @@ function Router() {
   const blitz = (mode: BlitzMode) => setScreen({ name: 'blitz', mode });
   const characters = () => setScreen({ name: 'characters' });
 
+  const levelModal = leveledUpTo !== null ? <LevelUpModal progression={progression} onDismiss={dismissLevelUp} /> : null;
+
   switch (screen.name) {
     case 'reader': {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
-      return <Reader key={ch.id} chapter={ch} onExit={home} onMission={() => setScreen({ name: 'mission', chapterId: ch.id })} />;
+      return <>{levelModal}<Reader key={ch.id} chapter={ch} onExit={home} onMission={() => setScreen({ name: 'mission', chapterId: ch.id })} /></>;
     }
     case 'micro': {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
-      return <Micro key={ch.id} next={ch} onDone={() => setScreen({ name: 'reader', chapterId: ch.id })} />;
+      return <>{levelModal}<Micro key={ch.id} next={ch} onDone={() => setScreen({ name: 'reader', chapterId: ch.id })} /></>;
     }
     case 'mission': {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
-      return <Mission key={ch.id} chapter={ch} onExit={home} />;
+      return <>{levelModal}<Mission key={ch.id} chapter={ch} onExit={home} /></>;
     }
     case 'blitz':
-      return <Blitz mode={screen.mode} onBack={home} />;
+      return <>{levelModal}<Blitz mode={screen.mode} onBack={home} /></>;
     case 'characters':
-      return <Characters onBack={home} onMission={mission} />;
+      return <>{levelModal}<Characters onBack={home} onMission={mission} /></>;
     case 'stats':
-      return <Stats onBack={home} />;
+      return <>{levelModal}<Stats onBack={home} onBlitz={blitz} /></>;
     case 'settings':
-      return <Settings onBack={home} />;
+      return <>{levelModal}<Settings onBack={home} /></>;
     case 'review':
-      return <Review onBack={home} />;
+      return <>{levelModal}<Review onBack={home} /></>;
     default: {
       const tab = screen.tab;
       const setTab = (t: Tab) => {
@@ -122,6 +127,7 @@ function Router() {
       };
       return (
         <>
+          {levelModal}
           {tab === 'today' && <Today onOpen={open} onMission={mission} onReview={review} onBlitz={blitz} />}
           {tab === 'story' && <Story onOpen={open} onMission={mission} onCharacters={characters} />}
           {tab === 'practice' && (

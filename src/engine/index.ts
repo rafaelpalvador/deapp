@@ -19,3 +19,4 @@ export * from './progress/metrics';
 export * from './progress/daily';
 export * from './lexicon/xray';
 export * from './progress/blitz';
+export * from './progress/levels';
