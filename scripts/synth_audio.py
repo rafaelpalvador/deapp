@@ -17,7 +17,10 @@ from multiprocessing import Pool
 
 from piper import PiperVoice, SynthesisConfig
 
-VOICE_FILES = {"f": "de-kerstin-low", "m": "de-thorsten-low"}
+VOICE_CANDIDATES = {
+    "f": ["de_DE-kerstin-medium", "de-kerstin-low"],
+    "m": ["de_DE-thorsten-medium", "de-thorsten-low"],
+}
 # Corta o silêncio das pontas das palavras soltas (leitura palavra por palavra).
 TRIM = "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse"
 
@@ -28,8 +31,16 @@ _out = ""
 def _init(voices_dir, out_dir):
     global _out
     _out = out_dir
-    for v, name in VOICE_FILES.items():
-        _voices[v] = PiperVoice.load(os.path.join(voices_dir, name, f"{name}.onnx"))
+    for v, names in VOICE_CANDIDATES.items():
+        path = None
+        for name in names:
+            cand = os.path.join(voices_dir, name, f"{name}.onnx")
+            if os.path.exists(cand):
+                path = cand
+                break
+        if not path:
+            raise FileNotFoundError(f"Voz Piper não encontrada para {v!r} em {voices_dir} (esperado: {names[0]})")
+        _voices[v] = PiperVoice.load(path)
 
 
 def _synth(job):

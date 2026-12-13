@@ -43,19 +43,24 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: .cache/piper
-          key: piper-voices-v0.0.2
-      - name: Baixar vozes (CC0)
+          key: piper-voices-de-medium-v1
+      - name: Baixar vozes alemãs medium (HuggingFace · Piper)
         run: |
-          mkdir -p .cache/piper && cd .cache/piper
-          for v in de-kerstin-low de-thorsten-low; do
-            [ -f "$v/$v.onnx" ] || curl -fsSL --retry 4 "https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-$v.tar.gz" | tar -xz --one-top-level="$v"
+          mkdir -p .cache/piper
+          for v in kerstin thorsten; do
+            mkdir -p ".cache/piper/de_DE-$v-medium"
+            for ext in onnx onnx.json; do
+              dst=".cache/piper/de_DE-$v-medium/de_DE-$v-medium.$ext"
+              [ -f "$dst" ] || curl -fsSL --retry 4 -o "$dst" \
+                "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/$v/medium/de_DE-$v-medium.$ext"
+            done
           done
-          ls -R .
+          ls -lh .cache/piper/*/*
       - uses: actions/cache@v4
         with:
           path: public/audio
-          key: audio-${{ hashFiles('src/data/packs/**', 'scripts/synth_audio.py', 'scripts/lib/audioJobs.ts', 'src/voice/speechKey.ts') }}
-          restore-keys: audio-
+          key: audio-de-medium-v2-${{ hashFiles('src/data/packs/**', 'scripts/synth_audio.py', 'scripts/lib/audioJobs.ts', 'src/voice/speechKey.ts') }}
+          restore-keys: audio-de-medium-v2-
       - run: npm run gen-audio
       - run: npx vite build && npx cap sync android
       - name: Chave privada (opcional, via secrets)

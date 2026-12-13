@@ -8,7 +8,7 @@ import {
 import { ACTIVE_TYPES, dayKey } from '../engine';
 import { loadAIConfig, saveAIConfig, type AIConfig } from '../ai/config';
 import { db, type LogRow, type ProgressRow } from '../storage/db';
-import { setVoiceChoice, tts } from '../voice/tts';
+import { setGeminiTtsKey, setVoiceChoice, tts } from '../voice/tts';
 import { applyTheme, readCachedTheme, type ThemeMode } from './theme';
 
 export const PACK_ID = 'de';
@@ -109,6 +109,10 @@ export function GameProvider({ children }: { children: ReactNode }) {
     setVoiceChoice(settings.voice);
     void tts().warmUp?.();
   }, [settings.voice]);
+
+  useEffect(() => {
+    setGeminiTtsKey(ai?.provider === 'gemini' ? ai.apiKey : '');
+  }, [ai]);
 
   useEffect(() => {
     const mode = settings.theme ?? 'system';

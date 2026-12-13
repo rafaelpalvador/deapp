@@ -1,4 +1,6 @@
 import { Capacitor, registerPlugin } from '@capacitor/core';
+import { TextToSpeech } from '@capacitor-community/text-to-speech';
+import { GEMINI_TTS_VOICES, PIPER_WEB_VOICES, synthGeminiTTS, synthPiperWeb } from './neural';
 import { planSpeech, type SpeechStep } from './plan';
 import type { AudioManifest, VoiceId } from './speechKey';
 
@@ -19,10 +21,105 @@ export interface TTSProvider {
   warmUp?(): Promise<void>;
 }
 
-const STEP_TIMEOUT_MS = 15_000;
-const CACHE_MAX = 48;
+const STEP_TIMEOUT_MS = 18_000;
 
-/** Web Speech API (navegador e desktop) com timeout de segurança e fila síncrona. */
+// ---------------------------------------------------------------------------
+// Player de mídia único e limpo (idêntico à estratégia confiável do Polish-App)
+
+class MediaPlayer {
+  private cur: HTMLAudioElement | null = null;
+  private cleanupFn: (() => void) | null = null;
+  private seq = 0;
+
+  nextSeq(): number {
+    this.stop();
+    return this.seq;
+  }
+
+  currentSeq(): number {
+    return this.seq;
+  }
+
+  stop() {
+    this.seq++;
+    this.cleanupFn?.();
+    this.cleanupFn = null;
+    if (this.cur) {
+      try {
+        this.cur.pause();
+      } catch {
+        // ignora
+      }
+      this.cur = null;
+    }
+  }
+
+  play(src: string, isBlob: boolean, rate: number, seq: number): Promise<boolean> {
+    if (seq !== this.seq) {
+      if (isBlob) URL.revokeObjectURL(src);
+      return Promise.resolve(false);
+    }
+    return new Promise<boolean>((resolve) => {
+      const a = new Audio(src);
+      a.preservesPitch = true;
+      a.playbackRate = Math.max(0.5, Math.min(2, rate));
+      this.cur = a;
+      let settled = false;
+
+      const done = (ok: boolean) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        a.onended = null;
+        a.onerror = null;
+        try {
+          a.pause();
+        } catch {
+          // ignora
+        }
+        if (this.cur === a) this.cur = null;
+        if (this.cleanupFn === cancel) this.cleanupFn = null;
+        if (isBlob) {
+          try {
+            URL.revokeObjectURL(src);
+          } catch {
+            // ignora
+          }
+        }
+        resolve(ok);
+      };
+      const cancel = () => done(false);
+      const timer = setTimeout(() => done(false), STEP_TIMEOUT_MS);
+      this.cleanupFn = cancel;
+
+      a.onended = () => done(true);
+      a.onerror = () => done(false);
+      a.play().catch(() => done(false));
+    });
+  }
+
+  pause(ms: number, seq: number): Promise<void> {
+    if (seq !== this.seq) return Promise.resolve();
+    return new Promise<void>((resolve) => {
+      let settled = false;
+      const done = () => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(t);
+        if (this.cleanupFn === done) this.cleanupFn = null;
+        resolve();
+      };
+      const t = setTimeout(done, ms);
+      this.cleanupFn = done;
+    });
+  }
+}
+
+const player = new MediaPlayer();
+
+// ---------------------------------------------------------------------------
+// Voz do navegador (Web Speech API)
+
 class WebSpeechTTS implements TTSProvider {
   readonly name = 'Voz do navegador';
   private seq = 0;
@@ -35,7 +132,8 @@ class WebSpeechTTS implements TTSProvider {
   private voice(lang: string): SpeechSynthesisVoice | undefined {
     const voices = window.speechSynthesis.getVoices();
     const base = lang.slice(0, 2);
-    return voices.find((v) => v.lang === lang && v.localService)
+    return voices.find((v) => v.lang === lang && /google|natural|online/i.test(v.name))
+      ?? voices.find((v) => v.lang === lang && v.localService)
       ?? voices.find((v) => v.lang === lang)
       ?? voices.find((v) => v.lang.startsWith(base));
   }
@@ -76,7 +174,7 @@ class WebSpeechTTS implements TTSProvider {
       try {
         window.speechSynthesis.cancel();
       } catch {
-        // ignora erro de engine do navegador
+        // ignora
       }
     }
     this.finish?.();
@@ -89,7 +187,8 @@ class WebSpeechTTS implements TTSProvider {
 }
 
 // ---------------------------------------------------------------------------
-// Motores de TTS do Android (plugin nativo EngineTts: MainActivity registra)
+// Android nativo: @capacitor-community/text-to-speech (fallback padrão sólido)
+// + EngineTtsPlugin (para selecionar motor específico como Sherpa-ONNX)
 
 interface EngineInfo {
   id: string;
@@ -106,7 +205,36 @@ interface EngineTtsPlugin {
 
 const EngineTts = registerPlugin<EngineTtsPlugin>('EngineTts');
 
-/** Um motor instalado no Android: Sherpa-ONNX, RHVoice, Google... ('' = padrão do sistema). */
+class CapacitorDeviceTTS implements TTSProvider {
+  readonly name = 'Voz do aparelho';
+  private seq = 0;
+
+  async available() {
+    return Capacitor.isNativePlatform();
+  }
+
+  async speak(text: string, opts: SpeakOptions) {
+    const seq = ++this.seq;
+    try {
+      await TextToSpeech.speak({
+        text,
+        lang: opts.lang ?? 'de-DE',
+        rate: Math.max(0.5, Math.min(2, opts.rate)),
+        pitch: 1.0,
+        volume: 1.0,
+        category: 'playback',
+      });
+    } catch (e: unknown) {
+      if (seq === this.seq) lastError = e instanceof Error ? e.message : String(e);
+    }
+  }
+
+  async stop() {
+    this.seq++;
+    await TextToSpeech.stop().catch(() => undefined);
+  }
+}
+
 class AndroidEngineTTS implements TTSProvider {
   private seq = 0;
 
@@ -129,8 +257,7 @@ class AndroidEngineTTS implements TTSProvider {
       lang: opts.lang ?? 'de-DE',
     }).catch((e: unknown) => {
       if (seq === this.seq) lastError = e instanceof Error ? e.message : String(e);
-      throw e;
-    }).catch(() => undefined);
+    });
   }
 
   async stop() {
@@ -140,23 +267,10 @@ class AndroidEngineTTS implements TTSProvider {
 }
 
 // ---------------------------------------------------------------------------
+// Áudio embutido no app (Piper Kerstin & Thorsten Medium pré-gerados no APK)
 
-/**
- * Áudio embutido (Piper CC0) com:
- * - Contador síncrono `seq` (zero sobreposição mesmo em toques rápidos);
- * - Um único `HTMLAudioElement` reutilizado (preserva audio focus no Android WebView);
- * - Cache LRU de blobs com `preload()` da próxima frase/cartão;
- * - Modo híbrido opcional: usa áudio embutido para frases prontas e palavras soltas,
- *   e motor neural do aparelho para frases dinâmicas da IA (sem voz picotada).
- */
 class EmbeddedTTS implements TTSProvider {
   private manifest: Promise<AudioManifest | null> | null = null;
-  private manifestResolved: AudioManifest | null | undefined = undefined;
-  private audio: HTMLAudioElement | null = null;
-  private finish: (() => void) | null = null;
-  private seq = 0;
-  private blobCache = new Map<string, string>();
-  private inFlight = new Map<string, Promise<string | null>>();
 
   constructor(
     private readonly system: TTSProvider,
@@ -165,17 +279,13 @@ class EmbeddedTTS implements TTSProvider {
   ) {}
 
   get name() {
-    return this.hybrid ? 'Híbrido (Piper + voz do aparelho)' : 'Vozes embutidas (Piper)';
+    return this.hybrid ? 'Vozes do app (Kerstin e Thorsten)' : 'Somente embutidas (offline)';
   }
 
   load() {
     this.manifest ??= fetch(`${this.base}manifest.json`)
       .then((r) => (r.ok ? (r.json() as Promise<AudioManifest>) : null))
-      .catch(() => null)
-      .then((m) => {
-        this.manifestResolved = m;
-        return m;
-      });
+      .catch(() => null);
     return this.manifest;
   }
 
@@ -188,162 +298,143 @@ class EmbeddedTTS implements TTSProvider {
     if (this.hybrid) void this.system.warmUp?.();
   }
 
-  private getAudio(): HTMLAudioElement {
-    if (!this.audio) {
-      this.audio = new Audio();
-      this.audio.preload = 'auto';
-    }
-    return this.audio;
-  }
-
-  private fetchBlob(file: string): Promise<string | null> {
-    const cached = this.blobCache.get(file);
-    if (cached) {
-      // Atualiza posição LRU
-      this.blobCache.delete(file);
-      this.blobCache.set(file, cached);
-      return Promise.resolve(cached);
-    }
-    const existing = this.inFlight.get(file);
-    if (existing) return existing;
-
-    const p = fetch(`${this.base}${file}.ogg`)
-      .then((r) => (r.ok ? r.blob() : null))
-      .then((b) => {
-        if (!b) return null;
-        const url = URL.createObjectURL(b);
-        this.blobCache.set(file, url);
-        if (this.blobCache.size > CACHE_MAX) {
-          const oldestKey = this.blobCache.keys().next().value;
-          if (oldestKey) {
-            const oldestUrl = this.blobCache.get(oldestKey);
-            this.blobCache.delete(oldestKey);
-            if (oldestUrl) URL.revokeObjectURL(oldestUrl);
-          }
-        }
-        return url;
-      })
-      .catch(() => null)
-      .finally(() => {
-        this.inFlight.delete(file);
-      });
-    this.inFlight.set(file, p);
-    return p;
-  }
-
   preload(texts: string[], voice: VoiceId = 'f') {
-    const run = (m: AudioManifest | null) => {
+    void this.load().then((m) => {
       if (!m) return;
-      for (const text of texts) {
-        const plan = planSpeech(m, text, voice);
+      for (const t of texts.slice(0, 3)) {
+        const plan = planSpeech(m, t, voice);
         if (plan && plan.steps.length === 1) {
-          void this.fetchBlob(plan.steps[0]!.file);
+          // Preload leve pelo cache HTTP/WebView do navegador sem criar blobs
+          const a = new Audio();
+          a.preload = 'auto';
+          a.src = `${this.base}${plan.steps[0]!.file}.ogg`;
         }
       }
-    };
-    if (this.manifestResolved !== undefined) run(this.manifestResolved);
-    else void this.load().then(run);
-  }
-
-  private stopSync() {
-    this.seq++;
-    if (this.audio) {
-      this.audio.onended = null;
-      this.audio.onerror = null;
-      try {
-        this.audio.pause();
-        this.audio.currentTime = 0;
-      } catch {
-        // ignora estado intermediário
-      }
-    }
-    this.finish?.();
-    this.finish = null;
+    });
   }
 
   async speak(text: string, opts: SpeakOptions) {
-    this.stopSync();
-    const seq = this.seq;
+    const seq = player.nextSeq();
     void this.system.stop();
 
     const m = await this.load();
-    if (seq !== this.seq) return;
+    if (seq !== player.currentSeq()) return;
 
-    // Sem manifest (build web sem arquivos .ogg): usa a voz do sistema.
-    if (!m) return this.system.speak(text, opts);
+    if (!m) {
+      await this.system.speak(text, opts);
+      return;
+    }
 
     const plan = planSpeech(m, text, opts.voice ?? 'f');
-    // Modo híbrido: se não houver frase inteira pré-gerada (ex.: fala dinâmica da IA)
-    // e houver várias palavras, prefere o motor neural do sistema para fluidez natural.
     const isDynamicMultiWord = !plan || (plan.steps.length > 1 && plan.steps.some((s) => s.kind === 'w'));
     if (this.hybrid && isDynamicMultiWord) {
       lastError = '';
       await this.system.speak(text, opts);
-      if (seq !== this.seq || !lastError || !plan) return;
-      // Se o motor do sistema falhou (ex.: sem voz alemã), cai para o Piper embutido.
+      if (seq !== player.currentSeq() || !lastError || !plan) return;
       lastError = '';
     }
 
-    if (!plan) return;
-    for (let i = 0; i < plan.steps.length && seq === this.seq; i++) {
+    if (!plan) {
+      await this.system.speak(text, opts);
+      return;
+    }
+
+    let anyPlayed = false;
+    for (let i = 0; i < plan.steps.length && seq === player.currentSeq(); i++) {
       const step = plan.steps[i]!;
+      const ok = await player.play(`${this.base}${step.file}.ogg`, false, opts.rate, seq);
+      if (ok) anyPlayed = true;
       const next = plan.steps[i + 1];
-      if (next) void this.fetchBlob(next.file);
-      await this.play(step, opts.rate, seq);
-      if (next && seq === this.seq) await this.pause(gapMs(step, next) / Math.max(0.5, opts.rate), seq);
+      if (ok && next && seq === player.currentSeq()) {
+        await player.pause(gapMs(step, next) / Math.max(0.5, opts.rate), seq);
+      }
+    }
+
+    // Se nenhum arquivo .ogg tocou (ex.: erro de codec/WebView), faz fallback limpo para a voz do aparelho
+    if (!anyPlayed && seq === player.currentSeq()) {
+      await this.system.speak(text, opts);
     }
   }
 
-  private async play(step: SpeechStep, rate: number, seq: number): Promise<void> {
-    if (seq !== this.seq) return;
-    const blobUrl = await this.fetchBlob(step.file);
-    if (seq !== this.seq) return;
+  async stop() {
+    player.stop();
+    await this.system.stop();
+  }
+}
 
-    const src = blobUrl ?? `${this.base}${step.file}.ogg`;
-    return new Promise<void>((resolve) => {
-      if (seq !== this.seq) return resolve();
-      const a = this.getAudio();
-      let settled = false;
-      const done = () => {
-        if (settled) return;
-        settled = true;
-        clearTimeout(timer);
-        a.onended = null;
-        a.onerror = null;
-        if (this.finish === done) this.finish = null;
-        resolve();
-      };
-      const timer = setTimeout(done, STEP_TIMEOUT_MS);
-      this.finish = done;
+// ---------------------------------------------------------------------------
+// Voz Piper baixada e instalada direto no app (@mintplex-labs/piper-tts-web)
+// e Gemini Neural TTS (com cache permanente em IndexedDB + fallback automático)
 
-      a.onended = done;
-      a.onerror = done;
-      a.src = src;
-      a.preservesPitch = true;
-      a.playbackRate = Math.max(0.5, Math.min(2, rate));
-      a.play().catch(done);
-    });
+class PiperWebTTS implements TTSProvider {
+  readonly name: string;
+
+  constructor(
+    private readonly voiceId: string,
+    private readonly fallback: TTSProvider,
+  ) {
+    this.name = PIPER_WEB_VOICES.find((v) => v.id === voiceId)?.label ?? `Piper (${voiceId})`;
   }
 
-  private pause(ms: number, seq: number) {
-    return new Promise<void>((resolve) => {
-      if (seq !== this.seq) return resolve();
-      let settled = false;
-      const done = () => {
-        if (settled) return;
-        settled = true;
-        clearTimeout(t);
-        if (this.finish === done) this.finish = null;
-        resolve();
-      };
-      const t = setTimeout(done, ms);
-      this.finish = done;
-    });
+  async available() {
+    return true;
+  }
+
+  async speak(text: string, opts: SpeakOptions) {
+    void this.fallback.stop();
+    const seq = player.nextSeq();
+    try {
+      const blob = await synthPiperWeb(text, this.voiceId);
+      if (seq !== player.currentSeq()) return;
+      const ok = await player.play(URL.createObjectURL(blob), true, opts.rate, seq);
+      if (!ok && seq === player.currentSeq()) {
+        await this.fallback.speak(text, opts);
+      }
+    } catch (e: unknown) {
+      lastError = e instanceof Error ? e.message : 'Falha na voz Piper baixada.';
+      if (seq === player.currentSeq()) await this.fallback.speak(text, opts);
+    }
   }
 
   async stop() {
-    this.stopSync();
-    await this.system.stop();
+    player.stop();
+    await this.fallback.stop();
+  }
+}
+
+class GeminiCloudTTS implements TTSProvider {
+  readonly name: string;
+
+  constructor(
+    private readonly voiceName: string,
+    private readonly fallback: TTSProvider,
+  ) {
+    this.name = GEMINI_TTS_VOICES.find((v) => v.id === voiceName)?.label ?? `Gemini (${voiceName})`;
+  }
+
+  async available() {
+    return !!geminiKey;
+  }
+
+  async speak(text: string, opts: SpeakOptions) {
+    void this.fallback.stop();
+    const seq = player.nextSeq();
+    try {
+      const blob = await synthGeminiTTS(text, this.voiceName, geminiKey);
+      if (seq !== player.currentSeq()) return;
+      const ok = await player.play(URL.createObjectURL(blob), true, opts.rate, seq);
+      if (!ok && seq === player.currentSeq()) {
+        await this.fallback.speak(text, opts);
+      }
+    } catch (e: unknown) {
+      lastError = e instanceof Error ? e.message : 'Falha na voz do Gemini.';
+      if (seq === player.currentSeq()) await this.fallback.speak(text, opts);
+    }
+  }
+
+  async stop() {
+    player.stop();
+    await this.fallback.stop();
   }
 }
 
@@ -355,16 +446,19 @@ function gapMs(a: SpeechStep, b: SpeechStep): number {
 // ---------------------------------------------------------------------------
 // Escolha do motor (Ajustes)
 
-/** 'hybrid' | 'embedded' | 'browser' | 'engine:<pacote>' ('engine:' = motor padrão do Android). */
+/** 'hybrid' | 'embedded' | 'piper:<id>' | 'gemini:<voice>' | 'device' | 'browser' | 'engine:<pkg>' */
 export type VoiceChoice = string;
 
 export interface VoiceOption {
   id: VoiceChoice;
   label: string;
   hint?: string;
+  group: 'app' | 'piper' | 'gemini' | 'device';
+  sizeHint?: string;
 }
 
 let lastError = '';
+let geminiKey = '';
 let choice: VoiceChoice = 'hybrid';
 let hybridProvider: EmbeddedTTS | null = null;
 let embeddedOnly: EmbeddedTTS | null = null;
@@ -372,22 +466,28 @@ let chosen: TTSProvider | null = null;
 
 const native = () => Capacitor.isNativePlatform();
 
-function systemDefault(): TTSProvider {
-  return native() ? new AndroidEngineTTS('', 'Voz padrão do Android') : new WebSpeechTTS();
+function deviceFallback(): TTSProvider {
+  return native() ? new CapacitorDeviceTTS() : new WebSpeechTTS();
+}
+
+function getHybrid(): EmbeddedTTS {
+  return (hybridProvider ??= new EmbeddedTTS(deviceFallback(), true));
 }
 
 function provider(): TTSProvider {
-  if (choice === 'hybrid') return (hybridProvider ??= new EmbeddedTTS(systemDefault(), true));
-  if (choice === 'embedded') return (embeddedOnly ??= new EmbeddedTTS(systemDefault(), false));
+  if (choice === 'hybrid') return getHybrid();
+  if (choice === 'embedded') return (embeddedOnly ??= new EmbeddedTTS(deviceFallback(), false));
   if (!chosen) {
-    if (choice === 'browser') chosen = new WebSpeechTTS();
-    else if (choice.startsWith('engine:') && native()) chosen = new AndroidEngineTTS(choice.slice(7), choice.slice(7) || 'Padrão do Android');
-    else return (hybridProvider ??= new EmbeddedTTS(systemDefault(), true));
+    if (choice.startsWith('piper:')) chosen = new PiperWebTTS(choice.slice(6), getHybrid());
+    else if (choice.startsWith('gemini:')) chosen = new GeminiCloudTTS(choice.slice(7), getHybrid());
+    else if (choice === 'device') chosen = deviceFallback();
+    else if (choice === 'browser') chosen = new WebSpeechTTS();
+    else if (choice.startsWith('engine:') && native()) chosen = new AndroidEngineTTS(choice.slice(7), choice.slice(7) || 'Motor do Android');
+    else return getHybrid();
   }
   return chosen;
 }
 
-/** Fachada: tudo no app fala por aqui; o motor muda conforme os Ajustes. */
 const facade: TTSProvider = {
   get name() {
     return provider().name;
@@ -415,32 +515,63 @@ export function setVoiceChoice(c: VoiceChoice | undefined) {
   void provider().warmUp?.();
 }
 
-/** Último erro do motor escolhido (ex.: "Este motor não tem voz em alemão."). */
+export function setGeminiTtsKey(key: string | undefined) {
+  geminiKey = (key ?? '').trim();
+}
+
 export function voiceError(): string {
   return lastError;
 }
 
-/** Opções para os Ajustes: híbrido (recomendado), Piper embutido + motores instalados. */
 export async function voiceOptions(): Promise<VoiceOption[]> {
   const opts: VoiceOption[] = [
     {
       id: 'hybrid',
-      label: 'Híbrido (recomendado)',
-      hint: 'Áudio instantâneo na leitura e palavras; voz do aparelho nas falas da IA.',
+      group: 'app',
+      label: 'Vozes do app (Kerstin & Thorsten Medium)',
+      hint: 'Incluídas no APK (22 kHz, offline). Frases livres da IA usam a voz do aparelho.',
     },
     {
       id: 'embedded',
-      label: 'Somente embutidas (Piper)',
-      hint: '100% offline, não depende do motor de voz do aparelho.',
+      group: 'app',
+      label: 'Somente embutidas (100% offline)',
+      hint: 'Usa apenas os áudios do app, nunca recorre ao motor do sistema.',
     },
   ];
+
+  for (const v of PIPER_WEB_VOICES) {
+    opts.push({
+      id: `piper:${v.id}`,
+      group: 'piper',
+      label: v.label,
+      hint: v.hint,
+      sizeHint: v.sizeHint,
+    });
+  }
+
+  for (const g of GEMINI_TTS_VOICES) {
+    opts.push({
+      id: `gemini:${g.id}`,
+      group: 'gemini',
+      label: g.label,
+      hint: geminiKey ? g.hint : 'Configure a chave do Gemini abaixo em IA da conversa.',
+    });
+  }
+
   if (native()) {
+    opts.push({
+      id: 'device',
+      group: 'device',
+      label: 'Voz padrão do Android',
+      hint: 'Usa o TTS configurado no Android (Google, Samsung, etc.).',
+    });
     try {
       const { engines, default: def } = await EngineTts.getEngines();
       for (const e of engines) {
         const sherpa = /sherpa/i.test(e.id) || /sherpa/i.test(e.label);
         opts.push({
           id: `engine:${e.id}`,
+          group: 'device',
           label: e.label,
           hint: [sherpa ? 'Vozes neurais, offline' : '', e.id === def ? 'padrão do sistema' : ''].filter(Boolean).join(' · ') || undefined,
         });
@@ -449,12 +580,12 @@ export async function voiceOptions(): Promise<VoiceOption[]> {
       // plugin indisponível
     }
   } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-    opts.push({ id: 'browser', label: 'Voz do navegador' });
+    opts.push({ id: 'browser', group: 'device', label: 'Voz do navegador' });
   }
+
   return opts;
 }
 
-/** Abre os ajustes de "Saída de texto em voz" do Android. */
 export async function openVoiceSettings(): Promise<boolean> {
   if (!native()) return false;
   return EngineTts.openSettings().then(() => true, () => false);
