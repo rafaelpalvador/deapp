@@ -66,10 +66,15 @@ export function collectAudio(pack: CompiledPack): { manifest: AudioManifest; job
   phrase('f', TEST_PHRASE);
 
   // Palavras: todas as formas do léxico (o que a IA pode usar), nomes e números.
+  const ARTICLE = { m: 'der', f: 'die', n: 'das' } as const;
   for (const e of Object.values(pack.lexicon)) {
     if (e.pos === 'chunk') {
       phrase('f', e.lemma); // o painel de dicas fala o lema do chunk
       continue;
+    }
+    if (e.pos === 'noun' && e.gender) {
+      // Substantivo com artigo em faixa única (flashcards, glossário e Der/Die/Das Blitz).
+      phrase('f', `${ARTICLE[e.gender]} ${e.lemma}`);
     }
     for (const f of e.forms) addWord(f.f);
   }

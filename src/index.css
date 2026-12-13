@@ -2,8 +2,9 @@
 @import "@fontsource-variable/literata";
 @import "@fontsource-variable/inter";
 
-/* Identidade "Leipziger Edition": papel algodão quente, tinta tipográfica,
-   Tannengrün (verde-pinheiro profundo) e Ocker (ocre editorial de marca-página). */
+/* Identidade "Bauhaus & S-Bahn Leipzig": papel editorial quente / preto OLED puro,
+   cores pedagógicas alemãs (der = Azul-Prússia, die = Vermelho Bauhaus, das = Verde S-Bahn)
+   e Ocker de sinalização ferroviária. */
 @theme {
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-serif: "Literata Variable", "Noto Serif", Georgia, serif;
@@ -18,64 +19,62 @@
   --color-line: #e2dacb;
   --color-line-strong: #cfc5b3;
 
-  --color-brand: #15473e;
-  --color-brand-600: #0f362f;
-  --color-brand-50: #e7f0ec;
-  --color-brand-100: #cde0d7;
+  --color-brand: #155447;
+  --color-brand-600: #0f3f35;
+  --color-brand-50: #e5f1ed;
+  --color-brand-100: #c8e1d9;
 
-  --color-sun: #c97a2b;
-  --color-sun-50: #f7ede0;
-  --color-sun-ink: #8a4d11;
+  --color-sun: #d48a29;
+  --color-sun-50: #f8eedf;
+  --color-sun-ink: #8a510e;
 
-  --color-crimson: #b63b32;
-  --color-crimson-50: #faecea;
+  --color-crimson: #b8342a;
+  --color-crimson-50: #fbecea;
 
-  --color-masc: #1f5578;
-  --color-masc-50: #e6eef4;
+  --color-masc: #1d5480;
+  --color-masc-50: #e5eff7;
 
-  /* Escala sequencial de maestria (mesma família cromática da marca) */
-  --color-m-seen: #c8ded5;
-  --color-m-deduced: #7db19e;
-  --color-m-spoken: #2e7865;
-  --color-m-mastered: #15473e;
+  /* Escala sequencial de maestria (mesma família S-Bahn Grün) */
+  --color-m-seen: #c7dfd6;
+  --color-m-deduced: #7bb4a1;
+  --color-m-spoken: #2c7f6c;
+  --color-m-mastered: #155447;
 }
 
-/* Modo Noturno OLED: preto puro (#000000) com pixels reais apagados, superfícies
-   em carvão profundo, texto em marfim quente (sem ofuscar) e Tannengrün luminoso. */
+/* Modo Noturno OLED: preto puro (#000000) com pixels reais apagados,
+   carvão profundo (#0b0d0c), marfim quente e acentos Bauhaus calibrados. */
 [data-theme="oled"] {
   --color-paper: #000000;
   --color-paper-deep: #111312;
   --color-card: #0b0d0c;
   --color-ink: #ece7de;
-  --color-ink-soft: #c2bbb0;
-  --color-muted: #8e877d;
-  --color-faint: #5e5850;
-  --color-line: #1c201e;
-  --color-line-strong: #2d3330;
+  --color-ink-soft: #c4bdb2;
+  --color-muted: #90897f;
+  --color-faint: #605a52;
+  --color-line: #1d211f;
+  --color-line-strong: #2f3632;
 
-  --color-brand: #298672;
-  --color-brand-600: #216f5e;
-  --color-brand-50: #0b231e;
-  --color-brand-100: #13362f;
+  --color-brand: #2d927c;
+  --color-brand-600: #237966;
+  --color-brand-50: #0b241f;
+  --color-brand-100: #123830;
 
-  --color-sun: #d98c3b;
-  --color-sun-50: #22160a;
-  --color-sun-ink: #efb06a;
+  --color-sun: #e5a040;
+  --color-sun-50: #24180a;
+  --color-sun-ink: #f3bd6f;
 
-  --color-crimson: #e0635a;
-  --color-crimson-50: #24100f;
+  --color-crimson: #eb6b61;
+  --color-crimson-50: #271110;
 
-  --color-masc: #72b3da;
-  --color-masc-50: #0f202c;
+  --color-masc: #66b2ea;
+  --color-masc-50: #0d2130;
 
-  --color-m-seen: #17362f;
-  --color-m-deduced: #22594c;
-  --color-m-spoken: #2e8471;
-  --color-m-mastered: #4bb59d;
+  --color-m-seen: #163730;
+  --color-m-deduced: #225c4f;
+  --color-m-spoken: #2e8975;
+  --color-m-mastered: #4dc0a6;
 }
 
-/* Áreas seguras: no Android (tela inteira) a barra de status e a de gestos
-   ficam por cima do app. env() vem da WebView; as variáveis, do Capacitor. */
 :root {
   --sat: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px));
   --sab: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px));
@@ -94,7 +93,6 @@ html, body {
   overscroll-behavior-y: none;
 }
 
-/* Textura sutil de papel editorial no modo claro. */
 body {
   padding-left: var(--sal);
   padding-right: var(--sar);
@@ -104,12 +102,10 @@ body {
   background-attachment: fixed;
 }
 
-/* No modo OLED o fundo permanece #000000 absoluto para desligar os pixels. */
 [data-theme="oled"] body {
   background-image: none;
 }
 
-/* Suaviza o brilho de ilustrações claras durante leitura noturna OLED. */
 [data-theme="oled"] .scene-art {
   filter: brightness(0.86) contrast(1.04);
 }
@@ -130,18 +126,29 @@ textarea:focus-visible {
   outline-offset: 2px;
 }
 
-/* Tela: coluna central com proporção confortável para leitura e foco. */
+/* Faixa geométrica Bauhaus (der · die · das + estação) — assinatura visual alemã discreta. */
+.bauhaus-rule {
+  display: grid;
+  grid-template-columns: 3fr 2fr 2fr 1.2fr;
+  height: 3px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 9999px;
+}
+.bauhaus-rule > span:nth-child(1) { background: var(--color-brand); }
+.bauhaus-rule > span:nth-child(2) { background: var(--color-masc); }
+.bauhaus-rule > span:nth-child(3) { background: var(--color-crimson); }
+.bauhaus-rule > span:nth-child(4) { background: var(--color-sun); }
+
 @utility screen {
   @apply mx-auto flex min-h-dvh w-full max-w-[42rem] flex-col;
 }
 
-/* Cabeçalho editorial de tela principal. */
 @utility masthead {
   @apply px-5 pb-3 sm:px-6;
   padding-top: calc(var(--sat) + 1.15rem);
 }
 
-/* Título display em Literata com eixo óptico ajustado e tracking firme. */
 @utility display-title {
   font-family: var(--font-serif);
   font-variation-settings: "opsz" 36;
@@ -149,13 +156,11 @@ textarea:focus-visible {
   @apply font-semibold text-ink;
 }
 
-/* Barra de topo fixa nas telas internas. */
 @utility topbar {
   @apply sticky top-0 z-10 flex items-center gap-2 border-b border-line/90 bg-paper/90 px-3 pb-2.5 backdrop-blur-xl sm:px-5;
   padding-top: calc(var(--sat) + 0.55rem);
 }
 
-/* Barra inferior fixa (ações e composer). */
 @utility bottombar {
   @apply sticky bottom-0 z-10 border-t border-line/90 bg-paper/94 px-4 pt-3 backdrop-blur-xl sm:px-5;
   padding-bottom: calc(var(--sab) + 0.75rem);
@@ -165,12 +170,10 @@ textarea:focus-visible {
   padding-bottom: calc(var(--sab) + 1.75rem);
 }
 
-/* Telas com a barra de abas embaixo. */
 @utility pad-tabs {
   padding-bottom: calc(var(--sab) + 5.75rem);
 }
 
-/* Superfície elevada de papel — borda fina, brilho superior sutil e sombra editorial. */
 @utility card {
   @apply rounded-2xl border border-line/95 bg-card;
   box-shadow:
@@ -187,7 +190,6 @@ textarea:focus-visible {
   @apply card transition-all duration-200 hover:border-line-strong active:scale-[0.99];
 }
 
-/* Painel agrupado para listas e configurações (evita empilhar cartões repetidos). */
 @utility panel {
   @apply overflow-hidden rounded-2xl border border-line/95 bg-card;
   box-shadow:
@@ -216,12 +218,12 @@ textarea:focus-visible {
 }
 
 [data-theme="oled"] .btn-primary {
-  background-color: #1c6a59;
+  background-color: #1c6e5c;
   color: #f4f2ec;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
 }
 [data-theme="oled"] .btn-primary:hover {
-  background-color: #217a67;
+  background-color: #227f6b;
 }
 
 @utility btn-ink {
@@ -257,7 +259,6 @@ textarea:focus-visible {
   @apply w-full rounded-xl border border-line-strong/75 bg-card px-3.5 py-2.5 text-[0.95rem] text-ink outline-none transition-colors placeholder:text-faint focus:border-brand focus:ring-2 focus:ring-brand/15;
 }
 
-/* Pílula de áudio flutuante (tinta escura no claro; carvão elevado com borda fina no OLED). */
 .audio-pill {
   background-color: #181614;
   color: #f4f0e8;
@@ -266,11 +267,74 @@ textarea:focus-visible {
 [data-theme="oled"] .audio-pill {
   background-color: #141817;
   color: #ece7de;
-  border: 1px solid #2d3330;
+  border: 1px solid #2f3632;
   box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.9);
 }
 
-/* Interruptor tátil real (substitui checkboxes crus do navegador). */
+/* Carimbo de Passaporte Alemão (Reisepass) */
+.stamp {
+  border: 1.5px dashed var(--color-line-strong);
+  border-radius: 14px;
+  position: relative;
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+.stamp[data-unlocked="true"] {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--color-brand) 48%, transparent);
+  background: color-mix(in srgb, var(--color-brand-50) 55%, var(--color-card));
+}
+
+/* Modo Raio-X gramatical no leitor */
+.xray-m {
+  color: var(--color-masc);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--color-masc) 45%, transparent);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+.xray-f {
+  color: var(--color-crimson);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--color-crimson) 45%, transparent);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+.xray-n {
+  color: var(--color-brand);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--color-brand) 45%, transparent);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+.xray-verb {
+  background: color-mix(in srgb, var(--color-sun) 15%, transparent);
+  border-radius: 4px;
+  padding: 0 2px;
+}
+.xray-sep {
+  background: color-mix(in srgb, var(--color-sun) 28%, transparent);
+  border-bottom: 2px solid var(--color-sun);
+  border-radius: 4px 4px 0 0;
+  padding: 0 2px;
+}
+
+/* Blocos diegéticos no leitor (diálogo, placa de estação, SMS/aviso) */
+.diegetic-sign {
+  border: 1.5px solid var(--color-line-strong);
+  border-left: 4px solid var(--color-masc);
+  background: var(--color-card);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+}
+.diegetic-message {
+  border: 1px solid var(--color-line);
+  border-left: 3px solid var(--color-brand);
+  background: color-mix(in srgb, var(--color-brand-50) 40%, var(--color-card));
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+}
+
+/* Interruptor tátil real */
 .switch {
   position: relative;
   display: inline-flex;
@@ -299,7 +363,6 @@ textarea:focus-visible {
   transform: translateX(20px);
 }
 
-/* Faixas roláveis sem barra visível (chips). */
 .no-scrollbar {
   scrollbar-width: none;
 }
@@ -307,7 +370,6 @@ textarea:focus-visible {
   display: none;
 }
 
-/* Prosa literária do leitor: sem seleção nem menu de contexto, para o "segurar" funcionar no celular. */
 .reader {
   -webkit-user-select: none;
   user-select: none;
@@ -326,7 +388,6 @@ textarea:focus-visible {
   transition: background-color 120ms ease, color 120ms ease;
 }
 
-/* NPC "pensando" (SPEC §9.2: animação, não carregamento) */
 @keyframes thinking {
   0%, 100% { opacity: 0.25; transform: translateY(0); }
   50% { opacity: 1; transform: translateY(-2px); }

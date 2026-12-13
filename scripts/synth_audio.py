@@ -52,7 +52,7 @@ def _synth_one(job):
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "wav", "-i", "pipe:0"]
     if job["word"]:
         cmd += ["-af", TRIM]
-    cmd += ["-c:a", "libopus", "-b:a", "16k", "-ac", "1", "-application", "voip", "-f", "ogg", path + ".tmp"]
+    cmd += ["-c:a", "libopus", "-b:a", "24k", "-ac", "1", "-application", "voip", "-f", "ogg", path + ".tmp"]
     subprocess.run(cmd, input=buf.getvalue(), check=True)
     os.replace(path + ".tmp", path)
     return 1

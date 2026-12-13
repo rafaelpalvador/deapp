@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
-  lemmaExamples, nextReviewDays, reviewQueue, type ReviewGrade, type Sentence,
+  lemmaExamples, nextReviewDays, renderText, reviewQueue, type ReviewGrade, type Sentence,
 } from '../engine';
 import { tts } from '../voice/tts';
 import { useGame } from './game';
@@ -55,8 +55,20 @@ export function Review({ onBack }: { onBack(): void }) {
   const mem = lemma ? game.memories.get(lemma) : undefined;
   const now = Date.now();
 
+  useEffect(() => () => { void tts().stop(); }, []);
+
+  useEffect(() => {
+    const nextLemma = queue[i + 1];
+    if (!nextLemma) return;
+    const ne = game.pack.lexicon[nextLemma];
+    const hw = ne?.pos === 'noun' && ne.gender ? `${ARTICLE[ne.gender]} ${ne.lemma}` : nextLemma;
+    const ex = lemmaExamples(game.pack, nextLemma, upTo, 1)[0];
+    tts().preload?.(ex ? [hw, renderText([ex])] : [hw], 'f');
+  }, [i, queue, game.pack, upTo]);
+
   async function grade(g: ReviewGrade) {
     if (!lemma) return;
+    void tts().stop();
     await game.review(lemma, g);
     setDone((d) => [...d, g]);
     setShown(false);

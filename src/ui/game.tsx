@@ -8,7 +8,7 @@ import {
 import { ACTIVE_TYPES, dayKey } from '../engine';
 import { loadAIConfig, saveAIConfig, type AIConfig } from '../ai/config';
 import { db, type LogRow, type ProgressRow } from '../storage/db';
-import { setVoiceChoice } from '../voice/tts';
+import { setVoiceChoice, tts } from '../voice/tts';
 import { applyTheme, readCachedTheme, type ThemeMode } from './theme';
 
 export const PACK_ID = 'de';
@@ -20,7 +20,9 @@ export interface Settings {
   english: boolean;
   /** Tema visual: 'system' (acompanha o aparelho), 'light' (Papel) ou 'oled' (Noturno OLED). */
   theme?: ThemeMode;
-  /** Motor de voz: 'embedded' (padrão), 'browser' ou 'engine:<pacote do Android>' (ex.: Sherpa). */
+  /** Modo Raio-X no leitor (destaca gênero der/die/das e verbos separáveis). */
+  xray?: boolean;
+  /** Motor de voz: 'hybrid' (padrão), 'embedded', 'browser' ou 'engine:<pacote do Android>'. */
   voice?: string;
   /** Última vez que a microcena foi oferecida (lida ou pulada). */
   microLast?: number;
@@ -103,7 +105,10 @@ export function GameProvider({ children }: { children: ReactNode }) {
   const memRef = useRef(memories);
   memRef.current = memories;
 
-  useEffect(() => setVoiceChoice(settings.voice), [settings.voice]);
+  useEffect(() => {
+    setVoiceChoice(settings.voice);
+    void tts().warmUp?.();
+  }, [settings.voice]);
 
   useEffect(() => {
     const mode = settings.theme ?? 'system';

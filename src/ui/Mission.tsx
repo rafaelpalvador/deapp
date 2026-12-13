@@ -9,6 +9,7 @@ import { aiFieldNotes, type TranscriptLine } from '../ai/fieldNotes';
 import { runNpcTurn, type NpcAttempt } from '../ai/npc';
 import { NOT_UNDERSTOOD, npcSystemPrompt, OPENING } from '../ai/prompt';
 import type { ChatMessage } from '../ai/providers';
+import { npcPortraitUrl } from '../art/portrait';
 import { stt, type STTSession } from '../voice/stt';
 import { tts } from '../voice/tts';
 import { useGame } from './game';
@@ -44,7 +45,7 @@ export function Mission({ chapter, onExit }: Props) {
   const names = useMemo(() => missionNames(game.pack), [game.pack]);
   const aiOk = aiReady(game.ai);
   const rate = CEFR[chapter.cefr].ttsRate * (game.settings.slow ? 0.75 : 1);
-  const npcInitial = npc.name.replace(/^(Herr|Frau) /, '').slice(0, 1);
+  const portrait = useMemo(() => npcPortraitUrl(npc), [npc]);
 
   const [phase, setPhase] = useState<'intro' | 'talk' | 'summary'>('intro');
   const [mode, setMode] = useState<Mode>(aiOk ? 'text' : 'offline');
@@ -346,9 +347,7 @@ export function Mission({ chapter, onExit }: Props) {
         <main className="pad-bottom flex w-full flex-1 flex-col gap-5 px-4 pt-6 sm:px-6">
           <section className="card border-l-[3px] border-l-sun p-5">
             <div className="flex items-center gap-3">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand text-base font-serif font-semibold text-[#fcfbf7]">
-                {npcInitial}
-              </span>
+              <img src={portrait} alt="" className="h-12 w-12 shrink-0 rounded-xl ring-1 ring-line" />
               <div>
                 <div className="eyebrow text-sun-ink">Objetivo da cena</div>
                 <div className="font-serif text-lg font-semibold text-ink">{npc.name}</div>
@@ -478,9 +477,7 @@ export function Mission({ chapter, onExit }: Props) {
         <div className="flex flex-col gap-3.5">
           {lines.map((l) => l.who === 'npc' ? (
             <div key={l.id} className="flex max-w-[90%] items-end gap-2.5 self-start">
-              <span className="mb-1 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-brand font-serif text-xs font-semibold text-[#fcfbf7]">
-                {npcInitial}
-              </span>
+              <img src={portrait} alt="" className="mb-1 h-8 w-8 shrink-0 rounded-lg ring-1 ring-line" />
               <div className="min-w-0 rounded-2xl rounded-bl-sm border border-line bg-card px-4 py-3 shadow-[0_1px_2px_rgba(24,22,20,0.04)]">
                 {showTranscript ? (
                   <div className="flex items-start gap-2">

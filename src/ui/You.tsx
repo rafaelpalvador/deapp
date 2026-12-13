@@ -1,6 +1,7 @@
-import { activeDays, stateCounts } from '../engine';
+import { useMemo } from 'react';
+import { activeDays, computeStamps, stateCounts } from '../engine';
 import { DEFAULT_DAILY_REVIEWS, DEFAULT_DAILY_SCENES, useGame } from './game';
-import { IconChart, IconChevron, IconSettings, Logo } from './Icons';
+import { IconChart, IconCheck, IconChevron, IconSettings, Logo } from './Icons';
 import { StateBar } from './StateBar';
 import { useDaily } from './useDaily';
 
@@ -12,7 +13,7 @@ interface Props {
 const SCENE_GOALS = [1, 2, 3, 5];
 const REVIEW_GOALS = [10, 20, 30, 50];
 
-/** Aba Você: panorama de domínio, ritmo diário e preferências. */
+/** Aba Você: panorama de domínio, Passaporte de Leipzig (Reisepass), metas e ajustes. */
 export function You({ onStats, onSettings }: Props) {
   const game = useGame();
   const { streak } = useDaily();
@@ -25,16 +26,37 @@ export function You({ onStats, onSettings }: Props) {
   const scenes = game.settings.dailyScenes ?? DEFAULT_DAILY_SCENES;
   const reviews = game.settings.dailyReviews ?? DEFAULT_DAILY_REVIEWS;
 
+  const stamps = useMemo(() => {
+    const levelDone = (lvl: string) => {
+      const list = chapters.filter((c) => c.cefr === lvl);
+      return list.length > 0 && list.every((c) => game.isCompleted(c));
+    };
+    return computeStamps({
+      completedChapters: read,
+      a1Done: levelDone('A1'),
+      a2Done: levelDone('A2'),
+      b1Done: levelDone('B1'),
+      b2Done: levelDone('B2'),
+      wordsFound: mems.length,
+      wordsSpoken: counts.spoken + counts.mastered,
+      missionsDone: talks,
+      streak,
+    });
+  }, [chapters, game, read, mems.length, counts.spoken, counts.mastered, talks, streak]);
+
+  const unlockedStamps = stamps.filter((s) => s.unlocked).length;
+
   return (
     <div className="screen pad-tabs page-in">
       <header className="masthead">
-        <div className="flex items-end justify-between gap-3 border-b border-line pb-4">
+        <div className="flex items-end justify-between gap-3 pb-4">
           <div>
-            <div className="eyebrow">Caderno pessoal</div>
+            <div className="eyebrow">Reisepass · Leipzig</div>
             <h1 className="display-title mt-1 text-[2rem] leading-[1.1]">Você</h1>
           </div>
           <Logo size={36} className="shadow-sm" />
         </div>
+        <div className="bauhaus-rule" aria-hidden="true"><span /><span /><span /><span /></div>
       </header>
 
       <div className="flex flex-col gap-5 px-4 pt-2 sm:px-6">
@@ -60,6 +82,41 @@ export function You({ onStats, onSettings }: Props) {
           </div>
         </section>
 
+        {/* Passaporte de Leipzig — Carimbos colecionáveis */}
+        <section className="card p-5">
+          <div className="flex items-baseline justify-between gap-3">
+            <div>
+              <div className="eyebrow">Reisepass</div>
+              <h2 className="mt-0.5 font-serif text-lg font-semibold text-ink">Carimbos de Leipzig</h2>
+            </div>
+            <span className="text-xs font-semibold tabular-nums text-muted">{unlockedStamps}/{stamps.length}</span>
+          </div>
+          <div className="mt-3.5 grid grid-cols-2 gap-2.5">
+            {stamps.map((s) => (
+              <div
+                key={s.id}
+                data-unlocked={s.unlocked}
+                className={`stamp p-3 ${s.unlocked ? '' : 'opacity-60'}`}
+              >
+                <div className="flex items-center justify-between gap-1.5">
+                  <span className={`font-mono text-[10px] font-bold tracking-[0.12em] ${s.unlocked ? 'text-brand' : 'text-faint'}`}>
+                    {s.code}
+                  </span>
+                  {s.unlocked ? (
+                    <span className="flex h-4 w-4 items-center justify-center rounded-full bg-brand text-[#fcfbf7]">
+                      <IconCheck size={10} strokeWidth={2.8} />
+                    </span>
+                  ) : s.progress ? (
+                    <span className="text-[10px] font-medium tabular-nums text-faint">{s.progress}</span>
+                  ) : null}
+                </div>
+                <div className="mt-1.5 font-serif text-sm font-semibold leading-tight text-ink">{s.title}</div>
+                <div className="mt-0.5 text-[11px] text-muted">{s.subtitle}</div>
+              </div>
+            ))}
+          </div>
+        </section>
+
         {/* Ritmo diário */}
         <section className="card flex flex-col gap-4 p-5">
           <div>
@@ -74,7 +131,7 @@ export function You({ onStats, onSettings }: Props) {
         {/* Navegação secundária */}
         <section className="panel divide-y divide-line/80">
           <Row icon={<IconChart size={19} />} label="Estatísticas detalhadas" hint="Retenção, histórico e vocabulário" onClick={onStats} />
-          <Row icon={<IconSettings size={19} />} label="Ajustes" hint="Voz, leitura, IA da conversa e backup" onClick={onSettings} />
+          <Row icon={<IconSettings size={19} />} label="Ajustes" hint="Aparência OLED, voz, leitura, IA e backup" onClick={onSettings} />
         </section>
       </div>
     </div>

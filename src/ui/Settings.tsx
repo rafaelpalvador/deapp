@@ -155,7 +155,7 @@ function VoiceSettings() {
   const game = useGame();
   const [options, setOptions] = useState<VoiceOption[]>([]);
   const [status, setStatus] = useState('');
-  const current = game.settings.voice || 'embedded';
+  const current = game.settings.voice || 'hybrid';
 
   useEffect(() => {
     void voiceOptions().then(setOptions);

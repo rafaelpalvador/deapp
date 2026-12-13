@@ -1,7 +1,10 @@
-import type { Chapter, DailyStep } from '../engine';
+import { useMemo } from 'react';
+import { dayKey, wordOfTheDay, type Chapter, type DailyStep } from '../engine';
+import { tts } from '../voice/tts';
+import type { BlitzMode } from './Blitz';
 import { Cover } from './Cover';
 import { useGame } from './game';
-import { IconBook, IconCards, IconCheck, IconChevron, IconFlame, IconMic, IconMoon, IconNext, IconSun, Wordmark } from './Icons';
+import { IconBook, IconCards, IconCheck, IconChevron, IconFlame, IconMic, IconMoon, IconNext, IconSparkle, IconSpeaker, IconSun, Wordmark } from './Icons';
 import { resolveTheme } from './theme';
 import { useDaily } from './useDaily';
 
@@ -9,12 +12,14 @@ interface Props {
   onOpen(ch: Chapter): void;
   onMission(ch: Chapter): void;
   onReview(): void;
+  onBlitz(mode: BlitzMode): void;
 }
 
 const WEEKDAYS = ['S', 'T', 'Q', 'Q', 'S', 'S', 'D'];
+const GENDER_TEXT = { m: 'text-masc', f: 'text-crimson', n: 'text-brand' } as const;
 
-/** Aba Hoje: edição do dia com foco na leitura e jornada contínua da sessão. */
-export function Today({ onOpen, onMission, onReview }: Props) {
+/** Aba Hoje: edição do dia com roteiro, Palavra do Dia, Blitz 60s e próxima leitura. */
+export function Today({ onOpen, onMission, onReview, onBlitz }: Props) {
   const game = useGame();
   const { plan, next, streak, week } = useDaily();
   const chapter = (id?: string) => game.pack.chapters.find((c) => c.id === id);
@@ -32,7 +37,17 @@ export function Today({ onOpen, onMission, onReview }: Props) {
   const isOled = resolveTheme(game.settings.theme ?? 'system') === 'oled';
   const toggleTheme = () => void game.updateSettings({ theme: isOled ? 'light' : 'oled' });
 
-  const title = !plan.steps.length ? 'Tudo em dia'
+  const upTo = useMemo(() => {
+    const ids = new Set([...(game.progress.completed ?? []), game.progress.current?.chapterId]);
+    return Math.max(0, ...game.pack.chapters.filter((c) => ids.has(c.id)).map((c) => c.index));
+  }, [game.progress, game.pack]);
+
+  const wod = useMemo(
+    () => wordOfTheDay(game.pack, game.memories, upTo, dayKey(Date.now())),
+    [game.pack, game.memories, upTo],
+  );
+
+  const title = !plan.steps.length ? 'Alles erledigt'
     : plan.complete ? 'Sessão concluída'
       : plan.progress > 0 ? 'Continue de onde parou' : 'Sessão de hoje';
   const subtitle = !plan.steps.length ? 'Nenhuma revisão vence agora. Volte amanhã.'
@@ -64,11 +79,12 @@ export function Today({ onOpen, onMission, onReview }: Props) {
             </button>
           </div>
         </div>
-        <div className="mt-5 border-b border-line pb-4">
+        <div className="mt-5 pb-4">
           <div className="eyebrow first-letter:uppercase">{date}</div>
           <h1 className="display-title mt-1 text-[2rem] leading-[1.1]">{title}</h1>
           <p className="mt-1.5 text-sm text-muted">{subtitle}</p>
         </div>
+        <div className="bauhaus-rule" aria-hidden="true"><span /><span /><span /><span /></div>
       </header>
 
       <div className="flex flex-col gap-5 px-4 pt-2 sm:px-6">
@@ -139,12 +155,68 @@ export function Today({ onOpen, onMission, onReview }: Props) {
           ) : null}
         </section>
 
+        {/* Atalho rápido de dopamina saudável: 60s Der·Die·Das Blitz */}
+        <button
+          onClick={() => onBlitz('gender')}
+          className="card-interactive flex items-center gap-3.5 p-4 text-left"
+        >
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-paper-deep">
+            <span className="flex gap-1">
+              <span className="h-2.5 w-2.5 rounded-full bg-masc" />
+              <span className="h-2.5 w-2.5 rounded-full bg-crimson" />
+              <span className="h-2.5 w-2.5 rounded-full bg-brand" />
+            </span>
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="eyebrow flex items-center gap-1 text-sun-ink"><IconSparkle size={11} className="text-sun" /> Treino rápido · 60s</span>
+            <span className="mt-0.5 block font-serif text-base font-semibold text-ink">Der · Die · Das Blitz</span>
+            <span className="block truncate text-xs text-muted">10 substantivos da sua leitura para fixar gênero</span>
+          </span>
+          <IconChevron size={17} className="shrink-0 text-faint" />
+        </button>
+
+        {/* Wort des Tages — Palavra do Dia */}
+        {wod && (
+          <section className="card p-4 sm:p-5">
+            <div className="flex items-start justify-between gap-3">
+              <div className="min-w-0">
+                <div className="eyebrow">Wort des Tages</div>
+                <div className="mt-1 flex items-baseline gap-2">
+                  <span className="font-serif text-[1.45rem] font-semibold leading-tight tracking-[-0.02em] text-ink">
+                    {wod.article && wod.gender && (
+                      <span className={`mr-1.5 font-normal ${GENDER_TEXT[wod.gender]}`}>{wod.article}</span>
+                    )}
+                    {wod.lemma}
+                  </span>
+                  {wod.visual && <span className="text-lg">{wod.visual}</span>}
+                </div>
+                {wod.native && <div className="mt-0.5 text-sm text-muted">{wod.native}</div>}
+              </div>
+              <button
+                className="icon-btn bg-brand-50 text-brand hover:bg-brand-100"
+                onClick={() => void tts().speak(wod.article ? `${wod.article} ${wod.lemma}` : wod.lemma, { rate: 0.92 })}
+                aria-label="Ouvir palavra do dia"
+              >
+                <IconSpeaker size={18} />
+              </button>
+            </div>
+            {wod.example && (
+              <button
+                onClick={() => void tts().speak(wod.example!, { rate: 0.92 })}
+                className="mt-3 block w-full rounded-xl bg-paper/80 px-3.5 py-2.5 text-left font-serif text-sm leading-relaxed text-ink-soft transition-colors hover:bg-paper-deep/70"
+              >
+                „{wod.example}“
+              </button>
+            )}
+          </section>
+        )}
+
         {/* Destaque literário do capítulo atual */}
         {next && (
           <div>
             <div className="mb-2 flex items-baseline justify-between px-1">
               <span className="eyebrow">
-                {game.progress.current?.chapterId === next.id ? 'Leitura em andamento' : 'Próxima leitura'}
+                {game.progress.current?.chapterId === next.id ? 'Leitura em andamento' : 'Próxima estação'}
               </span>
               <span className="text-xs font-medium tabular-nums text-muted">
                 {next.cefr} · Kapitel {String(next.index + 1).padStart(2, '0')}

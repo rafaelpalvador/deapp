@@ -2,11 +2,12 @@ import { useMemo } from 'react';
 import { chapterMastery, type Cefr, type Chapter } from '../engine';
 import { Cover } from './Cover';
 import { useGame } from './game';
-import { IconCheck, IconChevron, IconLock, IconMic, IconNext } from './Icons';
+import { IconCheck, IconChevron, IconLock, IconMic, IconNext, IconUser } from './Icons';
 
 interface Props {
   onOpen(ch: Chapter): void;
   onMission(ch: Chapter): void;
+  onCharacters(): void;
 }
 
 /** Arcos da história (SPEC §13, §16–18). */
@@ -17,15 +18,15 @@ export const ARCS: Partial<Record<Cefr, string>> = {
   B2: 'Zu Hause in Leipzig',
 };
 
-const BAND: Partial<Record<Cefr, string>> = {
-  A1: 'Band I',
-  A2: 'Band II',
-  B1: 'Band III',
-  B2: 'Band IV',
+const LINE: Partial<Record<Cefr, { code: string; badge: string; rail: string; node: string }>> = {
+  A1: { code: 'S1', badge: 'bg-brand text-[#fcfbf7]', rail: 'bg-brand', node: 'border-brand bg-brand text-[#fcfbf7]' },
+  A2: { code: 'S2', badge: 'bg-masc text-[#fcfbf7]', rail: 'bg-masc', node: 'border-masc bg-masc text-[#fcfbf7]' },
+  B1: { code: 'S3', badge: 'bg-sun text-[#181614]', rail: 'bg-sun', node: 'border-sun bg-sun text-[#181614]' },
+  B2: { code: 'S4', badge: 'bg-crimson text-[#fcfbf7]', rail: 'bg-crimson', node: 'border-crimson bg-crimson text-[#fcfbf7]' },
 };
 
-/** Aba História: volumes da narrativa em Leipzig com índice editorial e domínio por capítulo. */
-export function Story({ onOpen, onMission }: Props) {
+/** Aba História: linhas S-Bahn de Leipzig conectando os capítulos como estações. */
+export function Story({ onOpen, onMission, onCharacters }: Props) {
   const game = useGame();
   const chapters = game.pack.chapters;
   const levels = [...new Set(chapters.map((c) => c.cefr))];
@@ -36,18 +37,24 @@ export function Story({ onOpen, onMission }: Props) {
   return (
     <div className="screen pad-tabs page-in">
       <header className="masthead">
-        <div className="flex items-end justify-between gap-4 border-b border-line pb-4">
+        <div className="flex items-end justify-between gap-3 pb-4">
           <div>
-            <div className="eyebrow">Leipzig · Edição completa</div>
+            <div className="eyebrow">S-Bahn Leipzig · Rota narrativa</div>
             <h1 className="display-title mt-1 text-[2rem] leading-[1.1]">História</h1>
           </div>
-          <div className="text-right">
-            <div className="font-serif text-lg font-semibold tabular-nums text-ink">
-              {doneCount}<span className="text-faint">/{chapters.length}</span>
+          <div className="flex items-center gap-2.5">
+            <button onClick={onCharacters} className="chip">
+              <IconUser size={14} /> Personagens
+            </button>
+            <div className="text-right">
+              <div className="font-serif text-base font-semibold leading-none tabular-nums text-ink">
+                {doneCount}<span className="text-faint">/{chapters.length}</span>
+              </div>
+              <div className="mt-0.5 text-[10.5px] text-muted">estações</div>
             </div>
-            <div className="text-[11px] text-muted">capítulos lidos</div>
           </div>
         </div>
+        <div className="bauhaus-rule" aria-hidden="true"><span /><span /><span /><span /></div>
       </header>
 
       <div className="flex flex-col gap-6 px-4 pt-2 sm:px-6">
@@ -61,13 +68,13 @@ export function Story({ onOpen, onMission }: Props) {
             <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 sm:p-5">
               <div className="min-w-0 flex-1">
                 <div className="truncate text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#f4f0e8]/85">
-                  {currentId === next.id ? 'Em andamento' : 'Próximo'} · {next.cefr} · Kapitel {String(next.index + 1).padStart(2, '0')}
+                  {LINE[next.cefr]?.code ?? next.cefr} · {currentId === next.id ? 'Em andamento' : 'Próxima estação'} · Kapitel {String(next.index + 1).padStart(2, '0')}
                 </div>
                 <div className="mt-1 truncate font-serif text-[1.6rem] font-semibold leading-tight tracking-[-0.02em]">
                   {next.title}
                 </div>
               </div>
-              <span className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-xl bg-[#fcfbf7] px-3.5 text-xs font-semibold text-ink shadow-sm transition-transform duration-150 group-hover:translate-x-0.5">
+              <span className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-xl bg-[#fcfbf7] px-3.5 text-xs font-semibold text-[#181614] shadow-sm transition-transform duration-150 group-hover:translate-x-0.5">
                 {currentId === next.id ? 'Retomar' : 'Ler'} <IconNext size={14} />
               </span>
             </div>
@@ -78,29 +85,41 @@ export function Story({ onOpen, onMission }: Props) {
           const list = chapters.filter((c) => c.cefr === lvl);
           const done = list.filter((c) => game.isCompleted(c)).length;
           const pct = list.length ? (done / list.length) * 100 : 0;
+          const line = LINE[lvl] ?? LINE.A1!;
           return (
             <section key={lvl} className="pt-1">
               <div className="mb-3 px-0.5">
-                <div className="flex items-baseline justify-between gap-3">
-                  <div className="flex items-baseline gap-2.5 min-w-0">
-                    <span className="rounded-md bg-ink px-1.5 py-0.5 text-[10px] font-bold tracking-[0.1em] text-paper">
+                <div className="flex items-center justify-between gap-3">
+                  <div className="flex items-center gap-2 min-w-0">
+                    <span className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-bold tracking-[0.06em] ${line.badge}`}>
+                      {line.code}
+                    </span>
+                    <span className="rounded-md border border-line-strong px-1.5 py-0.5 text-[10px] font-bold tracking-[0.1em] text-ink-soft">
                       {lvl}
                     </span>
-                    <span className="eyebrow shrink-0">{BAND[lvl] ?? ''}</span>
+                    <h2 className="truncate font-serif text-[1.15rem] font-semibold italic tracking-[-0.015em] text-ink">
+                      {ARCS[lvl] ?? ''}
+                    </h2>
                   </div>
-                  <span className="text-xs font-medium tabular-nums text-muted">{done}/{list.length}</span>
+                  <span className="shrink-0 text-xs font-semibold tabular-nums text-muted">{done}/{list.length}</span>
                 </div>
-                <h2 className="mt-1 font-serif text-[1.2rem] font-semibold italic tracking-[-0.015em] text-ink">
-                  {ARCS[lvl] ?? ''}
-                </h2>
                 <div className="mt-2 h-[2px] overflow-hidden rounded-full bg-line">
-                  <div className="h-full bg-brand transition-all duration-500" style={{ width: `${pct}%` }} />
+                  <div className={`h-full ${line.rail} transition-all duration-500`} style={{ width: `${pct}%` }} />
                 </div>
               </div>
 
+              {/* Trilho S-Bahn com estações */}
               <ol className="panel divide-y divide-line/80">
-                {list.map((ch) => (
-                  <ChapterRow key={ch.id} ch={ch} onOpen={onOpen} onMission={onMission} />
+                {list.map((ch, idx) => (
+                  <StationRow
+                    key={ch.id}
+                    ch={ch}
+                    line={line}
+                    first={idx === 0}
+                    last={idx === list.length - 1}
+                    onOpen={onOpen}
+                    onMission={onMission}
+                  />
                 ))}
               </ol>
             </section>
@@ -111,7 +130,16 @@ export function Story({ onOpen, onMission }: Props) {
   );
 }
 
-function ChapterRow({ ch, onOpen, onMission }: { ch: Chapter; onOpen(ch: Chapter): void; onMission(ch: Chapter): void }) {
+function StationRow({
+  ch, line, first, last, onOpen, onMission,
+}: {
+  ch: Chapter;
+  line: { code: string; badge: string; rail: string; node: string };
+  first: boolean;
+  last: boolean;
+  onOpen(ch: Chapter): void;
+  onMission(ch: Chapter): void;
+}) {
   const game = useGame();
   const unlocked = game.isUnlocked(ch);
   const done = game.isCompleted(ch);
@@ -123,23 +151,39 @@ function ChapterRow({ ch, onOpen, onMission }: { ch: Chapter; onOpen(ch: Chapter
   const num = String(ch.index + 1).padStart(2, '0');
 
   return (
-    <li className={`flex items-stretch transition-colors ${unlocked ? 'bg-card hover:bg-paper/45' : 'bg-paper/40'}`}>
+    <li className={`relative flex items-stretch transition-colors ${unlocked ? 'bg-card hover:bg-paper/45' : 'bg-paper/40'}`}>
       <button
         disabled={!unlocked}
         onClick={() => onOpen(ch)}
-        className="flex min-w-0 flex-1 items-center gap-3.5 px-3.5 py-3 text-left"
+        className="flex min-w-0 flex-1 items-center gap-3 px-3 py-3 text-left"
       >
+        {/* Nó da estação S-Bahn */}
+        <div className="relative flex w-5 shrink-0 self-stretch items-center justify-center">
+          {!first && <span className={`absolute top-0 bottom-1/2 w-[2px] ${done || unlocked ? line.rail : 'bg-line'}`} />}
+          {!last && <span className={`absolute top-1/2 bottom-0 w-[2px] ${done ? line.rail : 'bg-line'}`} />}
+          <span
+            className={`relative z-10 flex h-4 w-4 items-center justify-center rounded-full border-2 ${
+              done
+                ? line.node
+                : unlocked
+                  ? 'border-sun bg-card ring-2 ring-sun/25'
+                  : 'border-line-strong bg-paper'
+            }`}
+          >
+            {done && <IconCheck size={10} strokeWidth={3} />}
+          </span>
+        </div>
+
         <div className="relative shrink-0 overflow-hidden rounded-lg ring-1 ring-ink/8">
-          <Cover chapter={ch} dim={!unlocked} className="h-12 w-20" />
+          <Cover chapter={ch} dim={!unlocked} className="h-11 w-18" />
         </div>
         <span className="min-w-0 flex-1">
-          <span className="flex items-center gap-2">
+          <span className="flex items-center gap-1.5">
             <span className="text-[11px] font-semibold tabular-nums text-faint">{num}</span>
-            <span className={`truncate font-serif text-[1.02rem] font-medium leading-snug ${unlocked ? 'text-ink' : 'text-faint'}`}>
+            <span className={`truncate font-serif text-[1rem] font-medium leading-snug ${unlocked ? 'text-ink' : 'text-faint'}`}>
               {ch.title}
             </span>
-            {done && <IconCheck size={14} strokeWidth={2.2} className="shrink-0 text-brand" />}
-            {!unlocked && <IconLock size={12} className="shrink-0 text-faint/80" />}
+            {!unlocked && <IconLock size={11} className="shrink-0 text-faint/80" />}
           </span>
           <span className="mt-0.5 block truncate text-xs text-muted">
             {done
@@ -147,8 +191,8 @@ function ChapterRow({ ch, onOpen, onMission }: { ch: Chapter; onOpen(ch: Chapter
               : inProgress ? `Em andamento · ${m.total} palavras novas` : `${m.total} palavras novas`}
           </span>
           {done && (
-            <span className="mt-1.5 block h-1 max-w-44 overflow-hidden rounded-full bg-paper-deep">
-              <span className="block h-full rounded-full bg-brand" style={{ width: `${share * 100}%` }} />
+            <span className="mt-1.5 block h-1 max-w-40 overflow-hidden rounded-full bg-paper-deep">
+              <span className={`block h-full rounded-full ${line.rail}`} style={{ width: `${share * 100}%` }} />
             </span>
           )}
         </span>

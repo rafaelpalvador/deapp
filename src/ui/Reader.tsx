@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  advance, CEFR, choose, renderText, startChapter,
-  type Chapter, type HintLevel, type Paragraph, type Sentence, type StoryState,
+  advance, CEFR, choose, classifyParagraph, renderText, sentenceXRay, startChapter,
+  type Chapter, type HintLevel, type Paragraph, type Sentence, type StoryState, type XRayRole,
 } from '../engine';
 import { sceneArtUrl } from '../art/scene';
 import { tts } from '../voice/tts';
@@ -9,7 +9,7 @@ import { ChapterEnd, type SessionStats } from './ChapterEnd';
 import { useGame } from './game';
 import { HintPanel, type Selection } from './HintPanel';
 import { Word } from './Word';
-import { IconBack, IconCheck, IconChevron, IconMoon, IconNext, IconPlay, IconSlow, IconSpeaker, IconSun } from './Icons';
+import { IconBack, IconCheck, IconChevron, IconMoon, IconNext, IconPlay, IconSlow, IconSparkle, IconSpeaker, IconSun } from './Icons';
 import { resolveTheme } from './theme';
 
 interface Props {
@@ -21,6 +21,14 @@ interface Props {
 const occKey = (pid: string, si: number, ti: number) => `${pid}:${si}:${ti}`;
 const touchKey = (pid: string, lemma: string) => `${pid}|${lemma}`;
 
+const XRAY_CLASS: Record<Exclude<XRayRole, null>, string> = {
+  'noun-m': 'xray-m',
+  'noun-f': 'xray-f',
+  'noun-n': 'xray-n',
+  verb: 'xray-verb',
+  'verb-sep': 'xray-sep',
+};
+
 export function Reader({ chapter, onExit, onMission }: Props) {
   const game = useGame();
   const [story, setStory] = useState<StoryState>(() => {
@@ -31,9 +39,9 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   });
   /** Nível máximo de dica por parágrafo + lema (vira evento de memória ao sair da cena). */
   const [touched, setTouched] = useState(new Map<string, HintLevel>());
-  /** Nível atual do painel por ocorrência (toque 1 → 2). */
-  const [occLevel, setOccLevel] = useState(new Map<string, 1 | 2>());
-  const [selected, setSelected] = useState<Selection | null>(null);
+  /** Nível atual do painel por ocorrência (toque 1 → 2 → 3). */
+  const [occLevel, setOccLevel] = useState(new Map<string, 1 | 2 | 3>());
+  const [selected, setSelected] = useState<(Selection & { sceneId: string; pid: string }) | null>(null);
   const [holding, setHolding] = useState<{ text: string; x: number; y: number } | null>(null);
   const [playing, setPlaying] = useState<{ pid: string; si: number } | null>(null);
   const [playingAll, setPlayingAll] = useState(false);
@@ -63,11 +71,18 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   const rate = CEFR[chapter.cefr].ttsRate * (game.settings.slow ? 0.75 : 1);
   const current = chapter.scenes.find((s) => s.id === story.sceneId)!;
   const readProgress = Math.min(1, story.history.length / Math.max(1, chapter.scenes.length));
+  const xray = !!game.settings.xray;
 
   useEffect(() => () => {
     playToken.current++;
     void tts().stop();
   }, []);
+
+  // Pré-carrega o áudio das primeiras frases da cena atual para resposta instantânea.
+  useEffect(() => {
+    const firstTexts = current.paragraphs.flatMap((p) => p.sentences.map((s) => renderText([s]))).slice(0, 4);
+    tts().preload?.(firstTexts, 'f');
+  }, [current]);
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
@@ -83,16 +98,23 @@ export function Reader({ chapter, onExit, onMission }: Props) {
     setStats((s) => ({ ...s, [field]: s[field] + 1 }));
     if (level <= prev) return;
     setTouched(new Map(touched).set(k, level));
-    // cena já concluída: a memória precisa saber agora
     if (exited.has(sceneId)) void game.applyHint(lemma, level, `${chapter.id}/${pid}`);
   }
 
   function tap(sceneId: string, pid: string, si: number, ti: number, lemma: string, surface: string) {
     const k = occKey(pid, si, ti);
-    const level: 1 | 2 = occLevel.get(k) === 1 || occLevel.get(k) === 2 ? 2 : 1;
+    const prev = occLevel.get(k);
+    const level: 1 | 2 | 3 = prev ? Math.min(3, prev + 1) as 2 | 3 : 1;
     setOccLevel(new Map(occLevel).set(k, level));
-    setSelected({ key: k, lemma, surface, level });
+    setSelected({ key: k, lemma, surface, level, sceneId, pid });
     registerHint(sceneId, pid, lemma, level);
+  }
+
+  function revealSelected(level: 2 | 3) {
+    if (!selected) return;
+    setOccLevel(new Map(occLevel).set(selected.key, level));
+    setSelected({ ...selected, level });
+    registerHint(selected.sceneId, selected.pid, selected.lemma, level);
   }
 
   function holdStart(sceneId: string, pid: string, lemma: string, x: number, y: number) {
@@ -103,13 +125,16 @@ export function Reader({ chapter, onExit, onMission }: Props) {
 
   // ---- áudio -------------------------------------------------------------
 
-  /** Toca orações em sequência, destacando e acompanhando a que está sendo lida. */
+  /** Toca orações em sequência com pré-carregamento da próxima frase (sem lag entre falas). */
   async function playSeq(items: { pid: string; si: number; text: string }[], whole: boolean) {
     const token = ++playToken.current;
     await tts().stop();
     setPlayingAll(whole);
-    for (const it of items) {
+    for (let i = 0; i < items.length; i++) {
+      const it = items[i]!;
       if (playToken.current !== token) return;
+      const upcoming = items[i + 1];
+      if (upcoming) tts().preload?.([upcoming.text], 'f');
       setPlaying({ pid: it.pid, si: it.si });
       document.getElementById(`s-${it.pid}-${it.si}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
       await tts().speak(it.text, { rate });
@@ -121,11 +146,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
   }
 
   const sentencesOf = (p: Paragraph) => p.sentences.map((s, si) => ({ pid: p.id, si, text: renderText([s]) }));
-
-  /** Uma linha (parágrafo). */
   const play = (p: Paragraph) => playSeq(sentencesOf(p), false);
-
-  /** O texto todo da cena atual, sem precisar tocar em cada parágrafo. */
   const playAll = () => playSeq(current.paragraphs.flatMap(sentencesOf), true);
 
   function stopAudio() {
@@ -165,6 +186,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
 
   function renderSentence(sceneId: string, pid: string, s: Sentence, si: number) {
     const isPlaying = playing?.pid === pid && playing.si === si;
+    const roles = xray ? sentenceXRay(game.pack, s) : null;
     return (
       <span
         key={si}
@@ -178,9 +200,11 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           }
           const k = occKey(pid, si, ti);
           const lemma = t.l;
+          const role = roles?.[ti] ?? null;
           const cls = [
             selected?.key === k ? 'rounded bg-sun/25 px-0.5 text-ink' : 'hover:bg-paper-deep/70',
-            firstOccurrences.has(k) ? 'underline decoration-dotted decoration-sun/80 decoration-[1.5px] underline-offset-[5px]' : '',
+            !xray && firstOccurrences.has(k) ? 'underline decoration-dotted decoration-sun/80 decoration-[1.5px] underline-offset-[5px]' : '',
+            role ? XRAY_CLASS[role] : '',
           ].join(' ');
           return (
             <span key={ti}>
@@ -210,6 +234,16 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           <h1 className="truncate font-serif text-[1.05rem] font-semibold leading-tight text-ink">{chapter.title}</h1>
         </div>
         <button
+          className={`chip px-2.5 ${xray ? 'border-masc/40 bg-masc-50 text-masc' : 'text-muted'}`}
+          onClick={() => void game.updateSettings({ xray: !xray })}
+          aria-pressed={xray}
+          aria-label="Modo Raio-X gramatical"
+          title="Raio-X: destaca der/die/das e verbos"
+        >
+          <IconSparkle size={14} />
+          <span className="hidden sm:inline">Raio-X</span>
+        </button>
+        <button
           className="icon-btn h-9 w-9"
           onClick={() => void game.updateSettings({ theme: isOled ? 'light' : 'oled' })}
           aria-label={isOled ? 'Mudar para modo Papel (claro)' : 'Ativar modo noturno OLED'}
@@ -218,25 +252,33 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           {isOled ? <IconSun size={17} /> : <IconMoon size={17} />}
         </button>
         <button
-          className={`chip ${game.settings.slow ? 'border-brand/40 bg-brand-50 text-brand' : 'text-muted'}`}
+          className={`chip px-2.5 ${game.settings.slow ? 'border-brand/40 bg-brand-50 text-brand' : 'text-muted'}`}
           onClick={() => void game.updateSettings({ slow: !game.settings.slow })}
           aria-label="Velocidade da narração"
         >
-          {game.settings.slow ? <IconSlow size={15} /> : <IconSpeaker size={15} />}
+          {game.settings.slow ? <IconSlow size={14} /> : <IconSpeaker size={14} />}
           <span className="tabular-nums">{game.settings.slow ? '0,75×' : '1×'}</span>
         </button>
-        {/* Linha fina de progresso de leitura no capítulo */}
         <div className="pointer-events-none absolute inset-x-0 -bottom-px h-[2px] bg-transparent">
           <div className="h-full bg-brand transition-[width] duration-500 ease-out" style={{ width: `${readProgress * 100}%` }} />
         </div>
       </header>
+
+      {xray && (
+        <div className="flex flex-wrap items-center justify-center gap-x-3.5 gap-y-1 border-b border-line bg-card/85 px-4 py-1.5 text-[11px] font-medium">
+          <span className="text-masc">● der (m)</span>
+          <span className="text-crimson">● die (f)</span>
+          <span className="text-brand">● das (n)</span>
+          <span className="xray-sep text-ink">verbo separável</span>
+        </div>
+      )}
 
       <main className={`reader w-full flex-1 px-5 pt-7 sm:px-9 ${selected ? 'pb-72' : 'pb-[calc(var(--sab)+7.5rem)]'}`}>
         {/* Abertura editorial do capítulo */}
         <div className="mb-8 border-b border-line pb-5 text-center">
           <div className="eyebrow text-brand">Kapitel {String(chapter.index + 1).padStart(2, '0')} · {chapter.cefr}</div>
           <h2 className="display-title mt-1.5 text-[1.85rem] leading-[1.15] sm:text-[2.1rem]">{chapter.title}</h2>
-          <div className="mx-auto mt-3.5 h-[2px] w-8 rounded-full bg-sun/70" />
+          <div className="bauhaus-rule mx-auto mt-3.5 max-w-20"><span /><span /><span /><span /></div>
         </div>
 
         {story.history.map((sceneId, idx) => {
@@ -251,8 +293,10 @@ export function Reader({ chapter, onExit, onMission }: Props) {
               )}
               {scene.paragraphs.map((p) => {
                 const on = !playingAll && playing?.pid === p.id;
+                const kind = classifyParagraph(renderText(p.sentences));
+                const boxCls = kind === 'sign' ? 'diegetic-sign' : kind === 'message' ? 'diegetic-message' : '';
                 return (
-                  <div key={p.id} className="group mb-5 flex items-start gap-2.5 sm:gap-3.5">
+                  <div key={p.id} className={`group mb-5 flex items-start gap-2.5 sm:gap-3.5 ${boxCls}`}>
                     <button
                       className={`mt-2 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg transition-all duration-150 ${
                         on
@@ -264,7 +308,9 @@ export function Reader({ chapter, onExit, onMission }: Props) {
                     >
                       {on ? <span className="h-2 w-2 rounded-[2px] bg-[#fcfbf7]" /> : <IconPlay size={12} className="ml-0.5" />}
                     </button>
-                    <p className="editorial-prose min-w-0 flex-1 text-[1.26rem] leading-[1.82] text-ink sm:text-[1.36rem]">
+                    <p className={`editorial-prose min-w-0 flex-1 leading-[1.82] text-ink ${
+                      kind === 'sign' ? 'font-sans text-[1.08rem] font-semibold tracking-tight' : 'text-[1.26rem] sm:text-[1.36rem]'
+                    }`}>
                       {p.sentences.map((s, si) => renderSentence(scene.id, p.id, s, si))}
                     </p>
                   </div>
@@ -327,6 +373,7 @@ export function Reader({ chapter, onExit, onMission }: Props) {
           selection={selected}
           onClose={() => setSelected(null)}
           onSpeak={(text) => void tts().speak(text, { rate })}
+          onReveal={revealSelected}
         />
       )}
 

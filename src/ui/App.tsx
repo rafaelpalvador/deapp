@@ -4,6 +4,8 @@ import { Capacitor } from '@capacitor/core';
 import { GameProvider, useGame } from './game';
 import { Logo } from './Icons';
 import { knownAfter } from '../engine';
+import { Blitz, type BlitzMode } from './Blitz';
+import { Characters } from './Characters';
 import { Micro, MICRO_COOLDOWN, MICRO_MIN_QUEUE, microQueue } from './Micro';
 import { Mission } from './Mission';
 import { Reader } from './Reader';
@@ -23,6 +25,8 @@ type Screen =
   | { name: 'reader'; chapterId: string }
   | { name: 'mission'; chapterId: string }
   | { name: 'micro'; chapterId: string }
+  | { name: 'blitz'; mode: BlitzMode }
+  | { name: 'characters' }
   | { name: 'stats' } | { name: 'settings' } | { name: 'review' };
 
 export function App() {
@@ -55,7 +59,9 @@ function Router() {
     return () => void handle.then((h) => h.remove());
   }, []);
 
-  const screenKey = screen.name === 'home' ? `home:${screen.tab}` : `${screen.name}:${'chapterId' in screen ? screen.chapterId : ''}`;
+  const screenKey = screen.name === 'home'
+    ? `home:${screen.tab}`
+    : `${screen.name}:${'chapterId' in screen ? screen.chapterId : 'mode' in screen ? screen.mode : ''}`;
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [screenKey]);
@@ -82,6 +88,9 @@ function Router() {
   };
   const mission = (ch: Chapter) => setScreen({ name: 'mission', chapterId: ch.id });
   const review = () => setScreen({ name: 'review' });
+  const blitz = (mode: BlitzMode) => setScreen({ name: 'blitz', mode });
+  const characters = () => setScreen({ name: 'characters' });
+
   switch (screen.name) {
     case 'reader': {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
@@ -95,6 +104,10 @@ function Router() {
       const ch = game.pack.chapters.find((c) => c.id === screen.chapterId)!;
       return <Mission key={ch.id} chapter={ch} onExit={home} />;
     }
+    case 'blitz':
+      return <Blitz mode={screen.mode} onBack={home} />;
+    case 'characters':
+      return <Characters onBack={home} onMission={mission} />;
     case 'stats':
       return <Stats onBack={home} />;
     case 'settings':
@@ -109,10 +122,16 @@ function Router() {
       };
       return (
         <>
-          {tab === 'today' && <Today onOpen={open} onMission={mission} onReview={review} />}
-          {tab === 'story' && <Story onOpen={open} onMission={mission} />}
+          {tab === 'today' && <Today onOpen={open} onMission={mission} onReview={review} onBlitz={blitz} />}
+          {tab === 'story' && <Story onOpen={open} onMission={mission} onCharacters={characters} />}
           {tab === 'practice' && (
-            <Practice onReview={review} onMission={mission} onMicro={(ch) => setScreen({ name: 'micro', chapterId: ch.id })} />
+            <Practice
+              onReview={review}
+              onMission={mission}
+              onMicro={(ch) => setScreen({ name: 'micro', chapterId: ch.id })}
+              onBlitz={blitz}
+              onCharacters={characters}
+            />
           )}
           {tab === 'you' && <You onStats={() => setScreen({ name: 'stats' })} onSettings={() => setScreen({ name: 'settings' })} />}
           <TabBar tab={tab} onTab={setTab} badge={{ today: daily.plan.steps.length > 0 && !daily.plan.complete && tab !== 'today' }} />
